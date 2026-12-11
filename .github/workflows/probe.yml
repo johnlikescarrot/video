@@ -1,0 +1,40 @@
+name: probe-env
+
+on:
+  push:
+    branches: ['arena/**']
+    paths:
+      - '.github/workflows/probe.yml'
+      - 'tools/probe_env.py'
+  workflow_dispatch:
+
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Runner facts
+        run: |
+          nproc; free -g | head -2; df -h / | tail -1
+          python -V
+
+      - name: Install ffmpeg
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq ffmpeg
+          ffmpeg -hide_banner -version | head -1
+          ffmpeg -hide_banner -encoders 2>/dev/null | grep -E 'libx264|aac' | head -3
+
+      - name: Install python deps
+        run: |
+          python -m pip install --upgrade -q pip
+          python -m pip install -q edge-tts pillow
+
+      - name: Probe Vietnamese TTS + encoder speed
+        run: python tools/probe_env.py
