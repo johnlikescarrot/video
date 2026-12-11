@@ -1,0 +1,109 @@
+# SEG 4 — CÂU 10 (MỨC VẬN DỤNG) + CHIẾN LƯỢC HOÀN THIỆN PHẦN ĐỌC HIỂU
+
+=== section
+title: Mức Vận dụng · Câu 10
+subtitle: Một điểm · Ba yêu cầu · Cả một bầu trời tự do
+label: PHẦN I · ĐỌC HIỂU · MỨC VẬN DỤNG
+say: |
+  Chúng ta đã đến với câu hỏi cuối cùng của phần Đọc hiểu, câu mười, mức Vận dụng, giá trị một điểm. Đây là câu hỏi mở, nơi em được quyền là chính mình trên trang giấy.
+  Nhưng tự do không có nghĩa là tùy tiện. Câu mười có ba yêu cầu rõ ràng, và ba yêu cầu ấy tương ứng với ba phần điểm. Chúng ta sẽ mổ xẻ từng yêu cầu để không bỏ sót một li điểm nào.
+
+=== question
+title: Câu 10 — Câu hỏi mở của đề thi
+label: CÂU 10 · MỨC VẬN DỤNG · 1,0 ĐIỂM
+qid: CÂU 10
+text: a) Rút ra bài học cho bản thân. b) Liên hệ, so sánh với một tác phẩm thơ đã học (Bài 2: Vẻ đẹp của thơ ca). c) Bày tỏ rung động, quan điểm cá nhân trước vẻ đẹp được gợi ra từ tác phẩm.
+say: |
+  Đọc to đề bài câu mười: yêu cầu a, rút ra bài học về cách nghĩ, cách ứng xử hoặc thông điệp có ý nghĩa đối với bản thân từ nội dung bài thơ. Yêu cầu b, liên hệ, so sánh điểm gần gũi về nội dung hoặc cách biểu đạt cảm xúc giữa bài thơ trong đề với một tác phẩm thơ đã học trong bài hai, Vẻ đẹp của thơ ca.
+  Yêu cầu c, bày tỏ sự rung động và quan điểm cá nhân trước vẻ đẹp của thiên nhiên, con người, cuộc sống được gợi ra từ tác phẩm. Ba yêu cầu, ba mảng màu: bài học, liên hệ, rung động cá nhân.
+
+=== answer
+title: Yêu cầu a · Bài học cho bản thân
+label: 0,25 ĐIỂM
+line: Gợi một bài học về cách nghĩ hoặc cách ứng xử rút ra từ bài thơ.
+line: Bài học phải cụ thể, gắn với đời sống của em, không sáo rỗng.
+line: Ví dụ: biết trân trọng vẻ đẹp bình dị; giữ gìn kí ức đẹp; sống chậm lại để cảm nhận.
+say: |
+  Yêu cầu a, phẩy hai mươi lăm điểm: rút ra bài học cho bản thân. Chìa khóa là cụ thể. Đừng viết những câu chung chung như bài thơ giúp em sống đẹp hơn; hãy viết ra một bài học thật, chạm được vào đời sống của em.
+  Chẳng hạn: từ vẻ đẹp thôn Vĩ, em học được cách sống chậm lại, để mắt đến những điều bình dị quanh mình, một vạt nắng trên sân, tiếng chim buổi sớm; hay bài thơ dạy em trân trọng kí ức đẹp như trân trọng một kho báu tinh thần. Một bài học cụ thể, một dòng ví dụ đời thường, là trọn vẹn phần a.
+
+=== answer
+title: Yêu cầu b · Liên hệ, so sánh
+label: 0,25 ĐIỂM
+line: Chọn một tác phẩm thơ đã học trong Bài 2: Vẻ đẹp của thơ ca.
+line: Nêu được điểm gần gũi: về nội dung (tình yêu thiên nhiên, quê hương) hoặc cách biểu đạt (hình ảnh, nhạc điệu, giọng điệu).
+line: So sánh ngắn gọn: giống ở đâu, riêng ở đâu.
+say: |
+  Yêu cầu b, cũng phẩy hai mươi lăm điểm: liên hệ và so sánh với một tác phẩm thơ đã học trong bài hai, Vẻ đẹp của thơ ca. Bài hai là nơi tập hợp những bài thơ ca ngợi vẻ đẹp của thơ ca, của thiên nhiên, con người và cuộc sống, do đó có rất nhiều gợi ý để em liên hệ.
+  Cách làm gồm ba bước: nêu tên tác phẩm và tác giả, chỉ ra điểm gần gũi với bài thơ trong đề, và so sánh ngắn gọn chỗ giống, chỗ riêng. Ví dụ: bài thơ trong đề và bài thơ đã học cùng say đắm trước vẻ đẹp thiên nhiên, cùng dùng hình ảnh giàu nhạc điệu để biểu đạt cảm xúc; nhưng nếu bài trong đề da diết nỗi nhớ, thì bài kia rạo rực niềm tự hào.
+
+=== steps
+title: Gợi ý các tác phẩm để liên hệ
+label: THƯ VIỆN LIÊN HỆ
+step: Bài thơ về vẻ đẹp quê hương, làng xóm đã học ở Bài 2
+step: Bài thơ về vẻ đẹp thiên nhiên, mùa xuân, biển, sóng
+step: Bài thơ về vẻ đẹp con người, tình mẹ, tình bạn, tình yêu
+step: Nguyên tắc: chọn bài mình nhớ rõ tên tác giả, tác phẩm và chi tiết tiêu biểu
+say: |
+  Em có thể liên hệ với những bài thơ đã học trong bài hai, Vẻ đẹp của thơ ca, thuộc nhiều mạch đề tài: vẻ đẹp quê hương làng xóm, vẻ đẹp thiên nhiên với mùa xuân, biển, sóng, hoặc vẻ đẹp con người với tình mẹ, tình bạn, tình yêu tuổi trẻ.
+  Nguyên tắc chọn bài rất đơn giản: chọn tác phẩm mà em nhớ rõ tên tác giả, tên tác phẩm và ít nhất một chi tiết tiêu biểu. Liên hệ đúng tác phẩm nhưng quên tên tác giả là một thiếu sót rất đáng tiếc, nên hãy chuẩn bị sẵn vài cặp tác giả tác phẩm trong đầu trước khi vào phòng thi.
+
+=== answer
+title: Yêu cầu c · Rung động & quan điểm cá nhân
+label: 0,5 ĐIỂM — PHẦN ĐIỂM LỚN NHẤT CỦA CÂU 10
+line: Mở lòng: em rung động trước điều gì trong bài thơ?
+line: Đặt vấn đề: vẻ đẹp ấy có ý nghĩa gì trong cuộc sống hôm nay?
+line: Nêu quan điểm cá nhân: em nghĩ gì, tin gì, muốn làm gì sau khi đọc thơ.
+line: Giọng văn chân thành, giàu cảm xúc nhưng không sướt mướt.
+say: |
+  Yêu cầu c, nửa điểm, phần điểm lớn nhất của câu mười: bày tỏ sự rung động và quan điểm cá nhân. Nhiều em viết phần này như một bài nghị luận khô khan, đánh mất cơ hội ghi điểm.
+  Hãy mở lòng: nói thật em rung động trước điều gì, một cánh bướm vàng, một vệt nắng cau, hay một lời trách yêu. Sau đó đặt vấn đề: vẻ đẹp ấy có ý nghĩa gì với cuộc sống hôm nay, khi người ta vội vã và dễ quên. Và cuối cùng, nêu quan điểm cá nhân: em tin rằng con người cần những khoảng lặng để rung động, và em muốn giữ gìn những vẻ đẹp bình dị ấy. Giọng văn cần chân thành, giàu cảm xúc nhưng đừng sướt mướt; viết như đang tâm sự với một người bạn hiểu mình.
+
+=== quote
+title: Gợi ý mở bài mẫu — Câu 10
+label: LỜI MẪU THAM KHẢO
+line: Có những bài thơ đọc xong mà lòng người ở lại, không dứt ra được.
+line: Trở lại trang thơ, ta bắt gặp một rung động nhỏ mà bền:
+line: vẻ đẹp bình dị của đời sống vẫn đang chờ ai đó dừng lại và chiêm nghiệm.
+author: Gợi ý mở bài — phong cách kể chuyện, gần gũi
+say: |
+  Đây là một gợi ý mở bài theo phong cách kể chuyện mà em có thể tham khảo và biến tấu theo cách của mình: có những bài thơ đọc xong mà lòng người ở lại, không dứt ra được. Trở lại trang thơ, ta bắt gặp một rung động nhỏ mà bền, vẻ đẹp bình dị của đời sống vẫn đang chờ ai đó dừng lại và chiêm nghiệm.
+  Lưu ý, đây chỉ là gợi ý để em tham khảo phong cách, không phải bài mẫu để chép lại. Bài làm của em hay nhất khi nó mang giọng nói của chính em.
+
+=== bullets
+title: Lỗi thường gặp ở câu 10
+label: TRÁNH MẤT ĐIỂM OAN
+bullet: Quên một trong ba yêu cầu, thường là thiếu phần liên hệ Bài 2
+bullet: Liên hệ chung chung, không nêu tên tác giả, tác phẩm
+bullet: Bài học sáo rỗng, không gắn với đời sống bản thân
+bullet: Viết cảm xúc sướt mướt, thiếu lập luận
+say: |
+  Hãy cùng điểm qua những lỗi thường gặp khiến câu mười mất điểm oan. Lỗi nặng nhất là quên một trong ba yêu cầu, đặc biệt hay thiếu phần liên hệ với bài hai, Vẻ đẹp của thơ ca.
+  Lỗi thứ hai là liên hệ chung chung, không nêu rõ tên tác giả và tác phẩm. Lỗi thứ ba là bài học sáo rỗng, không chạm đến đời sống thực của em. Và lỗi thứ tư là viết cảm xúc sướt mướt, thiếu lập luận, khiến phần rung động cá nhân trở nên yếu đuối thay vì thuyết phục. Bốn lỗi này hoàn toàn có thể tránh được nếu em đọc kĩ đề và trả lời theo sơ đồ ba phần.
+
+=== checklist
+title: Checklist hoàn chỉnh câu 10
+label: TRẢ LỜI ĐỦ — CHẮC ĐIỂM
+item: Phần a — bài học cụ thể, gắn đời sống bản thân
+item: Phần b — nêu tên tác giả, tác phẩm, điểm gần gũi, so sánh ngắn
+item: Phần c — rung động thật, quan điểm rõ, giọng văn chân thành
+item: Trình bày ba phần tách bạch, đánh dấu a, b, c rõ ràng
+say: |
+  Trước khi rời câu mười, hãy soát nhanh bằng chiếc checklist này. Phần a có bài học cụ thể gắn với đời sống bản thân chưa. Phần b có nêu tên tác giả, tác phẩm, điểm gần gũi và so sánh ngắn gọn chưa.
+  Phần c có rung động thật, quan điểm rõ ràng và giọng văn chân thành chưa. Và cuối cùng, ba phần có được trình bày tách bạch, đánh dấu a, b, c rõ ràng để giám khảo dễ chấm hay chưa. Đủ bốn dấu tick, câu mười của em chắc chắn trọn điểm.
+
+=== tip
+title: Chìa khóa của mức Vận dụng
+label: TƯ DUY CỦA NGƯỜI ĐIỂM CAO
+text: Vận dụng = kiến thức của bài thơ + trải nghiệm của chính em. Đừng lặp lại bài thơ, hãy mang bài thơ vào cuộc sống của em.
+say: |
+  Hãy nhớ chìa khóa xuyên suốt của mức Vận dụng: kiến thức của bài thơ cộng với trải nghiệm của chính em. Bài thơ là điểm xuất phát, cuộc sống của em là điểm đến.
+  Đừng lặp lại nội dung bài thơ theo kiểu tóm tắt, hãy mang bài thơ vào cuộc sống của em, để bài thơ lên tiếng trong hoàn cảnh của em. Đó chính là lúc em chứng minh mình không chỉ hiểu thơ, mà còn sống được với thơ.
+
+=== section
+title: Khép lại phần Đọc hiểu
+subtitle: Sáu điểm đã được mổ xẻ trọn vẹn
+label: HOÀN THÀNH PHẦN I
+say: |
+  Xin chúc mừng các em! Chúng ta đã hoàn thành trọn vẹn phần Đọc hiểu, sáu điểm, mười câu hỏi, từ mức Biết đến mức Hiểu và Vận dụng. Các em đã có trong tay bảy trục kiến thức, công thức bốn bước, và chiến lược ba mươi phút.
+  Nhưng cuộc hành trình vẫn còn một nửa chặng đường. Phần tiếp theo, phần Viết, bốn điểm với ba câu hỏi tích hợp, sẽ là nơi em chứng tỏ mình là một cây bút thuyết phục thực sự. Cùng tiếp tục!
