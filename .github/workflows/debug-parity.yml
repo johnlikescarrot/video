@@ -1,0 +1,24 @@
+name: Debug content parity
+on: workflow_dispatch
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - run: |
+          pip install -q -r requirements-dev.txt
+          echo "--- git ---"; git log --oneline -1
+          echo "--- files ---"; ls content/script | wc -l
+          echo "--- merge_scripts ---"
+          python -m renderer.merge_scripts; echo "RC=$?"
+          echo "--- probe ---"
+          python -c "
+          from renderer.build import load_scripts, CONTENT
+          s = load_scripts(CONTENT/'script')
+          print('sections', len(s))
+          bad = [(i, x.scene.kind, x.scene.title[:40]) for i,x in enumerate(s) if (x.scene.kind=='chapter' and not x.scene.title) or (x.scene.kind in ('exam','quote') and not (x.scene.title or x.scene.lines)) or (x.scene.kind=='analysis' and not (x.scene.bullets or x.scene.lines))]
+          print('bad', bad)
+          "
