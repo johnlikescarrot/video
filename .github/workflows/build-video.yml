@@ -74,7 +74,8 @@ jobs:
           set -euo pipefail
           args=(--voice-model models/vi_VN-vais1000-medium.onnx
                 --voice-config models/vi_VN-vais1000-medium.onnx.json
-                --length-scale "$LENGTH_SCALE")
+                --length-scale "$LENGTH_SCALE"
+                --no-strict)
           if [ "${MAX_SLIDES_ARG:-0}" != "0" ]; then
             args+=(--max-slides "${MAX_SLIDES_ARG}")
           fi
