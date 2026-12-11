@@ -2317,3 +2317,309 @@ questions:
         card:
           display: "Khiêm nhường mà mãnh liệt"
           lead: "Gọi tên · biểu hiện · lí giải. Dâng hiến ≠ hi sinh. Khiêm nhường ≠ tự ti."
+  9:
+    orbit:
+      o1:
+        say: >-
+          Vì sao câu chín là câu Hiểu giá trị cao nhất — trọn một điểm — trong khi ba câu Hiểu
+          khác chỉ nửa điểm? Câu trả lời nằm ở độ phức tạp của khái niệm. Câu bảy hỏi về một
+          hình ảnh; câu tám hỏi về một tâm trạng; câu chín hỏi về ba khái niệm trừu tượng cùng
+          một lúc: cảm hứng, chủ đề, và thông điệp. Ba khái niệm này thường được dạy trong
+          chương trình, nhưng rất ít học sinh phân biệt được chúng khi bị hỏi cùng lúc. Và đó
+          chính là mục đích của câu hỏi: kiểm tra xem em có phân biệt được ba tầng của một tác
+          phẩm hay không. Hãy nghĩ về ba tầng theo cách này. Cảm hứng là nguồn năng lượng khiến
+          nhà thơ viết — nó đến trước khi bài thơ bắt đầu. Chủ đề là điều bài thơ nói tới — nó
+          là nội dung, nằm trong bài thơ. Thông điệp là điều bài thơ muốn người đọc làm sau khi
+          đọc xong — nó là hệ quả, nằm sau bài thơ. Ba tầng thời gian: trước, trong, sau. Ba
+          câu trả lời cho ba câu hỏi khác nhau: vì sao viết, viết về cái gì, và viết để làm gì.
+          Khi em phân biệt được ba câu hỏi ấy, em đã nắm được cấu trúc của cả câu chín. Và một
+          điểm thực dụng: câu này chiếm một điểm, gấp đôi các câu Hiểu khác, nên nó là câu đáng
+          đầu tư thời gian nhất trong toàn bộ phần Đọc hiểu. Viết đúng cấu trúc ba phần, em có
+          trọn một điểm. Viết lẫn ba khái niệm, em có thể mất nửa điểm dù đã viết rất dài.
+        card:
+          display: "Ba tầng: trước – trong – sau"
+          lead: "Cảm hứng (vì sao viết) · chủ đề (viết về gì) · thông điệp (viết để làm gì)."
+        beats:
+          - label: "TRƯỚC"
+            title: "Cảm hứng"
+            body: "Nguồn năng lượng khiến nhà thơ viết."
+          - label: "TRONG"
+            title: "Chủ đề"
+            body: "Điều bài thơ nói tới — nội dung."
+          - label: "SAU"
+            title: "Thông điệp"
+            body: "Điều bài thơ muốn ta làm sau khi đọc."
+
+      o2:
+        say: >-
+          Kiến thức nền về phân biệt ba khái niệm. Cảm hứng là trạng thái tinh thần bị xúc động
+          mạnh trước một đối tượng, khiến người nghệ sĩ buộc phải sáng tác. Cảm hứng có thể được
+          gọi tên bằng một cụm danh từ: cảm hứng về mùa xuân, cảm hứng về đất nước, cảm hứng
+          về sự sống. Chú ý: cảm hứng luôn gắn với một đối tượng, nhưng không phải ai cũng gọi
+          đúng. Nhiều học sinh viết cảm hứng của bài thơ là tình yêu quê hương. Đó là cảm xúc,
+          không phải cảm hứng. Cảm hứng là nguồn — tình yêu quê hương là nội dung của nguồn ấy.
+          Chủ đề là phạm vi hiện thực và tư tưởng mà tác phẩm phản ánh, thường diễn đạt bằng một
+          cụm danh từ có thể mở rộng: vẻ đẹp của mùa xuân thiên nhiên, mùa xuân đất nước và lẽ
+          sống dâng hiến của con người. Thông điệp là ý nghĩa mà tác giả muốn gửi gắm, thường
+          diễn đạt bằng một câu cầu khiến hoặc một câu khẳng định: hãy sống và cống hiến chân
+          thành cho cuộc đời. Chú ý sự khác biệt về hình thức ngữ pháp: cảm hứng là cụm danh từ
+          chỉ nguồn; chủ đề là cụm danh từ chỉ nội dung; thông điệp là câu mệnh lệnh hoặc khẳng
+          định chỉ hành động. Nếu câu trả lời của em về thông điệp không phải là một câu cầu
+          khiến, rất có thể em đang viết chủ đề chứ không phải thông điệp. Đây là một mẹo kiểm
+          tra rất hiệu quả mà ít học sinh biết.
+        card:
+          display: "Ba hình thức ngữ pháp khác nhau"
+          lead: "Cảm hứng = cụm danh từ chỉ nguồn. Chủ đề = cụm danh từ chỉ nội dung. Thông điệp = câu cầu khiến."
+        beats:
+          - label: "CẢM HỨNG"
+            title: "“Cảm hứng về mùa xuân”"
+            body: "Cụm danh từ chỉ nguồn — không phải “tình yêu quê hương”."
+          - label: "CHỦ ĐỀ"
+            title: "“Vẻ đẹp của mùa xuân…”"
+            body: "Cụm danh từ chỉ nội dung — có thể mở rộng."
+          - label: "THÔNG ĐIỆP"
+            title: "“Hãy sống và cống hiến”"
+            body: "Câu cầu khiến — chỉ hành động."
+
+      o3:
+        say: >-
+          Đọc kỹ văn bản để xác định ba tầng. Chúng ta đi từ ngoài vào trong. Thứ nhất, cảm hứng.
+          Bài thơ được viết trong hoàn cảnh nào? Thanh Hải viết vào tháng Mười một năm Một chín
+          Tám không, khi đang bệnh nặng, trên giường bệnh. Điều gì khiến một người sắp mất viết
+          về mùa xuân? Đó chính là cảm hứng: cảm hứng về mùa xuân và khát vọng dâng hiến — nhưng
+          nâng lên thành niềm yêu sống mãnh liệt. Chú ý: cảm hứng không phải mùa xuân, mà là
+          xúc động trước mùa xuân. Thứ hai, chủ đề. Bài thơ nói về cái gì? Nó đi qua ba tầng mùa
+          xuân: mùa xuân của thiên nhiên xứ Huế, mùa xuân của đất nước bốn ngàn năm, và mùa xuân
+          của con người với khát vọng dâng hiến. Vậy chủ đề là vẻ đẹp của ba tầng mùa xuân ấy,
+          và lẽ sống dâng hiến của con người. Thứ ba, thông điệp. Bài thơ muốn người đọc làm gì?
+          Câu trả lời nằm ở hai khổ giữa: hãy làm một nốt trầm trong bản hòa ca — nghĩa là hãy
+          sống và cống hiến chân thành, lặng lẽ, bền bỉ. Nếu phải nói thông điệp trong một câu
+          mệnh lệnh, đó là: mỗi người chỉ là một phần nhỏ, nhưng chính những phần nhỏ ấy làm nên
+          mùa xuân lớn; hãy sống và cống hiến cho đến cuối đời. Chú ý cấu trúc câu: có chữ hãy,
+          có động từ hành động. Đó là dạng thức đúng của một thông điệp.
+        card:
+          display: "Từ ngoài vào trong"
+          lead: "Cảm hứng: xúc động trước mùa xuân. Chủ đề: ba tầng mùa xuân. Thông điệp: hãy sống và cống hiến."
+        beats:
+          - label: "CẢM HỨNG"
+            title: "Xúc động trước mùa xuân"
+            body: "Không phải “mùa xuân” — mà là niềm yêu sống trước mùa xuân."
+          - label: "CHỦ ĐỀ"
+            title: "Ba tầng mùa xuân"
+            body: "Thiên nhiên · đất nước · con người và lẽ sống."
+          - label: "THÔNG ĐIỆP"
+            title: "“Hãy sống và cống hiến”"
+            body: "Có chữ “hãy”, có động từ hành động."
+
+      o4:
+        say: >-
+          Kỹ thuật làm bài. Câu chín có một cấu trúc đặc biệt: ba phần, ba phần riêng biệt, mỗi
+          phần một khái niệm. Đừng viết thành một đoạn văn liền mạch, vì giám khảo cần thấy ba
+          phần rõ ràng để chấm đủ ba điểm thành phần. Cách trình bày tốt nhất là chia đoạn, hoặc
+          dùng từ nối rõ ràng: về cảm hứng, về chủ đề, về thông điệp. Ba từ nối ấy đủ để đánh
+          dấu ba phần. Trong mỗi phần, viết từ hai đến ba câu. Phần cảm hứng: nêu cảm hứng và
+          giải thích ngắn vì sao. Phần chủ đề: nêu chủ đề và liệt kê các tầng nội dung. Phần
+          thông điệp: nêu thông điệp bằng một câu cầu khiến, rồi giải thích một câu. Tổng cộng
+          khoảng một trăm năm mươi đến hai trăm chữ, cho một điểm. Một lưu ý về thứ tự: đề bài
+          nêu cảm hứng trước, chủ đề sau, thông điệp cuối. Hãy giữ đúng thứ tự ấy trong bài làm,
+          vì giám khảo chấm theo thứ tự đề. Nếu em viết đảo, dù nội dung đúng, giám khảo vẫn phải
+          mất thời gian tìm. Và trong một bài thi có mười một câu, thời gian của giám khảo là
+          thứ quý nhất. Giúp giám khảo tìm thấy ý của em là một cách ghi điểm rất thực tế.
+        card:
+          display: "Ba phần, ba từ nối"
+          lead: "“Về cảm hứng… / Về chủ đề… / Về thông điệp…” — 150–200 chữ cho 1 điểm."
+        beats:
+          - label: "PHẦN 1"
+            title: "Cảm hứng + vì sao"
+            body: "Hai đến ba câu."
+          - label: "PHẦN 2"
+            title: "Chủ đề + các tầng"
+            body: "Liệt kê ba tầng mùa xuân."
+          - label: "PHẦN 3"
+            title: "Thông điệp + giải thích"
+            body: "Một câu cầu khiến, một câu giải thích."
+          - label: "THỨ TỰ"
+            title: "Đúng thứ tự đề bài"
+            body: "Đừng bắt giám khảo đi tìm ý của em."
+
+      o5:
+        say: >-
+          Workshop: bài làm mẫu. Về cảm hứng, bài thơ được viết từ cảm hứng về mùa xuân và khát
+          vọng dâng hiến — một cảm hứng nảy sinh từ hoàn cảnh đặc biệt: tác giả viết khi đang
+          bệnh nặng, vài tuần trước khi qua đời. Chính hoàn cảnh ấy khiến cảm hứng mùa xuân trong
+          bài không phải là cảm hứng thưởng ngoạn thiên nhiên, mà là niềm yêu sống mãnh liệt và
+          ý thức về sự hữu hạn của đời người. Về chủ đề, bài thơ thể hiện vẻ đẹp của mùa xuân
+          thiên nhiên, mùa xuân đất nước và mùa xuân của con người, qua đó khẳng định lẽ sống
+          dâng hiến của cá nhân cho cộng đồng. Chủ đề ấy được triển khai theo ba tầng rất rõ:
+          từ mùa xuân của sông nước và chim hoa, đến mùa xuân của người cầm súng và người ra
+          đồng, rồi cuối cùng là mùa xuân nho nhỏ của riêng tác giả. Về thông điệp, tác giả gửi
+          gắm: mỗi người chỉ là một phần nhỏ trong bản hòa ca của cuộc đời, nhưng chính những
+          phần nhỏ ấy làm nên mùa xuân lớn; hãy sống và cống hiến một cách chân thành, lặng lẽ,
+          bền bỉ cho đến cuối đời. Các em thấy cấu trúc không? Ba từ nối rõ ràng, ba phần đều
+          nhau, mỗi phần có khái niệm và giải thích. Đặc biệt, phần thông điệp kết thúc bằng một
+          câu cầu khiến — đúng dạng thức. Đây là bài làm đạt điểm tối đa cho một câu một điểm.
+          Nếu phải rút gọn, hãy rút phần giải thích hoàn cảnh ở phần cảm hứng, nhưng đừng bao giờ
+          rút câu cầu khiến ở phần thông điệp — nó là dấu hiệu giám khảo nhận ra ngay em hiểu
+          khái niệm.
+        card:
+          display: "Ba từ nối, ba phần đều nhau"
+          lead: "Cảm hứng giữ hoàn cảnh · chủ đề giữ ba tầng · thông điệp kết bằng câu cầu khiến."
+        beats:
+          - label: "CẢM HỨNG"
+            title: "Mùa xuân + khát vọng, trong bệnh nặng"
+            body: "Không phải thưởng ngoạn — là niềm yêu sống."
+          - label: "CHỦ ĐỀ"
+            title: "Ba tầng, theo đúng thứ tự bài thơ"
+            body: "Sông nước chim hoa → người cầm súng → mùa xuân nho nhỏ."
+          - label: "THÔNG ĐIỆP"
+            title: "Kết bằng câu cầu khiến"
+            body: "Dấu hiệu giám khảo nhận ra ngay — đừng rút."
+
+      o6:
+        say: >-
+          Nhận xét của giám khảo. Ở câu chín, giám khảo chấm theo ba điểm thành phần, mỗi phần
+          một phần ba. Nhưng có một điểm đặc biệt: nếu ba phần của em đúng nội dung nhưng viết
+          lẫn vào nhau thành một đoạn, giám khảo vẫn có thể cho điểm nhưng sẽ trừ một chút vì
+          lỗi diễn đạt. Vì vậy, hãy tách phần. Điều thứ hai: giám khảo đặc biệt chú ý chữ hãy
+          trong phần thông điệp. Nếu có chữ hãy, hoặc một câu cầu khiến tương đương, giám khảo
+          yên tâm là em hiểu khái niệm. Nếu phần thông điệp của em lại là một cụm danh từ, đó là
+          dấu hiệu em đang viết chủ đề. Điều thứ ba: giám khảo rất hay gặp một bài làm như thế
+          này — cảm hứng chủ đạo là ca ngợi mùa xuân. Đó là một câu trả lời nghe có vẻ đúng
+          nhưng không phân biệt được cảm hứng với đối tượng. Đối tượng là mùa xuân; cảm hứng là
+          xúc động trước mùa xuân. Khác nhau một chữ trước nhưng khác nhau cả một khái niệm.
+          Điều thứ tư: giám khảo đánh giá cao những bài làm nối được ba tầng với nhau bằng một
+          sợi dây logic — ví dụ: cảm hứng từ hoàn cảnh ấy dẫn đến chủ đề ba tầng, và chủ đề ấy
+          dẫn đến thông điệp dâng hiến. Một sợi dây như thế biến ba phần rời thành một bài. Và
+          đó là dấu hiệu của một học sinh giỏi văn.
+        card:
+          display: "Bốn điều giám khảo để ý"
+          lead: "Tách phần · chữ “hãy” · phân biệt đối tượng với cảm hứng · nối ba tầng bằng logic."
+        beats:
+          - label: "1"
+            title: "Tách phần"
+            body: "Ba phần lẫn trong một đoạn = trừ lỗi diễn đạt."
+          - label: "2"
+            title: "Chữ “hãy”"
+            body: "Dấu hiệu em hiểu thông điệp."
+          - label: "3"
+            title: "“Ca ngợi mùa xuân”"
+            body: "Đó là đối tượng, không phải cảm hứng."
+          - label: "4"
+            title: "Sợi dây logic"
+            body: "Cảm hứng → chủ đề → thông điệp: biến ba phần thành một bài."
+
+      o7:
+        say: >-
+          So sánh liên văn bản. Cách xác định cảm hứng, chủ đề và thông điệp áp dụng được cho
+          mọi bài thơ trong Bài 2, và mỗi bài sẽ cho một bộ ba rất khác nhau. Đồng chí của Chính
+          Hữu có cảm hứng từ tình đồng đội trong kháng chiến; chủ đề là vẻ đẹp của tình đồng chí
+          nơi người lính; thông điệp là hãy trân trọng những tình cảm được tạo nên trong gian khó.
+          Tây Tiến của Quang Dũng có cảm hứng từ nỗi nhớ một đoàn quân đã rời xa; chủ đề là vẻ
+          đẹp bi tráng của người lính Tây Tiến; thông điệp là hãy nhớ và tôn vinh những người đã
+          ngã xuống. Đây thôn Vĩ Dạ của Hàn Mặc Tử có cảm hứng từ khao khát được sống, được trở
+          về; chủ đề là vẻ đẹp mong manh của xứ Huế và của một tâm hồn cô đơn; thông điệp là hãy
+          yêu cái đẹp ngay khi còn có thể. Bốn bộ ba, bốn sắc thái. Khi các em làm bài so sánh,
+          đây chính là cấu trúc các em cần: so sánh từng tầng, không so sánh cả bài. So sánh cả
+          bài thường dẫn đến những câu chung chung như hai bài đều hay. So sánh từng tầng dẫn
+          đến những câu cụ thể như cảm hứng của Thanh Hải đến từ sự hữu hạn, còn cảm hứng của
+          Quang Dũng đến từ nỗi nhớ. Cụ thể là điểm. Và đây cũng là cách các em chuẩn bị cho câu
+          mười — câu Vận dụng đòi hỏi liên hệ đúng phạm vi Bài 2.
+        card:
+          display: "Bốn bộ ba, bốn sắc thái"
+          lead: "So sánh từng tầng, không so sánh cả bài. Cụ thể là điểm."
+        beats:
+          - label: "ĐỒNG CHÍ"
+            title: "Cảm hứng từ tình đồng đội"
+            body: "Thông điệp: hãy trân trọng tình cảm trong gian khó."
+          - label: "TÂY TIẾN"
+            title: "Cảm hứng từ nỗi nhớ"
+            body: "Thông điệp: hãy nhớ và tôn vinh người đã ngã xuống."
+          - label: "VĨ DẠ"
+            title: "Cảm hứng từ khao khát sống"
+            body: "Thông điệp: hãy yêu cái đẹp khi còn có thể."
+          - label: "MÙA XUÂN"
+            title: "Cảm hứng từ sự hữu hạn"
+            body: "Thông điệp: hãy sống và cống hiến đến cuối đời."
+
+      o8:
+        say: >-
+          Bẫy nâng cao và biến thể. Dạng câu hỏi này có thể thành: Nêu cảm hứng chủ đạo của bài
+          thơ. — chỉ một phần, nhưng vẫn nên viết đầy đủ ba phần, vì các phần khác có thể được
+          chấm như điểm cộng. Hoặc: Tư tưởng của bài thơ là gì? — tư tưởng gần với thông điệp
+          nhưng thiên về nhận thức hơn là hành động; câu trả lời phải là một câu khẳng định,
+          không phải câu cầu khiến. Hoặc: Chủ đề và tư tưởng của bài thơ có gì khác nhau? — câu
+          này là câu hỏi so sánh khái niệm, và học sinh phải trả lời bằng định nghĩa, không phải
+          bằng phân tích bài thơ. Bẫy thứ nhất: lẫn ba khái niệm. Bẫy thứ hai: nêu cảm hứng bằng
+          một cụm động từ — cảm hứng là danh từ, phải nêu bằng cụm danh từ. Bẫy thứ ba: nêu thông
+          điệp bằng cụm danh từ — thông điệp là hành động, phải nêu bằng câu cầu khiến. Bẫy thứ
+          tư: viết cảm hứng chủ đạo là ca ngợi mùa xuân — như đã nói, đó là đối tượng. Bẫy thứ
+          năm: nêu thông điệp bằng cách kể lại nội dung — mùa xuân đẹp và con người yêu mùa xuân;
+          đó là chủ đề, không phải thông điệp. Năm bẫy, và tất cả đều bắt nguồn từ một nguyên
+          nhân chung: không phân biệt được ba tầng. Ngược lại, chỉ cần phân biệt được ba tầng,
+          cả năm bẫy biến mất.
+        card:
+          display: "Năm bẫy, một nguyên nhân"
+          lead: "Không phân biệt được ba tầng. Phân biệt rồi, cả năm bẫy biến mất."
+        beats:
+          - label: "BẪY 1"
+            title: "Lẫn ba khái niệm"
+            body: "Lỗi nặng nhất — mất nửa điểm dù viết dài."
+          - label: "BẪY 2"
+            title: "Cảm hứng bằng cụm động từ"
+            body: "Phải là cụm danh từ chỉ nguồn."
+          - label: "BẪY 3"
+            title: "Thông điệp bằng cụm danh từ"
+            body: "Phải là câu cầu khiến chỉ hành động."
+          - label: "BẪY 4"
+            title: "“Ca ngợi mùa xuân”"
+            body: "Đó là đối tượng, không phải cảm hứng."
+          - label: "BẪY 5"
+            title: "Kể lại nội dung"
+            body: "Đó là chủ đề, không phải thông điệp."
+
+      o9:
+        say: >-
+          Đề luyện tập tự viết. Bốn bài, mỗi bài năm phút. Bài một: Viết lại bài làm mẫu bằng
+          lời của em, giữ ba phần và ba từ nối. Bài hai: Chọn một bài thơ khác trong Bài 2 và
+          viết bộ ba cảm hứng, chủ đề, thông điệp trong một trăm chữ. Bài ba: Viết định nghĩa
+          phân biệt cảm hứng và chủ đề, mỗi khái niệm một câu, kèm một ví dụ từ bài thơ đã học.
+          Bài bốn: Đổi đề — viết lại phần thông điệp dưới dạng cụm danh từ, rồi giải thích vì
+          sao cách viết ấy sai. Bài thứ tư là một bài tự phản tỉnh rất hữu ích: khi em tự tạo ra
+          một lỗi sai rồi phân tích nó, em sẽ nhớ lâu hơn nhiều so với việc chỉ đọc lỗi ấy trong
+          sách. Đây là một kỹ thuật ôn tập được gọi là học từ lỗi, và nó đặc biệt hiệu quả với
+          những lỗi khái niệm như lỗi lẫn ba tầng. Bốn bài tập, khoảng hai mươi phút, và các em
+          sẽ có trong tay một cấu trúc dùng được cho mọi câu hỏi về cảm hứng, chủ đề, thông điệp
+          trong mọi đề thi Ngữ văn sau này.
+        card:
+          display: "Học từ lỗi"
+          lead: "Tự tạo lỗi rồi phân tích nó — nhớ lâu hơn đọc lỗi trong sách."
+        beats:
+          - label: "BÀI 1"
+            title: "Viết lại ba phần"
+            body: "Giữ ba từ nối, đổi lời."
+          - label: "BÀI 2"
+            title: "Bộ ba cho bài khác"
+            body: "Một trăm chữ, một bài trong Bài 2."
+          - label: "BÀI 3"
+            title: "Định nghĩa + ví dụ"
+            body: "Phân biệt cảm hứng và chủ đề."
+          - label: "BÀI 4"
+            title: "Tạo lỗi, phân tích lỗi"
+            body: "Viết thông điệp thành cụm danh từ — rồi giải thích vì sao sai."
+
+      o10:
+        say: >-
+          Tổng kết câu hỏi số chín. Ba tầng, ba hình thức ngữ pháp, ba câu hỏi: vì sao viết, viết
+          về cái gì, viết để làm gì. Cảm hứng của Mùa xuân nho nhỏ là xúc động trước mùa xuân,
+          nâng thành niềm yêu sống mãnh liệt của một người đang bệnh nặng. Chủ đề là vẻ đẹp của
+          ba tầng mùa xuân và lẽ sống dâng hiến. Thông điệp là: hãy sống và cống hiến chân thành,
+          lặng lẽ, bền bỉ. Ba câu, một điểm, và một phương pháp dùng được suốt đời học văn. Nhưng
+          điều quan trọng nhất các em học được ở câu này không phải là ba khái niệm, mà là một
+          cách đọc: mỗi tác phẩm có nhiều tầng, và người đọc giỏi là người biết mình đang ở tầng
+          nào. Khi em đọc một bài thơ, hãy hỏi ba câu hỏi ấy. Khi em viết một bài văn, hãy trả
+          lời đúng câu hỏi được hỏi. Đó là toàn bộ bí quyết của phần Đọc hiểu. Hẹn gặp các em ở
+          câu hỏi số mười — câu Vận dụng duy nhất của phần Đọc hiểu, và cũng là câu mà em bắt
+          đầu có tiếng nói riêng.
+        card:
+          display: "Biết mình đang ở tầng nào"
+          lead: "Người đọc giỏi là người biết mình đang đọc tầng nào của tác phẩm."
