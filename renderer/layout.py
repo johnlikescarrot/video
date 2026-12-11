@@ -205,8 +205,10 @@ def chrome(img, meta, progress, show_chrome=True):
     d = ImageDraw.Draw(img)
     if show_chrome:
         d.line([(120, 96), (W - 120, 96)], fill=(190, 205, 225, 42), width=1)
-        d.text((120, 56), meta.get("kicker", ""), font=font("sans-semibold", 22), fill=GOLD)
-        label = "NGỮ VĂN 10  ·  HỌC KÌ I  ·  2026–2027"
+        d.text((120, 52), "NGỮ VĂN 10", font=font("sans-bold", 24), fill=GOLD)
+        d.text((120 + font("sans-bold", 24).getlength("NGỮ VĂN 10") + 16, 52),
+               "·  ĐỀ CUỐI HỌC KÌ I 2026–2027", font=font("sans", 22), fill=MUTED)
+        label = meta.get("kicker", "").upper()
         f = font("sans", 21)
         d.text((W - 120 - f.getlength(label), 57), label, font=f, fill=MUTED)
         d.text((120, H - 58), meta.get("chapter_title", ""), font=font("sans", 21), fill=MUTED)

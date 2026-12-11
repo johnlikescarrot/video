@@ -125,14 +125,24 @@ def quote(meta, beats, progress):
     d = ImageDraw.Draw(img)
     L.kicker_row(img, meta.get("kicker", "Ngữ liệu"))
     q = meta["quote"]
-    size = meta.get("size", 44 if len(q) < 400 else 38)
-    lines = L.layout_text(q, size, 1320)
-    h = L.measure_height(lines, size)
-    top = max(210, (H - h) / 2 + 10)
-    L.draw_layout(d, lines, (150, top), size, CREAM, width=1320, line_h=int(size * 1.58))
+    size = meta.get("size", 44)
+    paras = q.split("\n\n")
+    # measure total height first
+    laid = []
+    for p in paras:
+        lines = L.layout_text(p, size, 1560)
+        laid.append((lines, L.measure_height(lines, size, int(size * 1.62))))
+    total = sum(h for _, h in laid) + 26 * (len(laid) - 1)
+    top = max(190, (H - total) / 2 + 10)
+    y = top
+    for lines, h in laid:
+        d.rectangle([120, y + 10, 126, y + h - 18], fill=GOLD)
+        L.draw_layout(d, lines, (164, y), size, CREAM, width=1560,
+                      line_h=int(size * 1.62))
+        y += h + 26
     if meta.get("attribution"):
-        L.text_block(d, meta["attribution"], (150, top + h + 46), 28, GOLD_SOFT,
-                     max_w=1200)
+        L.text_block(d, meta["attribution"], (164, min(H - 150, y + 26)), 26,
+                     GOLD_SOFT, max_w=1200, base="sans")
     return img
 
 
