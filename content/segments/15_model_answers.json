@@ -1,0 +1,111 @@
+{
+  "segments": [
+    {
+      "id": "model-section",
+      "kind": "section",
+      "kicker": "PHẦN 3 · MỞ RỘNG",
+      "title": "Bài mẫu & cách tự chấm",
+      "bullets": [
+        "Ví dụ câu trả lời cho từng dạng câu hỏi",
+        "Thang tự chấm theo tiêu chí bản đặc tả",
+        "Học cách viết, không học thuộc bài mẫu"
+      ],
+      "narration": "Mở rộng tiếp theo: bài mẫu và cách tự chấm. Dưới đây là những ví dụ câu trả lời, không phải để các em học thuộc, mà để các em thấy một câu trả lời điểm đầy được cấu trúc như thế nào. Sau mỗi ví dụ, các em hãy tự chấm bài của mình theo đúng tiêu chí bản đặc tả. Đây là kỹ năng tự học quan trọng nhất trước kỳ thi.",
+      "min_seconds": 30
+    },
+    {
+      "id": "model-biet",
+      "kind": "content",
+      "kicker": "MẪU · CÂU 1 ĐẾN 6 (BIẾT)",
+      "title": "Câu trả lời ngắn chuẩn format",
+      "bullets": [
+        "C1: “Bài thơ viết theo thể …, bố gồm 2 phần: … ” (2 câu)",
+        "C2: “Hình ảnh tiêu biểu: … (dòng …); … (dòng …)”",
+        "C3: “Bài gieo vần …, ngắt nhịp …, ngắt sau chữ thứ …”",
+        "C5: “Chủ thể: … · Đối tượng: …”"
+      ],
+      "narration": "Mẫu câu trả lời mức Biết, dạng ngắn gọn chuẩn format. Câu thể thơ và bố cục, ví dụ: bài thơ viết theo thể lục bát, bố cục gồm hai phần, phần đầu giới thiệu hoàn cảnh, phần sau khắc sâu cảm xúc. Hai câu, xong. Câu từ ngữ hình ảnh, ví dụ: hình ảnh tiêu biểu là cánh chim trời ở dòng bốn và bóng trăng đổ dài ở dòng mười hai, mỗi hình ảnh một dòng kèm vị trí. Câu gieo vần ngắt nhịp, ví dụ: bài gieo vần bằng ở các dòng lẻ, ngắt nhịp chủ yếu hai hai, ngắt sau chữ thứ hai. Câu chủ thể đối tượng, ví dụ: chủ thể trữ tình là cái tôi nhà thơ đứng bên khung cửa, đối tượng trữ tình là quê hương của người lính. Các em thấy chung một đặc điểm: mỗi câu trả lời gói gọn trong hai đến ba câu, đúng thuật ngữ, có dẫn chứng, có vị trí. Đó là format điểm đầy cho nhóm sáu câu này.",
+      "min_seconds": 66
+    },
+    {
+      "id": "model-q7",
+      "kind": "content",
+      "kicker": "MẪU · CÂU 7 (HIỂU)",
+      "title": "Đoạn phân tích yếu tố nghệ thuật",
+      "bullets": [
+        "Mẫu: “Tác giả sử dụng hình ảnh … ; đây là hình ảnh vừa thực vừa tượng trưng …”",
+        "Kết: “Nhờ đó, nỗi … được biểu đạt một cách … , để lại ấn tượng …”",
+        "Điểm đầy = đủ 3 bước, KHÔNG cần dài"
+      ],
+      "narration": "Mẫu đoạn phân tích cho câu số bảy, mức Hiểu. Câu trả lời mẫu như sau: tác giả sử dụng hình ảnh ngọn đèn dầu leo lét nơi khung cửa, đây là hình ảnh vừa thực, vừa tượng trưng, thực ở chỗ nó gợi một cảnh nghèo đạm, tượng trưng ở chỗ ngọn đèn leo lét giống như một hy vọng nhỏ nhoi đang cố giữ mình sáng. Nhờ đó, nỗi khắc khoải của người ở lại được biểu đạt một cách vừa ý vừa hình, để lại ấn tượng lâu trong lòng người đọc. Các em thấy chưa, đoạn mẫu chỉ ba câu, nhưng đủ cả ba bước: trích dẫn hình ảnh, chỉ ra cái đẹp của nó, đánh giá tác dụng biểu đạt. Người chấm tìm đủ ba bước, chứ không tìm độ dài. Hãy luyện tập viết ba câu như vậy cho từng yếu tố mạnh của bài thơ, các em sẽ bất ngờ với tốc độ làm bài của mình.",
+      "min_seconds": 62
+    },
+    {
+      "id": "model-q8",
+      "kind": "content",
+      "kicker": "MẪU · CÂU 8 (HIỂU)",
+      "title": "Đoạn lí giải cảm xúc",
+      "bullets": [
+        "Mẫu: “Trong bài, nhân vật trữ tình mang nỗi … ; điều đó thể hiện qua từ … ở dòng …”",
+        "Lí giải: “Từ … gợi … vì … ; gắn với hoàn cảnh …”",
+        "Kết: “Như vậy, qua ngôn từ và hình ảnh, tâm trạng … được thể hiện rõ nét”"
+      ],
+      "narration": "Mẫu đoạn lí giải cho câu số tám. Câu trả lời mẫu: trong bài thơ, nhân vật trữ tình mang nỗi nhớ quê da diết, điều đó được thể hiện rõ qua từ ngóng ở dòng tám và cụm chưa hẹn ngày về ở dòng mười lăm. Từ ngóng gợi một tư thế chờ đợi kéo dài, mắt hướng về phía người đi xa; còn chưa hẹn ngày về treo lại thời gian, khiến nỗi nhớ không có điểm dừng. Như vậy, qua ngôn từ và hình ảnh thơ, tâm trạng khắc khoải của nhân vật trữ tình được biểu đạt rõ nét và day dứt. Đoạn mẫu này dài hơn đoạn câu bảy một chút, vì câu tám đòi hỏi lí giải sâu hơn. Cấu trúc vẫn là ba phần: nêu cảm xúc, dẫn chứng kèm lí giải, và câu tổng kết chốt lại. Hãy viết lại đoạn này bằng chính bài thơ trong đề của các em, đó là bài tập luyện tập tốt nhất.",
+      "min_seconds": 62
+    },
+    {
+      "id": "model-q9",
+      "kind": "content",
+      "kicker": "MẪU · CÂU 9 (HIỂU)",
+      "title": "Bốn ý — mỗi ý một câu",
+      "bullets": [
+        "“Bài thơ thể hiện cảm hứng chủ đạo là …”",
+        "“Bài thơ nói về chủ đề …”",
+        "“Bài thơ thể hiện tư tưởng …”",
+        "“Thông điệp tác giả gửi gắm là …”"
+      ],
+      "narration": "Mẫu bốn ý cho câu số chín, câu một điểm. Câu trả lời mẫu, bốn câu ngắn: bài thơ thể hiện cảm hứng chủ đạo là cảm hứng kỷ niệm, gợi lại một thời đã qua. Bài thơ nói về chủ đề tình cảm yêu thương và nỗi nhớ nhung giữa người đi và người ở. Bài thơ thể hiện tư tưởng trân trọng những giây phút sum họp và tin vào sự trở về. Thông điệp tác giả gửi gắm là hãy sống trọn vẹn với người mình yêu, bởi thời gian không chờ đợi ai. Bốn câu, bốn ý, khoảng một trăm hai mươi chữ, là câu trả lời điểm đầy. Nếu các em bối rối vì không phân biệt được cảm hứng và chủ đề, hãy hỏi một câu: cảm xúc bao trùm là gì, đó là cảm hứng; bài thơ nói về vấn đề gì, đó là chủ đề. Ranh giới đó, một khi đã nắm, câu chín trở thành câu dễ lấy điểm nhất trong nhóm Hiểu.",
+      "min_seconds": 66
+    },
+    {
+      "id": "model-q10",
+      "kind": "content",
+      "kicker": "MẪU · CÂU 10 (VẬN DỤNG)",
+      "title": "Ba đoạn hoàn chỉnh cho ba nhiệm vụ",
+      "bullets": [
+        "Đoạn 1 (bài học): “Bài thơ dạy em rằng … , em thấy điều đó đúng với …”",
+        "Đoạn 2 (liên hệ): “Điều này gần với hình ảnh … trong bài … của … (Bài 2)”",
+        "Đoạn 3 (cá nhân): “Em rung động trước … ; với em, … ; từ nay em sẽ …”"
+      ],
+      "narration": "Mẫu ba đoạn cho câu số mười. Đoạn thứ nhất, bài học: bài thơ dạy em rằng những điều bình dị nhất lại là điều đáng trân trọng nhất, em thấy điều đó đúng với chính căn nhà của mình, nơi mỗi bữa cơm tối vẫn còn đầy đủ. Đoạn thứ hai, liên hệ: điều này gần với hình ảnh con diều giấy bay về trời trong bài thơ của tác giả ở Bài hai, Vẻ đẹp của thơ ca, ở chỗ cùng dùng một hình ảnh nhỏ bé để gợi một khát vọng lớn lao. Đoạn thứ ba, cá nhân: em rung động trước cảnh người tiễn đứng mãi sau lưng cho đến khi khuất tầm mắt; với em, bài học đáng học nhất là hãy nói lời yêu thương khi còn có thể; từ nay em sẽ chủ động gọi điện cho ông bà mỗi tối. Ba đoạn, mỗi đoạn vài câu, đủ cả ba nhiệm vụ của câu vận dụng. Các em thấy rằng điểm vận dụng không nằm ở ngôn ngữ hào nhoáng, mà nằm ở sự cụ thể và chân thành.",
+      "min_seconds": 70
+    },
+    {
+      "id": "model-q11",
+      "kind": "content",
+      "kicker": "MẪU · CÂU 11 (BÀI VIẾT)",
+      "title": "Mở bài mẫu cho bài viết 4 điểm",
+      "bullets": [
+        "Mẫu: “Trong đời sống giới trẻ hôm nay, … đang trở thành một thói quen khó bỏ. Bài viết này … hướng đến … , với mong muốn …”",
+        "Tự chấm: đủ 3 phần? đủ 3 luận điểm? có bằng chứng? có giọng điệu cảm thông?",
+        "Chấm điểm theo thang: Biết /1 · Hiểu /1 · Vận dụng /2"
+      ],
+      "narration": "Mẫu mở bài cho câu số mười một, và cách tự chấm bài viết. Mở bài mẫu: trong đời sống giới trẻ hôm nay, thói quen thức khuya lướt mạng xã hội đang trở thành một vòng luẩn quẩn khó thoát. Bài viết này được viết để thuyết phục những người trẻ đang giữ thói quen ấy, với mong muốn các em nhìn lại một chút, và nếu có thể, bắt đầu một đêm ngủ sớm hơn. Mở bài này nêu đúng vấn đề, xác định đúng đối tượng, và nói rõ mục đích thuyết phục, tức là đã có điểm mức Biết. Tự chấm bài viết bằng bốn câu hỏi: bài có đủ ba phần mở thân kết không; có đủ ba luận điểm biểu hiện, lí do, cách từ bỏ không; có bằng chứng thực tiễn và lí lẽ không; giọng văn có cảm thông, có tiếng nói riêng không. Bốn câu hỏi ứng với bốn điểm: một điểm Biết, một điểm Hiểu, hai điểm Vận dụng. Tự chấm được như vậy, các em không cần chờ ai cũng biết mình đang ở đâu.",
+      "min_seconds": 72
+    },
+    {
+      "id": "model-hold",
+      "kind": "hold",
+      "kicker": "TỰ CHẤM",
+      "title": "Chấm 1 bài viết theo thang 4 điểm",
+      "bullets": [
+        "Biết: mở bài + cấu trúc — /1",
+        "Hiểu: luận điểm + bằng chứng — /1",
+        "Vận dụng: giọng điệu + cá tính — /2",
+        "Tạm dừng 60 giây"
+      ],
+      "narration": "Bây giờ hãy tự chấm: tạm dừng video sáu mươi giây, lấy một bài viết mà bạn đã từng làm, hoặc viết thử mở bài và đoạn thân bài đầu tiên theo dàn ý mẫu, rồi tự chấm theo thang bốn điểm: điểm Biết cho mở bài và cấu trúc, điểm Hiểu cho luận điểm và bằng chứng, điểm Vận dụng cho giọng điệu và cá tính. Biết mình đang ở đâu là bước đầu tiên để tiến lên. Bấm tiếp tục khi đã xong.",
+      "min_seconds": 66
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+id: c02-mo-de
+kind: reading
+title: "Mở đề · Đọc văn bản thơ"
+eyebrow: "PHẦN I · ĐỌC HIỂU · MỞ ĐỀ"
+footer: "Phần I · Đọc hiểu · Thanh Hải — Mùa xuân nho nhỏ"
+date: "02"
+blocks:
+  - say: >-
+      Đề bài mở đầu bằng một văn bản thơ trữ tình hiện đại. Trước khi trả lời bất kỳ câu hỏi nào,
+      các em cần đọc trọn văn bản, đọc thành tiếng, và đọc chậm. Bài thơ là Mùa xuân nho nhỏ của
+      Thanh Hải, sáng tác tháng Mười một năm Một chín Tám không, in trong tập Thơ Việt Nam
+      Một chín Bốn lăm đến Một chín Tám lăm. Đây là một trong những bài thơ hay nhất về mùa xuân
+      và về lẽ sống của thơ ca Việt Nam hiện đại.
+    card:
+      kicker: "MỞ ĐỀ · 01"
+      display: "Trước khi trả lời"
+      lead: "Đọc trọn · đọc thành tiếng · đọc chậm. Mùa xuân nho nhỏ — Thanh Hải, 11–1980."
+  - kind: poem
+    title: "MÙA XUÂN NHO NHỎ"
+    author: "Thanh Hải"
+    stanzas: 2
+    say: >-
+      Mọc giữa dòng sông xanh, một bông hoa tím biếc. Ơi con chim chiền chiện, hót chi mà vang trời.
+      Từng giọt long lanh rơi, tôi đưa tay tôi hứng.
+      Mùa xuân người cầm súng, lộc giắt đầy trên lưng. Mùa xuân người ra đồng, lộc trải dài nương mạ.
+      Tất cả như hối hả, tất cả như xôn xao.
+      Đất nước bốn ngàn năm, vất vả và gian lao. Đất nước như vì sao, cứ đi lên phía trước.
+  - kind: poem
+    title: "MÙA XUÂN NHO NHỎ"
+    author: "Thanh Hải"
+    stanzas: 3
+    say: >-
+      Ta làm con chim hót, ta làm một cành hoa, ta nhập vào hòa ca, một nốt trầm xao xuyến.
+      Một mùa xuân nho nhỏ, lặng lẽ dâng cho đời, dù là tuổi hai mươi, dù là khi tóc bạc.
+      Mùa xuân ta xin hát, câu Nam ai, Nam bình. Nước non ngàn dặm mình, nước non ngàn dặm tình,
+      nhịp phách tiền đất Huế.
+  - say: >-
+      Các em vừa nghe trọn sáu khổ thơ. Bây giờ hãy nhìn vào cấu trúc của văn bản như một người
+      làm đề nhìn: có bao nhiêu khổ, mỗi khổ nói về điều gì, giọng điệu thay đổi ra sao. Sáu khổ thơ
+      này vẽ ra một đường đi cảm xúc rất rõ: từ mùa xuân của thiên nhiên, sang mùa xuân của đất nước,
+      sang mùa xuân của con người, và cuối cùng là mùa xuân của riêng tác giả dâng cho đời.
+    card:
+      kicker: "MỞ ĐỀ · 04"
+      display: "Đường đi cảm xúc"
+      lead: "Thiên nhiên → Đất nước → Con người → Mùa xuân riêng của tác giả. Sáu khổ, bốn bậc cảm xúc."
+  - say: >-
+      Một lưu ý về bối cảnh: Thanh Hải viết bài thơ này khi đang nằm trên giường bệnh, vài tuần trước
+      khi qua đời. Biết bối cảnh ấy, các em sẽ hiểu vì sao từng chữ trong bài thơ đều có sức nặng,
+      vì sao câu thơ Đất nước như vì sao, cứ đi lên phía trước không phải câu động viên suông,
+      mà là một tuyên bố của người đang cận kề cái chết về niềm tin vào sự sống.
+    card:
+      kicker: "MỞ ĐỀ · 05"
+      display: "Hoàn cảnh khiến chữ nặng thêm"
+      lead: "Viết trên giường bệnh, vài tuần trước khi qua đời. Niềm tin vào sự sống, không phải câu động viên suông."

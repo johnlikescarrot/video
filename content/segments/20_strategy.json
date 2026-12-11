@@ -1,0 +1,87 @@
+{
+  "segments": [
+    {
+      "id": "strategy-section",
+      "kind": "section",
+      "kicker": "PHẦN 4",
+      "title": "Chiến lược làm bài 90 phút",
+      "bullets": [
+        "Phân bổ thời gian hợp lý",
+        "Lấy điểm chắc trước · điểm khó sau",
+        "Quy trình làm bài từng bước"
+      ],
+      "narration": "Phần bốn: chiến lược làm bài trong chín mươi phút. Kiến thức đã đủ, giờ là lúc nói về cách vận hành. Một bạn học sinh biết nhiều hơn bạn khác nhưng phân bổ thời gian kém có thể mất năm điểm; ngược lại, một bạn nắm chắc chiến lược có thể nhích thêm một đến hai điểm chỉ bằng cách sắp xếp thứ tự làm bài. Hãy lắng nghe phần này như lắng nghe một lộ trình, và ghi lại những mốc thời gian chính.",
+      "min_seconds": 30
+    },
+    {
+      "id": "strategy-timeline",
+      "kind": "content",
+      "kicker": "PHÂN BỔ THỜI GIAN",
+      "title": "90 phút — 3 mốc lớn",
+      "bullets": [
+        "0–5’: Đọc toàn đề, khoanh vùng, ghi dàn ý nhanh",
+        "5–45’: Phần đọc hiểu — 10 câu, mục tiêu 5,0–5,5 điểm",
+        "45–85’: Phần viết — dàn ý + viết + trau chuốt",
+        "85–90’: Đọc lướt, sửa chính tả, kiểm tra số câu"
+      ],
+      "narration": "Ba mốc thời gian lớn cho chín mươi phút. Mốc thứ nhất, từ phút đầu đến phút thứ năm: đọc toàn bộ đề, khoanh vùng các câu, và ghi nhanh dàn ý cho bài viết vào lề giấy. Năm phút này giúp các em tránh được cái bẫy viết thiếu ý, viết hết cái này mới nhớ ra cái kia. Mốc thứ hai, từ phút thứ năm đến phút thứ bốn mươi năm: hoàn thành phần đọc hiểu, mười câu, mục tiêu từ năm đến năm phẩy năm điểm. Mốc thứ ba, từ phút thứ bốn mươi lăm đến phút thứ tám mươi lăm: viết bài luận, chia thành ba giai đoạn nhỏ: mười phút dựng dàn ý, ba mươi phút viết, năm phút trau chuốt câu đầu đoạn cuối. Còn lại năm phút cuối: đọc lướt toàn bài, sửa chính tả, kiểm tra đã trả lời đủ mười một câu hay chưa. Hãy ghi ba mốc này vào mặt sau tấm bìa bài thi, đó là chiếc la bàn của các em.",
+      "min_seconds": 60
+    },
+    {
+      "id": "strategy-first7",
+      "kind": "content",
+      "kicker": "CHIẾN LƯỢC ĐIỂM CHẮC",
+      "title": "7 điểm đầu tiên nằm ở đâu?",
+      "bullets": [
+        "3,0đ — 6 câu Biết: thuật ngữ, trích dẫn, vị trí",
+        "2,0đ — 3 câu Hiểu: công thức 3 bước cho mỗi câu",
+        "1,0đ — câu vận dụng đọc hiểu: 3 nhiệm vụ, 3 đoạn",
+        "1,0đ — mức Biết của bài viết: mở bài + cấu trúc 3 phần",
+        "→ Tổng 7 điểm đầu = nền tảng an toàn cho mọi bài thi"
+      ],
+      "narration": "Hãy cùng cộng điểm bảy điểm đầu tiên, mục tiêu bắt buộc của mọi bài thi. Ba điểm đến từ sáu câu Biết: chỉ cần gọi đúng tên, trích đúng dẫn chứng, chỉ đúng vị trí. Hai điểm đến từ ba câu Hiểu: áp dụng công thức ba bước, trích dẫn, phân tích, đánh giá, cho mỗi câu, đặc biệt chú ý câu chín với bốn ý. Một điểm đến từ câu vận dụng đọc hiểu: làm đủ ba nhiệm vụ, bài học, liên hệ, bày tỏ. Và một điểm nữa đến từ chính bài viết, ở mức Biết: mở bài nêu đúng vấn đề, đúng đối tượng, bài đi đúng cấu trúc ba phần. Bảy điểm cộng lại, đó là mức an toàn, là điểm sàn mà các em không được phép rơi xuống. Khi làm bài, hãy hoàn thành bảy điểm này trước, rồi mới bươn ra phần điểm vận dụng khó khăn hơn. Đây chính là triết lý: điểm chắc trước, điểm khó sau.",
+      "min_seconds": 64
+    },
+    {
+      "id": "strategy-writing-tips",
+      "kind": "content",
+      "kicker": "MẸO VIẾT NAGHỊ LUẬN",
+      "title": "Mỗi đoạn văn = 1 công thức cố định",
+      "bullets": [
+        "Câu chủ đề (nêu ý) → Giải thích → Bằng chứng → Cảm nhận/ kết luận nhỏ",
+        "Đoạn 2 thêm 1 câu nối sang đoạn 3",
+        "Giọng văn: gần gũi, tôn trọng, tránh sáo rỗng",
+        "Mỗi đoạn 4–6 câu, không viết liền một mạch không ngắt"
+      ],
+      "narration": "Mẹo viết áp dụng ngay cho bài nghị luận thuyết phục. Mỗi đoạn văn nên theo một công thức cố định: câu chủ đề nêu ý trước tiên, rồi giải thích ý đó, rồi đưa bằng chứng, rồi khép lại bằng một cảm nhận hoặc kết luận nhỏ. Công thức này giúp các em không bao giờ lạc ý, và giúp người chấm dễ đọc, dễ cộng điểm. Một mẹo nữa: đoạn thứ hai nên có một câu nối nhẹ nhàng sang đoạn thứ ba, ví dụ vậy nhưng vấn đề chưa dừng lại ở đó, hay nhận ra vấn đề rồi, thì việc cần làm tiếp theo là gì. Về giọng văn, hãy viết như đang trò chuyện với một người bạn: gần gũi, tôn trọng, chân thành; tránh những câu sáo rỗng đọc lại chẳng thấy ai, như tuổi trẻ phải luôn tiến lên phía trước, nếu không thì thật là phí hoài. Mỗi đoạn nên dài từ bốn đến sáu câu, có xuống dòng, có nghỉ, bài viết sẽ thoáng và dễ đọc hơn nhiều.",
+      "min_seconds": 60
+    },
+    {
+      "id": "strategy-review",
+      "kind": "content",
+      "kicker": "5 PHÚT CUỐI",
+      "title": "Checklist kiểm tra bài làm",
+      "bullets": [
+        "Đủ 11 câu? Đánh số rõ ràng?",
+        "Câu 10 có đủ 3 nhiệm vụ? Bài viết có đủ 3 phần?",
+        "Chính tả: trạch, ược, ữ, ế… những từ hay sai",
+        "Đọc lại câu mở bài và câu kết — ấn tượng đầu và cuối"
+      ],
+      "narration": "Năm phút cuối cùng, đừng bỏ trống, hãy chạy một checklist kiểm tra. Câu một: bài đã trả lời đủ mười một câu hay chưa, mỗi câu có đánh số rõ ràng để người chấm không bị lỡ. Câu hai: câu vận dụng đọc hiểu đã đủ ba nhiệm vụ chưa, bài viết đã đủ ba phần chưa. Câu ba: kiểm tra chính tả những từ hay sai: trợ giúp, thực hiện, học sinh, bài thi, và những dấu hỏi dấu ngã bị mất do gõ nhanh. Câu bốn: đọc lại câu mở bài và câu kết của bài viết, vì đây là hai câu ấn tượng nhất, ấn tượng đầu tiên và ấn tượng cuối cùng mà người chấm ghi nhớ. Năm phút với bốn câu checklist có thể cứu vớt cả một điểm số. Đừng bao giờ nộp bài khi còn thừa thời gian.",
+      "min_seconds": 56
+    },
+    {
+      "id": "strategy-hold",
+      "kind": "hold",
+      "kicker": "CAM KẾT",
+      "title": "Ghi 3 mốc thời gian vào vở",
+      "bullets": [
+        "5’ đọc đề · 40’ đọc hiểu · 40’ viết · 5’ soát bài",
+        "Mục tiêu điểm sàn: 7 điểm mức Biết + Hiểu",
+        "Tạm dừng 40 giây"
+      ],
+      "narration": "Tạm dừng để chốt lại: hãy ghi ba mốc thời gian vào vở, năm phút đọc đề, bốn mươi phút đọc hiểu, bốn mươi phút viết, và năm phút soát bài. Kèm theo mục tiêu điểm sàn: bảy điểm ở mức Biết và Hiểu. Khi nào ghi xong, chúng ta bước vào phần tổng kết cuối cùng của video.",
+      "min_seconds": 46
+    }
+  ]
+}

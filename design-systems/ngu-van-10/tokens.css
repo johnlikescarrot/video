@@ -1,0 +1,80 @@
+/* design-systems/ngu-van-10/tokens.css
+ * Structured token bindings for "Ngữ văn 10 — Ôn tập HKI".
+ * Vietnamese classroom editorial: warm paper, serif poetry type, terracotta accent.
+ * Consumed by renderer/tokens.py (the video renderer) — this file is the source of truth.
+ */
+
+:root {
+  /* A1 — core semantic slots (required by the OpenDesign token contract) */
+  --bg: #fbf7f0;
+  --surface: #fffdf8;
+  --surface-warm: #f1e6d6;
+  --fg: #1f1a16;
+  --fg-2: #4b4038;
+  --muted: #6f635a;
+  --meta: #9a5a2f;
+  --border: #ded3c5;
+  --border-soft: #eee5da;
+  --accent: #9a5a2f;
+  --accent-on: #ffffff;
+  --accent-hover: #8a5029;
+  --accent-active: #7a4724;
+  --success: #4f8a4f;
+  --warn: #c9822f;
+  --danger: #b33a3a;
+
+  /* A2 — type */
+  --font-display: "Playfair Display";
+  --font-body: "Be Vietnam Pro";
+  --font-serif: "Lora";
+  --font-mono: "IBM Plex Mono";
+  --text-xs: 20px;
+  --text-sm: 26px;
+  --text-base: 34px;
+  --text-lg: 42px;
+  --text-xl: 54px;
+  --text-2xl: 68px;
+  --text-3xl: 88px;
+  --text-4xl: 116px;
+  --leading-body: 1.55;
+  --leading-tight: 1.12;
+  --tracking-display: -0.015em;
+
+  /* A2 — spacing */
+  --space-1: 8px;
+  --space-2: 14px;
+  --space-3: 20px;
+  --space-4: 28px;
+  --space-5: 36px;
+  --space-6: 46px;
+  --space-8: 64px;
+  --space-12: 96px;
+  --section-y-desktop: 96px;
+  --section-y-tablet: 72px;
+  --section-y-phone: 48px;
+
+  /* B — shape, elevation, motion */
+  --radius-sm: 8px;
+  --radius-md: 16px;
+  --radius-lg: 28px;
+  --radius-pill: 9999px;
+  --elev-flat: none;
+  --elev-ring: 0 0 0 2px #ded3c5;
+  --elev-raised: 0 22px 54px rgba(31, 26, 22, 0.14);
+  --focus-ring: 0 0 0 5px rgba(154, 90, 47, 0.28);
+  --motion-fast: 220ms;
+  --motion-base: 340ms;
+  --ease-standard: cubic-bezier(0.23, 1, 0.32, 1);
+  --container-max: 1760px;
+  --container-gutter-desktop: 84px;
+  --container-gutter-tablet: 56px;
+  --container-gutter-phone: 32px;
+
+  /* Video-specific extensions (declared, not ad-hoc) */
+  --stage-w: 1920px;
+  --stage-h: 1080px;
+  --progress-track: #e7dbcb;
+  --highlight: #f6e3b4;
+  --board: #22303a;
+  --board-fg: #eaf2f4;
+}

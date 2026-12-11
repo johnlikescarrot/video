@@ -1,0 +1,74 @@
+id: c08-cau-6
+kind: question
+question_no: 6
+tier: BIẾT
+marks: 0,5 điểm
+eyebrow: PHẦN I · ĐỌC HIỂU · CÂU 6 · BIẾT
+footer: Phần I · Đọc hiểu · Thanh Hải — Mùa Xuân Nho Nhỏ
+date: 06 / 11
+question: Nhận diện giọng điệu của nhân vật trữ tình trong khổ thơ cuối và cho biết những biểu hiện trực tiếp của cảm xúc ở đó.
+blocks:
+- say: 'Đọc to câu 6 một lần nữa: “Nhận diện giọng điệu của nhân vật trữ tình trong khổ thơ cuối và cho biết những biểu hiện trực tiếp của cảm xúc ở đó.” Đây là câu thuộc mức độ Biết, đáng giá 0,5 điểm.
+    Đây là câu hỏi thuộc mức độ Biết, trị giá 0,5 điểm. Thử vẽ một sơ đồ nhỏ ba ô: điều em chắc, điều em đoán, điều em mù tịt.'
+  card:
+    kicker: CÂU 6 · 01 · ĐỌC ĐỀ
+    display: Đọc đề
+    lead: Nhận diện giọng điệu của nhân vật trữ tình trong khổ thơ cuối và cho biết những biểu hiện trực tiếp của cảm xúc ở đó.
+- say: Câu 6 không hỏi để kiểm tra trí nhớ; nó hỏi để kiểm tra một năng lực cụ thể. Mức Biết hỏi em nhận ra điều gì; nhận ra đúng là đủ điểm, không cần bình luận. Càng lên mức cao, giám khảo càng ít chấm
+    số ý và càng chấm chất lập luận.
+  card:
+    kicker: CÂU 6 · 02 · BÓC TÁCH
+    display: Giám khảo muốn gì?
+    lead: BIẾT — 0,5 điểm.
+- say: 'Nếu em chỉ có ba dòng cho câu 6, hãy viết thế này: Giọng điệu của nhân vật trữ tình trong khổ cuối là giọng điệu thiết tha, tự hào, mang âm hưởng dân ca xứ Huế. Những biểu hiện trực tiếp của cảm
+    xúc là: lời nguyện “ta xin hát”, việc chọn hai làn điệu “Nam ai, Nam bình”, và cách láy lại cấu trúc “nước non ngàn dặm mình / nước non ngàn dặm tình”. Đó là những dấu hiệu ngôn từ trực tiếp cho thấy
+    tình yêu quê hương và niềm tự hào văn hoá Huế. Cách trình bày này dùng được cho cả đề lớp 10 và đề thi tốt nghiệp sau này.'
+  card:
+    kicker: CÂU 6 · 03 · ĐÁP ÁN
+    display: Đáp án chuẩn
+    lead: 'Giọng điệu của nhân vật trữ tình trong khổ cuối là giọng điệu thiết tha, tự hào, mang âm hưởng dân ca xứ Huế. Những biểu hiện trực tiếp của cảm xúc là: lời nguyện “ta xin hát”, việc chọn hai
+      làn điệu '
+- say: 'Ba hoặc bốn bước dưới đây không phải để viết, mà để nghĩ — em chỉ chép kết quả bước cuối. Bước 1: Đọc to khổ cuối và xác định tốc độ, cường độ giọng đọc. Bước 2: Tìm các từ ngữ cảm thán, nguyện
+    ước: “ta xin hát”. Bước 3: Tìm yếu tố văn hoá đặc trưng: “Nam ai, Nam bình”, “nhịp phách tiền đất Huế”. Bước 4: Kết luận giọng điệu: thiết tha, tự hào, đậm chất Huế. Nếu một bước quá khó, chia nó thành
+    hai bước nhỏ hơn — quy trình là để phục vụ em, không phải ngược lại.'
+  card:
+    kicker: CÂU 6 · 04 · CÁCH LÀM
+    display: Các bước
+    lead: Đọc to khổ cuối và xác định tốc độ, cường độ giọng đọc.
+  beats:
+  - label: BƯỚC 1
+    title: Đọc to khổ cuối và xác định tốc độ, cường độ giọng đọc.
+    body: Đọc to khổ cuối và xác định tốc độ, cường độ giọng đọc.
+  - label: BƯỚC 2
+    title: Tìm các từ ngữ cảm thán, nguyện ước
+    body: 'Tìm các từ ngữ cảm thán, nguyện ước: “ta xin hát”.'
+  - label: BƯỚC 3
+    title: Tìm yếu tố văn hoá đặc trưng
+    body: 'Tìm yếu tố văn hoá đặc trưng: “Nam ai, Nam bình”, “nhịp phách tiền đất Huế”.'
+  - label: BƯỚC 4
+    title: Kết luận giọng điệu
+    body: 'Kết luận giọng điệu: thiết tha, tự hào, đậm chất Huế.'
+- say: 'Mỗi điểm số trong câu 6 đều ứng với một việc cụ thể em làm được. Thang điểm: Nhận diện đúng giọng điệu thiết tha, tự hào: 0,25 điểm. Chỉ ra được biểu hiện trực tiếp (ta xin hát, Nam ai Nam bình,
+    điệp cấu trúc): 0,25 điểm. Hãy thử tự chấm ba bài của bạn cùng lớp bằng thang điểm này; kỹ năng chấm chính là kỹ năng viết.'
+  card:
+    kicker: CÂU 6 · 05 · CHẤM ĐIỂM
+    display: Thang điểm
+    lead: 'Nhận diện đúng giọng điệu thiết tha, tự hào: 0,25 điểm. Chỉ ra được biểu hiện trực tiếp (ta xin hát, Nam ai Nam bình, điệp cấu trúc): 0,25 điểm.'
+- say: 'Kinh nghiệm chấm bài cho thấy câu 6 hay hỏng ở đúng mấy chỗ này: Lỗi thứ 1: Gọi giọng điệu là “buồn bã, tiếc nuối” — khổ cuối là khổ dâng hiến, không phải khổ than vãn. Lỗi thứ 2: Chỉ nêu cảm xúc
+    chung chung mà không chỉ ra biểu hiện ngôn từ cụ thể. Ghi lại ba lỗi này vào sổ tay lỗi; trước hôm thi, đọc sổ tay là đủ.'
+  card:
+    kicker: CÂU 6 · 06 · LỖI
+    display: Sổ tay lỗi
+    lead: Gọi giọng điệu là “buồn bã, tiếc nuối” — khổ cuối là khổ dâng hiến, không phải khổ than vãn.
+- say: 'Một sợi dây nối câu 6 với Bài 2 — Vẻ đẹp của thơ ca: Bài 2 — Vẻ đẹp của thơ ca: âm hưởng dân ca là sợi dây nối Mùa xuân nho nhỏ với các bài thơ cùng thời viết về quê hương. Sợi dây này chính là
+    thứ khiến bài văn của em có chiều sâu thay vì chỉ đúng ý.'
+  card:
+    kicker: CÂU 6 · 07 · LIÊN HỆ
+    display: Bài 2 — Vẻ đẹp của thơ ca
+    lead: 'Bài 2 — Vẻ đẹp của thơ ca: âm hưởng dân ca là sợi dây nối Mùa xuân nho nhỏ với các bài thơ cùng thời viết về quê hương.'
+- say: 'Gấp sách lại. Ba câu hỏi cho câu 6: Một: tóm tắt câu 6 bằng ba từ khoá. Hai: nói lại bằng lời của em, không dùng từ của đề. Ba: tìm một ví dụ khác trong bài thơ có cùng kỹ năng. Đây cũng là ba bậc
+    tư duy của đề: biết, hiểu, vận dụng — đi lên trên cùng một trục.'
+  card:
+    kicker: CÂU 6 · 08 · KIỂM TRA
+    display: Ba câu hỏi tự kiểm tra
+    lead: Nói trong hai mươi giây · chọn dẫn chứng · tưởng tượng đề đổi.

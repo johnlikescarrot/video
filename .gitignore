@@ -1,4 +1,10 @@
-video/output/
+build/
+dist/
 __pycache__/
 *.pyc
+*.mp3
+*.mp4
+*.png
+!assets/**/*.png
+!video/**/*.png
 .venv/

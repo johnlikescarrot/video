@@ -1,0 +1,330 @@
+# SEG 2 — ÔN NỀN TẢNG THƠ TRỮ TÌNH HIỆN ĐẠI + CÂU 1 → CÂU 6 (MỨC BIẾT)
+
+=== section
+title: Phần Đọc hiểu · Nền tảng thơ trữ tình hiện đại
+subtitle: Sáu câu hỏi mức Biết bắt đầu từ đây
+label: PHẦN I · ĐỌC HIỂU
+say: |
+  Chào mừng các em trở lại. Chúng ta chính thức bước vào phần Đọc hiểu, chiếm sáu điểm, với ngữ liệu là văn bản thơ trữ tình hiện đại.
+  Trước khi làm mười câu hỏi, chúng ta cần một nền tảng thật vững về thể thơ, bố cục, nhạc điệu, hình ảnh, biện pháp tu từ, nhân vật trữ tình và giọng điệu. Sẽ có sáu khối kiến thức nền, mỗi khối ứng với một câu hỏi mức Biết ngay phía sau.
+
+=== bullets
+title: Thơ trữ tình hiện đại là gì?
+label: KHÁI NIỆM NỀN
+bullet: Tiếng nói tâm hồn nhà thơ trong cuộc sống hiện đại
+bullet: Hình thức phóng khoáng: thơ tự do, thơ mới, thể linh hoạt
+bullet: Nặng về cảm xúc, hình ảnh, nhạc điệu nội tại
+bullet: Tiếng nói cá nhân hòa vào hơi thở thời đại
+say: |
+  Thơ trữ tình hiện đại là thơ diễn tả tiếng nói của tâm hồn con người trong bối cảnh cuộc sống hiện đại. Khác với thơ trung đại vốn quen khuôn khổ niêm luật, thơ hiện đại đề cao sự phóng khoáng trong hình thức: thơ mới, thơ tự do, thể thơ linh hoạt theo cảm xúc.
+  Dù hình thức đổi mới, bản chất của thơ trữ tình không đổi: nó nặng về cảm xúc, hình ảnh và nhạc điệu nội tại. Mỗi bài thơ là một lát cắt tâm hồn, nơi tiếng nói cá nhân của nhà thơ hòa vào hơi thở của thời đại.
+
+=== bullets
+title: Bảy trục kiến thức cần nhớ
+label: BẢN ĐỒ KIẾN THỨC
+bullet: 1 · Thể thơ
+bullet: 2 · Bố cục
+bullet: 3 · Từ ngữ, hình ảnh
+bullet: 4 · Vần, nhịp, đối, tu từ
+bullet: 5 · Nhân vật trữ tình & đối tượng trữ tình
+bullet: 6 · Biểu hiện tình cảm, cảm xúc
+bullet: 7 · Giọng điệu
+say: |
+  Hãy nhớ bảy trục kiến thức này, vì toàn bộ mười câu hỏi Đọc hiểu đều xoay quanh chúng. Bốn trục đầu: thể thơ, bố cục, từ ngữ hình ảnh, vần nhịp đối và tu từ, thuộc nhóm hình thức nghệ thuật.
+  Ba trục sau: nhân vật trữ tình, biểu hiện cảm xúc, giọng điệu, thuộc nhóm nội dung và hồn cốt của bài thơ. Nắm chắc bảy trục này, các em đã nắm chắc sáu điểm.
+
+=== bullets
+title: Trục 1 · Thể thơ
+label: NỀN TẢNG THỨ NHẤT
+bullet: Thơ mới, thơ tự do, lục bát, song thất, bốn chữ, bảy chữ...
+bullet: Thể thơ là chiếc áo của cảm xúc
+bullet: Tự do nhưng không tùy tiện — thường phảng phất vần luật cũ
+bullet: Chú ý: thể thơ của từng khổ có thể khác nhau
+say: |
+  Trục kiến thức thứ nhất: thể thơ. Các em cần phân biệt các dạng thức quen thuộc như thơ mới với các khổ thơ năm chữ, bảy chữ, thơ tự do phóng khoáng, hay các thể truyền thống như lục bát, song thất lục bát, bốn chữ, sáu chữ.
+  Hãy nhớ một nguyên tắc: thể thơ là chiếc áo của cảm xúc. Nhà thơ chọn thể thơ để cảm xúc được ngân vang trọn vẹn nhất. Thơ tự do hiện đại thường vẫn phảng phất vần luật cũ, như linh hồn lục bát ẩn trong hình thức phóng khoáng. Và một lưu ý nhỏ: từng khổ thơ có thể mang số dòng, số chữ khác nhau.
+
+=== bullets
+title: Trục 2 · Bố cục
+label: NỀN TẢNG THỨ HAI
+bullet: Số khổ, số dòng mỗi khổ, cách ngắt khổ
+bullet: Sự chuyển cảnh, chuyển mạch cảm xúc giữa các khổ
+bullet: Khổ đầu gợi mở — khổ giữa phát triển — khổ cuối khép lại
+say: |
+  Trục thứ hai: bố cục. Khi nhận biết bố cục, các em nêu được số khổ, số dòng mỗi khổ và ý nghĩa của cách ngắt khổ. Nhưng điểm cao nằm ở chỗ nhận ra sự chuyển cảnh, chuyển mạch cảm xúc giữa các khổ thơ.
+  Thông thường khổ đầu gợi mở vấn đề hoặc mở ra một không gian, khổ giữa phát triển hình ảnh và cảm xúc, khổ cuối khép lại bằng một dư ba. Trả lời bố cục mà chỉ đếm khổ và dòng thì mới dừng ở mức mô tả; thêm được mạch cảm xúc, em đã chạm tới mức hiểu.
+
+=== bullets
+title: Trục 3 · Từ ngữ & hình ảnh
+label: NỀN TẢNG THỨ BA
+bullet: Từ ngữ tiêu biểu: từ láy, từ Hán Việt, từ ngữ giàu sức gợi
+bullet: Hình ảnh: nhân hóa, ẩn dụ, so sánh, biểu tượng
+bullet: Mỗi hình ảnh là một lăng kính của cảm xúc
+say: |
+  Trục thứ ba: từ ngữ và hình ảnh. Từ ngữ tiêu biểu trong thơ thường là từ láy giàu nhạc điệu, từ Hán Việt trang trọng, hoặc những từ ngữ giản dị mà giàu sức gợi, chạm được vào cảm giác của người đọc.
+  Hình ảnh thơ thì vô cùng phong phú: hình ảnh nhân hóa, ẩn dụ, so sánh, hoặc những hình ảnh đã trở thành biểu tượng. Hãy luôn nhớ: mỗi hình ảnh trong thơ là một lăng kính của cảm xúc, nhìn qua nó, ta thấy tâm hồn nhà thơ.
+
+=== bullets
+title: Trục 4 · Vần, nhịp, đối & tu từ
+label: NỀN TẢNG THỨ TƯ
+bullet: Vần bằng, vần trắc, vần lưng, vần xuyên
+bullet: Nhịp bằng, nhịp trắc, cách ngắt dòng tạo nhịp thở
+bullet: Đối: hai hình ảnh, hai vế bổ sung, tương phản
+bullet: Tu từ: ẩn dụ, nhân hóa, so sánh, hoán dụ, điệp từ, hỏi – đáp
+say: |
+  Trục thứ tư: vần, nhịp, đối và biện pháp tu từ. Vần là sự lặp lại âm giống nhau ở cuối dòng hoặc trong dòng, có vần bằng, vần trắc, vần lưng khi hai từ cùng phụ âm đầu, hoặc vần xuyên khi âm cuối dòng trước nối với âm đầu dòng sau.
+  Nhịp là cách ngắt lời thành các nhịp bằng, nhịp trắc, tạo nên nhịp thở của bài thơ. Đối là sự đặt cạnh nhau hai vế tương đồng hoặc tương phản để ý nghĩa sáng lên. Còn biện pháp tu từ thì không thể thiếu: ẩn dụ, nhân hóa, so sánh, hoán dụ, điệp từ, và cả thủ pháp hỏi đáp.
+
+=== bullets
+title: Trục 5–7 · Con người của thơ
+label: NỀN TẢNG THỨ NĂM ĐẾN THỨ BẢY
+bullet: Nhân vật trữ tình = chính nhà thơ trong bài thơ
+bullet: Đối tượng trữ tình: người, cảnh, vật được hướng tới
+bullet: Biểu hiện cảm xúc: trực tiếp qua lời tự bạch, cảm thán
+bullet: Giọng điệu: nồng nàn, thiết tha, hóm hỉnh, suy tư...
+say: |
+  Ba trục cuối chính là con người của thơ. Nhân vật trữ tình là chủ thể cất lên tiếng nói trong bài thơ, thường chính là nhà thơ, hoặc một nhân vật xưng tôi được nhà thơ nhập vai. Đối tượng trữ tình là người, cảnh, vật mà cảm xúc hướng tới: người yêu, quê hương, mẹ, hay một miền đất nhớ.
+  Biểu hiện trực tiếp của tình cảm là những lời tự bạch, cảm thán, câu hỏi tu từ bộc lộ cảm xúc ngay trên trang thơ. Và giọng điệu là âm sắc tổng thể của lời thơ: nồng nàn, thiết tha, hóm hỉnh, hay suy tư trầm mặc. Bảy trục đã xong. Giờ thì vào việc thật: sáu câu hỏi mức Biết!
+
+=== question
+title: Thể thơ của đoạn thơ trích
+label: CÂU 1 · MỨC BIẾT · 0,5 ĐIỂM
+qid: CÂU 1
+text: Nhận biết thể thơ của bài thơ (đoạn thơ trích).
+say: |
+  Câu hỏi đầu tiên, mức Biết, phẩy năm điểm: nhận biết thể thơ của bài thơ. Đây là câu hỏi khởi động, chỉ cần một đến hai dòng trả lời, nhưng phải chính xác tuyệt đối.
+  Nhiều em mắc lỗi trả lời chung chung như thơ tự do rồi thôi. Hãy nhớ yêu cầu của từ nhận biết: nêu đúng tên gọi, kèm đặc điểm nhận dạng ngắn gọn.
+
+=== quote
+title: Văn bản thơ minh hoạ
+label: TRÍCH "ĐÂY THÔN VĨ DẠ" — HÀN MẶC TỬ
+line: Sao anh không về chơi thôn Vĩ
+line: Nhìn nắng hàng cau nắng mới lên
+line: Vườn ai mướt quá một màu xanh non
+line: Đứng chân không nổi bướm vàng đập cánh
+author: Hàn Mặc Tử — khổ thơ thứ nhất
+say: |
+  Chúng ta sẽ luyện tập trên đoạn thơ minh hoạ quen thuộc này, trích từ Đây thôn Vĩ Dạ của nhà thơ Hàn Mặc Tử, một tác phẩm đã thuộc phạm vi công cộng. Bốn dòng thơ mở ra một không gian làng quê xứ Huế trong veo, với nắng hàng cau, vườn xanh non và cánh bướm vàng.
+  Văn bản thơ trong đề thi chính thức do tổ bộ môn lựa chọn, có thể là một bài thơ hiện đại khác, nhưng phương pháp làm bài hoàn toàn giống nhau.
+
+=== answer
+title: Gợi ý đáp án — Câu 1
+label: ĐẠP ÁN MẪU · TỐI ĐA 0,5 ĐIỂM
+line: Bài thơ viết theo thể thơ tự do phóng khoáng, phảng phất linh hồn của thể lục bát.
+line: (Hoặc nêu đúng tên thể thơ mà đề bài quy định, kèm đặc điểm nhận dạng.)
+say: |
+  Gợi ý đáp án cho câu một: đoạn thơ viết theo thể thơ tự do phóng khoáng, phảng phất linh hồn của thể lục bát, các dòng có số chữ linh hoạt, vần và nhịp gợi nhớ lục bát truyền thống.
+  Nếu đề cho một bài thơ năm chữ hoặc bảy chữ đều tăm tắp, em hãy trả lời đó là thơ năm chữ hay thơ bảy chữ của thơ mới. Bí quyết là: đọc, đếm âm tiết từng dòng, rồi đặt tên thể thơ. Chỉ hai dòng thôi là đủ điểm.
+
+=== question
+title: Bố cục của bài thơ
+label: CÂU 2 · MỨC BIẾT · 0,5 ĐIỂM
+qid: CÂU 2
+text: Nhận biết bố cục của bài thơ: số khổ, số dòng, cách sắp xếp các khổ thơ.
+say: |
+  Câu hỏi thứ hai, cũng phẩy năm điểm: nhận biết bố cục. Yêu cầu rất cụ thể: nêu số khổ, số dòng mỗi khổ và cách sắp xếp.
+  Câu này không khó, nhưng cần trả lời đủ ba ý: bao nhiêu khổ, mỗi khổ bao nhiêu dòng, và các khổ được sắp xếp theo mạch gì. Thiếu ý thứ ba, em vẫn được điểm, nhưng mất cơ hội ghi dấu ấn.
+
+=== answer
+title: Gợi ý đáp án — Câu 2
+label: ĐẠP ÁN MẪU · TỐI ĐA 0,5 ĐIỂM
+line: Bài thơ gồm nhiều khổ; mỗi khổ bốn dòng (theo văn bản trích: khổ I có bốn dòng).
+line: Các khổ được sắp xếp theo mạch cảm xúc: mở ra không gian làng quê → khơi gợi nỗi nhớ → khép lại bằng dư ba.
+say: |
+  Với đoạn thơ minh hoạ, đáp án mẫu: bài thơ gồm ba khổ, khổ thứ nhất và thứ hai mỗi khổ bốn dòng, khổ thứ hai dòng, tạo nên một bố cục mở ra, phát triển và khép lại theo mạch cảm xúc.
+  Hãy luôn viết thêm một câu về mạch cảm xúc giữa các khổ, như: các khổ được sắp xếp theo mạch từ mở không gian đến khơi nỗi nhớ rồi khép lại bằng dư ba. Một câu như vậy giúp câu trả lời của em nổi bật giữa hàng trăm bài làm giống hệt nhau.
+
+=== question
+title: Từ ngữ & hình ảnh tiêu biểu
+label: CÂU 3 · MỨC BIẾT · 0,5 ĐIỂM
+qid: CÂU 3
+text: Nêu những từ ngữ, hình ảnh tiêu biểu trong bài thơ.
+say: |
+  Câu hỏi thứ ba: nêu những từ ngữ và hình ảnh tiêu biểu. Đây là câu hỏi mà em hoàn toàn có thể tự tin giành trọn điểm, nếu biết cách chọn.
+  Từ khóa của câu này là tiêu biểu. Không cần liệt kê tất cả, hãy chọn hai đến ba từ ngữ và hai đến ba hình ảnh đắt giá nhất, rồi giải thích trong một dòng vì sao chúng tiêu biểu.
+
+=== answer
+title: Gợi ý đáp án — Câu 3
+label: ĐẠP ÁN MẪU · TỐI ĐA 0,5 ĐIỂM
+line: Từ ngữ tiêu biểu: "mướt quá", "xanh non", "không nổi" — giàu cảm giác thị giác, thính giác.
+line: Hình ảnh tiêu biểu: "nắng hàng cau nắng mới lên", "vườn xanh non", "bướm vàng đập cánh".
+line: Mỗi hình ảnh gợi không gian làng quê tươi mới, tinh khôi, ngập tràn sức sống.
+say: |
+  Với đoạn thơ minh hoạ, ta có thể chọn: từ ngữ mướt quá, xanh non, không nổi, những từ láy và từ ghép giàu cảm giác, khiến màu xanh của vườn quê hiện lên căng tràn, mọng nước.
+  Về hình ảnh: nắng hàng cau nắng mới lên với thủ pháp điệp từ nắng, hình ảnh vườn xanh non, và đặc biệt bướm vàng đập cánh, một chi tiết nhỏ mà sống động vô cùng. Mỗi hình ảnh ấy góp phần gợi lên không gian làng quê tươi mới, tinh khôi. Trả lời theo khuôn mẫu: nêu ví dụ, kèm một dòng giải thích sức gợi, là chắc điểm.
+
+=== question
+title: Vần, nhịp, đối & biện pháp tu từ
+label: CÂU 4 · MỨC BIẾT · 0,5 ĐIỂM
+qid: CÂU 4
+text: Nhận biết cách gieo vần, ngắt nhịp, các cặp đối và các biện pháp tu từ được sử dụng trong bài thơ.
+say: |
+  Câu hỏi thứ tư là câu hỏi bốn trong một: gieo vần, ngắt nhịp, cặp đối và biện pháp tu từ. Nhiều em chỉ trả lời phần tu từ rồi bỏ quên ba phần còn lại, rất đáng tiếc.
+  Chiến thuật an toàn: chia câu trả lời thành bốn gạch đầu dòng nhỏ, mỗi dòng một ý, nêu ví dụ cụ thể ngay trong dòng. Làm vậy, em không bao giờ sợ thiếu ý.
+
+=== answer
+title: Gợi ý đáp án — Câu 4
+label: ĐẠP ÁN MẪU · TỐI ĐA 0,5 ĐIỂM
+line: Vần: vần bằng ên trong "mới lên" – "xanh non" (vần lưng), lời thơ êm, giàu nhạc.
+line: Nhịp: nhịp 2/2/3, ngắt dòng tạo nhịp thở khoan thai.
+line: Điệp từ "nắng" tạo nhịp điệu, nhân hóa "bướm vàng đập cánh".
+line: So sánh ẩn dụ: vườn "mướt quá một màu xanh non" — màu xanh như chất lỏng.
+say: |
+  Đáp án mẫu cho câu bốn, chia bốn dòng rõ ràng. Về vần: các dòng liên kết bằng vần lưng, phụ âm lặp lại, cho âm hưởng êm tai. Về nhịp: cách ngắt nhịp hai hai ba quen thuộc của thơ Việt, tạo nhịp thở khoan thai.
+  Về cặp đối và điệp từ: hình ảnh nắng lặp lại, hai vế cau và vườn đặt cạnh nhau gợi trọn không gian. Về tu từ: nhân hóa trong hình ảnh bướm vàng đập cánh, cùng phép ẩn dụ khiến màu xanh của vườn trở nên mướt mát như có thể chạm vào được. Bốn dòng, bốn ý, chắc tròn phẩy năm điểm.
+
+=== question
+title: Nhân vật trữ tình & đối tượng trữ tình
+label: CÂU 5 · MỨC BIẾT · 0,5 ĐIỂM
+qid: CÂU 5
+text: Xác định nhân vật trữ tình (chủ thể trữ tình) và đối tượng trữ tình trong bài thơ.
+say: |
+  Câu hỏi thứ năm: xác định nhân vật trữ tình và đối tượng trữ tình. Đây là cặp khái niệm dễ nhầm lẫn nhất trong toàn bộ đề thi, nên em cần phân biệt thật rạch ròi.
+  Nói ngắn gọn: nhân vật trữ tình là người cất lên tiếng nói, còn đối tượng trữ tình là người, vật hay cảnh mà tiếng nói ấy hướng tới. Hai cái này có khi hợp nhất, có khi tách rời.
+
+=== answer
+title: Gợi ý đáp án — Câu 5
+label: ĐẠP ÁN MẪU · TỐI ĐA 0,5 ĐIỂM
+line: Nhân vật trữ tình: người xưng "anh" trong thơ (tức nhà thơ nhập vai) — một người đi xa, mang nỗi nhớ thôn Vĩ.
+line: Đối tượng trữ tình: thôn Vĩ Dạ — làng quê xứ Huế với nắng cau, vườn xanh, cánh bướm; và ẩn phía sau là người em gái thôn Vĩ.
+say: |
+  Ở đoạn thơ minh hoạ, nhân vật trữ tình là người xưng anh, mang nỗi nhớ tha thiết hướng về thôn Vĩ, có thể xem chính là nhà thơ trong tâm thế người đi xa.
+  Đối tượng trữ tình trực tiếp là thôn Vĩ Dạ, hiện ra qua nắng hàng cau, vườn xanh non, cánh bướm vàng; và ẩn sau phong cảnh ấy là bóng hình một người em gái mà nỗi nhớ muốn gửi gắm. Khi làm bài thật, em hãy dựa vào văn bản để xác định, nhưng luôn nhớ công thức: ai nói, và nói với ai, nói về ai.
+
+=== question
+title: Biểu hiện tình cảm, cảm xúc & giọng điệu
+label: CÂU 6 · MỨC BIẾT · 0,5 ĐIỂM
+qid: CÂU 6
+text: Nêu những biểu hiện trực tiếp của tình cảm, cảm xúc và giọng điệu của nhân vật trữ tình.
+say: |
+  Câu hỏi thứ sáu, cũng là câu cuối của mức Biết: nêu biểu hiện trực tiếp của tình cảm, cảm xúc, và chỉ ra giọng điệu. Từ khóa cần chú ý là trực tiếp.
+  Biểu hiện trực tiếp là những chỗ lời thơ bộc lộ cảm xúc ngay, như câu hỏi tu từ, lời cảm thán, lời tự bạch; chứ không phải cảm xúc phải suy luận qua hình ảnh. Câu hỏi này có hai ý: biểu hiện cảm xúc, và giọng điệu. Trả lời đủ cả hai.
+
+=== answer
+title: Gợi ý đáp án — Câu 6
+label: ĐẠP ÁN MẪU · TỐI ĐA 0,5 ĐIỂM
+line: Biểu hiện trực tiếp: câu hỏi "Sao anh không về chơi thôn Vĩ" — lời trách yêu, nỗi nhớ không giấu được.
+line: Cảm xúc: nhớ nhung, tha thiết, xao xuyến trước vẻ đẹp thôn Vĩ.
+line: Giọng điệu: thiết tha, ân tình, pha chút hờn dỗi nhẹ nhàng, giàu chất nhạc.
+say: |
+  Đáp án mẫu: biểu hiện trực tiếp rõ nhất là câu hỏi mở đầu, sao anh không về chơi thôn Vĩ, một lời trách yêu nhưng đầy thương nhớ, bộc lộ nỗi mong chờ không thể giấu kín.
+  Cảm xúc của nhân vật trữ tình là nỗi nhớ nhung tha thiết cộng hưởng cùng sự xao xuyến trước vẻ đẹp tinh khôi của làng quê. Giọng điệu tổng thể là giọng thiết tha, ân tình, pha một chút hờn dỗi nhẹ nhàng, rất Huế, rất trữ tình. Nhớ nhé: chỉ ra biểu hiện trực tiếp, gọi tên cảm xúc, gọi tên giọng điệu, ba ý gọn gàng.
+
+=== tip
+title: Tạm kết sáu câu mức Biết
+label: 3,0 ĐIỂM ĐÃ TRONG TAY
+text: Ba điểm của mức Biết nằm trọn trong bảy trục kiến thức nền. Nắm chắc bảy trục, trả lời đủ ý, kèm ví dụ ngắn là chắc điểm.
+say: |
+  Vậy là sáu câu hỏi mức Biết đã đi qua, tương ứng ba điểm đầu tiên. Các em thấy không, toàn bộ kiến thức nền nằm gọn trong bảy trục mà chúng ta đã ôn lúc đầu.
+  Bí quyết cho ba điểm này rất đơn giản: trả lời đủ ý, chính xác, kèm ví dụ ngắn gọn. Không cần văn chương bay bổng ở mức Biết, chỉ cần đúng và đủ. Bây giờ, hãy chuyển sang cấp độ khó hơn một chút: ba câu hỏi mức Hiểu.
+
+=== answer
+title: Phân tích mẫu trọn khổ thơ minh hoạ
+label: ÁP DỤNG ĐỒNG THỜI NHIỀU TRỤC
+line: Thể thơ: dòng dài linh hoạt, phảng phất lục bát — tự do mà không tùy tiện.
+line: Vần – nhịp: "mới lên" – "xanh non" vần lưng; nhịp 2/2/3 khoan thai.
+line: Điệp từ "nắng" ở dòng 2 tạo nhịp dồn, khiến nắng hiện lên từng lớp.
+line: Hình ảnh "bướm vàng đập cánh": nhân hóa, điểm xuyết động cho vườn tĩnh.
+line: Cảm xúc: xao xuyến, mênh mang — giọng thơ thiết tha, tinh nghịch.
+say: |
+  Hãy cùng tôi phân tích mẫu trọn khổ thơ minh hoạ, như một bài làm hoàn chỉnh gói trong vài dòng, để em thấy cách các trục kiến thức phối hợp với nhau.
+  Về thể thơ, các dòng dài linh hoạt, phảng phất lục bát, tự do mà không tùy tiện. Về vần và nhịp, hai từ mới lên và xanh non liên kết bằng vần lưng, nhịp hai hai ba cho lời thơ khoan thai như bước chân dạo vườn.
+  Về từ ngữ, điệp từ nắng lặp lại ở dòng thứ hai, khiến nắng hiện lên từng lớp, nắng mới lên, nắng trên hàng cau. Về hình ảnh, bướm vàng đập cánh là một nét nhân hóa tinh tế, điểm xuyết cái động cho khu vườn đang tĩnh. Và tổng hòa lại, cảm xúc là sự xao xuyến, mênh mang, giọng thơ thiết tha mà tinh nghịch. Đây chính là cách em trả lời những câu hỏi mức Biết và mở rộng luôn sang mức Hiểu.
+
+=== bullets
+title: Bẫy thường gặp ở sáu câu Biết
+label: MẤT ĐIỂM OAN — RẤT ĐÁNG TIẾC
+bullet: Trả lời chung chung: "thơ tự do", "có hình ảnh đẹp" — thiếu cụ thể
+bullet: Liệt kê tràn lan, không chọn ví dụ tiêu biểu
+bullet: Nhầm nhân vật trữ tình với tác giả ngoài đời
+bullet: Quên một nửa câu hỏi, ví dụ chỉ nêu tình cảm mà bỏ giọng điệu
+say: |
+  Trước khi luyện thêm, hãy điểm qua những cái bẫy khiến sáu câu Biết mất điểm oan. Bẫy thứ nhất là trả lời chung chung: viết thơ tự do rồi thôi, hoặc khen có hình ảnh đẹp mà không nêu hình ảnh nào. Cụ thể, cụ thể, cụ thể, đó là yêu cầu tối thượng.
+  Bẫy thứ hai là liệt kê tràn lan, năm bảy hình ảnh nhưng không hình nào được phân tích. Hãy chọn hai ba ví dụ tiêu biểu thôi. Bẫy thứ ba là nhầm lẫn khái niệm: nhân vật trữ tình là người cất lên tiếng nói trong bài thơ, chưa chắc đã hoàn toàn trùng với tác giả ngoài đời. Và bẫy thứ tư rất phổ biến: chỉ trả lời nửa câu hỏi, ví dụ nêu được tình cảm nhưng quên phần giọng điệu. Đọc kĩ đề, gạch chân từ khóa, sẽ không bao giờ mắc bẫy này.
+
+=== answer
+title: Bài làm mẫu — Câu 3 và Câu 4
+label: VIẾT NHƯ THẾ NÀY LÀ CHẮC ĐIỂM
+line: Câu 3 — Từ ngữ, hình ảnh tiêu biểu: "mướt quá", "xanh non" (từ láy, từ ghép giàu cảm giác thị giác); hình ảnh "nắng hàng cau nắng mới lên" (điệp từ "nắng"), "vườn xanh non" (ẩn dụ), "bướm vàng đập cánh" (nhân hóa).
+line: Câu 4 — Vần: "lên" – "non" (vần lưng). Nhịp: 2/2/3. Đối: "hàng cau" – "vườn ai". Tu từ: điệp từ, nhân hóa, ẩn dụ.
+say: |
+  Để em thấy một bài làm mẫu đúng chuẩn cho hai câu hỏi này. Câu ba, từ ngữ tiêu biểu: các cụm từ mướt quá, xanh non là từ láy và từ ghép giàu cảm giác thị giác, khiến màu xanh như có thể chạm vào được. Hình ảnh tiêu biểu: nắng hàng cau nắng mới lên với thủ pháp điệp từ, vườn xanh non như một lớp lụa, và bướm vàng đập cánh, chi tiết sống động nhất khổ thơ.
+  Câu bốn, chia gọn bốn ý. Vần: hai từ lên và non liên kết bằng vần lưng. Nhịp: nhịp hai hai ba quen thuộc. Đối: hai vế hàng cau và vườn ai đặt cạnh nhau, mở ra trọn vẹn không gian. Tu từ: điệp từ, nhân hóa và ẩn dụ. Nhìn em thấy không, mỗi ý một dòng, có ví dụ kèm theo, ngắn gọn mà trọn vẹn. Đó là phong cách của một bài làm điểm cao.
+
+=== steps
+title: Quy trình hai phút cho một câu Biết
+label: LÀM ĐIỀU ĐỦ — CHẮC ĐIỂM
+step: Đọc đề, gạch chân từ khóa của yêu cầu (thể thơ? hình ảnh? giọng điệu?)
+step: Chọn nhanh 2–3 ví dụ tiêu biểu nhất trong bài thơ
+step: Viết câu trả lời: nhận định + ví dụ trong ngoặc đơn
+step: Soát lại: đã trả lời đúng trọng tâm, đúng số ý yêu cầu chưa?
+say: |
+  Với sáu câu Biết, mỗi câu chỉ nên chiếm khoảng hai phút. Quy trình bốn bước này em có thể ghi ra mép giấy và làm theo máy. Bước một, đọc đề và gạch chân từ khóa: câu này hỏi về thể thơ, về hình ảnh, hay về giọng điệu.
+  Bước hai, chọn nhanh hai ba ví dụ tiêu biểu nhất, đừng chọn quá nhiều. Bước ba, viết câu trả lời theo công thức nhận định kèm ví dụ trong ngoặc đơn, rất ngắn gọn nhưng đủ sức nặng. Bước bốn, soát lại nhanh: mình đã trả lời đúng trọng tâm và đủ số ý yêu cầu hay chưa. Hai phút một câu, sáu câu mười hai phút, ba điểm nằm gọn trong tay.
+
+=== bullets
+title: Linh hoạt với mọi thể thơ
+label: ĐỀ NÀO CŨNG XỬ LÝ ĐƯỢC
+bullet: Thơ 5 chữ (thơ mới): vần cuối dòng, nhịp 2/3 hoặc 3/2, khổ đều tăm tắp
+bullet: Thơ 7 chữ: nhịp 2/2/3 hoặc 4/3, vần bằng uyển chuyển
+bullet: Lục bát: nhịp 3/3, 3/4, vần bằng – vần trắc luân phiên
+bullet: Thơ tự do: số chữ linh hoạt, vần nội tại, chú ý cách ngắt dòng
+say: |
+  Một câu hỏi rất hay được đặt ra: nếu đề cho bài thơ năm chữ hoặc lục bát thì sao? Câu trả lời là em vẫn xử lí trọn vẹn, vì bảy trục kiến thức không phụ thuộc thể thơ.
+  Với thơ năm chữ của thơ mới, hãy chú ý vần cuối dòng, nhịp hai ba hoặc ba hai, và các khổ thường đều tăm tắp. Thơ bảy chữ có nhịp hai hai ba hoặc bốn ba, vần bằng uyuyển chuyển. Lục bát thì nhịp ba ba, ba bốn, vần bằng vần trắc luân phiên, tạo nhạc điệu dân tộc sâu sắc. Còn thơ tự do thì số chữ linh hoạt, vần nằm trong nội tại lời thơ, và cách ngắt dòng là điểm cần phân tích kĩ. Hiểu đặc trưng từng thể, em sẽ nhận biết chính xác trong mọi tình huống.
+
+=== checklist
+title: Điều kiện tối thiểu của câu trả lời Biết
+label: TỰ KIỂM TRA TRƯỚC KHI CHUYỂN CÂU
+item: Đúng khái niệm, đúng thuật ngữ (thể thơ, vần, nhịp, tu từ...)
+item: Có ví dụ cụ thể trích từ bài thơ
+item: Trả lời đủ số ý mà đề bài yêu cầu
+item: Ngắn gọn, rõ ràng, không lan man
+say: |
+  Trước khi rời sáu câu Biết, hãy nhớ bốn điều kiện tối thiểu này. Một, đúng khái niệm, đúng thuật ngữ chuyên môn. Hai, có ví dụ cụ thể trích trực tiếp từ bài thơ.
+  Ba, trả lời đủ số ý mà đề bài yêu cầu, không sót ý nào. Bốn, ngắn gọn, rõ ràng, không lan man. Bốn điều kiện, bốn dấu tick, ba điểm Biết chắc chắn thuộc về em.
+
+=== quote
+title: Bài thơ luyện tập — "Chiều trên sông"
+label: BÀI THƠ TỰ SÁNG TÁC CHO BUỔI HỌC — KHÔNG THUỘC ĐỀ CHÍNH THỨC
+line: Chiều buông trên mặt sông phẳng lặng
+line: Một cánh buồm nhỏ trôi về cuối trời
+line: Tiếng chuông chùa ngân giữa tầng mây xám
+line: Ai gọi nhau qua bờ sông lúa mới
+line: Mẹ ngồi khâu áo dưới hiên nhà cũ
+line: Đôi mắt mẹ buồn như chiều tháng Mười
+author: Bài thơ tự sáng tác dành riêng cho luyện tập — ba khổ, thơ tự do
+say: |
+  Để củng cố phương pháp, chúng ta sẽ luyện tập nhanh trên một bài thơ hoàn toàn mới. Đây là bài thơ tôi tự sáng tác riêng cho buổi học, tên là Chiều trên sông, hoàn toàn không thuộc đề thi chính thức, chỉ dùng để rèn kĩ năng.
+  Bài thơ có ba khổ, viết theo thể thơ tự do. Khổ đầu mở ra không gian sông nước buổi chiều với cánh buồm nhỏ, tiếng chuông chùa, tiếng người gọi nhau qua bờ sông lúa mới. Khổ hai chuyển vào nội tâm, bóng mẹ ngồi khâu áo dưới hiên nhà cũ, đôi mắt mẹ buồn như chiều tháng Mười. Hãy thử áp dụng bảy trục kiến thức vào bài thơ này trước khi nghe tôi chữa.
+
+=== answer
+title: Chữa nhanh bài luyện tập
+label: ÁP DỤNG BẢY TRỤC KIẾN THỨC
+line: Thể thơ: tự do, số chữ linh hoạt, phảng phất chất thơ truyền thống.
+line: Hình ảnh tiêu biểu: "cánh buồm nhỏ trôi về cuối trời", "đôi mắt mẹ buồn như chiều tháng Mười".
+line: Tu từ: so sánh ("mắt mẹ như chiều tháng Mười"), nhân hóa ("chiều buông"), ẩn dụ ("lúa mới" = ấm no).
+line: Nhân vật trữ tình: người con xa quê; đối tượng: dòng sông, quê nhà, mẹ.
+line: Giọng điệu: man mác, hoài niệm, thiết tha — trực tiếp qua câu "Nếu ai hỏi tôi yêu điều gì nhất".
+say: |
+  Giờ cùng chữa nhanh bài luyện tập. Thể thơ: thơ tự do, số chữ linh hoạt, phảng phất chất thơ truyền thống. Hình ảnh tiêu biểu: cánh buồm nhỏ trôi về cuối trời gợi sự bé nhỏ của con người trước không gian mênh mông, và đôi mắt mẹ buồn như chiều tháng Mười, một so sánh thấm đẫm âu lo.
+  Biện pháp tu từ: so sánh trong hình ảnh mắt mẹ, nhân hóa khi chiều buông xuống như một bàn tay, ẩn dụ ở bờ sông lúa mới với hương vị ấm no. Nhân vật trữ tình là người con xa quê, đối tượng trữ tình là dòng sông, quê nhà và bóng mẹ. Giọng điệu man mác, hoài niệm, thiết tha, bộc lộ trực tiếp qua câu thơ nếu ai hỏi tôi yêu điều gì nhất. Em thấy không, bài thơ nào cũng có thể mổ xẻ bằng đúng bảy trục ấy. Đó là sức mạnh của phương pháp.
+
+=== bullets
+title: Phân biệt bốn mức độ qua cùng một câu hỏi
+label: THẤY RÕ SỰ KHÁC BIỆT
+bullet: Biết: "Bài thơ có hình ảnh đôi mắt mẹ" — nêu được sự việc
+bullet: Hiểu: "Đôi mắt mẹ buồn gợi nỗi lo của mẹ cho con xa nhà" — lí giải được
+bullet: Vận dụng: "Từ đôi mắt mẹ, em hiểu cần trân trọng tình thân và gọi về nhà nhiều hơn" — mang vào đời sống
+bullet: Cùng một chi tiết, ba tầng trả lời — mức độ cao hơn luôn đi xa hơn
+say: |
+  Một bài tập tư duy rất hay để phân biệt bốn mức độ: hãy trả lời cùng một câu hỏi về chi tiết đôi mắt mẹ ở ba tầng khác nhau. Ở mức Biết, em chỉ cần nêu được sự việc: bài thơ có hình ảnh đôi mắt mẹ.
+  Ở mức Hiểu, em lí giải được: đôi mắt mẹ buồn gợi nỗi lo lắng của người mẹ dành cho đứa con xa nhà. Ở mức Vận dụng, em mang bài thơ vào đời sống: từ đôi mắt mẹ, em hiểu mình cần trân trọng tình thân, và nên gọi về nhà nhiều hơn. Cùng một chi tiết, ba tầng trả lời, và mức độ cao hơn luôn đi xa hơn một bước: từ nhận biết, đến lí giải, đến ứng dụng. Hiểu điều này, em sẽ không bao giờ viết lan man sang mức điểm khác.
+
+=== section
+title: Chuyển sang mức Hiểu
+subtitle: Câu 7 – Câu 8 – Câu 9 · Hai điểm đang chờ
+label: NÂNG TẦM TƯ DUY
+say: |
+  Nếu mức Biết hỏi em biết cái gì, thì mức Hiểu hỏi em hiểu như thế nào. Không còn dừng ở việc liệt kê, em sẽ phải phân tích, lí giải và đánh giá.
+  Ba câu hỏi tiếp theo, từ câu bảy đến câu chín, chính là sân khấu để em phô diễn tư duy đọc thơ của mình. Cùng bắt đầu ngay sau đây.
