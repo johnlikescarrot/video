@@ -127,7 +127,7 @@ STANZAS = [
 ]
 
 for title, lines, narration, kicker, blocks in STANZAS:
-    CHAPTERS.append(("ĐỌC TỪNG KHỔ", "02 · Đọc từng khổ", [
+    CHAPTERS.append(("ĐỌC TỪNG KHỔ", "02 · " + title.replace(" · ", " — ").title(), [
         scene("recitation", narration, kicker="ĐỌC · " + title.split(" · ")[0],
               lines=lines, active=0, numbered=True),
         scene("numbered", narration, kicker="PHÂN TÍCH · " + kicker, blocks=blocks),
