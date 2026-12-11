@@ -1,0 +1,53 @@
+{
+ "exam": "hki-2026-2027",
+ "questions_total": 11,
+ "questions_found": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10,
+  11
+ ],
+ "questions_covered": 11,
+ "required_minutes": 90.0,
+ "projection": {
+  "blocks": 220,
+  "words": 37880,
+  "estimated_minutes": 229.8,
+  "scenes": [
+   "c00-loi-noi-dau",
+   "c01-dan-y",
+   "c02-mo-de",
+   "c03-cau-1",
+   "c04-cau-2",
+   "c05-cau-3",
+   "c06-cau-4",
+   "c07-cau-5",
+   "c08-cau-6",
+   "c09-cau-7",
+   "c10-cau-8",
+   "c11-cau-9",
+   "c12-cau-10",
+   "c13-cau-11",
+   "d03-cau-1-sau",
+   "d04-cau-2-sau",
+   "d05-cau-3-sau",
+   "d06-cau-4-sau",
+   "d07-cau-5-sau",
+   "d08-cau-6-sau",
+   "d09-cau-7-sau",
+   "d10-cau-8-sau",
+   "d11-cau-9-sau",
+   "d12-cau-10-sau",
+   "v01-de-bai",
+   "v02-bieu-hien"
+  ]
+ },
+ "errors": []
+}

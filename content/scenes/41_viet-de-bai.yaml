@@ -1,0 +1,214 @@
+id: v01-de-bai
+kind: question
+question_no: 11
+tier: VIẾT
+marks: 4,0 điểm
+eyebrow: PHẦN II · VIẾT · CÂU 11 · PHẦN 01
+footer: Phần II · Viết · Đọc đề & chọn vấn đề
+date: viết 01/02
+question: Anh/Chị hãy viết một bài văn nghị luận thuyết phục người khác từ bỏ một thói quen hoặc một quan niệm chưa phù hợp trong đời sống của giới trẻ hiện nay.
+blocks:
+- say: 'Chào các em. Chúng ta bắt đầu phần Viết — câu mười một, bốn điểm, chiếm bốn mươi phần trăm tổng điểm của cả bài thi. Đây là câu hỏi lớn nhất, dài nhất, và cũng là câu hỏi mà học sinh hay mất điểm
+    nhất vì ba lý do: chọn sai vấn đề, viết sai kiểu bài, và thiếu giọng thuyết phục. Trong tám chương tiếp theo, chúng ta sẽ đi qua tám kỹ năng viết khác nhau, mỗi chương mười bước. Hôm nay, chương một:
+    đọc đề và chọn vấn đề. Đề bài viết: Anh hoặc Chị hãy viết một bài văn nghị luận thuyết phục người khác từ bỏ một thói quen hoặc một quan niệm chưa phù hợp trong đời sống của giới trẻ hiện nay. Câu đề
+    này có bốn yếu tố em phải nắm: một là bài văn nghị luận; hai là thuyết phục; ba là từ bỏ; bốn là đối tượng giới trẻ. Thiếu một yếu tố, bài của em đã lệch đề. Và điều đáng chú ý: yếu tố thứ ba, từ bỏ,
+    là yếu tố quyết định kiểu bài. Nhiều học sinh đọc đề rồi viết một bài phân tích về tác hại của điện thoại. Đó là một bài nghị luận về một hiện tượng, không phải một bài thuyết phục ai đó từ bỏ thói
+    quen. Hai kiểu bài khác nhau, và giám khảo nhận ra ngay từ câu mở.'
+  card:
+    display: Bốn điểm, câu lớn nhất của đề
+    lead: Nghị luận · thuyết phục · từ bỏ · giới trẻ. Thiếu một yếu tố là lệch đề.
+    kicker: CÂU 11 · PHẦN 01 · ĐỌC ĐỀ & CHỌN VẤN ĐỀ
+  beats:
+  - label: '1'
+    title: Nghị luận
+    body: Kiểu bài, không phải bài tự sự hay miêu tả.
+  - label: '2'
+    title: Thuyết phục
+    body: Có người nghe cụ thể — không phải nói cho có.
+  - label: '3'
+    title: Từ bỏ
+    body: Đích của bài là thay đổi hành vi, không phải phân tích hiện tượng.
+  - label: '4'
+    title: Giới trẻ
+    body: Đối tượng hẹp — không phải xã hội nói chung.
+- say: 'Vì sao yếu tố từ bỏ lại quyết định kiểu bài? Hãy so sánh hai đề bài rất giống nhau. Đề thứ nhất: phân tích tác hại của thói quen sử dụng điện thoại quá mức của giới trẻ. Đề thứ hai: thuyết phục
+    người khác từ bỏ thói quen sử dụng điện thoại quá mức. Hai đề bài nghe gần giống nhau, nhưng yêu cầu hoàn toàn khác nhau. Đề thứ nhất thuộc kiểu nghị luận về một hiện tượng đời sống: em phân tích biểu
+    hiện, tác hại, nguyên nhân, giải pháp — và em nói thay cho xã hội. Đề thứ hai thuộc kiểu nghị luận thuyết phục: em đang nói chuyện với một người cụ thể để người ấy thay đổi. Sự khác biệt nằm ở chỗ người
+    nghe. Ở đề thứ nhất, người nghe là giám khảo. Ở đề thứ hai, người nghe là một người trẻ đang có thói quen ấy — và em phải nói như đang nói với họ. Chính vì thế, trong bài văn của em phải xuất hiện những
+    cụm từ như em hiểu vì sao bạn làm thế, có lẽ bạn đã từng, tôi không muốn nói bạn sai. Đó không phải là cách nói khách sáo; đó là yêu cầu kỹ thuật của kiểu bài. Một bài thuyết phục không có người nghe
+    là một bài phân tích đội lốt, và giám khảo trừ điểm đúng ở chỗ ấy.'
+  card:
+    display: Hai đề gần giống, hai kiểu bài khác
+    lead: Phân tích hiện tượng nói cho xã hội. Thuyết phục nói cho MỘT người trẻ.
+    kicker: CÂU 11 · PHẦN 01 · ĐỌC ĐỀ & CHỌN VẤN ĐỀ
+  beats:
+  - label: ĐỀ 1
+    title: Phân tích hiện tượng
+    body: Biểu hiện · tác hại · nguyên nhân · giải pháp.
+  - label: ĐỀ 2
+    title: Thuyết phục
+    body: Em đang nói với MỘT người — và phải có người nghe ấy trong câu chữ.
+- say: 'Bây giờ hãy chọn vấn đề. Đề yêu cầu một thói quen hoặc một quan niệm chưa phù hợp trong đời sống giới trẻ hiện nay. Đây là một yêu cầu rất mở, và mở quá là một cái bẫy. Học sinh thường chọn những
+    vấn đề quá lớn — như lối sống thực dụng của giới trẻ — hoặc quá hẹp — như thói quen cắn móng tay. Vấn đề quá lớn khiến bài văn không đủ chỗ để nói; vấn đề quá hẹp khiến bài văn không đủ tầm để thuyết
+    phục. Tiêu chí đúng là một vấn đề vừa đủ: cụ thể, có thật trong đời sống người trẻ, và có đủ tác hại để cần từ bỏ. Hãy lấy ba ví dụ. Ví dụ một, thói quen: lướt điện thoại trước giờ ngủ — cụ thể, có
+    thật, có tác hại rõ. Ví dụ hai, quan niệm: học chỉ để thi — một quan niệm chưa phù hợp, có thật trong giới học sinh, và có tác hại dài hạn. Ví dụ ba, thói quen: học đối phó, học chỉ để qua môn. Ba ví
+    dụ ấy đều đạt tiêu chí vừa đủ. Chú ý một điều: chọn vấn đề mà em có thể nói bằng hiểu biết của mình, không phải vấn đề nghe có vẻ lớn. Giám khảo chấm độ sâu, không chấm độ hoành tráng. Một bài văn về
+    lướt điện thoại trước giờ ngủ, viết sâu, sẽ hơn một bài văn về khủng hoảng giá trị của giới trẻ, viết hời hợt.'
+  card:
+    display: 'Vừa đủ: cụ thể, có thật, có tác hại'
+    lead: Quá lớn thì không đủ chỗ nói. Quá hẹp thì không đủ tầm. Chọn phần giữa.
+    kicker: CÂU 11 · PHẦN 01 · ĐỌC ĐỀ & CHỌN VẤN ĐỀ
+  beats:
+  - label: THÓI QUEN 1
+    title: Lướt điện thoại trước giờ ngủ
+    body: Cụ thể · có thật · tác hại rõ.
+  - label: QUAN NIỆM 1
+    title: Học chỉ để thi
+    body: Chưa phù hợp · có thật · tác hại dài hạn.
+  - label: THÓI QUEN 2
+    title: Học đối phó
+    body: Có thật trong giới học sinh.
+  - label: NGUYÊN TẮC
+    title: Độ sâu > độ hoành tráng
+    body: Chọn vấn đề em thật sự hiểu.
+- say: 'Kỹ thuật chọn vấn đề trong bốn bước. Bước một: đọc đề và liệt kê nhanh năm vấn đề ứng viên trong vòng một phút. Đừng chọn ngay — sinh nhiều phương án trước rồi mới chọn. Bước hai: với mỗi vấn đề,
+    tự hỏi ba câu. Thứ nhất, vấn đề này có thật trong đời sống người trẻ quanh em không? Thứ hai, nó có tác hại nào đo được hoặc thấy được không? Thứ ba, em có ít nhất một trải nghiệm hoặc một quan sát
+    về nó không? Bước ba: loại những vấn đề trả lời KHÔNG cho cả ba câu. Bước bốn: trong các vấn đề còn lại, chọn cái có nhiều bằng chứng nhất. Bằng chứng là thứ quyết định điểm số của bài Viết, vì mức
+    độ Vận dụng yêu cầu dẫn chứng tiêu biểu, xác thực, gần gũi với đời sống tuổi trẻ. Nếu em chọn một vấn đề mà em không có bằng chứng nào ngoài cảm giác của mình, bài văn sẽ mỏng ngay từ phần thân. Mẹo
+    thực tế: hãy chọn vấn đề mà em đã chứng kiến ít nhất ba lần. Ba lần chứng kiến cho em ba bằng chứng, và ba bằng chứng là đủ cho một bài bốn điểm. Hãy làm nháp bước này trong hai phút. Hai phút ấy tiết
+    kiệm cho em ba mươi phút viết lạc đề sau đó.'
+  card:
+    display: Sinh năm — lọc ba — chọn một
+    lead: Ba lần chứng kiến = ba bằng chứng = đủ cho một bài bốn điểm.
+    kicker: CÂU 11 · PHẦN 01 · ĐỌC ĐỀ & CHỌN VẤN ĐỀ
+  beats:
+  - label: BƯỚC 1
+    title: Sinh năm phương án
+    body: Một phút. Đừng chọn ngay.
+  - label: BƯỚC 2
+    title: Ba câu hỏi lọc
+    body: Có thật? Có tác hại? Có trải nghiệm?
+  - label: BƯỚC 3
+    title: Loại cái sai
+    body: 'Không đủ cả ba: loại.'
+  - label: BƯỚC 4
+    title: Chọn cái nhiều bằng chứng nhất
+    body: Bằng chứng quyết định điểm Vận dụng.
+- say: 'Workshop: hãy cùng phân tích một lựa chọn sai và một lựa chọn đúng. Lựa chọn sai thứ nhất: vấn đề giới trẻ ngày nay lười biếng. Vì sao sai? Vì đây là một định kiến, không phải một thói quen. Bạn
+    thuyết phục ai từ bỏ cái gì khi đối tượng là một nhóm người bị gán nhãn? Bài văn sẽ trở thành một bài bênh vực giới trẻ, không phải một bài thuyết phục. Lựa chọn sai thứ hai: vấn đề học sinh nghiện
+    mạng xã hội. Vì sao sai? Không hẳn sai — nhưng nghiện mạng xã hội là một phạm trù quá rộng, cần nhiều bài nghiên cứu mới nói được. Trong một bài bốn điểm, em sẽ viết những câu chung chung. Bây giờ là
+    lựa chọn đúng: thói quen lướt điện thoại trong ba mươi phút cuối trước khi ngủ. Vì sao đúng? Cụ thể — có thời gian, có hành vi. Có thật — gần như bạn trẻ nào cũng làm. Có tác hại đo được — làm giảm
+    chất lượng giấc ngủ. Và em có bằng chứng — em đã từng làm, bạn em đã từng làm. Một vấn đề như thế cho em cấu trúc rõ ràng của cả bốn phần. Các em thấy sự khác biệt không? Vấn đề đúng không phải vấn
+    đề nghe nghiêm trọng nhất. Vấn đề đúng là vấn đề em có thể nói rõ nhất. Chọn vấn đề là một kỹ thuật, và kỹ thuật ấy có tiêu chí rõ ràng.'
+  card:
+    display: 'Sai: định kiến quá rộng. Đúng: hành vi cụ thể'
+    lead: Vấn đề đúng không phải vấn đề nghiêm trọng nhất — mà là vấn đề em nói rõ nhất.
+    kicker: CÂU 11 · PHẦN 01 · ĐỌC ĐỀ & CHỌN VẤN ĐỀ
+  beats:
+  - label: SAI 1
+    title: “Giới trẻ lười biếng”
+    body: Định kiến, không phải thói quen. Thuyết phục ai?
+  - label: SAI 2
+    title: “Nghiện mạng xã hội”
+    body: Quá rộng — dẫn đến những câu chung chung.
+  - label: ĐÚNG
+    title: “Ba mươi phút cuối trước giờ ngủ”
+    body: Cụ thể · có thật · đo được · có bằng chứng.
+- say: 'Nhận xét của giám khảo ở bước chọn vấn đề. Giám khảo không chấm bước này trực tiếp, nhưng nó quyết định điểm của cả bốn phần phía sau. Một vấn đề tốt giúp em có ba luận điểm tự nhiên; một vấn đề
+    tồi khiến em phải cố nhồi. Giám khảo thường đoán được vấn đề em chọn ngay từ câu mở bài, và đoán ấy quyết định tâm thế đọc của họ. Nếu câu mở nói về một vấn đề cụ thể, giám khảo đọc với tâm thế tò mò.
+    Nếu câu mở nói về một vấn đề chung chung, giám khảo đọc với tâm thế chờ đợi — và sự chờ đợi ấy thường dẫn đến những nhận xét như bài viết chung chung, thiếu dẫn chứng cụ thể. Có một lỗi rất phổ biến
+    khác cần nhắc: chọn vấn đề mà đề bài đã gợi ý sẵn trong sách tham khảo. Hàng nghìn học sinh cùng viết về nghiện game. Giám khảo đọc bài thứ năm mươi về nghiện game sẽ mệt, và sự mệt ấy ảnh hưởng đến
+    điểm số dù vô thức. Hãy chọn vấn đề ít được viết hơn nhưng vẫn có thật — như thói quen trì hoãn, như quan niệm phải có mặt ở mọi nơi, như thói quen học tủ. Một vấn đề mới làm giám khảo tỉnh táo, và
+    một giám khảo tỉnh táo chấm công bằng hơn.'
+  card:
+    display: Vấn đề quyết định tâm thế đọc
+    lead: Cụ thể → tò mò. Chung chung → chờ đợi. Mới lạ → tỉnh táo.
+    kicker: CÂU 11 · PHẦN 01 · ĐỌC ĐỀ & CHỌN VẤN ĐỀ
+  beats:
+  - label: CỤ THỂ
+    title: Giám khảo tò mò
+    body: Câu mở đã cho thấy em biết mình viết về gì.
+  - label: CHUNG CHUNG
+    title: Giám khảo chờ đợi
+    body: Và thường thất vọng ở phần thân.
+  - label: NHÀM
+    title: Nghiện game × 50
+    body: Sự mệt ảnh hưởng đến điểm, dù vô thức.
+  - label: MỚI
+    title: Trì hoãn · học tủ · phải có mặt
+    body: Vẫn có thật, nhưng ít ai viết — giám khảo tỉnh táo.
+- say: 'Liên hệ với Bài 2 — Vẻ đẹp của thơ ca. Nghe có vẻ xa, nhưng đây là một liên hệ rất thực tế: thơ ca Việt Nam đã dạy chúng ta cách đặt tên cho những điều bình dị. Khi Thanh Hải viết một mùa xuân nho
+    nhỏ, ông đặt tên cho khát vọng khiêm nhường. Khi Chính Hữu viết Đồng chí, ông đặt tên cho một tình cảm chưa có tên. Khi Hàn Mặc Tử viết Vườn ai mướt quá xanh như ngọc, ông đặt tên cho một khoảnh khắc
+    đẹp đã qua. Kỹ năng đặt tên ấy chính là kỹ năng em cần ở bước chọn vấn đề. Thói quen trì hoãn không phải một khái niệm trừu tượng; nó là việc em mở điện thoại trong khi bài tập còn dang dở. Quan niệm
+    học chỉ để thi không phải một ý tưởng; nó là câu hỏi thầy vẫn hỏi: điểm này để làm gì. Khi em đặt tên cho vấn đề bằng một hình ảnh cụ thể, vấn đề ấy trở nên có thật với người đọc. Và đây là điểm nối
+    với mức độ Vận dụng trong bản đặc tả: văn nghị luận thuyết phục được chấm ở khả năng vận dụng yếu tố biểu cảm, miêu tả, tự sự. Một câu miêu tả cụ thể không phải trang trí — nó là bằng chứng rằng em
+    đã thật sự nhìn thấy vấn đề, không chỉ biết tên nó.'
+  card:
+    display: Đặt tên cho điều bình dị
+    lead: Thơ ca dạy đặt tên. Vấn đề có hình ảnh thì mới có thật với người đọc.
+    kicker: CÂU 11 · PHẦN 01 · ĐỌC ĐỀ & CHỌN VẤN ĐỀ
+  beats:
+  - label: THANH HẢI
+    title: Đặt tên cho khát vọng nhỏ
+    body: “Một mùa xuân nho nhỏ.”
+  - label: CHÍNH HỮU
+    title: Đặt tên cho tình cảm mới
+    body: “Đồng chí” — một từ chưa ai dùng.
+  - label: HÀN MẶC TỬ
+    title: Đặt tên cho khoảnh khắc
+    body: “Xanh như ngọc” — một giây đã thành vĩnh viễn.
+  - label: VẬN DỤNG
+    title: Miêu tả là bằng chứng
+    body: Em đã nhìn thấy vấn đề, không chỉ biết tên nó.
+- say: 'Bẫy nâng cao ở bước chọn vấn đề. Bẫy thứ nhất: chọn vấn đề mà em không có trải nghiệm, chỉ vì nó nghe quan trọng. Bẫy thứ hai: chọn vấn đề mà đề bài đã quá quen — nghiện game, nghiện Facebook, lười
+    học — khiến bài văn ngay từ đầu đã mất tính cá nhân. Bẫy thứ ba: chọn hai vấn đề cùng lúc. Đề chỉ yêu cầu một thói quen HOẶC một quan niệm. Nếu em viết về cả hai, bài văn sẽ mỏng ở cả hai. Bẫy thứ tư:
+    chọn một vấn đề mà em thật sự không nghĩ là cần từ bỏ. Nếu em không tin điều mình viết, giọng văn sẽ lộ ra. Giám khảo nhận ra ngay sự thiếu chân thành. Bẫy thứ năm, tinh vi nhất: chọn một vấn đề mà
+    tác hại chỉ là tác hại xã hội, không phải tác hại với chính người có thói quen ấy. Đề yêu cầu thuyết phục NGƯỜI KHÁC từ bỏ, nên lợi ích của việc từ bỏ phải rõ với chính người ấy. Nếu em chỉ nói thói
+    quen ấy có hại cho xã hội, người nghe sẽ không thấy lí do thay đổi. Một bài thuyết phục thành công luôn trả lời được câu hỏi: tôi được gì khi tôi từ bỏ. Hãy nhớ câu hỏi ấy khi chọn vấn đề, và hãy trả
+    lời nó ngay trong phần thân bài.'
+  card:
+    display: 'Người nghe hỏi: tôi được gì?'
+    lead: Tác hại cho xã hội không đủ. Phải có lợi ích cho chính người từ bỏ.
+    kicker: CÂU 11 · PHẦN 01 · ĐỌC ĐỀ & CHỌN VẤN ĐỀ
+  beats:
+  - label: BẪY 1
+    title: Không có trải nghiệm
+    body: Chọn vì nghe quan trọng → bài mỏng.
+  - label: BẪY 2
+    title: Vấn đề quá quen
+    body: Nghiện game, lười học → mất cá tính.
+  - label: BẪY 3
+    title: Chọn hai vấn đề
+    body: Đề yêu cầu một — hai là mỏng cả hai.
+  - label: BẪY 4
+    title: Không tin điều mình viết
+    body: Giọng văn lộ sự thiếu chân thành.
+  - label: BẪY 5
+    title: Chỉ có tác hại xã hội
+    body: Người nghe không thấy lí do để thay đổi.
+- say: 'Đề luyện tập. Ba bài, mỗi bài bốn phút. Bài một: liệt kê năm thói quen hoặc quan niệm của giới trẻ mà em đã chứng kiến ít nhất ba lần. Bài hai: với mỗi vấn đề trong năm vấn đề ấy, viết một câu trả
+    lời cho câu hỏi người từ bỏ được gì. Bài ba: chọn vấn đề có câu trả lời thuyết phục nhất, và viết câu mở bài trong hai câu — một câu nêu vấn đề cụ thể, một câu nêu lí do cần từ bỏ. Ba bài này luyện
+    đúng ba thao tác của chương một: quan sát, đánh giá lợi ích, và mở bài. Bài thứ hai là bài quan trọng nhất, vì nó buộc em phải nghĩ từ phía người nghe — điều mà hầu hết học sinh bỏ qua. Hãy làm bài
+    này trước khi chọn vấn đề, chứ không phải sau. Một khi em đã viết được câu trả lời cho người nghe, em đã có nửa bài văn. Nửa còn lại là kỹ thuật, và kỹ thuật thì chúng ta sẽ học ở bảy chương tiếp theo.'
+  card:
+    display: Quan sát — lợi ích — mở bài
+    lead: Nghĩ từ phía người nghe trước khi chọn vấn đề. Đó là nửa bài văn.
+    kicker: CÂU 11 · PHẦN 01 · ĐỌC ĐỀ & CHỌN VẤN ĐỀ
+  beats:
+  - label: BÀI 1
+    title: Năm vấn đề đã chứng kiến
+    body: Ít nhất ba lần mỗi vấn đề.
+  - label: BÀI 2
+    title: Người từ bỏ được gì?
+    body: Một câu cho mỗi vấn đề — nghĩ từ phía người nghe.
+  - label: BÀI 3
+    title: Mở bài hai câu
+    body: Một câu nêu vấn đề, một câu nêu lí do.
+- say: 'Tổng kết chương một. Chọn vấn đề là bước đầu tiên và cũng là bước quyết định. Vấn đề đúng phải cụ thể, có thật, có tác hại đo được, và có lợi ích rõ ràng cho chính người từ bỏ. Đừng chọn vấn đề
+    nghe hoành tráng; hãy chọn vấn đề em nói rõ nhất. Và hãy nhớ bốn yếu tố của đề: nghị luận, thuyết phục, từ bỏ, giới trẻ. Bốn yếu tố ấy sẽ theo em suốt cả bài văn, và mỗi khi viết một đoạn, em nên tự
+    hỏi: đoạn này đang phục vụ yếu tố nào. Chương tiếp theo chúng ta sẽ học cách gọi tên vấn đề một cách chính xác — kỹ năng quyết định phần Biết, một điểm đầu tiên của bài văn. Hẹn gặp các em ở chương
+    hai: biểu hiện của vấn đề.'
+  card:
+    display: Bốn yếu tố theo em suốt bài
+    lead: Nghị luận · thuyết phục · từ bỏ · giới trẻ. Mỗi đoạn phục vụ một yếu tố.
+    kicker: CÂU 11 · PHẦN 01 · ĐỌC ĐỀ & CHỌN VẤN ĐỀ

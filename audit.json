@@ -1,9 +1,9 @@
 {
- "blocks": 180,
- "words": 28137,
- "avg_words_per_block": 156.3,
- "sentences": 1363,
- "repeated_sentence_ratio": 0.0536,
+ "blocks": 220,
+ "words": 37880,
+ "avg_words_per_block": 172.2,
+ "sentences": 1855,
+ "repeated_sentence_ratio": 0.0426,
  "deep_units": [
   1,
   2,
@@ -12,11 +12,11 @@
   5,
   6,
   7,
-  8
+  8,
+  9,
+  10
  ],
  "deep_units_missing": [
-  9,
-  10,
   11
  ],
  "tiers": {
@@ -27,7 +27,7 @@
  },
  "errors": [],
  "warnings": [
-  "sentence repetition 5.4% (27 repeated lines)"
+  "sentence repetition 4.3% (29 repeated lines)"
  ],
  "warning_count": 1
 }

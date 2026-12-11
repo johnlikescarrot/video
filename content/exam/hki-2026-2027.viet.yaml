@@ -1,0 +1,592 @@
+# Ôn sâu câu 11 — bài văn nghị luận thuyết phục (4,0 điểm).
+# Tám chương × mười quỹ đạo. Mỗi chương thu hẹp vào một kỹ năng viết.
+chapters:
+  # ── CHƯƠNG 1 ────────────────────────────────────────────────────────────────
+  - id: de-bai
+    title: "Đọc đề & chọn vấn đề"
+    orbit:
+      o1:
+        say: >-
+          Chào các em. Chúng ta bắt đầu phần Viết — câu mười một, bốn điểm, chiếm bốn mươi phần
+          trăm tổng điểm của cả bài thi. Đây là câu hỏi lớn nhất, dài nhất, và cũng là câu hỏi
+          mà học sinh hay mất điểm nhất vì ba lý do: chọn sai vấn đề, viết sai kiểu bài, và
+          thiếu giọng thuyết phục. Trong tám chương tiếp theo, chúng ta sẽ đi qua tám kỹ năng
+          viết khác nhau, mỗi chương mười bước. Hôm nay, chương một: đọc đề và chọn vấn đề. Đề
+          bài viết: Anh hoặc Chị hãy viết một bài văn nghị luận thuyết phục người khác từ bỏ một
+          thói quen hoặc một quan niệm chưa phù hợp trong đời sống của giới trẻ hiện nay. Câu
+          đề này có bốn yếu tố em phải nắm: một là bài văn nghị luận; hai là thuyết phục; ba là
+          từ bỏ; bốn là đối tượng giới trẻ. Thiếu một yếu tố, bài của em đã lệch đề. Và điều
+          đáng chú ý: yếu tố thứ ba, từ bỏ, là yếu tố quyết định kiểu bài. Nhiều học sinh đọc
+          đề rồi viết một bài phân tích về tác hại của điện thoại. Đó là một bài nghị luận về
+          một hiện tượng, không phải một bài thuyết phục ai đó từ bỏ thói quen. Hai kiểu bài
+          khác nhau, và giám khảo nhận ra ngay từ câu mở.
+        card:
+          display: "Bốn điểm, câu lớn nhất của đề"
+          lead: "Nghị luận · thuyết phục · từ bỏ · giới trẻ. Thiếu một yếu tố là lệch đề."
+        beats:
+          - label: "1"
+            title: "Nghị luận"
+            body: "Kiểu bài, không phải bài tự sự hay miêu tả."
+          - label: "2"
+            title: "Thuyết phục"
+            body: "Có người nghe cụ thể — không phải nói cho có."
+          - label: "3"
+            title: "Từ bỏ"
+            body: "Đích của bài là thay đổi hành vi, không phải phân tích hiện tượng."
+          - label: "4"
+            title: "Giới trẻ"
+            body: "Đối tượng hẹp — không phải xã hội nói chung."
+
+      o2:
+        say: >-
+          Vì sao yếu tố từ bỏ lại quyết định kiểu bài? Hãy so sánh hai đề bài rất giống nhau.
+          Đề thứ nhất: phân tích tác hại của thói quen sử dụng điện thoại quá mức của giới trẻ.
+          Đề thứ hai: thuyết phục người khác từ bỏ thói quen sử dụng điện thoại quá mức. Hai đề
+          bài nghe gần giống nhau, nhưng yêu cầu hoàn toàn khác nhau. Đề thứ nhất thuộc kiểu
+          nghị luận về một hiện tượng đời sống: em phân tích biểu hiện, tác hại, nguyên nhân,
+          giải pháp — và em nói thay cho xã hội. Đề thứ hai thuộc kiểu nghị luận thuyết phục:
+          em đang nói chuyện với một người cụ thể để người ấy thay đổi. Sự khác biệt nằm ở chỗ
+          người nghe. Ở đề thứ nhất, người nghe là giám khảo. Ở đề thứ hai, người nghe là một
+          người trẻ đang có thói quen ấy — và em phải nói như đang nói với họ. Chính vì thế,
+          trong bài văn của em phải xuất hiện những cụm từ như em hiểu vì sao bạn làm thế,
+          có lẽ bạn đã từng, tôi không muốn nói bạn sai. Đó không phải là cách nói khách sáo;
+          đó là yêu cầu kỹ thuật của kiểu bài. Một bài thuyết phục không có người nghe là một
+          bài phân tích đội lốt, và giám khảo trừ điểm đúng ở chỗ ấy.
+        card:
+          display: "Hai đề gần giống, hai kiểu bài khác"
+          lead: "Phân tích hiện tượng nói cho xã hội. Thuyết phục nói cho MỘT người trẻ."
+        beats:
+          - label: "ĐỀ 1"
+            title: "Phân tích hiện tượng"
+            body: "Biểu hiện · tác hại · nguyên nhân · giải pháp."
+          - label: "ĐỀ 2"
+            title: "Thuyết phục"
+            body: "Em đang nói với MỘT người — và phải có người nghe ấy trong câu chữ."
+
+      o3:
+        say: >-
+          Bây giờ hãy chọn vấn đề. Đề yêu cầu một thói quen hoặc một quan niệm chưa phù hợp
+          trong đời sống giới trẻ hiện nay. Đây là một yêu cầu rất mở, và mở quá là một cái bẫy.
+          Học sinh thường chọn những vấn đề quá lớn — như lối sống thực dụng của giới trẻ — hoặc
+          quá hẹp — như thói quen cắn móng tay. Vấn đề quá lớn khiến bài văn không đủ chỗ để
+          nói; vấn đề quá hẹp khiến bài văn không đủ tầm để thuyết phục. Tiêu chí đúng là một
+          vấn đề vừa đủ: cụ thể, có thật trong đời sống người trẻ, và có đủ tác hại để cần từ
+          bỏ. Hãy lấy ba ví dụ. Ví dụ một, thói quen: lướt điện thoại trước giờ ngủ — cụ thể,
+          có thật, có tác hại rõ. Ví dụ hai, quan niệm: học chỉ để thi — một quan niệm chưa phù
+          hợp, có thật trong giới học sinh, và có tác hại dài hạn. Ví dụ ba, thói quen: học đối
+          phó, học chỉ để qua môn. Ba ví dụ ấy đều đạt tiêu chí vừa đủ. Chú ý một điều: chọn
+          vấn đề mà em có thể nói bằng hiểu biết của mình, không phải vấn đề nghe có vẻ lớn.
+          Giám khảo chấm độ sâu, không chấm độ hoành tráng. Một bài văn về lướt điện thoại trước
+          giờ ngủ, viết sâu, sẽ hơn một bài văn về khủng hoảng giá trị của giới trẻ, viết hời hợt.
+        card:
+          display: "Vừa đủ: cụ thể, có thật, có tác hại"
+          lead: "Quá lớn thì không đủ chỗ nói. Quá hẹp thì không đủ tầm. Chọn phần giữa."
+        beats:
+          - label: "THÓI QUEN 1"
+            title: "Lướt điện thoại trước giờ ngủ"
+            body: "Cụ thể · có thật · tác hại rõ."
+          - label: "QUAN NIỆM 1"
+            title: "Học chỉ để thi"
+            body: "Chưa phù hợp · có thật · tác hại dài hạn."
+          - label: "THÓI QUEN 2"
+            title: "Học đối phó"
+            body: "Có thật trong giới học sinh."
+          - label: "NGUYÊN TẮC"
+            title: "Độ sâu > độ hoành tráng"
+            body: "Chọn vấn đề em thật sự hiểu."
+
+      o4:
+        say: >-
+          Kỹ thuật chọn vấn đề trong bốn bước. Bước một: đọc đề và liệt kê nhanh năm vấn đề ứng
+          viên trong vòng một phút. Đừng chọn ngay — sinh nhiều phương án trước rồi mới chọn.
+          Bước hai: với mỗi vấn đề, tự hỏi ba câu. Thứ nhất, vấn đề này có thật trong đời sống
+          người trẻ quanh em không? Thứ hai, nó có tác hại nào đo được hoặc thấy được không?
+          Thứ ba, em có ít nhất một trải nghiệm hoặc một quan sát về nó không? Bước ba: loại những
+          vấn đề trả lời KHÔNG cho cả ba câu. Bước bốn: trong các vấn đề còn lại, chọn cái có
+          nhiều bằng chứng nhất. Bằng chứng là thứ quyết định điểm số của bài Viết, vì mức độ
+          Vận dụng yêu cầu dẫn chứng tiêu biểu, xác thực, gần gũi với đời sống tuổi trẻ. Nếu em
+          chọn một vấn đề mà em không có bằng chứng nào ngoài cảm giác của mình, bài văn sẽ mỏng
+          ngay từ phần thân. Mẹo thực tế: hãy chọn vấn đề mà em đã chứng kiến ít nhất ba lần.
+          Ba lần chứng kiến cho em ba bằng chứng, và ba bằng chứng là đủ cho một bài bốn điểm.
+          Hãy làm nháp bước này trong hai phút. Hai phút ấy tiết kiệm cho em ba mươi phút viết
+          lạc đề sau đó.
+        card:
+          display: "Sinh năm — lọc ba — chọn một"
+          lead: "Ba lần chứng kiến = ba bằng chứng = đủ cho một bài bốn điểm."
+        beats:
+          - label: "BƯỚC 1"
+            title: "Sinh năm phương án"
+            body: "Một phút. Đừng chọn ngay."
+          - label: "BƯỚC 2"
+            title: "Ba câu hỏi lọc"
+            body: "Có thật? Có tác hại? Có trải nghiệm?"
+          - label: "BƯỚC 3"
+            title: "Loại cái sai"
+            body: "Không đủ cả ba: loại."
+          - label: "BƯỚC 4"
+            title: "Chọn cái nhiều bằng chứng nhất"
+            body: "Bằng chứng quyết định điểm Vận dụng."
+
+      o5:
+        say: >-
+          Workshop: hãy cùng phân tích một lựa chọn sai và một lựa chọn đúng. Lựa chọn sai thứ
+          nhất: vấn đề giới trẻ ngày nay lười biếng. Vì sao sai? Vì đây là một định kiến, không
+          phải một thói quen. Bạn thuyết phục ai từ bỏ cái gì khi đối tượng là một nhóm người bị
+          gán nhãn? Bài văn sẽ trở thành một bài bênh vực giới trẻ, không phải một bài thuyết
+          phục. Lựa chọn sai thứ hai: vấn đề học sinh nghiện mạng xã hội. Vì sao sai? Không
+          hẳn sai — nhưng nghiện mạng xã hội là một phạm trù quá rộng, cần nhiều bài nghiên cứu
+          mới nói được. Trong một bài bốn điểm, em sẽ viết những câu chung chung. Bây giờ là
+          lựa chọn đúng: thói quen lướt điện thoại trong ba mươi phút cuối trước khi ngủ. Vì sao
+          đúng? Cụ thể — có thời gian, có hành vi. Có thật — gần như bạn trẻ nào cũng làm. Có
+          tác hại đo được — làm giảm chất lượng giấc ngủ. Và em có bằng chứng — em đã từng làm,
+          bạn em đã từng làm. Một vấn đề như thế cho em cấu trúc rõ ràng của cả bốn phần. Các
+          em thấy sự khác biệt không? Vấn đề đúng không phải vấn đề nghe nghiêm trọng nhất. Vấn
+          đề đúng là vấn đề em có thể nói rõ nhất. Chọn vấn đề là một kỹ thuật, và kỹ thuật ấy
+          có tiêu chí rõ ràng.
+        card:
+          display: "Sai: định kiến quá rộng. Đúng: hành vi cụ thể"
+          lead: "Vấn đề đúng không phải vấn đề nghiêm trọng nhất — mà là vấn đề em nói rõ nhất."
+        beats:
+          - label: "SAI 1"
+            title: "“Giới trẻ lười biếng”"
+            body: "Định kiến, không phải thói quen. Thuyết phục ai?"
+          - label: "SAI 2"
+            title: "“Nghiện mạng xã hội”"
+            body: "Quá rộng — dẫn đến những câu chung chung."
+          - label: "ĐÚNG"
+            title: "“Ba mươi phút cuối trước giờ ngủ”"
+            body: "Cụ thể · có thật · đo được · có bằng chứng."
+
+      o6:
+        say: >-
+          Nhận xét của giám khảo ở bước chọn vấn đề. Giám khảo không chấm bước này trực tiếp,
+          nhưng nó quyết định điểm của cả bốn phần phía sau. Một vấn đề tốt giúp em có ba luận
+          điểm tự nhiên; một vấn đề tồi khiến em phải cố nhồi. Giám khảo thường đoán được vấn
+          đề em chọn ngay từ câu mở bài, và đoán ấy quyết định tâm thế đọc của họ. Nếu câu mở
+          nói về một vấn đề cụ thể, giám khảo đọc với tâm thế tò mò. Nếu câu mở nói về một vấn
+          đề chung chung, giám khảo đọc với tâm thế chờ đợi — và sự chờ đợi ấy thường dẫn đến
+          những nhận xét như bài viết chung chung, thiếu dẫn chứng cụ thể. Có một lỗi rất phổ
+          biến khác cần nhắc: chọn vấn đề mà đề bài đã gợi ý sẵn trong sách tham khảo. Hàng nghìn
+          học sinh cùng viết về nghiện game. Giám khảo đọc bài thứ năm mươi về nghiện game sẽ
+          mệt, và sự mệt ấy ảnh hưởng đến điểm số dù vô thức. Hãy chọn vấn đề ít được viết hơn
+          nhưng vẫn có thật — như thói quen trì hoãn, như quan niệm phải có mặt ở mọi nơi, như
+          thói quen học tủ. Một vấn đề mới làm giám khảo tỉnh táo, và một giám khảo tỉnh táo
+          chấm công bằng hơn.
+        card:
+          display: "Vấn đề quyết định tâm thế đọc"
+          lead: "Cụ thể → tò mò. Chung chung → chờ đợi. Mới lạ → tỉnh táo."
+        beats:
+          - label: "CỤ THỂ"
+            title: "Giám khảo tò mò"
+            body: "Câu mở đã cho thấy em biết mình viết về gì."
+          - label: "CHUNG CHUNG"
+            title: "Giám khảo chờ đợi"
+            body: "Và thường thất vọng ở phần thân."
+          - label: "NHÀM"
+            title: "Nghiện game × 50"
+            body: "Sự mệt ảnh hưởng đến điểm, dù vô thức."
+          - label: "MỚI"
+            title: "Trì hoãn · học tủ · phải có mặt"
+            body: "Vẫn có thật, nhưng ít ai viết — giám khảo tỉnh táo."
+
+      o7:
+        say: >-
+          Liên hệ với Bài 2 — Vẻ đẹp của thơ ca. Nghe có vẻ xa, nhưng đây là một liên hệ rất
+          thực tế: thơ ca Việt Nam đã dạy chúng ta cách đặt tên cho những điều bình dị. Khi
+          Thanh Hải viết một mùa xuân nho nhỏ, ông đặt tên cho khát vọng khiêm nhường. Khi Chính
+          Hữu viết Đồng chí, ông đặt tên cho một tình cảm chưa có tên. Khi Hàn Mặc Tử viết
+          Vườn ai mướt quá xanh như ngọc, ông đặt tên cho một khoảnh khắc đẹp đã qua. Kỹ năng
+          đặt tên ấy chính là kỹ năng em cần ở bước chọn vấn đề. Thói quen trì hoãn không phải
+          một khái niệm trừu tượng; nó là việc em mở điện thoại trong khi bài tập còn dang dở.
+          Quan niệm học chỉ để thi không phải một ý tưởng; nó là câu hỏi thầy vẫn hỏi: điểm này
+          để làm gì. Khi em đặt tên cho vấn đề bằng một hình ảnh cụ thể, vấn đề ấy trở nên có
+          thật với người đọc. Và đây là điểm nối với mức độ Vận dụng trong bản đặc tả: văn nghị
+          luận thuyết phục được chấm ở khả năng vận dụng yếu tố biểu cảm, miêu tả, tự sự. Một
+          câu miêu tả cụ thể không phải trang trí — nó là bằng chứng rằng em đã thật sự nhìn
+          thấy vấn đề, không chỉ biết tên nó.
+        card:
+          display: "Đặt tên cho điều bình dị"
+          lead: "Thơ ca dạy đặt tên. Vấn đề có hình ảnh thì mới có thật với người đọc."
+        beats:
+          - label: "THANH HẢI"
+            title: "Đặt tên cho khát vọng nhỏ"
+            body: "“Một mùa xuân nho nhỏ.”"
+          - label: "CHÍNH HỮU"
+            title: "Đặt tên cho tình cảm mới"
+            body: "“Đồng chí” — một từ chưa ai dùng."
+          - label: "HÀN MẶC TỬ"
+            title: "Đặt tên cho khoảnh khắc"
+            body: "“Xanh như ngọc” — một giây đã thành vĩnh viễn."
+          - label: "VẬN DỤNG"
+            title: "Miêu tả là bằng chứng"
+            body: "Em đã nhìn thấy vấn đề, không chỉ biết tên nó."
+
+      o8:
+        say: >-
+          Bẫy nâng cao ở bước chọn vấn đề. Bẫy thứ nhất: chọn vấn đề mà em không có trải nghiệm,
+          chỉ vì nó nghe quan trọng. Bẫy thứ hai: chọn vấn đề mà đề bài đã quá quen — nghiện
+          game, nghiện Facebook, lười học — khiến bài văn ngay từ đầu đã mất tính cá nhân. Bẫy
+          thứ ba: chọn hai vấn đề cùng lúc. Đề chỉ yêu cầu một thói quen HOẶC một quan niệm.
+          Nếu em viết về cả hai, bài văn sẽ mỏng ở cả hai. Bẫy thứ tư: chọn một vấn đề mà em
+          thật sự không nghĩ là cần từ bỏ. Nếu em không tin điều mình viết, giọng văn sẽ lộ ra.
+          Giám khảo nhận ra ngay sự thiếu chân thành. Bẫy thứ năm, tinh vi nhất: chọn một vấn
+          đề mà tác hại chỉ là tác hại xã hội, không phải tác hại với chính người có thói quen
+          ấy. Đề yêu cầu thuyết phục NGƯỜI KHÁC từ bỏ, nên lợi ích của việc từ bỏ phải rõ với
+          chính người ấy. Nếu em chỉ nói thói quen ấy có hại cho xã hội, người nghe sẽ không
+          thấy lí do thay đổi. Một bài thuyết phục thành công luôn trả lời được câu hỏi: tôi
+          được gì khi tôi từ bỏ. Hãy nhớ câu hỏi ấy khi chọn vấn đề, và hãy trả lời nó ngay
+          trong phần thân bài.
+        card:
+          display: "Người nghe hỏi: tôi được gì?"
+          lead: "Tác hại cho xã hội không đủ. Phải có lợi ích cho chính người từ bỏ."
+        beats:
+          - label: "BẪY 1"
+            title: "Không có trải nghiệm"
+            body: "Chọn vì nghe quan trọng → bài mỏng."
+          - label: "BẪY 2"
+            title: "Vấn đề quá quen"
+            body: "Nghiện game, lười học → mất cá tính."
+          - label: "BẪY 3"
+            title: "Chọn hai vấn đề"
+            body: "Đề yêu cầu một — hai là mỏng cả hai."
+          - label: "BẪY 4"
+            title: "Không tin điều mình viết"
+            body: "Giọng văn lộ sự thiếu chân thành."
+          - label: "BẪY 5"
+            title: "Chỉ có tác hại xã hội"
+            body: "Người nghe không thấy lí do để thay đổi."
+
+      o9:
+        say: >-
+          Đề luyện tập. Ba bài, mỗi bài bốn phút. Bài một: liệt kê năm thói quen hoặc quan niệm
+          của giới trẻ mà em đã chứng kiến ít nhất ba lần. Bài hai: với mỗi vấn đề trong năm
+          vấn đề ấy, viết một câu trả lời cho câu hỏi người từ bỏ được gì. Bài ba: chọn vấn đề
+          có câu trả lời thuyết phục nhất, và viết câu mở bài trong hai câu — một câu nêu vấn
+          đề cụ thể, một câu nêu lí do cần từ bỏ. Ba bài này luyện đúng ba thao tác của chương
+          một: quan sát, đánh giá lợi ích, và mở bài. Bài thứ hai là bài quan trọng nhất, vì nó
+          buộc em phải nghĩ từ phía người nghe — điều mà hầu hết học sinh bỏ qua. Hãy làm bài
+          này trước khi chọn vấn đề, chứ không phải sau. Một khi em đã viết được câu trả lời cho
+          người nghe, em đã có nửa bài văn. Nửa còn lại là kỹ thuật, và kỹ thuật thì chúng ta
+          sẽ học ở bảy chương tiếp theo.
+        card:
+          display: "Quan sát — lợi ích — mở bài"
+          lead: "Nghĩ từ phía người nghe trước khi chọn vấn đề. Đó là nửa bài văn."
+        beats:
+          - label: "BÀI 1"
+            title: "Năm vấn đề đã chứng kiến"
+            body: "Ít nhất ba lần mỗi vấn đề."
+          - label: "BÀI 2"
+            title: "Người từ bỏ được gì?"
+            body: "Một câu cho mỗi vấn đề — nghĩ từ phía người nghe."
+          - label: "BÀI 3"
+            title: "Mở bài hai câu"
+            body: "Một câu nêu vấn đề, một câu nêu lí do."
+
+      o10:
+        say: >-
+          Tổng kết chương một. Chọn vấn đề là bước đầu tiên và cũng là bước quyết định. Vấn đề
+          đúng phải cụ thể, có thật, có tác hại đo được, và có lợi ích rõ ràng cho chính người
+          từ bỏ. Đừng chọn vấn đề nghe hoành tráng; hãy chọn vấn đề em nói rõ nhất. Và hãy nhớ
+          bốn yếu tố của đề: nghị luận, thuyết phục, từ bỏ, giới trẻ. Bốn yếu tố ấy sẽ theo em
+          suốt cả bài văn, và mỗi khi viết một đoạn, em nên tự hỏi: đoạn này đang phục vụ yếu
+          tố nào. Chương tiếp theo chúng ta sẽ học cách gọi tên vấn đề một cách chính xác —
+          kỹ năng quyết định phần Biết, một điểm đầu tiên của bài văn. Hẹn gặp các em ở chương
+          hai: biểu hiện của vấn đề.
+        card:
+          display: "Bốn yếu tố theo em suốt bài"
+          lead: "Nghị luận · thuyết phục · từ bỏ · giới trẻ. Mỗi đoạn phục vụ một yếu tố."
+
+  # ── CHƯƠNG 2 ────────────────────────────────────────────────────────────────
+  - id: bieu-hien
+    title: "Gọi tên biểu hiện"
+    orbit:
+      o1:
+        say: >-
+          Chương hai: gọi tên biểu hiện. Đây là phần đầu tiên của thân bài, và cũng là phần
+          quyết định điểm Biết — một điểm trong thang bốn điểm. Nhiệm vụ của phần này rất rõ:
+          chỉ ra vấn đề mà em chọn hiện ra cụ thể như thế nào trong đời sống giới trẻ. Nhưng
+          học sinh thường làm phần này theo một cách khiến bài văn mất điểm: nói bằng khái niệm
+          thay vì bằng hình ảnh. Ví dụ, thay vì viết thói quen này khiến người trẻ mất tập trung,
+          hãy viết ba mươi phút ấy đủ để một bài tập Ngữ văn còn dang dở ở trang thứ hai, và
+          sáng hôm sau em phải chép vội trong giờ ra chơi. Cả hai câu đều nói về mất tập trung,
+          nhưng câu thứ hai cho người đọc thấy, câu thứ nhất chỉ cho người đọc biết. Manifesto
+          của chương này: phần biểu hiện phải làm cho người đọc nhận ra chính mình. Khi người
+          đọc nói à, đó là tôi, từ bước ấy bài thuyết phục mới có cơ hội. Nhưng để có được câu
+          à ấy, em phải viết bằng chi tiết, và chi tiết phải thật. Cái sai lầm lớn nhất ở phần
+          này là bịa ra những chi tiết nghe có vẻ thống kê. Giám khảo đọc nhiều bài và nhận ra
+          ngay số liệu không nguồn. Hãy dùng chi tiết em thật sự thấy.
+        card:
+          display: "Cho thấy, đừng chỉ cho biết"
+          lead: "Biểu hiện phải khiến người đọc nói “à, đó là tôi”."
+        beats:
+          - label: "BIẾT"
+            title: "“Mất tập trung”"
+            body: "Khái niệm — đúng nhưng không ai thấy mình trong đó."
+          - label: "THẤY"
+            title: "“Bài tập còn ở trang hai”"
+            body: "Chi tiết — người đọc nhận ra chính mình."
+
+      o2:
+        say: >-
+          Vì sao biểu hiện cụ thể lại có sức thuyết phục mạnh hơn khái niệm? Vì con người không
+          thay đổi hành vi khi nghe một khái niệm; họ thay đổi khi nhận ra chính mình trong một
+          câu chuyện. Đây là một hiểu biết rất cũ, đã có từ thời Aesop, và vẫn đúng đến hôm nay.
+          Trong văn thuyết phục, có ba cấp độ biểu hiện. Cấp độ một: biểu hiện được nêu bằng
+          phạm trù — thói quen này thể hiện ở việc dùng điện thoại nhiều. Câu ấy đúng nhưng
+          không có ai trong đó. Cấp độ hai: biểu hiện được nêu bằng hành vi — người trẻ thường
+          mở điện thoại ngay khi tỉnh dậy, trước khi nói câu chào buổi sáng với gia đình. Câu
+          ấy bắt đầu có hình. Cấp độ ba: biểu hiện được nêu bằng tình huống — có một lần em
+          ngồi ăn cơm và nhận ra cả bốn người trong gia đình đều đang nhìn xuống, và không ai
+          nói với ai câu nào. Ở cấp độ ba, biểu hiện không còn là một mô tả; nó là một ký ức.
+          Và ký ức thì không thể phủ nhận. Khi người đọc phủ nhận một khái niệm, cuộc thuyết
+          phục thất bại. Khi người đọc không thể phủ nhận một ký ức, cuộc thuyết phục đã bắt
+          đầu. Đó là lý do phần biểu hiện đáng được đầu tư nhất trong toàn bài.
+        card:
+          display: "Ba cấp độ biểu hiện"
+          lead: "Phạm trù (không ai) → hành vi (có hình) → tình huống (không thể phủ nhận)."
+        beats:
+          - label: "CẤP 1"
+            title: "Phạm trù"
+            body: "“Thể hiện ở việc dùng điện thoại nhiều” — không có ai."
+          - label: "CẤP 2"
+            title: "Hành vi"
+            body: "“Mở điện thoại ngay khi tỉnh dậy, trước khi chào ai.”"
+          - label: "CẤP 3"
+            title: "Tình huống"
+            body: "“Bốn người ăn cơm, không ai nói với ai câu nào.” — một ký ức."
+
+      o3:
+        say: >-
+          Đọc kỹ để tìm biểu hiện từ chính trải nghiệm của em. Hãy lấy vấn đề lướt điện thoại
+          ba mươi phút cuối trước giờ ngủ làm ví dụ. Biểu hiện của nó có bốn tầng, và em nên nêu
+          ít nhất ba tầng trong phần này. Tầng thứ nhất: biểu hiện về thời gian. Ba mươi phút
+          ấy thường bắt đầu lúc mười một giờ và kết thúc lúc gần mười hai giờ, đôi khi muộn hơn.
+          Tầng thứ hai: biểu hiện về hành vi. Mười lăm phút đầu là mục đích ban đầu — xem một
+          video, trả lời một tin nhắn. Mười lăm phút sau là trượt dài — xem thêm một video, rồi
+          thêm một video, không nhớ mình đã xem gì. Tầng thứ ba: biểu hiện về cảm xúc. Sáng hôm
+          sau, em thấy mệt, và tự nhủ tối nay sẽ không làm thế nữa. Tầng thứ tư: biểu hiện về
+          vòng lặp. Tối hôm sau, em làm lại đúng như thế. Bốn tầng ấy — thời gian, hành vi, cảm
+          xúc, vòng lặp — chính là cấu trúc của phần biểu hiện. Nếu em chỉ nêu tầng một và tầng
+          hai, bài văn sẽ thiếu tầng cảm xúc, và tầng cảm xúc là tầng thuyết phục nhất. Nếu em
+          nêu đủ bốn, giám khảo sẽ thấy em đã thật sự quan sát, không phải chép từ một bài mẫu.
+          Và chú ý: vòng lặp là chi tiết quan trọng nhất, vì nó giải thích vì sao một bài thuyết
+          phục về thói quen lại cần thiết — thói quen không phải một lần, mà là một vòng.
+        card:
+          display: "Bốn tầng của phần biểu hiện"
+          lead: "Thời gian · hành vi · cảm xúc · vòng lặp. Tầng vòng lặp là tầng thuyết phục nhất."
+        beats:
+          - label: "THỜI GIAN"
+            title: "11 giờ → 12 giờ"
+            body: "Ba mươi phút, đôi khi muộn hơn."
+          - label: "HÀNH VI"
+            title: "Mục đích → trượt dài"
+            body: "Mười lăm phút đầu có ý thức; sau đó thì không."
+          - label: "CẢM XÚC"
+            title: "Sáng hôm sau mệt"
+            body: "“Tối nay sẽ không làm thế nữa.”"
+          - label: "VÒNG LẶP"
+            title: "Tối hôm sau, lại thế"
+            body: "Thói quen là một vòng, không phải một lần."
+
+      o4:
+        say: >-
+          Kỹ thuật viết phần biểu hiện trong bốn bước. Bước một: chọn ba biểu hiện, không nhiều
+          hơn. Ba biểu hiện đủ để tạo thành một hình, và đủ để mỗi biểu hiện có một câu chi tiết
+          đi kèm. Bước hai: với mỗi biểu hiện, viết một câu nêu và một câu chứng. Câu nêu cho
+          biết biểu hiện là gì; câu chứng cho thấy biểu hiện ấy xảy ra thế nào. Bước ba: sắp xếp
+          ba biểu hiện theo một trình tự logic — thường là từ ngoài vào trong: hành vi trước,
+          cảm xúc sau, hệ quả cuối. Bước bốn: kiểm tra lại bằng một câu hỏi — nếu người đọc chỉ
+          đọc phần này mà chưa biết gì về vấn đề, họ có hình dung được nó không? Nếu không, hãy
+          thêm chi tiết. Một mẹo rất hữu ích: đọc to phần biểu hiện lên. Nếu em thấy ngượng vì
+          chi tiết quá riêng tư, đó là dấu hiệu tốt — nó có nghĩa là em đang viết thật. Nếu em
+          thấy trơn tru, không có gì riêng, hãy viết lại. Văn thuyết phục cần một chút riêng tư
+          để có thật. Tất nhiên, riêng tư ở đây là riêng tư của người quan sát, không phải của
+          người phơi bày đời mình. Ranh giới ấy quan trọng, và chúng ta sẽ nói ở chương năm về
+          giọng điệu.
+        card:
+          display: "Ba biểu hiện, sáu câu"
+          lead: "Câu nêu + câu chứng, ba biểu hiện. Đọc to lên — thấy ngượng là dấu hiệu tốt."
+        beats:
+          - label: "BƯỚC 1"
+            title: "Ba biểu hiện"
+            body: "Không nhiều hơn — ba đủ tạo hình."
+          - label: "BƯỚC 2"
+            title: "Câu nêu + câu chứng"
+            body: "Mỗi biểu hiện hai câu."
+          - label: "BƯỚC 3"
+            title: "Sắp xếp ngoài → trong"
+            body: "Hành vi → cảm xúc → hệ quả."
+          - label: "BƯỚC 4"
+            title: "Kiểm tra: người đọc có hình dung?"
+            body: "Không thì thêm chi tiết."
+
+      o5:
+        say: >-
+          Workshop: một đoạn biểu hiện hoàn chỉnh. Các em nghe đoạn văn mẫu. Thói quen lướt
+          điện thoại ba mươi phút cuối ngày hiện ra không phải như một hành vi đơn lẻ mà như
+          một vòng lặp nhỏ khép kín. Mười lăm phút đầu tiên thường có mục đích: xem một video
+          được gửi từ chiều, trả lời một tin nhắn còn dang dở. Nhưng mười lăm phút sau, mục đích
+          không còn; người xem chỉ còn một ngón tay tiếp tục vuốt, và đến khi đặt máy xuống thì
+          không còn nhớ mình đã xem những gì. Sáng hôm sau, cảm giác mệt xuất hiện trước cả tiếng
+          chuông báo thức, và câu tự nhủ tối nay sẽ không làm thế nữa lại được đặt vào hàng đợi
+          của những lời hứa chưa thực hiện. Đến tối, vòng lặp lại bắt đầu từ đúng chỗ nó đã
+          dừng. Các em thấy đoạn văn ấy làm gì không? Nó không nói cảm xúc bằng hai chữ mệt mỏi.
+          Nó đặt cảm giác mệt vào một thời điểm chính xác — trước cả tiếng chuông báo thức. Nó
+          cũng không nói thói quen khó bỏ bằng một câu khẳng định; nó mô tả lời hứa bị đưa vào
+          hàng đợi. Những chi tiết ấy có tác dụng gì? Chúng khiến người đọc không thể phản bác,
+          vì phản bác một chi tiết chính xác khó hơn phản bác một khái niệm. Và khi người đọc
+          không thể phản bác, họ bắt đầu tự hỏi. Câu hỏi tự hỏi là bước đầu tiên của sự thay đổi.
+          Đó là mục đích của phần biểu hiện — không phải để buộc tội, mà để soi sáng.
+        card:
+          display: "Đoạn mẫu: vòng lặp nhỏ khép kín"
+          lead: "“Trước cả tiếng chuông báo thức” — không thể phản bác một chi tiết chính xác."
+        beats:
+          - label: "MỞ"
+            title: "Không phải hành vi, mà vòng lặp"
+            body: "Định nghĩa lại thói quen ngay từ câu đầu."
+          - label: "THÂN"
+            title: "15 phút có mục đích / 15 phút trượt dài"
+            body: "Hai nửa rõ ràng — người đọc thấy chính mình."
+          - label: "KẾT"
+            title: "“Hàng đợi của lời hứa”"
+            body: "Chi tiết gợi — không buộc tội."
+
+      o6:
+        say: >-
+          Nhận xét của giám khảo về phần biểu hiện. Giám khảo chấm phần này theo ba tiêu chí.
+          Tiêu chí một: biểu hiện có cụ thể không? Nếu em viết dùng điện thoại nhiều, giám khảo
+          ghi nhận nhưng không cho điểm cao — vì đó là một phạm trù, không phải biểu hiện. Tiêu
+          chí hai: biểu hiện có gắn với đối tượng giới trẻ không? Đề giới hạn đối tượng, và
+          nhiều học sinh quên điều này — họ viết về thói quen của con người nói chung, rồi mới
+          thêm chữ giới trẻ vào cho có. Giám khảo nhận ra ngay sự thiếu tự nhiên ấy. Tiêu chí
+          ba: biểu hiện có dẫn đến lí do cần từ bỏ không? Phần biểu hiện không đứng một mình;
+          nó phải chuẩn bị cho phần tiếp theo. Nếu biểu hiện không cho thấy tác hại, phần lí do
+          sẽ trở nên vô căn cứ. Có một lỗi rất phổ biến khác: học sinh viết biểu hiện bằng cách
+          liệt kê những thói quen khác nhau, thay vì mô tả các tầng của một thói quen. Liệt kê
+          thì rộng mà nông; mô tả tầng thì hẹp mà sâu. Giám khảo chấm mức Hiểu ở khả năng triển
+          khai hệ thống luận điểm rõ ràng, mạch lạc — và sự mạch lạc ấy chỉ có khi em đi sâu
+          một vấn đề, không phải khi em lướt qua năm vấn đề.
+        card:
+          display: "Ba tiêu chí, một lỗi phổ biến"
+          lead: "Cụ thể · đúng đối tượng · dẫn đến lí do. Lỗi: liệt kê thay vì mô tả tầng."
+        beats:
+          - label: "TIÊU CHÍ 1"
+            title: "Cụ thể?"
+            body: "“Dùng nhiều” là phạm trù, không phải biểu hiện."
+          - label: "TIÊU CHÍ 2"
+            title: "Đúng đối tượng?"
+            body: "“Giới trẻ” thêm vào cho có — giám khảo thấy ngay."
+          - label: "TIÊU CHÍ 3"
+            title: "Dẫn đến lí do?"
+            body: "Biểu hiện phải cho thấy mầm của tác hại."
+          - label: "LỖI"
+            title: "Liệt kê năm thói quen"
+            body: "Rộng mà nông. Một thói quen, bốn tầng: hẹp mà sâu."
+
+      o7:
+        say: >-
+          Liên hệ với Bài 2 — Vẻ đẹp của thơ ca. Chúng ta đã nói ở chương một rằng thơ dạy ta
+          đặt tên; ở chương này, thơ còn dạy ta cách quan sát chi tiết. Hãy nhìn cách Thanh Hải
+          tả mùa xuân: không phải mùa xuân tươi đẹp, mà là mọc giữa dòng sông xanh, một bông hoa
+          tím biếc. Một bông hoa, không phải cả vườn hoa. Một con chim chiền chiện, không phải
+          cả bầu trời chim. Chính vì thế mà bức tranh ấy sống. Hãy nhìn cách Chính Hữu tả tình
+          đồng chí: không phải tình cảm gắn bó sâu nặng, mà là anh với tôi đôi người xa lạ, tự
+          phương trời chẳng hẹn quen nhau. Hai người xa lạ, hai phương trời, và một chữ chẳng
+          hẹn. Ba chi tiết ấy làm nên cả một bài thơ. Hãy nhìn cách Hàn Mặc Tử tả nỗi nhớ: không
+          phải nhớ thôn Vĩ, mà là gió theo lối gió mây đường mây. Chi tiết không cần lớn; chi
+          tiết cần thật và cần đặt đúng chỗ. Đó chính là điều phần biểu hiện của bài văn nghị
+          luận cần học từ thơ. Đừng viết giới trẻ ngày nay đang gặp nhiều áp lực. Hãy viết có
+          một tối em ngồi nhìn màn hình sáng, và nhận ra mình đã nằm im như thế suốt hai tiếng.
+          Chi tiết sau có sức nặng hơn câu trước, dù nó nói về điều nhỏ hơn.
+        card:
+          display: "Thơ dạy cách quan sát chi tiết"
+          lead: "Một bông hoa, không phải cả vườn. Một con chim, không phải cả bầu trời."
+        beats:
+          - label: "THANH HẢI"
+            title: "“Một bông hoa tím biếc”"
+            body: "Một bông, không phải cả vườn — vì thế mà sống."
+          - label: "CHÍNH HỮU"
+            title: "“Đôi người xa lạ”"
+            body: "Hai người, hai phương trời, một chữ “chẳng hẹn”."
+          - label: "HÀN MẶC TỬ"
+            title: "“Gió theo lối gió”"
+            body: "Chi tiết nhỏ, đặt đúng chỗ, thành nỗi nhớ."
+
+      o8:
+        say: >-
+          Bẫy nâng cao ở phần biểu hiện. Bẫy thứ nhất: bịa số liệu. Theo một khảo sát, chín mươi
+          phần trăm giới trẻ — nếu em không có nguồn, đừng viết. Giám khảo đọc hàng trăm bài và
+          nhận ra con số không nguồn; và một con số bịa làm mất uy tín của cả bài. Bẫy thứ hai:
+          dùng chi tiết quá chung, có thể áp dụng cho bất kỳ ai. Một bạn trẻ nào cũng có thể thức
+          khuya, và một câu như thế không chứng minh được gì. Bẫy thứ ba: viết biểu hiện của cả
+          xã hội, không phải của giới trẻ. Bẫy thứ tư: miêu tả biểu hiện quá dài, chiếm một phần
+          ba bài văn. Phần biểu hiện nên chiếm khoảng một phần năm đến một phần tư độ dài thân
+          bài, không hơn. Nếu dài hơn, bài văn sẽ mất cân bằng: phần lí do và phần giải pháp là
+          hai phần được chấm nặng nhất. Bẫy thứ năm: dùng biểu hiện để buộc tội thay vì để soi
+          sáng. Một câu như những người làm thế là những người thiếu ý chí sẽ khiến người đọc
+          đóng lại trang giấy. Một câu như có lẽ ai trong chúng ta cũng đã từng làm thế sẽ khiến
+          người đọc đọc tiếp. Cùng một biểu hiện, hai cách nói, hai kết quả khác nhau hoàn toàn.
+          Đó chính là điều chúng ta sẽ học ở chương năm về giọng điệu, nhưng hạt giống của nó
+          nằm ngay ở phần biểu hiện này.
+        card:
+          display: "Soi sáng, đừng buộc tội"
+          lead: "“Những người làm thế là thiếu ý chí” → gấp sách. “Có lẽ ai cũng đã từng” → đọc tiếp."
+        beats:
+          - label: "BẪY 1"
+            title: "Bịa số liệu"
+            body: "Một con số bịa làm mất uy tín cả bài."
+          - label: "BẪY 2"
+            title: "Chi tiết quá chung"
+            body: "Áp dụng cho ai cũng được = chứng minh được gì?"
+          - label: "BẪY 3"
+            title: "Của xã hội, không của giới trẻ"
+            body: "Đề giới hạn đối tượng."
+          - label: "BẪY 4"
+            title: "Biểu hiện quá dài"
+            body: "Chỉ nên chiếm 1/5–1/4 thân bài."
+          - label: "BẪY 5"
+            title: "Buộc tội"
+            body: "Người đọc sẽ đóng lại trang giấy."
+
+      o9:
+        say: >-
+          Đề luyện tập. Ba bài, mỗi bài năm phút. Bài một: với vấn đề em đã chọn ở chương một,
+          viết bốn tầng biểu hiện — thời gian, hành vi, cảm xúc, vòng lặp — mỗi tầng một câu
+          chi tiết. Bài hai: viết lại một câu biểu hiện khái quát thành một câu biểu hiện cụ thể,
+          bằng cách thêm thời gian, địa điểm, hoặc một chi tiết cảm xúc. Bài ba: viết đoạn biểu
+          hiện hoàn chỉnh, khoảng một trăm năm mươi chữ. Ba bài này luyện ba thao tác: tách tầng,
+          cụ thể hóa, và hoàn chỉnh. Hãy dành thời gian cho bài thứ hai, vì nó là bài khó nhất
+          và cũng hữu ích nhất. Khi em đã quen chuyển một câu khái quát thành một câu cụ thể,
+          em có thể làm điều ấy ở bất kỳ đoạn nào trong bài văn — không chỉ ở phần biểu hiện.
+          Đây là kỹ năng nền của mọi bài viết, và nó cũng là kỹ năng được chấm ở mức Vận dụng,
+          nơi mà yếu tố miêu tả, tự sự được yêu cầu rõ ràng. Một câu miêu tả tốt không phải
+          trang trí cho bài văn; nó là bằng chứng của sự hiểu biết.
+        card:
+          display: "Tách tầng — cụ thể hóa — hoàn chỉnh"
+          lead: "Bài khó nhất: biến một câu khái quát thành một câu cụ thể."
+        beats:
+          - label: "BÀI 1"
+            title: "Bốn tầng biểu hiện"
+            body: "Thời gian · hành vi · cảm xúc · vòng lặp."
+          - label: "BÀI 2"
+            title: "Khái quát → cụ thể"
+            body: "Thêm thời gian, địa điểm, hoặc cảm xúc."
+          - label: "BÀI 3"
+            title: "Đoạn hoàn chỉnh"
+            body: "Khoảng 150 chữ."
+
+      o10:
+        say: >-
+          Tổng kết chương hai. Phần biểu hiện không phải phần phụ; nó là nơi em chứng minh vấn
+          đề mình chọn có thật. Muốn chứng minh, phải viết bằng tầng, không viết bằng danh sách;
+          phải viết bằng chi tiết, không viết bằng khái niệm; phải soi sáng, không buộc tội.
+          Ba nguyên tắc ấy áp dụng cho mọi bài văn thuyết phục, từ đề này đến đề thi tốt nghiệp
+          sau này. Và các em hãy nhớ ba tiêu chí giám khảo dùng: biểu hiện có cụ thể không, có
+          gắn với giới trẻ không, có dẫn đến lí do không. Nếu cả ba câu trả lời là có, em đã
+          nắm chắc phần điểm Biết của bài văn. Chương tiếp theo — chương ba — chúng ta sẽ đi vào
+          phần khó nhất của bài văn nghị luận thuyết phục: lí do cần từ bỏ. Đó là phần chiếm
+          nhiều điểm nhất trong mức Hiểu, và cũng là phần học sinh viết yếu nhất. Hẹn gặp các
+          em ở chương ba.
+        card:
+          display: "Ba nguyên tắc của phần biểu hiện"
+          lead: "Bằng tầng, không bằng danh sách. Bằng chi tiết, không bằng khái niệm. Soi sáng, không buộc tội."
