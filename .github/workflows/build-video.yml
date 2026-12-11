@@ -93,7 +93,9 @@ jobs:
           import json
           plan = json.load(open("dist/segment_plan.json"))
           total = plan[-1]["start"] + plan[-1]["duration"]
-          print(f"planned runtime: {total/60:.1f} min across {len(plan)} slides")
+          speech = sum(float(s.get("duration") or 0) for s in plan if s.get("audio_file"))
+          print(f"planned runtime: {total/60:.1f} min ({speech/60:.1f} min narrated) across {len(plan)} slides")
+          assert speech > 55 * 60, f"narration looks empty ({speech/60:.1f} min) — check TTS durations"
           assert total > 90 * 60, f"video must be longer than 90 minutes, got {total/60:.1f}"
           PY
       - name: Publish diagnostics to the branch (logs are not readable from the agent)

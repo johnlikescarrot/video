@@ -20,12 +20,7 @@ LEAD = 0.55      # silence before speech inside each clip
 TAIL = 1.05      # silence after speech (breathing room before the next slide)
 
 
-def ffprobe_seconds(path: Path) -> float:
-    out = subprocess.run(
-        ["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "default=nw=1:nk=1", str(path)],
-        capture_output=True, text=True, check=True,
-    ).stdout.strip()
-    return round(float(out), 3)
+from media import seconds as ffprobe_seconds  # robust: ffprobe or ffmpeg fallback
 
 
 def make_silence(path: Path, seconds: float) -> None:
@@ -71,8 +66,11 @@ async def run(deck: dict, audio_dir: Path, rate: str, voice: str, jobs: int, onl
                 await synth(seg["narration"], out, rate, voice)
             try:
                 secs = ffprobe_seconds(out)
-            except Exception:
+            except Exception as exc:
+                print(f"[audio] probe failed for seg {idx}: {exc}", flush=True)
                 secs = max(float(seg.get("seconds") or 0), 1.0)
+            if secs < 0.5 and seg.get("narration"):
+                raise RuntimeError(f"empty narration clip for segment {idx}")
             manifest[str(idx)] = {"file": out.name, "seconds": secs, "chars": len(seg.get("narration", ""))}
         done["n"] += 1
         print(f"[audio] {done['n']}/{total} seg {idx:04d} · {secs:6.1f}s", flush=True)

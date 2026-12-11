@@ -30,51 +30,8 @@ GAP = 0.45        # presentation padding added after each clip's own tail
 TITLE_FADE = 0.55
 
 
-# ── helpers ──────────────────────────────────────────────────────────────
-def ffmpeg() -> str:
-    exe = shutil.which("ffmpeg")
-    if exe:
-        return exe
-    try:
-        import imageio_ffmpeg
-        return imageio_ffmpeg.get_ffmpeg_exe()
-    except Exception as exc:  # pragma: no cover
-        raise SystemExit(f"ffmpeg not found: {exc}")
-
-
-def ffprobe() -> str:
-    exe = shutil.which("ffprobe")
-    if exe:
-        return exe
-    guess = Path(ffmpeg()).with_name("ffprobe")
-    if guess.exists():
-        return str(guess)
-    return "ffprobe"
-
-
-def run(cmd: list, quiet=True) -> None:
-    p = subprocess.run(cmd, capture_output=True, text=True)
-    if p.returncode:
-        raise RuntimeError("command failed: " + " ".join(map(str, cmd)) + "\n" + p.stderr[-4000:])
-
-
-def probe_seconds(path: Path) -> float:
-    """Read a container duration without ffprobe, so the box needs only ffmpeg."""
-    try:
-        proc = subprocess.run([ffprobe(), "-v", "error", "-show_entries", "format=duration",
-                               "-of", "default=nw=1:nk=1", str(path)], capture_output=True, text=True)
-        return float(proc.stdout.strip())
-    except (ValueError, FileNotFoundError, OSError):
-        pass
-    decode = subprocess.run([ffmpeg(), "-hide_banner", "-i", str(path), "-f", "null", "-",
-                             "-progress", "pipe:1"], capture_output=True, text=True)
-    for line in decode.stdout.splitlines():
-        if line.startswith("out_time_us=") or line.startswith("out_time_ms="):
-            us = line.split("=", 1)[1]
-            if us.isdigit():
-                last = int(us)
-    return round(getattr(locals().get("last", 0), "__float__", lambda: 0)() / 1_000_000, 3)
-
+# ── helpers (ffmpeg/ffprobe wrappers live in media.py) ───────────────────
+from media import ffmpeg, run, seconds as probe_seconds  # noqa: E402
 
 # ── stage: slides ────────────────────────────────────────────────────────
 def stage_slides(deck_path: Path, out_dir: Path, audio_manifest: Path, preview: bool) -> dict:

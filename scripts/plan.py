@@ -34,7 +34,7 @@ EXAM_PATH = ROOT / "content" / "exam.json"
 TEACHING_PATH = ROOT / "content" / "teaching.json"
 
 BOLD = re.compile(r"\*\*(.+?)\*\*")
-MERGE_CHARS = 190          # prose blocks merge while the slide stays comfortable
+MERGE_CHARS = 150          # prose blocks merge while the slide stays comfortable
 
 
 @dataclass
