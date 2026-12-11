@@ -1,0 +1,71 @@
+{
+  "segments": [
+    {
+      "id": "recap-section",
+      "kind": "section",
+      "kicker": "TỔNG KẾT",
+      "title": "Toàn bộ 11 câu hỏi của đề",
+      "bullets": [
+        "Đọc hiểu: Câu 1–10 · 6,0 điểm",
+        "Viết: Câu 11 · 4,0 điểm",
+        "Tổng: 11 câu · 10,0 điểm · 90 phút"
+      ],
+      "narration": "Phần tổng kết. Hãy cùng nhìn lại toàn bộ đề thi trên một bức tranh duy nhất. Đề kiểm tra cuối học kỳ I môn Ngữ văn lớp 10, năm học hai nghìn lẻ hai mươi sáu đến hai nghìn lẻ hai mươi bảy, chín mươi phút, tự luận, mười điểm. Mười câu đọc hiểu về thơ trữ tình hiện đại, cộng một câu viết nghị luận thuyết phục. Bây giờ, chúng ta sẽ rà lại danh sách mười một câu hỏi một lần cuối, như một chiếc checklist trước ngày thi.",
+      "min_seconds": 32
+    },
+    {
+      "id": "recap-questions",
+      "kind": "content",
+      "kicker": "CHECKLIST 11 CÂU",
+      "title": "Đừng bỏ sót câu nào",
+      "bullets": [
+        "Câu 1–4: thể thơ/bố cục · từ ngữ/hình ảnh · vần/nhịp · đối/tu từ",
+        "Câu 5–6: chủ thể & đối tượng trữ tình · biểu hiện trực tiếp cảm xúc",
+        "Câu 7–9: giá trị thẩm mĩ · lí giải cảm xúc · cảm hứng/chủ đề/tư tưởng/thông điệp",
+        "Câu 10: bài học · liên hệ Bài 2 · rung động cá nhân",
+        "Câu 11: bài viết 4đ — Biết 1 · Hiểu 1 · Vận dụng 2"
+      ],
+      "narration": "Checklist mười một câu. Câu một: thể thơ và bố cục. Câu hai: từ ngữ và hình ảnh tiêu biểu. Câu ba: cách gieo vần và ngắt nhịp. Câu bốn: đối và biện pháp tu từ. Câu năm: nhân vật trữ tình và đối tượng trữ tình. Câu sáu: biểu hiện trực tiếp của tình cảm, cảm xúc, giọng điệu. Câu bảy: giá trị thẩm mĩ và tác dụng biểu đạt của yếu tố nghệ thuật. Câu tám: lí giải tình cảm qua ngôn từ, hình ảnh. Câu chín: cảm hứng chủ đạo, chủ đề, tư tưởng, thông điệp. Câu mười: bài học, liên hệ với Bài hai Vẻ đẹp của thơ ca, và rung động cá nhân. Câu mười một: bài viết thuyết phục, bốn điểm tích hợp ba mức. Mười một câu, mười một ô checkbox. Trước mỗi buổi thi, hãy tự hỏi: mình đã thuộc hết từng ô này chưa? Nếu còn ô nào chưa chắc, hãy quay lại đúng phút của video đó.",
+      "min_seconds": 66
+    },
+    {
+      "id": "recap-reminders",
+      "kind": "content",
+      "kicker": "3 LỜI NHẮN CUỐI",
+      "title": "Trước khi bước vào phòng thi",
+      "bullets": [
+        "Nhớ thuật ngữ: chủ thể, đối tượng, vần, nhịp, biện pháp tu từ",
+        "Nhớ công thức: 3 bước câu Hiểu · 3 nhiệm vụ câu 10 · 3 phần bài viết",
+        "Nhớ chiến lược: điểm chắc trước, điểm khó sau, 7 điểm là sàn"
+      ],
+      "narration": "Ba lời nhắn cuối cùng trước khi các em bước vào phòng thi. Lời nhắc thứ nhất: nhớ thuật ngữ. Chủ thể trữ tình, đối tượng trữ tình, vần bằng, vần trắc, ngắt nhịp, biện pháp tu từ, cảm hứng chủ đạo, thông điệp. Đây là ngôn ngữ chung của người chấm, dùng đúng thuật ngữ là các em đang nói cùng ngôn ngữ với giám khảo. Lời nhắc thứ hai: nhớ ba công thức. Công thức ba bước cho mỗi câu Hiểu: trích dẫn, phân tích, đánh giá. Ba nhiệm vụ cho câu vận dụng: bài học, liên hệ, bày tỏ. Ba phần cho bài viết: mở, thân, kết. Lời nhắc thứ ba: nhớ chiến lược. Điểm chắc trước, điểm khó sau, bảy điểm mức Biết và Hiểu là điểm sàn tuyệt đối. Ba lời nhắc này, nếu các em nhớ được đến cuối bài thi, video này đã thành công.",
+      "min_seconds": 62
+    },
+    {
+      "id": "recap-source",
+      "kind": "content",
+      "kicker": "NGUỒN TÀI LIỆU",
+      "title": "Xây dựng từ tài liệu chính thức",
+      "bullets": [
+        "Ma trận, bản đặc tả đề theo tài liệu của nhà trường",
+        "Toàn bộ yêu cầu trích từ bản đặc tả (Mục I & II)",
+        "Video mang tính hỗ trợ ôn tập, không thay thế hướng dẫn chấm"
+      ],
+      "narration": "Video này được xây dựng hoàn toàn dựa trên tài liệu ma trận và bản đặc tả đề kiểm tra cuối học kỳ I của nhà trường: toàn bộ yêu cầu của các câu hỏi được trích từ mục một và mục hai của bản đặc tả, còn chiến lược làm bài là phần giáo viên đúc kết thêm nhằm hỗ trợ các em. Video mang tính chất ôn tập và không thay thế cho hướng dẫn chấm chính thức của trường. Nếu có bất kỳ điểm nào chưa rõ, các em hãy hỏi trực tiếp giáo viên bộ môn để được giải thích đúng theo tiêu chí chấm của nhà trường.",
+      "min_seconds": 34
+    },
+    {
+      "id": "outro",
+      "kind": "outro",
+      "kicker": "LỜI CHÚC",
+      "title": "Chúc các em thi tốt!",
+      "bullets": [
+        "Bình tĩnh · Đọc kỹ đề · Làm chắc 7 điểm đầu",
+        "11 câu — 10 điểm — 90 phút — Tự tin!",
+        "Hẹn gặp lại ở kỳ thi tiếp theo"
+      ],
+      "narration": "Đến đây là hết video. Tổng kết trong một câu: mười một câu hỏi, mười điểm, chín mươi phút, và một chiến lược rõ ràng đang trong tay các em. Hãy bình tĩnh, đọc kỹ đề, làm chắc bảy điểm đầu tiên, rồi chinh phục những điểm còn lại bằng chính suy nghĩ và tiếng nói của mình. Giáo viên chúc các em vững tâm bước vào phòng thi, viết một bài thi mà mình tự hào. Chúc các em thi tốt, hẹn gặp lại ở kỳ thi tiếp theo. Tạm biệt và cảm ơn các em đã lắng nghe.",
+      "min_seconds": 40
+    }
+  ]
+}

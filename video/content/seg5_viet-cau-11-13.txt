@@ -1,0 +1,188 @@
+# SEG 5 — PHẦN II: VIẾT — CÂU 11 → CÂU 13 (THUYẾT PHỤC TỪ BỎ MỘT THÓI QUEN HAY MỘT QUAN NIỆM)
+
+=== section
+title: Phần II · Viết — Nghệ thuật thuyết phục
+subtitle: Câu 11 – Câu 12 – Câu 13 · 4,0 điểm
+label: PHẦN II · VIẾT · 40%
+say: |
+  Chào mừng các em đến với phần Viết, phần thi chiếm bốn điểm, bốn mươi phần trăm tổng điểm, và cũng là phần thi để lại nhiều dấu ấn cá nhân nhất. Kiểu bài của chúng ta: thuyết phục người khác từ bỏ một thói quen hay một quan niệm.
+  Đây là một dạng nghị luận xã hội rất thực tế, vì nó gắn liền với đời sống tuổi trẻ. Ba câu hỏi tích hợp, đánh dấu một sao, tương ứng ba mức độ: Biết một điểm, Hiểu một điểm, Vận dụng hai điểm. Cùng mổ xẻ từ câu mười một.
+
+=== bullets
+title: Bản chất của bài văn thuyết phục
+label: EM ĐANG NÓI VỚI AI?
+bullet: Mục đích: làm người khác thay đổi, từ bỏ điều chưa phù hợp
+bullet: Không phải bài văn lên án — mà là bài văn lay động
+bullet: Ba chuyển động: thấy rõ hiện trạng → hiểu lí do → tin vào cách làm
+bullet: Thành công = người đọc gật đầu và muốn thay đổi thật
+say: |
+  Trước hết, hãy hiểu bản chất của bài văn thuyết phục. Em đang viết để làm người khác thay đổi, từ bỏ một thói quen hay quan niệm chưa phù hợp. Đây không phải bài văn lên án phê phán, mà là bài văn lay động.
+  Bài văn thuyết phục hay có ba chuyển động: làm người đọc thấy rõ hiện trạng, giúp họ hiểu vì sao nên từ bỏ, và cuối cùng, khiến họ tin rằng mình có thể thay đổi. Tiêu chí thành công rất rõ ràng: người đọc gật đầu và muốn thay đổi thật. Giữ mục tiêu ấy trong đầu suốt chín mươi phút, em sẽ không bao giờ lạc đề.
+
+=== question
+title: Câu 11 · Mức Biết — Dựng nền móng
+label: CÂU 11 · 1* · 1,0 ĐIỂM
+qid: CÂU 11
+text: Xác định đúng vấn đề nghị luận; xác định rõ mục đích nghị luận và đối tượng hướng tới; đảm bảo cấu trúc 3 phần (Mở bài, Thân bài, Kết bài), triển khai đúng kiểu bài thuyết phục từ bỏ một thói quen hay một quan niệm.
+say: |
+  Câu mười một, một điểm, mức Biết tích hợp: xác định đúng vấn đề nghị luận, xác định rõ mục đích và đối tượng hướng tới, đồng thời đảm bảo cấu trúc ba phần của bài văn nghị luận xã hội.
+  Nghe tưởng chừng đơn giản, nhưng đây là nền móng của toàn bộ bài làm. Nền móng xiêu, cả tòa nhà nghiêng. Hãy làm câu này thật chỉn chu ngay ở phần mở bài.
+
+=== answer
+title: Câu 11 · Ba việc phải làm rõ ràng
+label: 0,3 + 0,3 + 0,4 ĐIỂM
+line: Vấn đề: thói quen/quin niệm cần từ bỏ — nêu rõ, cụ thể, gắn tuổi trẻ.
+line: Mục đích: thuyết phục người đọc/người trẻ từ bỏ; đối tượng: người trẻ (bạn bè, học sinh).
+line: Cấu trúc: Mở bài – Thân bài – Kết bài, đúng kiểu thuyết phục từ bỏ.
+say: |
+  Ba việc phải làm rõ ràng cho câu mười một. Việc đầu, nêu đúng và cụ thể vấn đề nghị luận. Với đề minh hoạ, vấn đề là thói quen dành quá nhiều thời gian cho điện thoại và mạng xã hội mỗi ngày trong đời sống giới trẻ.
+  Việc hai, xác định mục đích nghị luận là thuyết phục người đọc, trước hết là người trẻ, từ bỏ thói quen ấy, và xác định đối tượng hướng tới là các bạn học sinh, người trẻ tuổi. Việc ba, đảm bảo cấu trúc ba phần: mở bài giới thiệu vấn đề, thân bài triển khai các luận điểm, kết bài kêu gọi và khép lại. Đủ ba việc, một điểm đầu tiên nằm chắc trong tay em.
+
+=== steps
+title: Khung ba phần của bài văn thuyết phục
+label: XƯƠNG SỐNG BÀI LÀM
+step: Mở bài: gợi vấn đề → nêu mục đích thuyết phục → xác định đối tượng
+step: Thân bài: Luận điểm 1 hiện trạng → Luận điểm 2 lí do từ bỏ → Luận điểm 3 cách từ bỏ
+step: Kết bài: tổng kết → kêu gọi thay đổi → mở ra niềm tin
+say: |
+  Hãy nhìn vào khung ba phần, xương sống của bài làm. Mở bài: khơi gợi vấn đề bằng một hình ảnh, một con số hoặc một tình huống đời thường, sau đó nêu rõ mục đích thuyết phục và xác định đối tượng hướng tới.
+  Thân bài là trái tim, gồm ba luận điểm theo đúng trình tự đặc tả: trình bày biểu hiện của thói quen, phân tích lí do cần từ bỏ, và đề xuất cách từ bỏ. Kết bài tổng kết vấn đề, kêu gọi thay đổi và mở ra niềm tin vào một lối sống tích cực hơn. Mở bài, thân bài ba luận điểm, kết bài kêu gọi, đó là trọn bộ khung xương.
+
+=== question
+title: Câu 12 · Mức Hiểu — Dựng hệ thống luận điểm
+label: CÂU 12 · 1* · 1,0 ĐIỂM
+qid: CÂU 12
+text: Triển khai hệ thống luận điểm rõ ràng, mạch lạc, logic (trình bày biểu hiện; phân tích lí do cần từ bỏ; đề xuất cách từ bỏ); kết hợp lí lẽ sắc bén và bằng chứng thực tiễn tiêu biểu, xác thực, gần gũi với đời sống tuổi trẻ; đảm bảo tính mạch lạc, liên kết; diễn đạt đúng chuẩn chính tả, dùng từ, ngữ pháp tiếng Việt.
+say: |
+  Câu mười hai, một điểm, mức Hiểu: triển khai vấn đề thành hệ thống luận điểm rõ ràng, mạch lạc, logic. Đặc tả chỉ sẵn cho em ba luận điểm: trình bày biểu hiện, phân tích lí do cần từ bỏ, và đề xuất cách từ bỏ.
+  Đồng thời, em phải kết hợp chặt chẽ lí lẽ sắc bén với bằng chứng thực tiễn tiêu biểu, xác thực, gần gũi với đời sống tuổi trẻ; đảm bảo mạch lạc liên kết giữa các câu, các đoạn; và diễn đạt đúng chuẩn chính tả, dùng từ, ngữ pháp tiếng Việt.
+
+=== answer
+title: Luận điểm 1 · Trình bày biểu hiện
+label: 0,4 ĐIỂM — MỞ ĐẦU BẰNG SỰ THẬT
+line: Mô tả hiện trạng cụ thể: thời lượng sử dụng, biểu hiện trong lớp, trong gia đình.
+line: Dẫn chứng thực tiễn: khảo sát nhỏ, quan sát đời thường, số liệu tin cậy nếu có.
+line: Lí lẽ: thói quen ấy đang lấy đi của người trẻ điều gì?
+say: |
+  Luận điểm đầu tiên, trình bày biểu hiện. Hãy bắt đầu bằng sự thật cụ thể: nhiều bạn trẻ dành bốn, năm giờ mỗi ngày cho điện thoại, lướt mạng trong giờ ăn, trước khi ngủ, thậm chí giữa cuộc trò chuyện với bạn bè.
+  Dẫn chứng thực tiễn nên là những gì em quan sát được quanh mình: một khảo sát nhỏ trong lớp, một hình ảnh quen thuộc trong quán trà sữa, một con số từ nguồn tin cậy nếu em nhớ. Sau đó đặt câu hỏi lí lẽ: thói quen ấy đang âm thầm lấy đi của người trẻ điều gì, giấc ngủ, sự tập trung, hay chính những mối quan hệ thật?
+
+=== answer
+title: Luận điểm 2 · Lí do cần từ bỏ
+label: 0,4 ĐIỂM — TRÁI TIM CỦA BÀI VIẾT
+line: Phân tích tác hại: sức khỏe, học tập, tâm lí, quan hệ gia đình, bạn bè.
+line: Lí lẽ sắc bén: đánh đổi phút giây thật lấy giờ phút ảo — có xứng đáng không?
+line: Bằng chứng: ví dụ đời thường xác thực, gần gũi với tuổi trẻ.
+say: |
+  Luận điểm thứ hai, phân tích lí do cần từ bỏ, trái tim của bài viết. Hãy phân tích tác hại trên nhiều bình diện: sức khỏe với những đêm thiếu ngủ, đôi mắt mỏi mòn, kết quả học tập sa sút vì mất tập trung, tâm lí bất an khi thiếu vắng like và bình luận, và quan hệ gia đình, bạn bè nguội lạnh vì mỗi người một màn hình.
+  Lí lẽ sắc bén nhất có thể gói trong một câu hỏi: đánh đổi những phút giây thật để lấy những giờ phút ảo, liệu có xứng đáng? Kèm theo lí lẽ, hãy có bằng chứng đời thường xác thực, một người bạn mất ngủ vì cày video đêm, một mối quan hệ rạn nứt vì chiếc điện thoại trên bàn ăn.
+
+=== answer
+title: Luận điểm 3 · Đề xuất cách từ bỏ
+label: 0,4 ĐIỂM — CHO NGƯỜI ĐỌC MỘT LỐI RA
+line: Cách làm thiết thực: đặt giờ giới hạn, để điện thoại xa khi học, thay bằng hoạt động khác.
+line: Lộ trình nhỏ: bắt đầu từ 30 phút/ngày, tăng dần thời gian "sống thật".
+line: Khích lệ: thay đổi nhỏ mỗi ngày tạo nên khác biệt lớn.
+say: |
+  Luận điểm thứ ba, đề xuất cách từ bỏ. Một bài văn thuyết phục mà không có lối ra sẽ chỉ để lại nỗi bất an. Hãy cho người đọc những cách làm thiết thực: đặt giờ giới hạn mỗi ngày, để điện thoại ra xa khi học bài, tắt thông báo không cần thiết, và thay thế thời gian màn hình bằng những hoạt động thật, đọc sách, chơi thể thao, trò chuyện với gia đình.
+  Nên gợi một lộ trình nhỏ: bắt đầu bằng ba mươi phút mỗi ngày không điện thoại, rồi tăng dần. Và đừng quên lời khích lệ: thay đổi nhỏ mỗi ngày tạo nên khác biệt lớn. Người đọc cần thấy con đường đi, không chỉ thấy đích đến.
+
+=== bullets
+title: Lí lẽ & bằng chứng — bộ đôi quyền lực
+label: KĨ NĂNG VIẾT CỐT LÕI
+bullet: Lí lẽ: lập luận logic, so sánh, đặt câu hỏi tu từ, dùng hình ảnh ẩn dụ
+bullet: Bằng chứng: số liệu tin cậy, ví dụ quan sát được, tình huống đời thường
+bullet: Nguyên tắc: mỗi luận điểm ít nhất một lí lẽ và một bằng chứng
+bullet: Tránh: bằng chứng bịa đặt, phóng đại, thiếu kiểm chứng
+say: |
+  Đôi lời sâu hơn về bộ đôi lí lẽ và bằng chứng. Lí lẽ là phần lập luận của em: so sánh thiệt hơn, đặt câu hỏi tu từ đánh động lương tri, dùng hình ảnh ẩn dụ để người đọc cảm thay vì chỉ hiểu.
+  Bằng chứng là phần chứng minh: số liệu từ nguồn tin cậy, ví dụ em quan sát được, tình huống đời thường mà ai cũng từng gặp. Nguyên tắc vàng: mỗi luận điểm ít nhất một lí lẽ và một bằng chứng. Nhưng tuyệt đối tránh bằng chứng bịa đặt hay phóng đại, vì một dẫn chứng giả sẽ phá hỏng uy tín của cả bài viết.
+
+=== answer
+title: Mạch lạc & chuẩn tiếng Việt
+label: PHẦN ĐIỂM DỄ LÃNG QUÊN
+line: Liên kết: đầu mỗi đoạn có câu chủ đề, giữa các đoạn có từ nối (trước hết, hơn nữa, tuy nhiên).
+line: Mỗi đoạn một luận điểm, không trộn lẫn.
+line: Soát chính tả, dùng từ, ngữ pháp ở 5 phút cuối.
+say: |
+  Và phần điểm dễ bị lãng quên nhất của câu mười hai: tính mạch lạc và chuẩn mực tiếng Việt. Hãy bắt đầu mỗi đoạn bằng một câu chủ đề, và nối các đoạn với nhau bằng những từ liên kết như trước hết, hơn nữa, tuy nhiên, cuối cùng.
+  Mỗi đoạn chỉ một luận điểm, không trộn lẫn nhiều vấn đề vào một đoạn. Cuối cùng, dành năm phút cuối để soát chính tả, dùng từ và ngữ pháp, vì một lỗi chính tả lộ liễu có thể khiến giám khảo đánh giá thấp cả bài làm chỉn chu của em.
+
+=== question
+title: Câu 13 · Mức Vận dụng — Trái tim của bài văn
+label: CÂU 13 · 1* · 2,0 ĐIỂM
+qid: CÂU 13
+text: Lựa chọn giọng điệu thuyết phục phù hợp (cảm thông, tôn trọng, tránh hô hào áp đặt); nêu bằng chứng tích cực khích lệ, dự đoán và hóa giải tâm lí e ngại của người nghe; vận dụng linh hoạt yếu tố biểu cảm, miêu tả, tự sự và biện pháp tu từ; thể hiện suy nghĩ độc lập, góc nhìn sáng tạo, cá tính người viết.
+say: |
+  Câu mười ba, hai điểm, mức Vận dụng, câu hỏi nặng nhất của toàn bộ đề thi. Bốn yêu cầu lớn: giọng điệu thuyết phục phù hợp, bằng chứng tích cực cùng việc hóa giải tâm lí e ngại, sự linh hoạt của các yếu tố biểu cảm và tu từ, và cuối cùng, cá tính riêng của người viết.
+  Hai điểm dành cho câu này nhiều hơn cả ba câu Đọc hiểu mức Hiểu cộng lại. Đây là nơi phân loại rõ rệt giữa bài làm khá và bài làm xuất sắc.
+
+=== answer
+title: Yêu cầu 1 · Giọng điệu thuyết phục
+label: 0,6 ĐIỂM
+line: Cảm thông, thấu hiểu nguyên nhân: thói quen nào cũng có lí do của nó.
+line: Tôn trọng đối tượng: nói như một người bạn, không như một người thầy.
+line: Tránh tuyệt đối: giọng hô hào, lên gối, phán xét, áp đặt.
+line: Kĩ thuật: dùng "chúng mình", "chúng ta" thay vì "các bạn phải".
+say: |
+  Yêu cầu đầu tiên, sáu phần mười điểm: giọng điệu thuyết phục phù hợp. Bí quyết nằm ở ba chữ: cảm thông, thấu hiểu, tôn trọng. Hãy thừa nhận rằng thói quen nào cũng có lí do của nó, rằng ai cũng từng lướt điện thoại đến nửa đêm.
+  Nói như một người bạn đồng hành, không như một người thầy đứng trên bục phán xét. Tuyệt đối tránh giọng hô hào, lên gối, áp đặt. Một kĩ thuật nhỏ nhưng hiệu quả lớn: hãy dùng chúng mình, chúng ta thay vì các bạn phải, khi ấy khoảng cách giữa người viết và người đọc biến mất, và sự thuyết phục bắt đầu.
+
+=== answer
+title: Yêu cầu 2 · Khích lệ & hóa giải tâm lí e ngại
+label: 0,7 ĐIỂM
+line: Dự đoán nỗi e ngại: "bỏ điện thoại thì buồn lắm", "mình không làm được đâu".
+line: Hóa giải bằng lí lẽ ấm áp và bằng chứng tích cực.
+line: Nêu gương thành công: những người đã thay đổi và cuộc sống tốt hơn.
+line: Khích lệ: ai cũng bắt đầu được, ngay từ hôm nay.
+say: |
+  Yêu cầu thứ hai, bảy phần mười điểm: nêu bằng chứng tích cực mang tính khích lệ, và dự đoán, hóa giải tâm lí e ngại của người nghe. Đây là đẳng cấp thật sự của người viết thuyết phục.
+  Hãy dự đoán trước những nỗi e ngại: bỏ điện thoại thì buồn lắm, cuộc sống sẽ tẻ nhạt, mình không đủ nghị lực đâu. Sau đó hóa giải từng nỗi ấy bằng lí lẽ ấm áp và bằng chứng tích cực: những người đã giảm thời gian màn hình đều ngủ ngon hơn, học tập hiệu quả hơn, và thấy cuộc đời tươi hơn. Hãy kể một câu chuyện thành công nhỏ, và khép lại bằng lời khích lệ: ai cũng bắt đầu được, ngay từ hôm nay.
+
+=== answer
+title: Yêu cầu 3 · Sức mạnh của ngôn từ
+label: 0,7 ĐIỂM
+line: Yếu tố biểu cảm, miêu tả, tự sự: kể một câu chuyện nhỏ, tả một khoảnh khắc đời thường.
+line: Biện pháp tu từ: ẩn dụ, so sánh, hỏi – đáp, điệp từ nhấn mạnh.
+line: Suy nghĩ độc lập, góc nhìn sáng tạo, cá tính riêng của người viết.
+say: |
+  Yêu cầu thứ ba, cũng bảy phần mười điểm: vận dụng linh hoạt yếu tố biểu cảm, miêu tả hoặc tự sự cùng các biện pháp tu từ để tăng sức hấp dẫn, và thể hiện suy nghĩ độc lập, góc nhìn sáng tạo, cá tính người viết.
+  Hãy kể một câu chuyện nhỏ, một người bạn thay đổi ra sao; miêu tả một khoảnh khắc đời thường, mâm cơm gia đình không còn bóng điện thoại; dùng ẩn dụ như chiếc điện thoại là chiếc nam châm hút tuổi xuân, hay thủ pháp hỏi đáp để dẫn dắt người đọc. Và quan trọng nhất, đừng sợ nêu góc nhìn riêng. Bài văn có cá tính là bài văn giám khảo nhớ lâu nhất.
+
+=== quote
+title: Gợi ý mở bài — Câu 13
+label: LỜI MẪU THAM KHẢO
+line: Đêm qua, tôi thức đến hai giờ sáng chỉ để lướt hết một vòng mạng xã hội.
+line: Sáng nay, tôi mệt mỏi nhận ra: chiếc điện thoại nhỏ bé ấy
+line: đang ăn trộm thanh xuân của cả một thế hệ, chậm rãi và âm thầm.
+author: Gợi ý mở bài — tự sự + ẩn dụ, giọng cảm thông
+say: |
+  Một gợi ý mở bài theo lối tự sự kết hợp ẩn dụ: đêm qua, tôi thức đến hai giờ sáng chỉ để lướt hết một vòng mạng xã hội. Sáng nay, tôi mệt mỏi nhận ra, chiếc điện thoại nhỏ bé ấy đang ăn trộm thanh xuân của cả một thế hệ, chậm rãi và âm thầm.
+  Mở bài này có ba ưu điểm: một tình huống tự sự gần gũi, một hình ảnh ẩn dụ mạnh, và một giọng điệu cảm thông thay vì phán xét. Em hoàn toàn có thể viết theo cách của riêng mình, chỉ cần giữ ba ưu điểm ấy.
+
+=== tip
+title: Kết bài mẫu — kêu gọi lay động
+label: CÔNG THỨC KẾT BÀI
+text: Tóm lại vấn đề + lời kêu gọi cụ thể ("ngay từ tối nay, hãy thử 30 phút không màn hình") + hình ảnh mở ("một thế hệ trẻ đang chờ phía sau chiếc điện thoại").
+say: |
+  Công thức kết bài gồm ba bước: tóm lại vấn đề một cách cô đọng, đưa ra lời kêu gọi cụ thể và khả thi, ngay từ tối nay hãy thử ba mươi phút không màn hình, rồi khép lại bằng một hình ảnh mở đầy cảm hứng, chẳng hạn một thế giới rộng lớn và một thế hệ trẻ đang chờ em ở phía sau chiếc điện thoại.
+  Kết bài không được xuất hiện kiến thức mới, chỉ tổng kết và lay động. Một kết bài mạnh có thể nâng cả bài viết lên một tầm cao mới, nên hãy dành cho nó sự chăm chút xứng đáng.
+
+=== checklist
+title: Checklist hoàn chỉnh phần Viết
+label: 4,0 ĐIỂM — SOÁT TRƯỚC KHI NỘP
+item: Câu 11: vấn đề rõ · mục đích rõ · đối tượng rõ · đủ 3 phần
+item: Câu 12: đủ 3 luận điểm · lí lẽ + bằng chứng · mạch lạc · chuẩn tiếng Việt
+item: Câu 13: giọng cảm thông · hóa giải e ngại · tu từ linh hoạt · cá tính riêng
+item: Bài viết có câu chuyện nhỏ, hình ảnh ẩn dụ, lời kêu gọi cụ thể
+say: |
+  Trước khi rời phần Viết, hãy soát toàn bộ bằng checklist bốn dòng này. Câu mười một: vấn đề, mục đích, đối tượng đã rõ, cấu trúc ba phần đã đủ chưa.
+  Câu mười hai: ba luận điểm đã trọn vẹn, mỗi luận điểm có lí lẽ và bằng chứng, bài viết mạch lạc và chuẩn tiếng Việt chưa. Câu mười ba: giọng điệu có cảm thông, có hóa giải tâm lí e ngại, tu từ linh hoạt và cá tính riêng đã hiện diện chưa. Và toàn bài có một câu chuyện nhỏ, vài hình ảnh ẩn dụ cùng một lời kêu gọi cụ thể hay không. Đủ đầy checklist, bốn điểm Viết nằm trọn trong tay em.
+
+=== section
+title: Còn một chặng cuối
+subtitle: Tổng ôn, bảng điểm và tâm thế phòng thi
+label: CHUYỂN PHẦN
+say: |
+  Chúng ta đã đi qua toàn bộ mười ba câu hỏi của đề thi, từ câu một đến câu mười ba, từ mức Biết đến mức Vận dụng. Nhưng một hành trình chỉ trọn vẹn khi ta gói ghém lại hành trang.
+  Ngay phần cuối cùng, chúng ta sẽ tổng ôn theo checklist, ôn lại bảng ma trận điểm, chuẩn bị tâm thế phòng thi và những lời khuyên cuối. Một chút nữa thôi, về đích nào!
