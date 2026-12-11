@@ -226,9 +226,11 @@ def build_deck() -> dict:
                     narration=clean_spoken("Lần lượt từng thao tác. " + " ".join(f"Bước {i+1}: {a}. {b}" for i, (a, b) in enumerate(t.get("approach", [])))),
                     footer=f"CÂU {qid:02d} / 11"))
                 for chunk in t.get("deep", []):
+                    m_lead = re.match(r"\*\*(.+?)\*\*\s*(.*)$", chunk)
+                    lead, rest = (m_lead.group(1).strip().rstrip("."), m_lead.group(2).strip()) if m_lead else ("", chunk)
                     add(Segment(
                         chapter=label, kind="teaching", layout="prose", kicker="PHÂN TÍCH SÂU",
-                        title="", body=[chunk],
+                        title=lead, body=[rest] if rest else [],
                         narration=clean_spoken(chunk),
                         footer=f"CÂU {qid:02d} / 11"))
                 if t.get("practice"):

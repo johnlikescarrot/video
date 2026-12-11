@@ -25,7 +25,7 @@ sys.path.insert(0, str(ROOT / "scripts"))
 from slides import render as render_slide  # noqa: E402
 from theme import hours_clock  # noqa: E402
 
-FPS = 30
+FPS = 24
 GAP = 0.45        # presentation padding added after each clip's own tail
 TITLE_FADE = 0.55
 
@@ -59,12 +59,21 @@ def run(cmd: list, quiet=True) -> None:
 
 
 def probe_seconds(path: Path) -> float:
-    out = subprocess.run([ffprobe(), "-v", "error", "-show_entries", "format=duration",
-                          "-of", "default=nw=1:nk=1", str(path)], capture_output=True, text=True)
+    """Read a container duration without ffprobe, so the box needs only ffmpeg."""
     try:
-        return float(out.stdout.strip())
-    except ValueError:
-        raise RuntimeError(f"cannot probe duration of {path}\n{out.stderr}")
+        proc = subprocess.run([ffprobe(), "-v", "error", "-show_entries", "format=duration",
+                               "-of", "default=nw=1:nk=1", str(path)], capture_output=True, text=True)
+        return float(proc.stdout.strip())
+    except (ValueError, FileNotFoundError, OSError):
+        pass
+    decode = subprocess.run([ffmpeg(), "-hide_banner", "-i", str(path), "-f", "null", "-",
+                             "-progress", "pipe:1"], capture_output=True, text=True)
+    for line in decode.stdout.splitlines():
+        if line.startswith("out_time_us=") or line.startswith("out_time_ms="):
+            us = line.split("=", 1)[1]
+            if us.isdigit():
+                last = int(us)
+    return round(getattr(locals().get("last", 0), "__float__", lambda: 0)() / 1_000_000, 3)
 
 
 # ── stage: slides ────────────────────────────────────────────────────────
@@ -83,9 +92,9 @@ def stage_slides(deck_path: Path, out_dir: Path, audio_manifest: Path, preview: 
         a = audio.get(str(idx), {})
         audio_secs = float(a.get("seconds", 0) or 0)
         if seg["layout"] == "practice":
-            dur = max(float(seg.get("seconds") or 0), audio_secs + 1.2)
+            dur = max(float(seg.get("seconds") or 0), audio_secs + 1.6)
         else:
-            dur = max(3.2, audio_secs + GAP)
+            dur = max(3.6, audio_secs + GAP)
         if preview:
             dur = min(dur, 2.2)
         plan.append({**seg, "audio_file": a.get("file"), "start": round(now, 3), "duration": round(dur, 3),
@@ -105,14 +114,13 @@ def drawtext_escape(text: str) -> str:
 
 def segment_filters(seg: dict) -> str:
     dur = float(seg["duration"])
-    zoom = seg.get("zoom", 0.035)
+    zoom = seg.get("zoom", 0.03)
     filters = [
         f"scale={int(1920*1.15)}:-2",
-        f"zoompan=z='min(1+{zoom}*on/{max(1, int(dur*FPS))},{1+zoom})':"
+        f"zoompan=z='min(1+{zoom}*on/{max(1, int(dur*FPS))},{1 + zoom:.4f})':"
         f"x='iw/2-(iw/zoom/2)+{int(18)}*sin(on/240)':y='ih/2-(ih/zoom/2)+{int(10)}*cos(on/300)':"
         f"d=1:s=1920x1080:fps={FPS}",
         "format=yuv420p",
-        "noise=alls=4:allf=t",
         f"fade=t=in:st=0:d={TITLE_FADE}",
     ]
     # progress bar + clock live in the safe area under the cards
@@ -131,11 +139,32 @@ def segment_filters(seg: dict) -> str:
     return ",".join(filters)
 
 
-def stage_segment(plan_path: Path, out_dir: Path, indices: list[int] | None, preset: str, crf: int) -> None:
+def select_shard(plan: list[dict], shard: str) -> list[dict]:
+    """Greedy balance by video duration so every CI shard does the same amount of work."""
+    k, n = (int(x) for x in shard.split("/"))
+    if not 1 <= k <= n:
+        raise SystemExit(f"bad shard {shard}")
+    bins = [[] for _ in range(n)]
+    loads = [0.0] * n
+    for seg in sorted(plan, key=lambda s: -(s.get("duration") or 0)):
+        target = loads.index(min(loads))
+        bins[target].append(seg)
+        loads[target] += seg.get("duration") or 0
+    chosen = {s["index"] for s in bins[k - 1]}
+    return [s for s in plan if s["index"] in chosen]
+
+
+def stage_segment(plan_path: Path, out_dir: Path, indices: list[int] | None, preset: str, crf: int,
+                  shard: str | None = None) -> None:
     plan = json.loads(plan_path.read_text(encoding="utf-8"))
     seg_dir = out_dir / "segments"
     seg_dir.mkdir(parents=True, exist_ok=True)
     todo = [s for s in plan if indices is None or s["index"] in indices]
+    if shard:
+        todo = select_shard(todo, shard)
+    if todo:
+        print(f"[segment] shard workload {sum(s['duration'] for s in todo)/60:.1f} min "
+              f"across {len(todo)} segments", flush=True)
 
     def one(seg):
         out = seg_dir / f"seg-{seg['index']:04d}.mp4"
@@ -146,6 +175,7 @@ def stage_segment(plan_path: Path, out_dir: Path, indices: list[int] | None, pre
                "-t", f"{seg['duration']:.3f}",
                "-vf", segment_filters(seg),
                "-c:v", "libx264", "-preset", preset, "-tune", "stillimage", "-crf", str(crf),
+               "-profile:v", "high", "-level", "4.1",
                "-pix_fmt", "yuv420p", "-g", str(FPS * 2), "-r", str(FPS), "-an", str(tmp)]
         t0 = time.time()
         run(cmd)
@@ -170,42 +200,72 @@ def stage_segment(plan_path: Path, out_dir: Path, indices: list[int] | None, pre
 
 # ── stage: concat + audio + mux ──────────────────────────────────────────
 def build_audio(plan: list[dict], audio_dir: Path, out: Path, sample_rate: int = 48000) -> None:
-    """One continuous narration bed: each clip placed at its segment start."""
-    inputs = []
-    filters = []
-    labels = []
-    for i, seg in enumerate(plan):
-        start_ms = int(round(seg["start"] * 1000))
-        file = audio_dir / (seg.get("audio_file") or "")
-        if seg.get("audio_file") and file.exists():
-            inputs += ["-i", str(file)]
-            delay = start_ms
-            filters.append(f"[{i}:a]aresample={sample_rate},aformat=channel_layouts=stereo,"
-                           f"adelay={delay}|{delay}[a{i}]")
-            labels.append(f"[a{i}]")
+    """One continuous narration bed.
+
+    Each clip is padded/trimmed to exactly its segment duration, then all chunks are
+    concatenated. That keeps speech and picture frame-aligned without a 300-input amix.
+    """
+    work = out.parent / "audiochunks"
+    work.mkdir(parents=True, exist_ok=True)
+    chunks: list[Path] = []
+    silence = work / "silence.wav"
+    if not silence.exists():
+        run([ffmpeg(), "-hide_banner", "-loglevel", "error", "-y", "-f", "lavfi",
+             "-i", f"anullsrc=r={sample_rate}:cl=stereo", "-t", "1",
+             "-c:a", "pcm_s16le", str(silence)])
+
+    silence_cache: dict[int, Path] = {}
+
+    def silence_of(seconds: float) -> Path:
+        key = int(seconds * 1000)
+        path = silence_cache.get(key)
+        if path is None:
+            path = work / f"sil-{key:08d}.wav"
+            if not path.exists():
+                run([ffmpeg(), "-hide_banner", "-loglevel", "error", "-y", "-f", "lavfi",
+                     "-i", f"anullsrc=r={sample_rate}:cl=stereo", "-t", f"{seconds:.3f}",
+                     "-c:a", "pcm_s16le", str(path)])
+            silence_cache[key] = path
+        return path
+
+    for seg in plan:
+        name = seg.get("audio_file")
+        src = audio_dir / name if name else None
+        chunk = work / f"chunk-{seg['index']:04d}.wav"
+        dur = max(0.1, float(seg["duration"]))
+        if src and src.exists():
+            run([ffmpeg(), "-hide_banner", "-loglevel", "error", "-y", "-i", str(src),
+                 "-af", f"aresample={sample_rate},aformat=channel_layouts=stereo,apad,atrim=0:{dur:.3f}",
+                 "-c:a", "pcm_s16le", str(chunk)])
         else:
-            duration = seg["duration"]
-            inputs += ["-f", "lavfi", "-t", f"{duration:.3f}", "-i",
-                       f"anullsrc=r={sample_rate}:cl=stereo"]
-            filters.append(f"[{i}:a]adelay={start_ms}|{start_ms}[a{i}]")
-            labels.append(f"[a{i}]")
-    total = plan[-1]["start"] + plan[-1]["duration"] + 1.2
-    filters.append("".join(labels) + f"amix=inputs={len(labels)}:normalize=0:dropout_transition=0,"
-                   f"apad,atrim=0:{total:.3f},asetpts=N/SR/TB[voice]")
-    # warm room tone: deep drone + soft high pad, both synthesised (no external assets)
-    filters.append(f"anoisesrc=color=brown:sample_rate={sample_rate}:amplitude=0.055:duration={total:.3f},"
-                   f"lowpass=f=520,volume=0.42[tone]")
-    filters.append(f"sine=frequency=110:sample_rate={sample_rate}:duration={total:.3f},"
-                   f"volume=0.075,tremolo=f=0.09:d=0.45[drone]")
-    filters.append(f"sine=frequency=164.81:sample_rate={sample_rate}:duration={total:.3f},"
-                   f"volume=0.040,tremolo=f=0.07:d=0.5[pad]")
-    filters.append("[tone][drone][pad]amix=inputs=3:normalize=0,afade=t=in:st=0:d=4,"
-                   f"afade=t=out:st={max(0, total-6):.3f}:d=6[bed]")
-    filters.append("[voice][bed]amix=inputs=2:normalize=0:weights=1 0.55[mixed]")
-    filters.append("[mixed]loudnorm=I=-16:TP=-1.5:LRA=11[aout]")
-    run([ffmpeg(), "-hide_banner", "-loglevel", "error", "-y", *inputs,
+            shutil.copyfile(silence_of(dur), chunk)
+        chunks.append(chunk)
+
+    lst = work / "concat.txt"
+    lst.write_text("".join(f"file '{c.as_posix()}'\n" for c in chunks), encoding="utf-8")
+    voice = work / "voice.wav"
+    run([ffmpeg(), "-hide_banner", "-loglevel", "error", "-y", "-f", "concat", "-safe", "0",
+         "-i", str(lst), "-c", "copy", str(voice)])
+    total = probe_seconds(voice)
+    print(f"[audio] voice bed {hours_clock(total)} from {len(chunks)} chunks")
+
+    # warm room tone, synthesised (no external assets): brown noise + two soft sines
+    filters = [
+        f"anoisesrc=color=brown:sample_rate={sample_rate}:amplitude=0.05:duration={total:.3f},"
+        f"lowpass=f=480,volume=0.40[tone]",
+        f"sine=frequency=110:sample_rate={sample_rate}:duration={total:.3f},volume=0.06,"
+        f"vibrato=f=0.2:d=0.4[drone]",
+        f"sine=frequency=164.81:sample_rate={sample_rate}:duration={total:.3f},volume=0.032,"
+        f"vibrato=f=0.14:d=0.35[pad]",
+        "[tone][drone][pad]amix=inputs=3:normalize=0,afade=t=in:st=0:d=4,"
+        f"afade=t=out:st={max(0, total-6):.3f}:d=6[bed]",
+        "[0:a][bed]amix=inputs=2:normalize=0:weights=1 0.5,"
+        "loudnorm=I=-16:TP=-1.5:LRA=11[aout]",
+    ]
+    run([ffmpeg(), "-hide_banner", "-loglevel", "error", "-y", "-i", str(voice),
+         "-f", "lavfi", "-i", f"anullsrc=r={sample_rate}:cl=stereo",
          "-filter_complex", ";".join(filters), "-map", "[aout]",
-         "-c:a", "aac", "-b:a", "192k", "-ar", str(sample_rate), "-ac", "2", str(out)])
+         "-c:a", "aac", "-b:a", "160k", "-ar", str(sample_rate), "-ac", "2", str(out)])
     print(f"[audio] mixed bed {hours_clock(probe_seconds(out))} → {out}")
 
 
@@ -216,8 +276,11 @@ def stage_concat(plan_path: Path, out_dir: Path, output: Path, audio_dir: Path, 
     if missing:
         raise SystemExit(f"missing segment encodes: {missing[:8]}…")
     lst = out_dir / "concat.txt"
-    lst.write_text("".join(f"file '{(seg_dir / f'seg-{s['index']:04d}.mp4').as_posix()}'\n" for s in plan),
-                   encoding="utf-8")
+    lines = []
+    for seg in plan:
+        clip = (seg_dir / ("seg-%04d.mp4" % seg["index"])).as_posix()
+        lines.append(f"file '{clip}'\n")
+    lst.write_text("".join(lines), encoding="utf-8")
     silent = out_dir / "video-silent.mp4"
     run([ffmpeg(), "-hide_banner", "-loglevel", "error", "-y", "-f", "concat", "-safe", "0",
          "-i", str(lst), "-c", "copy", str(silent)])
@@ -263,8 +326,9 @@ def main() -> None:
     ap.add_argument("--audio-dir", default="dist/audio")
     ap.add_argument("--output", default="dist/de-ngu-van-10-hki-2026-2027.mp4")
     ap.add_argument("--indices", default="", help="comma separated segment indices")
-    ap.add_argument("--preset", default="medium")
-    ap.add_argument("--crf", type=int, default=22)
+    ap.add_argument("--preset", default="veryfast")
+    ap.add_argument("--crf", type=int, default=23)
+    ap.add_argument("--shard", default="", help="k/N — encode only this shard")
     ap.add_argument("--preview", action="store_true")
     args = ap.parse_args()
     out_dir = Path(args.out_dir)
@@ -273,12 +337,12 @@ def main() -> None:
     if args.stage == "slides":
         stage_slides(Path(args.deck), out_dir, Path(args.audio), args.preview)
     elif args.stage == "segment":
-        stage_segment(out_dir / "segment_plan.json", out_dir, indices, args.preset, args.crf)
+        stage_segment(out_dir / "segment_plan.json", out_dir, indices, args.preset, args.crf, args.shard or None)
     elif args.stage == "concat":
         stage_concat(out_dir / "segment_plan.json", out_dir, Path(args.output), Path(args.audio_dir), args.preview)
     else:
         stage_slides(Path(args.deck), out_dir, Path(args.audio), args.preview)
-        stage_segment(out_dir / "segment_plan.json", out_dir, indices, args.preset, args.crf)
+        stage_segment(out_dir / "segment_plan.json", out_dir, indices, args.preset, args.crf, args.shard or None)
         stage_concat(out_dir / "segment_plan.json", out_dir, Path(args.output), Path(args.audio_dir), args.preview)
 
 

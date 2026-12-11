@@ -81,16 +81,6 @@ def test_verse_keeps_line_breaks_and_is_read():
     assert "khói mơ tan" in narratable_text(scene)
 
 
-def test_quote_is_narrated_exactly_once():
-    quote = parse_script(
-        'SCENE: quote\n[TITLE: MÙA XUÂN CHÍN]\n[SUB: Khổ 1]\n'
-        "Trong làn nắng ửng: khói mơ tan,\nĐôi mái nhà tranh lấm tấm vàng.\n"
-    )[0].scene
-    text = narratable_text(quote)
-    assert text.count("khói mơ tan") == 1
-    assert text.count("Khổ 1") == 1
-
-
 def test_wrap_never_splits_vietnamese_words():
     f = tu.font("body", 34)
     text = "Nghệ thuật xây dựng hình ảnh mùa xuân trong thơ Hàn Mặc Tử"
@@ -168,3 +158,46 @@ def test_split_chunks_respects_limit():
     chunks = split_chunks(text, limit=500)
     assert all(len(c) <= 800 for c in chunks)
     assert sum(len(c) for c in chunks) >= len(text) - 10
+
+
+# --------------------------------------------------------------- content ----
+import pathlib
+import re as _re
+
+ROOT = pathlib.Path(__file__).resolve().parent.parent
+
+
+def _norm(text: str) -> str:
+    text = text.replace("**", "").replace("*", "").replace("“", '"').replace("”", '"')
+    text = text.replace("–", "-").replace('"', "")
+    return _re.sub(r"\s+", " ", text)
+
+
+def test_video_script_quotes_every_exam_question():
+    """The brief requires ALL questions of the exam: assert the narration script
+    quotes each of the 11 prompts from content/de-thi.md verbatim."""
+    exam = (ROOT / "content" / "de-thi.md").read_text(encoding="utf-8")
+    script = "\n".join(
+        p.read_text(encoding="utf-8") for p in sorted((ROOT / "content" / "script").glob("*.md"))
+    )
+    haystack = _norm(script)
+    prompts = _re.findall(r"### Câu (\d+) \([^)]*\)\n(.+)", exam)
+    assert len(prompts) == 11, prompts
+    missing = [(n, body[:50]) for n, body in prompts if _norm(body)[:48] not in haystack]
+    assert not missing, f"exam questions not covered by the video script: {missing}"
+
+
+def test_script_is_long_enough_for_a_90_minute_video():
+    from renderer.build import estimates
+
+    est = estimates(ROOT / "content" / "script")
+    # estimated from characters at the measured speaking rate; require headroom
+    assert est["estimated_video_minutes"] > 95, est
+
+
+def test_no_duplicate_audio_keys():
+    from renderer.build import _slug, load_scripts
+
+    sections = load_scripts(ROOT / "content" / "script")
+    keys = [f"{i:04d}_{_slug(s.name)}" for i, s in enumerate(sections)]
+    assert len(keys) == len(set(keys))

@@ -1,0 +1,159 @@
+[
+  {
+    "kind": "cover",
+    "kicker": "Đề kiểm tra cuối học kỳ I",
+    "title": "Ngữ văn lớp 10 — Năm học 2026–2027",
+    "subtitle": "Toàn bộ 11 câu hỏi · Ma trận & bản đặc tả · Hướng dẫn làm bài chi tiết",
+    "meta": ["Thời gian làm bài: 90 phút", "Hình thức: Tự luận 100%", "Tổng điểm: 10,0 điểm"],
+    "min_seconds": 80,
+    "narration": "Đề kiểm tra cuối học kỳ I môn Ngữ văn lớp 10, năm học 2026 – 2027. Video này giới thiệu toàn bộ nội dung đề kiểm tra theo đúng ma trận và bản đặc tả chính thức: mười một câu hỏi, thời gian làm bài chín mươi phút, hình thức tự luận một trăm phần trăm, tổng điểm mười điểm. Hãy chuẩn bị giấy bút và cùng bắt đầu."
+  },
+  {
+    "kind": "bullets",
+    "kicker": "Tổng quan",
+    "title": "Đề kiểm tra gồm những gì?",
+    "min_seconds": 150,
+    "bullets": [
+      {"t": "Thời gian làm bài: 90 phút — Hình thức: Tự luận 100% — Thang điểm: 10,0 điểm"},
+      {"t": "Phần I — Đọc hiểu: 10 câu hỏi, 6,0 điểm (60%), phạm vi: văn bản thơ trữ tình hiện đại"},
+      {"t": "Phần II — Viết: 1 câu hỏi, 4,0 điểm (40%), bài văn nghị luận thuyết phục người khác từ bỏ một thói quen hay một quan niệm"},
+      {"t": "Phân bổ theo mức độ nhận thức: Biết 40% (4,0 điểm) — Hiểu 30% (3,0 điểm) — Vận dụng 30% (3,0 điểm)"},
+      {"t": "Câu Viết ký hiệu 1* là câu tự luận tích hợp cả ba mức độ: Biết 1,0 + Hiểu 1,0 + Vận dụng 2,0 điểm"},
+      {"t": "Video bám sát 100% tài liệu Ma trận và Bản đặc tả đề kiểm tra cuối học kỳ I năm học 2026 – 2027"}
+    ],
+    "note": "Nguồn: tài liệu MA TRẬN, BẢN ĐẶTẢ ĐỀ KIỂM TRA CUỐI HỌC KÌ I NĂM HỌC 2026 – 2027 — Môn Ngữ văn, Lớp 10."
+  },
+  {
+    "kind": "table",
+    "kicker": "Ma trận đề",
+    "title": "Ma trận đề kiểm tra (phần I của tài liệu)",
+    "min_seconds": 190,
+    "table": {
+      "headers": ["TT", "Kĩ năng", "Nội dung / Đơn vị kiến thức", "Biết", "Hiểu", "Vận dụng", "Tổng điểm"],
+      "rows": [
+        ["1", "Đọc hiểu", "Văn bản thơ trữ tình hiện đại", "6 câu (3,0đ)", "3 câu (2,0đ)", "1 câu (1,0đ)", "6,0đ (60%)"],
+        ["2", "Viết", "Thuyết phục người khác từ bỏ một thói quen hay một quan niệm", "1* (1,0đ)", "1* (1,0đ)", "1* (2,0đ)", "4,0đ (40%)"],
+        ["", "Tổng tỉ lệ %", "—", "40% (4,0đ)", "30% (3,0đ)", "30% (3,0đ)", "100% (10,0đ)"]
+      ]
+    },
+    "note": "Ký hiệu 1* ở phần Viết: câu tự luận tích hợp cả 3 mức độ nhận thức, chấm theo Hướng dẫn chấm để đảm bảo tỉ lệ chuẩn hóa 40% – 30% – 30%.",
+    "narration": "Đây là ma trận đề kiểm tra chính thức. Hàng một: kĩ năng đọc hiểu, nội dung là văn bản thơ trữ tình hiện đại, gồm sáu câu mức biết worth ba điểm, ba câu mức hiểu worth hai điểm, một câu mức vận dụng worth một điểm, tổng cộng sáu điểm, chiếm sáu mươi phần trăm đề. Hàng hai: kĩ viết, bài nghị luận thuyết phục, tích hợp ba mức, bốn điểm, chiếm bốn mươi phần trăm. Tổng cộng: mức biết bốn mươi phần trăm, mức hiểu ba mươi phần trăm, mức vận dụng ba mươi phần trăm, đúng mười điểm."
+  },
+  {
+    "kind": "table",
+    "kicker": "Danh mục câu hỏi",
+    "title": "Toàn bộ 11 câu hỏi của đề",
+    "min_seconds": 230,
+    "table": {
+      "headers": ["Câu", "Mức độ", "Điểm", "Nội dung tóm tắt"],
+      "rows": [
+        ["1", "Biết", "0,5", "Nhận biết thể thơ của bài thơ"],
+        ["2", "Biết", "0,5", "Nhận biết bố cục bài thơ"],
+        ["3", "Biết", "0,5", "Từ ngữ, hình ảnh tiêu biểu"],
+        ["4", "Biết", "0,5", "Gieo vần, ngắt nhịp, đối, biện pháp tu từ"],
+        ["5", "Biết", "0,5", "Nhân vật và đối tượng trữ tình"],
+        ["6", "Biết", "0,5", "Biểu hiện trực tiếp tình cảm, giọng điệu"],
+        ["7", "Hiểu", "0,5", "Phân tích giá trị thẩm mĩ, tác dụng biểu đạt"],
+        ["8", "Hiểu", "0,5", "Lí giải tình cảm, cảm xúc, tâm trạng"],
+        ["9", "Hiểu", "1,0", "Cảm hứng chủ đạo, chủ đề, tư tưởng, thông điệp"],
+        ["10", "Vận dụng", "1,0", "Bài học, liên hệ, rung động cá nhân"],
+        ["11", "Viết 1*", "4,0", "Bài văn nghị luận thuyết phục từ bỏ thói quen/quan niệm"]
+      ]
+    },
+    "note": "Phần I có 10 câu (Câu 1–10) · Phần II có 1 câu (Câu 11). Video tiếp theo sẽ phân tích từng câu một.",
+    "narration": "Danh mục này liệt kê toàn bộ mười một câu hỏi của đề. Câu một đến câu sáu là mức biết, mỗi câu không năm điểm. Câu bảy và câu tám mức hiểu, mỗi câu không năm điểm. Câu chín mức hiểu, một điểm. Câu mười mức vận dụng, một điểm. Và câu mười một là bài viết, bốn điểm, tích hợp ba mức độ. Hãy ghi lại danh mục này để theo dõi suốt video."
+  },
+  {
+    "kind": "bullets",
+    "kicker": "Kế hoạch làm bài",
+    "title": "Phân bổ 90 phút (khuyến nghị)",
+    "min_seconds": 150,
+    "bullets": [
+      {"t": "0 – 5 phút: Đọc toàn bộ đề, khoanh vùng từ ngữ đề bài, xác định yêu cầu từng câu"},
+      {"t": "5 – 55 phút: Làm Phần I — Đọc hiểu (10 câu, 6,0 điểm), ưu tiên câu 7 – 9 vì điểm mỗi câu lớn"},
+      {"t": "55 – 85 phút: Làm Phần II — Viết bài nghị luận (4,0 điểm): đọc đề, lập dàn ý 5 phút, viết 25 phút"},
+      {"t": "85 – 90 phút: Rà soát: kiểm tra chính tả, ký hiệu câu, bảo đảm đủ 3 phần của bài văn"}
+    ],
+    "note": "Mẹo: câu nào chưa chắc vẫn phải viết — chấm theo ý, không cho 0 điểm nếu làm hết khả năng."
+  },
+  {
+    "kind": "section",
+    "kicker": "Phần I · Đọc hiểu",
+    "title": "Văn bản thơ trữ tình hiện đại",
+    "subtitle": "10 câu hỏi · 6,0 điểm (60%) — gồm 6 câu Biết, 3 câu Hiểu, 1 câu Vận dụng",
+    "items": [
+      {"t": "Câu 1 – 6: Mức độ Biết — 3,0 điểm (mỗi câu 0,5 điểm)"},
+      {"t": "Câu 7 – 9: Mức độ Hiểu — 2,0 điểm (0,5 + 0,5 + 1,0)"},
+      {"t": "Câu 10: Mức độ Vận dụng — 1,0 điểm"}
+    ],
+    "min_seconds": 120
+  },
+  {
+    "kind": "bullets",
+    "kicker": "Bản đặc tả · Đọc hiểu",
+    "title": "Mức độ Biết — yêu cầu nhận biết",
+    "min_seconds": 170,
+    "bullets": [
+      {"t": "Nhận biết được thể thơ, bố cục của bài thơ trữ tình hiện đại"},
+      {"t": "Nhận biết được từ ngữ, hình ảnh tiêu biểu, cách gieo vần, ngắt nhịp, đối và các biện pháp tu từ được sử dụng trong bài thơ"},
+      {"t": "Xác định được nhân vật trữ tình (chủ thể trữ tình) và đối tượng trữ tình trong bài thơ"},
+      {"t": "Nhận biết được những biểu hiện trực tiếp của tình cảm, cảm xúc, giọng điệu của nhân vật trữ tình"}
+    ],
+    "note": "Đây chính là 4 chỉ báo của mức Biết, được cụ thể hóa thành 6 câu hỏi (Câu 1 – 6).",
+    "narration": "Bản đặc tả mức biết nêu bốn yêu cầu. Thứ nhất, nhận biết thể thơ và bố cục. Thứ hai, nhận biết từ ngữ, hình ảnh tiêu biểu, cách gieo vần, ngắt nhịp, đối và biện pháp tu từ. Thứ ba, xác định nhân vật trữ tình và đối tượng trữ tình. Thứ tư, nhận biết những biểu hiện trực tiếp của tình cảm, cảm xúc, giọng điệu. Bốn chỉ báo này được cụ thể hóa thành sáu câu hỏi, từ câu một đến câu sáu."
+  },
+  {
+    "kind": "bullets",
+    "kicker": "Bản đặc tả · Đọc hiểu",
+    "title": "Mức độ Hiểu — yêu cầu lí giải, đánh giá",
+    "min_seconds": 170,
+    "bullets": [
+      {"t": "Phân tích và đánh giá được giá trị thẩm mĩ, tác dụng biểu đạt của một số yếu tố nghệ thuật đặc sắc trong thơ: từ ngữ, hình ảnh, vần, nhịp, đối, các biện pháp tu từ"},
+      {"t": "Lí giải được tình cảm, cảm xúc, tâm trạng của nhân vật trữ tình thể hiện qua ngôn từ, hình ảnh thơ"},
+      {"t": "Nêu được cảm hứng chủ đạo, chủ đề, tư tưởng và thông điệp mà tác giả muốn gửi gắm qua bài thơ"}
+    ],
+    "note": "Đáp ứng 3 chỉ báo của mức Hiểu → Câu 7, 8, 9.",
+    "narration": "Mức hiểu gồm ba yêu cầu. Một, phân tích và đánh giá giá trị thẩm mĩ, tác dụng biểu đạt của các yếu tố nghệ thuật đặc sắc trong thơ. Hai, lí giải tình cảm, cảm xúc, tâm trạng của nhân vật trữ tình qua ngôn từ và hình ảnh. Ba, nêu cảm hứng chủ đạo, chủ đề, tư tưởng, thông điệp mà tác giả gửi gắm. Ba chỉ báo này tương ứng với câu bảy, câu tám và câu chín."
+  },
+  {
+    "kind": "bullets",
+    "kicker": "Bản đặc tả · Đọc hiểu",
+    "title": "Mức độ Vận dụng — yêu cầu liên hệ, sáng tạo",
+    "min_seconds": 180,
+    "bullets": [
+      {"t": "Rút ra được bài học về cách nghĩ, cách ứng xử hoặc thông điệp có ý nghĩa đối với bản thân từ nội dung bài thơ"},
+      {"t": "Liên hệ, so sánh được điểm gần gũi về nội dung hoặc cách biểu đạt cảm xúc giữa bài thơ trong đề với một tác phẩm thơ đã học (trong Bài 2: Vẻ đẹp của thơ ca)"},
+      {"t": "Bày tỏ được sự rung động, quan điểm cá nhân trước vẻ đẹp của thiên nhiên, con người, cuộc sống được gợi ra từ tác phẩm"}
+    ],
+    "note": "Ba yêu cầu tích hợp trong 1 câu duy nhất — Câu 10 (1,0 điểm).",
+    "narration": "Mức vận dụng có ba yêu cầu, tích hợp trong đúng một câu, câu mười, worth một điểm. Một, rút bài học về cách nghĩ, cách ứng xử hoặc thông điệp có ý nghĩa với bản thân. Hai, liên hệ so sánh với một tác phẩm thơ đã học trong bài hai, vẻ đẹp của thơ ca. Ba, bày tỏ sự rung động và quan điểm cá nhân trước vẻ đẹp thiên nhiên, con người, cuộc sống. Câu này đòi hỏi năng lực sáng tạo và liên hệ của các em."
+  },
+  {
+    "kind": "bullets",
+    "kicker": "Bản đặc tả · Viết",
+    "title": "Câu 11 — cấu trúc và yêu cầu mức Biết, Hiểu",
+    "min_seconds": 180,
+    "bullets": [
+      {"t": "Biết — Xác định đúng vấn đề nghị luận liên quan đến tuổi trẻ (một thói quen hoặc một quan niệm cần từ bỏ, điều chỉnh trong đời sống giới trẻ hiện nay)"},
+      {"t": "Biết — Xác định rõ mục đích nghị luận (thuyết phục người đọc, người trẻ từ bỏ thói quen hay quan niệm chưa phù hợp) và đối tượng hướng tới"},
+      {"t": "Biết — Đảm bảo cấu trúc 3 phần: Mở bài, Thân bài, Kết bài của bài văn nghị luận xã hội"},
+      {"t": "Hiểu — Triển khai vấn đề thành hệ thống luận điểm rõ ràng: trình bày biểu hiện, phân tích lí do cần từ bỏ, đề xuất cách từ bỏ"},
+      {"t": "Hiểu — Kết hợp chặt chẽ giữa lí lẽ sắc bén và bằng chứng thực tiễn tiêu biểu, xác thực, gần gũi với đời sống tuổi trẻ"},
+      {"t": "Hiểu — Bảo đảm tính mạch lạc, liên kết giữa câu và đoạn; diễn đạt đúng chuẩn chính tả, dùng từ, ngữ pháp tiếng Việt"}
+    ],
+    "narration": "Phần viết gồm câu mười một, worth bốn điểm. Ở mức biết, thí sinh phải xác định đúng vấn đề nghị luận liên quan đến tuổi trẻ, xác định mục đích và đối tượng thuyết phục, và bảo đảm cấu trúc ba phần. Ở mức hiểu, phải triển khai hệ thống luận điểm gồm biểu hiện, lí do cần từ bỏ và cách từ bỏ, kết hợp lí lẽ với bằng chứng thực tiễn, và bảo đảm mạch lạc, chính tả, ngữ pháp đúng."
+  },
+  {
+    "kind": "bullets",
+    "kicker": "Bản đặc tả · Viết",
+    "title": "Câu 11 — yêu cầu mức Vận dụng và ghi chú",
+    "min_seconds": 180,
+    "bullets": [
+      {"t": "Vận dụng — Lựa chọn giọng điệu thuyết phục phù hợp: cảm thông, hiểu biết về nguyên nhân dẫn đến thói quen, quan niệm; tôn trọng đối tượng, tránh hô hào chung chung hay áp đặt"},
+      {"t": "Vận dụng — Nêu bằng chứng tích cực mang tính khích lệ, động viên; dự đoán và hóa giải tâm lí e ngại của người nghe"},
+      {"t": "Vận dụng — Vận dụng linh hoạt yếu tố biểu cảm, miêu tả, tự sự và biện pháp tu từ để tăng sức hấp dẫn, truyền cảm hứng; thể hiện suy nghĩ độc lập, góc nhìn sáng tạo, cá tính của người viết"},
+      {"t": "Ghi chú: Ký hiệu 1* nghĩa là câu tự luận tích hợp cả 3 mức — Biết 1,0 điểm + Hiểu 1,0 điểm + Vận dụng 2,0 điểm, chấm theo tiêu chí cụ thể trong Hướng dẫn chấm"}
+    ],
+    "narration": "Ở mức vận dụng của câu viết, thí sinh phải chọn giọng điệu thuyết phục phù hợp, cảm thông và tôn trọng người nghe, không hô hào áp đặt. Phải nêu bằng chứng tích cực, dự đoán và hóa giải tâm lí e ngại. Phải vận dụng linh hoạt biểu cảm, miêu tả, tự sự và biện pháp tu từ, thể hiện suy nghĩ độc lập và cá tính. Ghi chú quan trọng: ký hiệu một sao nghĩa là câu tích hợp ba mức, chấm riêng: biết một điểm, hiểu một điểm, vận dụng hai điểm."
+  }
+]

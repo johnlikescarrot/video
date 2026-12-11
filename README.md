@@ -1,57 +1,57 @@
-# Video ôn tập Ngữ văn 10 — cuối học kì I (2026–2027)
+# Video ôn tập Ngữ văn 10 · Cuối học kì I · 2026–2027
 
-Kho này dùng GitHub Actions để dựng video luyện tập dựa trên **ma trận và bản đặc tả** trong `MA TRẬN CUỐI HKI NGỮ VĂN 10 NĂM 2026-2027.docx`.
+Pipeline tạo **video bài giảng dài hơn 90 phút** cho đề kiểm tra cuối học kì I môn Ngữ văn
+lớp 10, bám sát ma trận trong `MA TRẬN CUỐI HKI NGỮ VĂN 10 NĂM 2026-2027.docx`.
 
-> **Giới hạn nguồn:** DOCX chỉ có ma trận/bản đặc tả; không có bài thơ đọc hiểu, nguyên văn đề thi hay hướng dẫn chấm chi tiết. Video chính vì vậy dùng một đề luyện tập mô phỏng do dự án biên soạn — **không phải đề chính thức**. Nội dung có 10 câu đọc hiểu và một bài viết tích hợp ba mức độ; xem `content/exam.json` và [`docs/ngu-van-10/ma-tran-va-ban-dac-ta.md`](docs/ngu-van-10/ma-tran-va-ban-dac-ta.md) để biết cách đối chiếu.
+## Video có gì
 
-## Video chính: bài luyện tập dài 2 giờ 30 phút
+| Phần | Nội dung |
+|---|---|
+| Chương 1 | Cách học với video dài, ba quy tắc, lộ trình thời gian |
+| Chương 2 | Đọc ma trận – bản đặc tả, hai bảng điểm, phân bổ 90 phút |
+| Chương 3 | Sáu kỹ năng đọc hiểu thơ trữ tình hiện đại |
+| Chương 4 | Ngữ liệu thơ và **toàn bộ 11 câu hỏi** của đề |
+| Chương 5–15 | Mỗi câu: đề bài → 4 bước làm → phân tích sâu → phòng luyện tập có đồng hồ → đáp án – lỗi thường gặp |
+| Chương 16 | Tự rà soát, đối chiếu thang điểm, lời kết |
 
-Workflow **Build Vietnamese Literature Study Video** dùng `scripts/build_video.py` để tạo MP4 1920×1080, 24 fps, theo bố cục editorial ấm. Video có 70 cảnh: giới thiệu, toàn bộ yêu cầu đề, **đúng 90 phút làm bài**, rồi phần tự thử, gợi ý trả lời và phòng luyện viết. Không có nhạc nền; trong phần làm bài khung hình giữ tĩnh và bộ đếm cập nhật để người học làm trên giấy.
+Mọi câu hỏi đều xuất hiện **nguyên văn** trên màn hình và trong lời đọc.
 
-- **Mục tiêu storyboard:** 150 phút 45 giây (2 giờ 30 phút 45 giây). Đây là thời lượng dự kiến theo lịch cảnh, không phải số đo MP4.
-- Khi render, `ffprobe` đo thời lượng tệp thật; bước dựng sẽ dừng nếu thời lượng lệch khỏi storyboard hoặc video đầy đủ không vượt 90 phút. Số đo và SHA-256 được ghi trong `manifest.json`.
-- Câu hỏi, bài thơ và gợi ý là nội dung mô phỏng vì DOCX không cung cấp đề gốc.
+## Cấu trúc repo
 
-### Dựng qua Actions
-
-1. Mở **Actions → Build Vietnamese Literature Study Video → Run workflow**.
-2. Để `preview=false` để dựng bản đầy đủ; đặt `preview=true` để tạo smoke preview khoảng 72 giây.
-3. Tải artifact `ngu-van-10-study-video` (hoặc `ngu-van-10-study-preview`). Artifact gồm MP4, manifest, bản đề, gợi ý đáp án và mốc chương; lưu tối đa 90 ngày.
-
-Workflow đầy đủ cũng tự chạy khi thay đổi nội dung hoặc mã dựng được đưa vào `main`. MP4 và tệp build nằm ngoài Git.
-
-## Các pipeline khác trong kho
-
-Một bộ dựng có thuyết minh (`renderer/`, edge-TTS) và một bộ dựng mô phỏng 120 phút (`scripts/render_video.py`) đã được giữ lại từ các PR trước. Chúng là pipeline riêng, không được dùng để thay thế số đo hoặc artifact của video chính ở trên. Để tránh nhiều bản dựng dài chạy cùng lúc, hai workflow này chỉ chạy khi được gọi thủ công; workflow kiểm tra nhanh vẫn chạy trên PR.
-
-Nghiên cứu OpenDesign được ghi tại [`docs/open-design-research.md`](docs/open-design-research.md), cùng phần tổng hợp ngắn tại [`docs/research-open-design.md`](docs/research-open-design.md).
+```
+content/exam.json          đề, ngữ liệu, đáp án, rubric (một nguồn sự thật)
+content/teaching.json      kịch bản giảng cho từng câu (mở bài, 4 bước, phân tích sâu)
+content/chapters/*.md      DSL chương → sinh slide + lời đọc
+scripts/theme.py           palette, font, layout primitives (paper + ink)
+scripts/slides.py          12 layout slide 1920×1080 (Pillow, tất định)
+scripts/plan.py            DSL → dist/deck.json (slide + narration song song)
+scripts/tts.py             edge-tts vi-VN → dist/audio/*.mp3 + manifest
+scripts/render.py          slide → segment MP4 → concat → mix audio → mux
+tests/                     hợp đồng nội dung + render mọi layout
+```
 
 ## Chạy cục bộ
 
-Cần Python 3.12+, Pillow, FFmpeg/ffprobe và font Noto Sans hoặc DejaVu có hỗ trợ tiếng Việt.
-
 ```bash
-python -m pip install -r scripts/requirements.txt
-python scripts/validate_content.py
-python -m unittest discover -s tests -v
-python scripts/build_video.py --scale 0.001 --preview  # smoke MP4
-python scripts/build_video.py                         # bản đầy đủ
+python3 -m pip install -r requirements.txt
+python3 -m unittest discover -s tests -v
+python3 scripts/plan.py
+python3 scripts/tts.py --jobs 4
+python3 scripts/render.py all --preset medium
 ```
 
-Đầu ra mặc định nằm trong `output/`:
+Trên GitHub Actions, `.github/workflows/build-video.yml` chạy song song: dựng slide → encode
+segment theo shard → ghép và mux, rồi upload artifact và GitHub Release.
 
-- `final_video.mp4` — H.264, 1920×1080, 24 fps.
-- `manifest.json` — thời lượng MP4 thực đo, nguồn, thông số video và SHA-256.
-- `de-thi.md`, `goi-y-dap-an.md` — tài liệu để in hoặc tự đối chiếu.
-- `chapters.txt` — mốc thời gian theo từng phần.
+## Đồng bộ nội dung – lời đọc
 
-## Mã nguồn chính
+Slide thứ N luôn được đọc bởi clip thứ N, nên không thể lệch tiếng và hình. Test
+`tests/test_content.py` chặn mọi thay đổi phá vỡ hợp đồng này hoặc làm lệch ma trận
+(6 câu Biết = 3,0 · 3 câu Hiểu = 2,0 · 1 câu Vận dụng = 1,0 · Viết = 4,0).
 
-| Đường dẫn | Vai trò |
-|---|---|
-| `content/exam.json` | Đề mô phỏng, ma trận, gợi ý và lịch video |
-| `scripts/build_video.py` | Dựng cảnh 1080p, MP4, manifest, bản đề và đáp án |
-| `scripts/validate_content.py` | Kiểm tra nguồn, số câu, điểm và lịch 90 phút |
-| `scripts/render_exam.py` | Entry point tương thích, chuyển tiếp đến bộ dựng hiện tại |
-| `.github/workflows/` | Render video chính và kiểm tra nhanh |
-| `design-systems/ngu-van-10/` | Design tokens từ pipeline đã có trong repo |
+## Ghi chú học thuật
+
+Tài liệu nguồn là **ma trận và bản đặc tả**, không kèm đề chính thức. Đề và ngữ liệu thơ
+trong video là bản biên soạn mới, tuân thủ đúng các con số của ma trận. Ngữ liệu thơ là văn
+bản hư cấu phục vụ luyện tập. Xem `docs/open-design-research.md` để biết các nguyên tắc
+thiết kế lấy từ OpenDesign.
