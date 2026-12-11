@@ -3,8 +3,9 @@
 # MỞ ĐẦU — Cách dùng video này và cách đọc một bài thơ trữ tình
 
 ## [cover] Ôn tập Ngữ văn 10 — Cuối học kì I
+@marks: Năm học 2026 – 2027 · Tự luận 100% · 90 phút
 Chào các em. Chúng ta bắt đầu buổi ôn tập cuối học kì Một, môn Ngữ văn lớp Mười, năm học hai nghìn không trăm hai mươi sáu, hai nghìn không trăm hai mươi bảy.
-Đây là bản hướng dẫn giải trọn vẹn đề kiểm tra cuối học kì, thời gian làm bài chín mươi phút, hình thức tự luận một trăm phần trăm.
+Đây là bản hướng dẫn giải trọn vẹn đề kiểm tra cuối học kì Một, năm học hai nghìn không trăm hai mươi sáu đến hai nghìn không trăm hai mươi bảy. Thời gian làm bài là chín mươi phút, hình thức tự luận một trăm phần trăm.
 Trong hơn chín mươi phút tới, chúng ta sẽ đi qua từng câu một: mười câu đọc hiểu trên văn bản thơ Mùa xuân nho nhỏ của Thanh Hải, và một câu viết nghị luận bốn điểm.
 Với mỗi câu, em sẽ nghe ba bước. Bước một: đề bài nói gì, và đề đang hỏi ở mức độ tư duy nào. Bước hai: dàn ý trả lời, tức là những ý bắt buộc phải có. Bước ba: cách trình bày và cách tự chấm theo thang điểm của giáo viên.
 Em hãy chuẩn bị giấy, bút, và cuốn sách giáo khoa Ngữ văn Mười, tập một. Chúng ta sẽ dừng đủ lâu ở mỗi trang để em chép được ý chính.

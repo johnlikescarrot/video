@@ -280,7 +280,7 @@ def main() -> int:
     ap.add_argument("--min-minutes", type=float, default=95.0)
     ap.add_argument("--crf", type=int, default=27)
     ap.add_argument("--preset", default="veryfast")
-    ap.add_argument("--hold", type=float, default=4.0, help="silent hold seconds per page")
+    ap.add_argument("--hold", type=float, default=6.5, help="silent hold seconds per page")
     ap.add_argument("--limit-pages", type=int, default=0, help="debug: render only N pages")
     ap.add_argument("--no-music", action="store_true")
     ap.add_argument("--report", default=str(OUT / "build_report.json"))

@@ -18,7 +18,7 @@ Câu mười là câu Vận dụng duy nhất của phần đọc hiểu, một 
   - Giá trị của một con người không nằm ở độ lớn của việc mình làm, mà ở sự chân thành và bền bỉ của việc ấy.
   - Mỗi người chỉ có một phần nhỏ, nhưng phần nhỏ ấy là không thể thay thế trong cái chung.
   - Cần nhìn thấy cái đẹp bình dị quanh mình trước khi nói đến những điều lớn lao.
-- Bài học về cách ứng xử:
+- Bài học về cách nghĩ, cách ứng xử: cách ứng xử với thời gian, với người khác và với chính mình.
   - Sống có ích một cách lặng lẽ, không cần phô trương.
   - Biết ơn những người đang âm thầm làm nên mùa xuân chung.
   - Dùng thời gian của mình một cách có ý thức, vì thời gian là thứ không lấy lại được.

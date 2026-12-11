@@ -1,0 +1,189 @@
+name: Build Ngữ văn 10 final video (>90 min)
+
+# Pipeline for the exam-revision film:
+#   narration -> slides -> segments -> concat -> music bed -> mp4 + srt + chapters
+#
+# Design notes
+# ------------
+# * The previous attempt in this repo hung for 11 minutes on a single TTS
+#   provider and then failed. Here narration is a *chain*: neural TTS when the
+#   network and provider are available, otherwise a deterministic offline
+#   prosody renderer. Either way the job produces a complete film, and the
+#   chosen provider is printed and stored in the artifact manifest.
+# * Rendering is CPU bound (~0.3 s/page including encode), so a 90+ minute film
+#   at 1080p25 fits comfortably in the job timeout.
+# * The duration gate is a hard step: the build fails if the film is not
+#   longer than 90 minutes.
+
+on:
+  workflow_dispatch:
+    inputs:
+      min_minutes:
+        description: "Minimum film length in minutes (must be > 90)"
+        default: "95"
+        required: false
+      crf:
+        description: "x264 CRF (higher = smaller file, lower quality)"
+        default: "27"
+        required: false
+      narration_mode:
+        description: "auto | offline (offline skips all network TTS)"
+        default: "auto"
+        required: false
+      publish_release:
+        description: "Publish the MP4 as a GitHub Release asset"
+        type: boolean
+        default: true
+  push:
+    branches: [main]
+    paths:
+      - "content/**"
+      - "scripts/**"
+      - "design/**"
+      - "assets/fonts/**"
+      - ".github/workflows/build-ngu-van-video.yml"
+  pull_request:
+    branches: [main]
+    paths:
+      - "content/**"
+      - "scripts/**"
+      - "design/**"
+      - ".github/workflows/build-ngu-van-video.yml"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: ngu-van-video-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  validate:
+    name: Validate content + contracts
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - name: Install test deps
+        run: python -m pip install -q Pillow PyYAML
+      - name: Contract + coverage tests
+        run: python -m unittest discover -s tests -v
+
+  build:
+    name: Render film
+    needs: validate
+    runs-on: ubuntu-latest
+    timeout-minutes: 300
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - name: Install ffmpeg + fonts
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq ffmpeg fonts-dejavu-core
+          ffmpeg -version | head -1
+          # The film ships its own fonts (assets/fonts) in the repo so the
+          # typography is identical locally and in CI; no system font needed.
+
+      - name: Install Python deps
+        run: |
+          python -m pip install --upgrade pip
+          python -m pip install -q Pillow PyYAML numpy
+          python -m pip install -q edge-tts || echo "edge-tts unavailable; offline renderer will be used"
+
+      - name: Check exam coverage (11 questions + duration projection)
+        run: python scripts/check_coverage.py --min-minutes 90
+
+      - name: Render narration
+        env:
+          NARRATION_MODE: ${{ inputs.narration_mode || 'auto' }}
+        run: |
+          set -o pipefail
+          # Bounded: if a neural provider stalls, build_narration falls back
+          # on its own; this timeout is the outer safety net.
+          timeout 45m python scripts/build_narration.py | tee narration.log
+          python - <<'PY'
+          import json, pathlib
+          m = json.loads(pathlib.Path("output/audio/manifest.json").read_text())
+          print(f"narration provider: {m['provider']} · {m['total_seconds']/60:.1f} min")
+          pathlib.Path("output/narration-provider.txt").write_text(m["provider"] + "\n")
+          PY
+
+      - name: Build video
+        run: |
+          set -o pipefail
+          python scripts/build_video.py \
+            --min-minutes ${{ inputs.min_minutes || 95 }} \
+            --crf ${{ inputs.crf || 27 }} \
+            --hold 6.5 | tee render.log
+
+      - name: Emit subtitles + chapters
+        run: python scripts/build_subtitles.py
+
+      - name: Enforce >90 minute duration
+        run: |
+          DUR=$(ffprobe -v error -show_entries format=duration \
+            -of default=noprint_wrappers=1:nokey=1 output/de-ngu-van-10-hki-2026-2027.mp4)
+          python - "$DUR" <<'PY'
+          import sys
+          dur = float(sys.argv[1])
+          print(f"duration: {dur/60:.2f} min ({dur:.0f} s)")
+          if dur <= 90 * 60:
+              raise SystemExit("FAIL: film is not longer than 90 minutes")
+          print("OK: film is longer than 90 minutes")
+          PY
+
+      - name: Probe output streams
+        run: |
+          ffprobe -v error -show_entries \
+            stream=codec_name,width,height,r_frame_rate,sample_rate,channels \
+            -of compact output/de-ngu-van-10-hki-2026-2027.mp4
+
+      - name: Copy a proof thumbnail
+        run: |
+          ffmpeg -y -v error -ss 00:00:07 -i output/de-ngu-van-10-hki-2026-2027.mp4 \
+            -frames:v 1 -vf scale=1280:-2 output/thumbnail.png
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: ngu-van-10-hki-video
+          path: |
+            output/de-ngu-van-10-hki-2026-2027.mp4
+            output/subtitles.srt
+            output/chapters-youtube.txt
+            output/build_report.json
+            output/audio/manifest.json
+            output/thumbnail.png
+          retention-days: 30
+          compression-level: 0
+
+      - name: Publish GitHub Release
+        if: github.event_name == 'workflow_dispatch' && inputs.publish_release
+        uses: softprops/action-gh-release@v2
+        with:
+          tag_name: ngu-van-10-hki-2026-2027-video
+          name: "Ngữ văn 10 — Video ôn tập cuối HKI 2026–2027 (>90 phút)"
+          body: |
+            Video ôn tập và giải trọn vẹn **đề kiểm tra cuối học kì I môn Ngữ văn
+            lớp 10, năm học 2026–2027** (tự luận 100%, 90 phút làm bài).
+
+            - **11/11 câu hỏi**: 10 câu đọc hiểu trên *Mùa xuân nho nhỏ* (Thanh Hải)
+              + 1 bài viết nghị luận thuyết phục (4 điểm).
+            - Mỗi câu có: đề bài, dàn ý trả lời, thang điểm, và lỗi thường gặp.
+            - Kèm bài văn mẫu hoàn chỉnh, phần bài thi viết liền mạch, phụ đề SRT
+              và danh sách chương.
+            - Thời lượng: hơn 90 phút (kiểm tra tự động trong CI).
+          files: |
+            output/de-ngu-van-10-hki-2026-2027.mp4
+            output/subtitles.srt
+            output/chapters-youtube.txt
+          fail_on_unmatched_files: true

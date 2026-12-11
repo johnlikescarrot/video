@@ -193,7 +193,8 @@ def render_cover(page: Page, page_no: int, total: int) -> Image.Image:
             y += T.line_height(fb, 1.45)
     # bottom meta rail
     fm = T.font(T.BODY_MEDIUM, 24 * C.SS)
-    C.letterspaced(draw, (x * C.SS, (P.STAGE_H - 150) * C.SS), "NĂM HỌC 2026 – 2027  ·  TỰ LUẬN 100%  ·  90 PHÚT",
+    meta = page.marks or "NĂM HỌC 2026 – 2027  ·  TỰ LUẬN 100%  ·  90 PHÚT"
+    C.letterspaced(draw, (x * C.SS, (P.STAGE_H - 150) * C.SS), meta.upper(),
                    fm, (176, 164, 148), tracking=0.12 * fm.size)
     return C.finish(C.apply_paper(img))
 
