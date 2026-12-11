@@ -1,21 +1,57 @@
-# Video luyện tập Ngữ văn 10 · HKI 2026–2027
+# Video ôn tập Ngữ văn 10 · Cuối học kì I · 2026–2027
 
-Một video trình chiếu đề luyện tập bằng tiếng Việt, dựng bằng Python/Pillow + FFmpeg và xuất bản dưới dạng GitHub Actions artifact. MP4 cuối dài **100 phút**: 2 phút mở đầu, đúng 90 phút làm bài theo khung thời gian gợi ý, và 8 phút tự rà soát sau giờ làm bài. Khung hình 1280×720, 15 fps, có bộ đếm ngược và thanh tiến độ cho từng phần; nội dung đề hiện trên các thẻ chữ tương phản cao, tối ưu cho trình chiếu.
+Pipeline tạo **video bài giảng dài hơn 90 phút** cho đề kiểm tra cuối học kì I môn Ngữ văn
+lớp 10, bám sát ma trận trong `MA TRẬN CUỐI HKI NGỮ VĂN 10 NĂM 2026-2027.docx`.
 
-## Lưu ý về nguồn đề
+## Video có gì
 
-Tài liệu DOCX trong kho là **ma trận và bản đặc tả**, không chứa đề chính thức, bài thơ ngữ liệu hay nguyên văn các câu hỏi. Vì vậy video này biên soạn một **đề luyện tập mới** bám số lượng câu, mức độ nhận thức, điểm số và kiểu bài viết trong ma trận; không khẳng định là đề thi chính thức hoặc tái tạo những câu hỏi không có trong tài liệu nguồn. Bài thơ cũng là ngữ liệu nguyên tác biên soạn cho bản luyện tập.
+| Phần | Nội dung |
+|---|---|
+| Chương 1 | Cách học với video dài, ba quy tắc, lộ trình thời gian |
+| Chương 2 | Đọc ma trận – bản đặc tả, hai bảng điểm, phân bổ 90 phút |
+| Chương 3 | Sáu kỹ năng đọc hiểu thơ trữ tình hiện đại |
+| Chương 4 | Ngữ liệu thơ và **toàn bộ 11 câu hỏi** của đề |
+| Chương 5–15 | Mỗi câu: đề bài → 4 bước làm → phân tích sâu → phòng luyện tập có đồng hồ → đáp án – lỗi thường gặp |
+| Chương 16 | Tự rà soát, đối chiếu thang điểm, lời kết |
 
-## Cấu trúc đề và thời lượng
+Mọi câu hỏi đều xuất hiện **nguyên văn** trên màn hình và trong lời đọc.
 
-- Đọc hiểu: 10 câu / 6 điểm — 6 câu nhận biết (3 điểm), 3 câu thông hiểu (2 điểm: 0,5 + 0,5 + 1), 1 câu vận dụng (1 điểm).
-- Viết: 1 bài nghị luận thuyết phục từ bỏ thói quen trì hoãn / 4 điểm, tích hợp ba mức độ.
-- Thời gian làm bài: 8 phút đọc ngữ liệu + 43 phút cho phần đọc hiểu + 47 phút viết = 90 phút. Cộng phần mở đầu và tự rà soát: 100 phút tổng cộng.
+## Cấu trúc repo
 
-## Tạo video
+```
+content/exam.json          đề, ngữ liệu, đáp án, rubric (một nguồn sự thật)
+content/teaching.json      kịch bản giảng cho từng câu (mở bài, 4 bước, phân tích sâu)
+content/chapters/*.md      DSL chương → sinh slide + lời đọc
+scripts/theme.py           palette, font, layout primitives (paper + ink)
+scripts/slides.py          12 layout slide 1920×1080 (Pillow, tất định)
+scripts/plan.py            DSL → dist/deck.json (slide + narration song song)
+scripts/tts.py             edge-tts vi-VN → dist/audio/*.mp3 + manifest
+scripts/render.py          slide → segment MP4 → concat → mix audio → mux
+tests/                     hợp đồng nội dung + render mọi layout
+```
 
-- **Actions → Render Vietnamese literature exam video → Run workflow** để kết xuất MP4 đầy đủ. Có thể chọn `preview=true` để tạo bản kiểm tra ngắn.
-- Kết quả nằm ở artifact `ngu-van-10-hki-2026-2027-video` (hoặc `ngu-van-10-preview`) trong lần chạy Actions; tải artifact về để xem MP4.
-- Chạy cục bộ: cần Python 3.12+, Pillow, FFmpeg và font Noto Sans; sau đó `python -m unittest discover -s tests -v` rồi `python scripts/render_exam.py`.
+## Chạy cục bộ
 
-Bộ dựng tạo các phân đoạn độc lập rồi ghép không mã hóa lại, để giữ thời lượng chính xác và tránh giữ toàn bộ video 100 phút trong RAM. Thời lượng theo đồng hồ trình phát là xấp xỉ 100 phút.
+```bash
+python3 -m pip install -r requirements.txt
+python3 -m unittest discover -s tests -v
+python3 scripts/plan.py
+python3 scripts/tts.py --jobs 4
+python3 scripts/render.py all --preset medium
+```
+
+Trên GitHub Actions, `.github/workflows/build-video.yml` chạy song song: dựng slide → encode
+segment theo shard → ghép và mux, rồi upload artifact và GitHub Release.
+
+## Đồng bộ nội dung – lời đọc
+
+Slide thứ N luôn được đọc bởi clip thứ N, nên không thể lệch tiếng và hình. Test
+`tests/test_content.py` chặn mọi thay đổi phá vỡ hợp đồng này hoặc làm lệch ma trận
+(6 câu Biết = 3,0 · 3 câu Hiểu = 2,0 · 1 câu Vận dụng = 1,0 · Viết = 4,0).
+
+## Ghi chú học thuật
+
+Tài liệu nguồn là **ma trận và bản đặc tả**, không kèm đề chính thức. Đề và ngữ liệu thơ
+trong video là bản biên soạn mới, tuân thủ đúng các con số của ma trận. Ngữ liệu thơ là văn
+bản hư cấu phục vụ luyện tập. Xem `docs/open-design-research.md` để biết các nguyên tắc
+thiết kế lấy từ OpenDesign.
