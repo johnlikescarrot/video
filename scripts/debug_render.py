@@ -15,8 +15,6 @@ from playwright.sync_api import sync_playwright
 def main() -> int:
     from build import load_content
     meta, sections, slides = load_content()
-    data = {"slides": slides}
-    slides = data["sections"][0]["slides"]
     with sync_playwright() as p:
         browser = p.chromium.launch(args=["--no-sandbox", "--disable-dev-shm-usage"])
         page = browser.new_page(viewport={"width": 1920, "height": 1080}, device_scale_factor=1)
