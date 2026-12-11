@@ -1,8 +1,10 @@
+# Rendered videos and temporary render outputs
+/dist/
+*.mp4
 build/
-dist/
 models/
 __pycache__/
-*.pyc
+*.py[cod]
 .venv/
 .pytest_cache/
 .ruff_cache/
