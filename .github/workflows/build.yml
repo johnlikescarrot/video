@@ -86,12 +86,16 @@ jobs:
       - name: Build plan
         run: python3 pipelines/build_scenes.py | tee plan-summary.json
 
-      - name: Cache stills
+      - name: Restore content-hashed caches
         uses: actions/cache@v4
         with:
-          path: .cache/stills
-          key: stills-${{ hashFiles('content/scenes/*.yaml', 'pipelines/palette/*.py', 'assets/fonts/*.ttf') }}
-          restore-keys: stills-
+          path: |
+            .cache/stills
+            output/audio
+            .cache/audio_meta.json
+          key: ink-lua-${{ hashFiles('content/**', 'pipelines/**', 'assets/fonts/*.ttf') }}
+          restore-keys: |
+            ink-lua-
 
       - name: Render stills
         run: python3 pipelines/render_stills.py --jobs 4
@@ -102,6 +106,16 @@ jobs:
 
       - name: Synthesize narration
         run: python3 pipelines/tts.py --voice "$TTS_VOICE" --rate "$TTS_RATE"
+
+      - name: Persist narration cache
+        uses: actions/cache/save@v4
+        if: always()
+        with:
+          path: |
+            .cache/stills
+            output/audio
+            .cache/audio_meta.json
+          key: ink-lua-${{ hashFiles('content/**', 'pipelines/**', 'assets/fonts/*.ttf') }}
 
       - name: Assemble chapters
         run: python3 pipelines/assemble.py
