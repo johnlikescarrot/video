@@ -157,6 +157,16 @@ say: |
   Cuối cùng, một bí quyết không nằm trong sách giáo khoa nào: hãy học Văn bằng trải nghiệm sống. Mỗi ngày, hãy dừng lại hai phút trước một vẻ đẹp nhỏ bé quanh em, một vạt nắng trên sân trường, tiếng mưa trên mái hiên, nụ cười của người bạn thân, và thử mô tả nó trong đầu bằng đúng ba câu văn.
   Bài tập tưởng như giản dị ấy nuôi dưỡng đồng thời hai năng lực: năng lực cảm thụ cái đẹp, để em đọc thơ sâu hơn, và năng lực ngòi bút, để em viết thuyết phục hơn. Văn chương, suy cho cùng, là cách con người sống trọn vẹn hơn với từng khoảnh khắc đời thường.
 
+=== checklist
+title: Ba câu hỏi tự hỏi trước khi bắt đầu
+label: KHỞI ĐỘNG TƯ DUY
+item: Thế mạnh của em là phân tích hay nghị luận?
+item: Em hay mất điểm ở khâu nào: đọc đề, triển khai hay chính tả?
+item: Với 90 phút, em sẽ chia thời gian theo tỉ lệ nào?
+say: |
+  Trước khi chính thức bắt đầu, hãy tự hỏi ba câu hỏi này và ghi câu trả lời ra một góc giấy. Câu thứ nhất: thế mạnh của em là phân tích hay nghị luận, để biết nên đầu tư sức vào đâu.
+  Câu thứ hai: em hay mất điểm ở khâu nào, đọc đề, triển khai ý, hay chính tả, để biết phải rèn kỹ năng gì. Và câu thứ ba: với chín mươi phút, em sẽ chia thời gian theo tỉ lệ nào. Ba câu hỏi đơn giản, nhưng câu trả lời của chúng sẽ là kim chỉ nam cho riêng em trong suốt hành trình ôn tập phía trước.
+
 === section
 title: Sẵn sàng chưa nào?
 subtitle: Tiếp theo: nền tảng thơ trữ tình hiện đại và sáu câu hỏi mức Biết
