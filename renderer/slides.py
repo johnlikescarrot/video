@@ -257,9 +257,24 @@ def advice(meta, beats, progress):
     img = _base(meta, progress, "cover")
     d = ImageDraw.Draw(img)
     L.kicker_row(img, meta.get("kicker", "MẸO LÀM BÀI"))
-    center = 540
-    L.text_block(d, meta["headline"], (120, 210), 62, CREAM, max_w=1420, base="display-bold")
-    L.text_block(d, meta["body"], (124, 360), 34, CREAM_DIM, max_w=1420)
+    headline = meta["headline"]
+    hsize = 62
+    for hs in (62, 54, 48, 42, 38):
+        hl = L.layout_text(headline, hs, 1560)
+        if len(hl) <= 2:
+            hsize = hs
+            break
+    used = L.text_block(d, headline, (120, 210), hsize, CREAM, max_w=1560, base="display-bold")
+    body = meta["body"]
+    top = 210 + used + 46
+    bsize = 34
+    for size in (34, 31, 29, 27, 25):
+        lines = L.layout_text(body, size, 1560)
+        if L.measure_height(lines, size, int(size * 1.55)) <= H - top - 160:
+            bsize = size
+            break
+    L.text_block(d, body, (124, top), bsize, CREAM_DIM, max_w=1560,
+                 line_h=int(bsize * 1.55))
     return img
 
 
@@ -316,3 +331,35 @@ RENDERERS = {
 def render(meta, beats, progress):
     fn = RENDERERS[meta["layout"]]
     return fn(meta, beats, progress).convert("RGB")
+
+
+def practice(meta, beats, progress):
+    """Timed writing pause: instruction + live countdown (needs elapsed)."""
+    img = _base(meta, progress)
+    d = ImageDraw.Draw(img)
+    mins = meta.get("minutes", 5)
+    L.kicker_row(img, f"PHIẾU LUYỆN TẬP · {mins} PHÚT", xy=(120, 148), color=BLUE)
+    L.text_block(d, meta.get("instruction", ""), (124, 216), 44, CREAM, max_w=1300)
+    y = 380
+    for item in meta.get("checklist", []):
+        box = [140, y + 8, 162, y + 30]
+        d.rectangle(box, outline=GOLD, width=2)
+        used = L.text_block(d, item, (196, y), 30, CREAM_DIM, max_w=1120)
+        y += max(62, used + 16)
+    # countdown circle derived from elapsed / hold
+    total = max(1, meta.get("hold", 1))
+    elapsed = min(total, meta.get("elapsed", 0))
+    remain = max(0, total - elapsed)
+    cx, cy, r = W - 240, 700, 104
+    frac = remain / total
+    d.arc([cx - r, cy - r, cx + r, cy + r], start=-90, end=270, fill=(255, 255, 255, 26), width=12)
+    d.arc([cx - r, cy - r, cx + r, cy + r], start=-90,
+          end=-90 + int(360 * frac), fill=GOLD, width=12)
+    txt = f"{remain // 60:02d}:{remain % 60:02d}"
+    f = font("sans-bold", 44)
+    d.text((cx - f.getlength(txt) / 2, cy - 26), txt, font=f, fill=CREAM)
+    d.text((cx - 52, cy + 60), "còn lại", font=font("sans", 22), fill=MUTED)
+    return img
+
+
+RENDERERS["practice"] = practice

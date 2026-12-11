@@ -27,7 +27,7 @@ QUESTIONS = [
     {
         "num": "Câu 1", "points": "0,5 điểm", "tag": "Biết",
         "text": "Xác định thể thơ của bài thơ trên.",
-        "answer": "Bài thơ **Mùa xuân chín** được viết theo thể **thơ bảy chữ** (thất ngôn), gồm tám khổ, mỗi khổ bốn dòng.",
+        "answer": "Bài thơ **Mùa xuân chín** (ngữ liệu trong đề gồm bốn khổ) được viết theo thể **thơ bảy chữ** (thất ngôn), mỗi khổ bốn dòng.",
         "key_points": [
             "Gọi đúng tên thể thơ: thơ bảy chữ / thất ngôn (có thể ghi thơ mới bảy chữ).",
             "Nêu được dấu hiệu: mỗi dòng bảy chữ, ngắt nhịp 4/3, vần chân gieo ở cuối dòng.",
@@ -35,9 +35,9 @@ QUESTIONS = [
         ],
         "analysis": [
             ("Xác định thể thơ là câu hỏi mở màn, kiểm tra năng lực nhận diện hình thức văn bản.",
-             "Đáp án chỉ cần một cụm từ: thơ bảy chữ. Nhưng điểm tối đa thường dành cho người biết nêu **dấu hiệu nhận biết** đi kèm."),
+             "Đáp án chỉ cần một cụm từ: thơ bảy chữ. Nhưng điểm tối đa thường dành cho người biết nêu **dấu hiệu nhận biết** đi kèm: bảy chữ mỗi dòng, ngắt nhịp 4/3, vần chân."),
             ("Vì sao là bảy chữ và vì sao gọi là thơ mới?",
-             "Hàn Mặc Tử vẫn giữ cái nền bảy chữ của thơ Đường luật nhưng phá vỡ niêm luật: số khổ tự do, vần gieo linh hoạt, nhịp thơ co duỗi theo cảm xúc. Vì vậy nó là thơ mới, không phải thơ Đường."),
+             "Hàn Mặc Tử vẫn giữ cái nền bảy chữ của thơ Đường luật nhưng phá vỡ niêm luật: số khổ tự do, vần gieo linh hoạt, nhịp thơ co duỗi theo cảm xúc. Vì vậy đây là thơ mới bảy chữ, không phải thơ Đường luật."),
             ("Cách trình bày an toàn trong phòng thi:",
              "Viết một câu khẳng định thể thơ, một câu nêu dấu hiệu. Không cần viết đoạn. Câu 0,5 điểm chỉ nên chiếm khoảng hai phút."),
         ],
