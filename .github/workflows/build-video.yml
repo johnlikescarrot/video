@@ -87,14 +87,40 @@ jobs:
       - name: Render 1920×1080 stills + segment plan
         run: python scripts/render.py slides --out-dir dist
       - name: Report planned runtime
+        id: runtime
         run: |
           python - <<'PY'
           import json
           plan = json.load(open("dist/segment_plan.json"))
           total = plan[-1]["start"] + plan[-1]["duration"]
           print(f"planned runtime: {total/60:.1f} min across {len(plan)} slides")
-          assert total > 90 * 60, "video must be longer than 90 minutes"
+          assert total > 90 * 60, f"video must be longer than 90 minutes, got {total/60:.1f}"
           PY
+      - name: Publish diagnostics to the branch (logs are not readable from the agent)
+        if: always()
+        run: |
+          mkdir -p ci
+          python - <<'PY' || true
+          import json, os
+          out = {"ref": os.environ.get("GITHUB_REF_NAME"), "sha": os.environ.get("GITHUB_SHA")}
+          try:
+              plan = json.load(open("dist/segment_plan.json"))
+              total = plan[-1]["start"] + plan[-1]["duration"]
+              speech = sum(s["duration"] for s in plan if s.get("audio_file"))
+              timers = sum(float(s.get("seconds") or 0) for s in plan if s.get("layout") == "practice")
+              out.update(segments=len(plan), total_sec=round(total, 1), total_min=round(total/60, 2),
+                         speech_min=round(speech/60, 2), timers_min=round(timers/60, 2),
+                         audio_clips=len(json.load(open("dist/audio/manifest.json"))))
+          except Exception as exc:
+              out["error"] = f"{type(exc).__name__}: {exc}"
+          json.dump(out, open("ci/last-run.json", "w"), ensure_ascii=False, indent=1)
+          print(json.dumps(out, ensure_ascii=False))
+          PY
+          git config user.name "exam-video-bot"
+          git config user.email "bot@users.noreply.github.com"
+          git add ci/last-run.json
+          git commit -m "ci: run diagnostics [skip ci]" || true
+          git push origin "HEAD:${GITHUB_REF_NAME}" || echo PUSH_FAILED
       - uses: actions/upload-artifact@v4
         with:
           name: plan
