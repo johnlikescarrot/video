@@ -80,7 +80,8 @@ jobs:
 
       - name: Render check
         run: |
-          python src/build.py --check --max-slides 2 --no-strict
+          mkdir -p build
+          python scripts/render_check.py > build/render-check.log 2>&1
 
       - name: Build video
         env:
@@ -104,7 +105,7 @@ jobs:
           script: |
             const fs = require('fs');
             let body = '';
-            for (const f of ['build/build.log', 'build/debug.log']) {
+            for (const f of ['build/build.log', 'build/render-check.log', 'build/debug.log']) {
               if (fs.existsSync(f)) body += '\n### ' + f + '\n' + fs.readFileSync(f, 'utf8').slice(0, 50000);
             }
             if (body) {
