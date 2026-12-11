@@ -71,7 +71,22 @@ jobs:
       - name: Install test deps
         run: python -m pip install -q Pillow PyYAML pytest numpy
       - name: Contract + coverage tests
-        run: python -m unittest discover -s tests -v
+        run: |
+          set +e
+          python -m unittest discover -s tests -v > ut.log 2>&1
+          rc=$?
+          if [ "$rc" -ne 0 ]; then
+            python - <<'PY'
+          import pathlib, re
+          log = pathlib.Path("ut.log").read_text(encoding="utf-8", errors="replace")
+          m = re.search(r"(?:^|\n)((?:FAIL|ERROR):.{0,1400})", log, re.S)
+          snippet = (m.group(1) if m else log[-1400:])
+          print("::error title=Contract tests failed::" + snippet.replace("\r", "").replace("\n", "%0A"))
+          PY
+            tail -40 ut.log
+            exit "$rc"
+          fi
+          tail -5 ut.log
 
   build:
     name: Render film
