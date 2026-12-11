@@ -22,27 +22,28 @@ Bộ dựng tạo các phân đoạn độc lập rồi ghép không mã hóa l�
 
 ---
 
-## Bản mở rộng: bài giảng có lời đọc (pipeline `src/`)
+## Video thi thử 100 phút (pipeline `src/`)
 
-Bên cạnh bản đề luyện tập không lời, kho có một pipeline thứ hai tạo video
-**1080p có thuyết minh** bằng giọng đọc tiếng Việt tổng hợp cục bộ (Piper).
-Video theo cùng ma trận đề thi nhưng trình bày dưới dạng bài giảng có lời
-giải thích, gồm 6 câu đọc hiểu (3 mức Biết – 2 mức Hiểu – 1 mức Vận dụng)
-trên một bài thơ trữ tình hiện đại và bài văn nghị luận 4 điểm.
+Pipeline `src/` dựng video thi thử theo ma trận: 6 câu đọc hiểu (3,0 điểm)
+trên bài thơ trữ tình hiện đại và 1 bài văn nghị luận (4,0 điểm), tổng thời
+lượng mô phỏng **100 phút**. Video 1920×1080, 24 fps, có thanh tiến độ và
+mốc thời gian cho từng phần; mỗi slide là một trang đề/trang hướng dẫn.
 
 ```
-content/          # JSON nội dung: slide + lời đọc (script)
+content/          # JSON: slide + duration (giây) cho từng trang
 src/              # pipeline dựng video (Python)
-  build.py        # điều phối toàn bộ
+  build.py        # điều phối render + FFmpeg
   render.py       # HTML -> PNG 1920x1080 bằng Playwright/Chromium
   layouts.py      # bộ layout slide
   styles.css      # thiết kế hình ảnh
-  tts.py          # Piper TTS tiếng Việt
-  assemble.py     # FFmpeg: segment + ghép + SRT
+  assemble.py     # FFmpeg: segment + ghép + manifest
 .github/workflows/build-video.yml
 docs/BUILD.md
 ```
 
-Cách dựng: xem `docs/BUILD.md`. Chạy workflow **Build exam lecture video**
-trên nhánh làm việc (hoặc để workflow `push` trên `main` kích hoạt sau khi
-PR cuối được merge), rồi tải artifact `ngu-van-10-video`.
+Cách dựng: chạy workflow **Build exam lecture video** trên nhánh làm việc
+(với `max_slides=0` để dựng toàn bộ), rồi tải artifact
+`ngu-van-10-de-thi-thu`. Trong `src/` vẫn có chế độ `narrated` dùng Piper TTS
+cho các video bài giảng có lời đọc; chế độ `timed` được dùng cho video đề
+thi này.
+
