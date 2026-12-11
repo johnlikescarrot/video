@@ -17,9 +17,9 @@
  "questions_covered": 11,
  "required_minutes": 90.0,
  "projection": {
-  "blocks": 260,
-  "words": 46668,
-  "estimated_minutes": 283.1,
+  "blocks": 280,
+  "words": 51329,
+  "estimated_minutes": 311.4,
   "scenes": [
    "c00-loi-noi-dau",
    "c01-dan-y",
@@ -50,7 +50,9 @@
    "v03-li-do",
    "v04-cach-tu-bo",
    "v05-giong-dieu",
-   "v06-bang-chung"
+   "v06-bang-chung",
+   "v07-bo-cuc",
+   "v08-workshop"
   ]
  },
  "errors": []

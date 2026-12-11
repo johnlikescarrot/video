@@ -1,9 +1,9 @@
 {
- "blocks": 260,
- "words": 46668,
- "avg_words_per_block": 179.5,
- "sentences": 2316,
- "repeated_sentence_ratio": 0.0393,
+ "blocks": 280,
+ "words": 51329,
+ "avg_words_per_block": 183.3,
+ "sentences": 2553,
+ "repeated_sentence_ratio": 0.0439,
  "deep_units": [
   1,
   2,
@@ -27,7 +27,7 @@
  },
  "errors": [],
  "warnings": [
-  "sentence repetition 3.9% (31 repeated lines)"
+  "sentence repetition 4.4% (40 repeated lines)"
  ],
  "warning_count": 1
 }

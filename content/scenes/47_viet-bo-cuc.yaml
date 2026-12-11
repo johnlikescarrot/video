@@ -1,0 +1,213 @@
+id: v07-bo-cuc
+kind: question
+question_no: 11
+tier: VIẾT
+marks: 4,0 điểm
+eyebrow: PHẦN II · VIẾT · CÂU 11 · PHẦN 07
+footer: Phần II · Viết · Bố cục & tỉ lệ
+date: viết 07/07
+question: Anh/Chị hãy viết một bài văn nghị luận thuyết phục người khác từ bỏ một thói quen hoặc một quan niệm chưa phù hợp trong đời sống của giới trẻ hiện nay.
+blocks:
+- say: 'Chương bảy: bố cục và tỉ lệ. Đây là chương ráp mọi kỹ năng của sáu chương trước lại thành một hình. Một bài văn bốn điểm thường dài khoảng một nghìn đến một nghìn hai trăm chữ. Chia theo bố cục
+    ba phần, tỉ lệ chuẩn là một — ba — một: mở bài một phần, thân bài ba phần, kết bài một phần. Nhưng một phần ở đây không phải một phần năm của bài. Mở bài và kết bài mỗi phần khoảng một trăm đến một
+    trăm năm mươi chữ; thân bài khoảng tám trăm đến chín trăm chữ. Tổng cộng khoảng một nghìn một trăm chữ. Nếu em viết mở bài ba trăm chữ, bài ấy đã mất cân ngay từ đầu: giám khảo cảm nhận được rằng người
+    viết chưa biết mình muốn nói gì nên đã nói dài ở chỗ dễ nhất. Một mở bài tốt kết thúc trước khi người đọc kịp chán. Một thân bài tốt giữ người đọc bằng nhịp. Một kết bài tốt đóng lại bằng một câu người
+    đọc còn nhớ. Ba phần, một nhịp thở.'
+  card:
+    display: 1 — 3 — 1
+    lead: Mở 100–150 chữ · thân 800–900 chữ · kết 100–150 chữ. Khoảng 1.100 chữ cả bài.
+    kicker: CÂU 11 · PHẦN 07 · BỐ CỤC & TỈ LỆ
+  beats:
+  - label: MỞ BÀI
+    title: 100–150 chữ
+    body: Kết thúc trước khi người đọc kịp chán.
+  - label: THÂN BÀI
+    title: 800–900 chữ
+    body: Giữ người đọc bằng nhịp.
+  - label: KẾT BÀI
+    title: 100–150 chữ
+    body: Đóng lại bằng một câu người đọc còn nhớ.
+- say: 'Vì sao tỉ lệ lại quan trọng hơn độ dài? Vì giám khảo không đếm chữ; họ cảm nhận sự cân đối. Khi một bài văn mất cân, có ba dấu hiệu rất dễ thấy. Dấu hiệu thứ nhất: mở bài dài, và trong đó có những
+    câu mà nếu bỏ đi, bài văn không mất gì. Dấu hiệu thứ hai: thân bài mỏng, và mỗi luận điểm chỉ có một câu. Dấu hiệu thứ ba: kết bài lặp lại nguyên văn mở bài bằng cách đảo từ. Cả ba dấu hiệu đều nói
+    cùng một điều: người viết đã dành sức cho chỗ ít được chấm điểm nhất. Bản đặc tả cho bài Viết có bốn mức: Biết một điểm, Hiểu một điểm, Vận dụng hai điểm. Vận dụng là mức nặng nhất, và nó nằm chủ yếu
+    ở thân bài — nơi em triển khai lí do, giải pháp, bằng chứng. Nếu thân bài mỏng, hai điểm nặng nhất không có chỗ để sống. Vì thế, quy tắc thực tế là: hãy viết thân bài trước. Sau khi thân bài đã xong,
+    hãy viết mở bài và kết bài với độ dài còn lại. Cách viết này rất hữu ích vì nó buộc em phải dồn sức vào phần được chấm nặng nhất.'
+  card:
+    display: Thân bài là nơi hai điểm nặng nhất sống
+    lead: Viết thân bài trước. Mở và kết viết sau, với độ dài còn lại.
+    kicker: CÂU 11 · PHẦN 07 · BỐ CỤC & TỈ LỆ
+  beats:
+  - label: DẤU HIỆU 1
+    title: Mở bài dài, câu bỏ đi không mất gì
+    body: Sức dồn vào chỗ ít điểm.
+  - label: DẤU HIỆU 2
+    title: Mỗi luận điểm một câu
+    body: Thân bài mỏng = hai điểm Vận dụng không có chỗ sống.
+  - label: DẤU HIỆU 3
+    title: Kết bài lặp mở bài đảo từ
+    body: Người viết hết ý trước khi hết bài.
+  - label: CÁCH LÀM
+    title: Thân → mở → kết
+    body: Dồn sức vào phần được chấm nặng nhất.
+- say: 'Đọc kỹ để xây mở bài trong ba câu. Một mở bài tốt cho đề này thường có ba câu, và mỗi câu làm một việc. Câu thứ nhất: nêu vấn đề bằng một chi tiết hoặc một quan sát cụ thể. Ví dụ: trong một bữa
+    cơm tối gần đây, em đếm được bốn người và bốn màn hình. Câu thứ hai: chỉ ra vì sao chi tiết ấy đáng nói — thường bằng cách nêu cái mâu thuẫn bên trong nó. Ví dụ: không ai trong bốn người làm điều gì
+    sai, và đó chính là điều đáng nói. Câu thứ ba: nêu vấn đề của bài văn — thói quen cần được xem lại, và vì sao. Ví dụ: bài viết này bàn về ba mươi phút cuối ngày mà chúng ta thường dành cho màn hình
+    thay vì cho giấc ngủ, và về điều chúng ta được nếu ta đổi nó lấy một thứ khác. Ba câu, khoảng một trăm hai mươi chữ, và bài văn đã có một chỗ đứng. Chú ý rằng mở bài này không có câu nào kiểu ngày nay,
+    trong xã hội hiện đại. Nó bắt đầu bằng một chi tiết — và một chi tiết luôn mạnh hơn một bối cảnh chung, vì nó buộc người đọc phải hình dung một cái gì đó cụ thể.'
+  card:
+    display: Mở bài ba câu, mỗi câu một việc
+    lead: Chi tiết cụ thể → mâu thuẫn bên trong → vấn đề của bài.
+    kicker: CÂU 11 · PHẦN 07 · BỐ CỤC & TỈ LỆ
+  beats:
+  - label: CÂU 1
+    title: Chi tiết cụ thể
+    body: “Bốn người và bốn màn hình.”
+  - label: CÂU 2
+    title: Mâu thuẫn bên trong
+    body: “Không ai làm gì sai — đó chính là điều đáng nói.”
+  - label: CÂU 3
+    title: Vấn đề của bài
+    body: “Ba mươi phút cuối ngày, và điều ta được nếu đổi nó.”
+- say: 'Kỹ thuật xây kết bài, và kỹ thuật xây nhịp cho thân bài. Kết bài tốt cũng có ba câu. Câu thứ nhất: tóm lại điều đã chứng minh, nhưng bằng một cách nói mới — đừng lặp lại mở bài. Câu thứ hai: mở
+    ra một khả năng hoặc một câu hỏi cho người đọc. Câu thứ ba: một câu ngắn, có nhịp, mà người đọc có thể nhớ. Ví dụ kết bài: ba mươi phút ấy không phải một kẻ thù; nó chỉ là một thói quen dễ, và thói
+    quen dễ thì có thể đổi. Nếu tối nay em đặt điện thoại xuống sớm hơn mười lăm phút, em sẽ biết mình có thể làm được nhiều hơn thế. Mùa xuân không đến từ một điều lớn — nó đến từ một việc nhỏ, lặp lại.
+    Ba câu. Và chú ý câu cuối: nó dùng hình ảnh mùa xuân nho nhỏ của Thanh Hải, và nó nối bài văn nghị luận với bài thơ đã học. Một kết bài có một hình ảnh từ văn học sẽ ở lại lâu hơn một kết bài có một
+    lời kêu gọi. Về nhịp thân bài: hãy đổi loại câu sau mỗi hai đoạn — từ câu dài sang câu ngắn, từ lập luận sang ví dụ, từ khái quát sang chi tiết. Nhịp là thứ giữ người đọc ở lại, và nhịp được xây bằng
+    sự thay đổi.'
+  card:
+    display: Kết bài ba câu, kết bằng một hình ảnh
+    lead: Tóm bằng cách nói mới · mở một khả năng · một câu ngắn có nhịp.
+    kicker: CÂU 11 · PHẦN 07 · BỐ CỤC & TỈ LỆ
+  beats:
+  - label: CÂU 1
+    title: Tóm bằng cách nói mới
+    body: “Không phải một kẻ thù; chỉ là một thói quen dễ.”
+  - label: CÂU 2
+    title: Mở một khả năng
+    body: “Nếu tối nay em đặt điện thoại xuống sớm hơn mười lăm phút…”
+  - label: CÂU 3
+    title: Một câu ngắn có nhịp
+    body: “Mùa xuân đến từ một việc nhỏ, lặp lại.”
+  - label: NHỊP
+    title: Đổi loại câu mỗi hai đoạn
+    body: Dài ↔ ngắn · lập luận ↔ ví dụ · khái quát ↔ chi tiết.
+- say: 'Workshop: bố cục một bài văn hoàn chỉnh. Các em nghe cấu trúc của một bài một nghìn một trăm chữ. Mở bài: ba câu, một trăm hai mươi chữ — chi tiết bữa cơm bốn màn hình, mâu thuẫn bên trong, vấn
+    đề của bài. Đoạn thứ nhất của thân bài: biểu hiện, khoảng một trăm tám mươi chữ — vòng lặp ba mươi phút, từ mục đích đến trượt dài, cái mệt buổi sáng, lời hứa bị đưa vào hàng đợi. Đoạn thứ hai: lí do,
+    khoảng hai trăm chữ — bốn nhịp sức khỏe, thời gian, học tập, quan hệ. Đoạn thứ ba: giải pháp, khoảng hai trăm chữ — ba tầng cá nhân, tương tác, môi trường, và ngày đầu tiên. Đoạn thứ tư: mở rộng, khoảng
+    một trăm năm mươi chữ — nối với một bài thơ trong Bài 2 và nói về điều lớn hơn vấn đề: cách chúng ta dùng những phút cuối ngày là cách chúng ta dùng đời mình. Kết bài: ba câu, một trăm hai mươi chữ.
+    Cộng lại: một nghìn một trăm bảy chục chữ. Các em thấy sự cân đối không? Thân bài chiếm bảy trăm ba mươi chữ, mở và kết chiếm hai trăm bốn mươi. Đó là tỉ lệ đúng. Và chú ý đoạn thứ tư — đoạn mở rộng.
+    Nó không có trong bản đặc tả bắt buộc, nhưng nó là chỗ bài văn có thể vượt lên trên mức trung bình: nó nối vấn đề đời sống với văn học, và nó cho thấy người viết có một tầm nhìn.'
+  card:
+    display: Một bài 1.100 chữ, năm đoạn
+    lead: Biểu hiện 180 · lí do 200 · giải pháp 200 · mở rộng 150. Thân bài nặng gấp ba mở + kết.
+    kicker: CÂU 11 · PHẦN 07 · BỐ CỤC & TỈ LỆ
+  beats:
+  - label: THÂN 1
+    title: Biểu hiện — 180 chữ
+    body: Vòng lặp, mệt buổi sáng, lời hứa trong hàng đợi.
+  - label: THÂN 2
+    title: Lí do — 200 chữ
+    body: 'Bốn nhịp: sức khỏe · thời gian · học tập · quan hệ.'
+  - label: THÂN 3
+    title: Giải pháp — 200 chữ
+    body: Ba tầng + ngày đầu tiên.
+  - label: THÂN 4
+    title: Mở rộng — 150 chữ
+    body: Nối với Bài 2 — chỗ bài văn vượt lên mức trung bình.
+- say: 'Nhận xét của giám khảo về bố cục. Khi giám khảo đọc một bài, họ thường lướt qua cấu trúc trước khi đọc kỹ từng câu, và họ có ba phản ứng nhanh. Phản ứng thứ nhất: bài này có chia đoạn rõ không.
+    Một bài văn một khối chữ dài khiến người đọc mệt trước khi hiểu; một bài chia đoạn đúng khiến người đọc cảm thấy được tôn trọng. Phản ứng thứ hai: mỗi đoạn có một ý chính không, và ý chính ấy có được
+    nêu ở câu đầu không. Một đoạn mở đầu bằng một chi tiết rồi mới đến ý chính cũng tốt, nhưng ý chính phải xuất hiện. Phản ứng thứ ba: bài văn có quay lại vấn đề ở cuối không. Nhiều học sinh kết bài bằng
+    một lời kêu gọi chung chung, không liên quan đến điều đã nêu ở mở bài. Đó là dấu hiệu bài văn không có một trục. Trục ấy là sợi dây nối mở, thân và kết, và nó thường là một hình ảnh — như bữa cơm bốn
+    màn hình, hoặc mùa xuân nho nhỏ. Khi bài văn có một trục, nó không còn là ba phần rời nhau; nó là một bài. Và một bài luôn được chấm cao hơn ba phần.'
+  card:
+    display: Một trục nối mở — thân — kết
+    lead: Ba phần rời nhau được chấm thấp hơn một bài. Trục thường là một hình ảnh.
+    kicker: CÂU 11 · PHẦN 07 · BỐ CỤC & TỈ LỆ
+  beats:
+  - label: PHẢN ỨNG 1
+    title: Có chia đoạn?
+    body: Một khối chữ dài làm người đọc mệt trước khi hiểu.
+  - label: PHẢN ỨNG 2
+    title: Mỗi đoạn một ý?
+    body: Ý chính có được nêu rõ.
+  - label: PHẢN ỨNG 3
+    title: Kết có quay lại vấn đề?
+    body: Kêu gọi chung chung = bài không có trục.
+  - label: TRỤC
+    title: Một hình ảnh xuyên suốt
+    body: Bữa cơm bốn màn hình · mùa xuân nho nhỏ.
+- say: 'Liên hệ với Bài 2 — Vẻ đẹp của thơ ca. Bố cục của một bài thơ là một bài học về bố cục của một bài văn. Hãy nhìn Mùa xuân nho nhỏ: bốn khổ, và mỗi khổ làm một việc. Khổ một và hai: mùa xuân của
+    thiên nhiên. Khổ ba: mùa xuân của đất nước. Khổ bốn và năm: mùa xuân của mỗi người — khát vọng dâng hiến. Khổ sáu: lời hát cuối, một câu ngắn. Bài thơ đi từ cái nhìn ra ngoài vào cái nhìn vào trong,
+    rồi kết bằng một lời hát — và chính cấu trúc ấy làm cho nó có nhịp thở. Hãy nhìn Đồng chí: bảy câu đầu là cơ sở của tình đồng chí, ba câu sau là biểu hiện, và khổ cuối là một bức tranh đêm phục kích.
+    Ba phần, một trục là tình đồng chí. Các em có thể dùng chính cấu trúc ấy cho bài văn của mình: phần đầu đặt cơ sở, phần giữa triển khai, phần cuối mở ra một hình ảnh. Thơ không có mở bài, thân bài,
+    kết bài — nhưng thơ có cấu trúc, và cấu trúc ấy còn chặt hơn bố cục ba phần của một bài văn. Học bố cục từ thơ là một cách rất hiệu quả, vì thơ không có chỗ cho những câu thừa. Và một bài văn cũng không
+    nên có câu thừa.'
+  card:
+    display: Thơ không có mở–thân–kết, nhưng có cấu trúc chặt hơn
+    lead: Bốn khổ, mỗi khổ một việc. Bảy câu cơ sở, ba câu biểu hiện, một bức tranh.
+    kicker: CÂU 11 · PHẦN 07 · BỐ CỤC & TỈ LỆ
+  beats:
+  - label: MÙA XUÂN
+    title: Ngoài → trong → lời hát
+    body: Thiên nhiên · đất nước · khát vọng · câu hát cuối.
+  - label: ĐỒNG CHÍ
+    title: Cơ sở → biểu hiện → hình ảnh
+    body: Bảy câu · ba câu · một bức tranh đêm phục kích.
+  - label: BÀI CỦA EM
+    title: Đặt cơ sở → triển khai → mở ra
+    body: Thơ không có chỗ cho câu thừa — bài văn cũng vậy.
+- say: 'Bẫy nâng cao về bố cục. Bẫy thứ nhất: mở bài quá dài vì sợ không đủ ý. Mở bài dài không làm bài văn sâu hơn; nó chỉ làm giám khảo mệt sớm. Bẫy thứ hai: thân bài chia đoạn theo số lí do thay vì theo
+    ý. Nếu em có bốn lí do mà mỗi lí do một đoạn, thân bài sẽ thành bốn đoạn ngắn rời rạc, và mỗi đoạn không đủ chỗ để triển khai. Hãy gộp những lí do cùng loại vào một đoạn. Bẫy thứ ba: kết bài nêu một
+    ý mới. Kết bài không phải chỗ để thêm thông tin; nó là chỗ để đóng lại. Một ý mới ở kết bài khiến người đọc thấy bài văn chưa xong. Bẫy thứ tư: dùng quá nhiều đoạn ngắn — mỗi đoạn hai câu — khiến bài
+    văn trông như một danh sách. Bẫy thứ năm, tinh vi nhất: bố cục đúng nhưng không có đoạn nào đáng nhớ. Một bài văn có thể đủ mở, thân, kết mà không có một câu nào khiến giám khảo dừng lại. Vì thế, hãy
+    chọn một chỗ — thường là đoạn lí do, hoặc kết bài — và viết thật kỹ ở chỗ ấy. Một bài có một đoạn hay luôn được nhớ hơn một bài đều đều mà không có chỗ nào hay. Bố cục là khung; khung ấy cần một điểm
+    sáng.'
+  card:
+    display: Khung cần một điểm sáng
+    lead: Đủ mở–thân–kết mà không có câu nào đáng nhớ = bài văn đều đều.
+    kicker: CÂU 11 · PHẦN 07 · BỐ CỤC & TỈ LỆ
+  beats:
+  - label: BẪY 1
+    title: Mở bài quá dài
+    body: Không sâu hơn — chỉ làm giám khảo mệt sớm.
+  - label: BẪY 2
+    title: Chia đoạn theo số lí do
+    body: Bốn đoạn rời rạc. Gộp theo ý, không theo số.
+  - label: BẪY 3
+    title: Ý mới ở kết bài
+    body: Kết bài để đóng lại, không để thêm.
+  - label: BẪY 4
+    title: Quá nhiều đoạn hai câu
+    body: Bài văn trông như một danh sách.
+  - label: BẪY 5
+    title: Không có điểm sáng
+    body: Chọn một chỗ và viết thật kỹ — thường là đoạn lí do.
+- say: 'Đề luyện tập. Bốn bài, mỗi bài năm phút. Bài một: viết dàn ý một bài một nghìn một trăm chữ cho vấn đề của em, ghi rõ số chữ dự kiến cho từng đoạn. Bài hai: viết mở bài ba câu. Bài ba: viết kết
+    bài ba câu, trong đó câu cuối có một hình ảnh từ một bài thơ trong Bài 2. Bài bốn: chọn một đoạn trong thân bài và viết lại cho nó thành điểm sáng — thêm một chi tiết, một câu ngắn, hoặc một câu hỏi.
+    Bốn bài này luyện bốn thao tác. Bài thứ nhất là bài quan trọng nhất, vì nó buộc em phải quyết định trước khi viết. Hầu hết học sinh viết mà không có dàn ý, và hệ quả là bài văn mất cân, lặp ý, hoặc
+    dừng lại giữa chừng. Một dàn ý có số chữ dự kiến chỉ mất ba phút, và nó tiết kiệm cho em mười lăm phút sửa chữa. Hãy làm bài ấy trước mọi bài khác.'
+  card:
+    display: Dàn ý có số chữ — ba phút tiết kiệm mười lăm phút
+    lead: Quyết định trước khi viết. Một dàn ý có số chữ dự kiến chống mất cân.
+    kicker: CÂU 11 · PHẦN 07 · BỐ CỤC & TỈ LỆ
+  beats:
+  - label: BÀI 1
+    title: Dàn ý + số chữ từng đoạn
+    body: Ba phút — quan trọng nhất.
+  - label: BÀI 2
+    title: Mở bài ba câu
+    body: Chi tiết · mâu thuẫn · vấn đề.
+  - label: BÀI 3
+    title: Kết bài ba câu
+    body: Câu cuối có hình ảnh từ Bài 2.
+  - label: BÀI 4
+    title: Viết lại một đoạn thành điểm sáng
+    body: Thêm chi tiết, câu ngắn, hoặc câu hỏi.
+- say: 'Tổng kết chương bảy. Bố cục một — ba — một, với mở và kết mỗi phần một trăm hai mươi chữ, thân bài bảy trăm ba mươi chữ. Viết thân bài trước. Mở bài ba câu: chi tiết, mâu thuẫn, vấn đề. Kết bài
+    ba câu: tóm bằng cách mới, mở một khả năng, một câu ngắn có nhịp. Một trục xuyên suốt, thường là một hình ảnh. Và một điểm sáng ở chỗ nặng nhất của bài. Chương cuối cùng — chương tám — là chương workshop:
+    chúng ta sẽ đọc một bài văn hoàn chỉnh từ đầu đến cuối, và chỉ ra từng kỹ năng của bảy chương trước xuất hiện ở đâu. Đây là chương dài nhất và cũng là chương các em nên nghe lại. Hẹn gặp các em ở chương
+    tám — chương thực hành.'
+  card:
+    display: 1–3–1 · thân trước · một trục · một điểm sáng
+    lead: 'Chương 8: đọc trọn một bài văn, chỉ ra bảy kỹ năng xuất hiện ở đâu.'
+    kicker: CÂU 11 · PHẦN 07 · BỐ CỤC & TỈ LỆ

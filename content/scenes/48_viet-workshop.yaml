@@ -1,0 +1,225 @@
+id: v08-workshop
+kind: question
+question_no: 11
+tier: VIẾT
+marks: 4,0 điểm
+eyebrow: PHẦN II · VIẾT · CÂU 11 · PHẦN 08
+footer: Phần II · Viết · Bài văn mẫu trọn vẹn
+date: viết 08/08
+question: Anh/Chị hãy viết một bài văn nghị luận thuyết phục người khác từ bỏ một thói quen hoặc một quan niệm chưa phù hợp trong đời sống của giới trẻ hiện nay.
+blocks:
+- say: 'Chương tám, chương cuối cùng: bài văn mẫu trọn vẹn. Trong chương này, chúng ta sẽ đọc một bài văn hoàn chỉnh khoảng một nghìn một trăm chữ, và ở mỗi đoạn, chúng ta sẽ dừng lại để chỉ ra kỹ năng
+    nào của bảy chương trước đang được dùng. Đề bài vẫn là: thuyết phục người khác từ bỏ một thói quen chưa phù hợp trong đời sống giới trẻ hiện nay. Vấn đề chúng ta chọn là ba mươi phút lướt điện thoại
+    trước giờ ngủ. Các em hãy nghe toàn bộ bài một lần không dừng, rồi nghe lại lần thứ hai cùng phần phân tích. Lần đầu để cảm nhận, lần thứ hai để học. Và một lời nhắc trước khi bắt đầu: bài mẫu không
+    phải để chép. Giám khảo nhận ra một bài chép ngay từ câu đầu, và một bài chép không bao giờ được điểm cao. Bài mẫu này để em thấy một hình mẫu về cấu trúc và giọng điệu; nội dung phải là của em, và
+    trải nghiệm phải là của em. Nếu em viết về một thói quen em thật sự có, bài của em sẽ tốt hơn bài mẫu này, vì nó có một thứ bài mẫu không có: sự thật.'
+  card:
+    display: Đọc một lần để cảm, đọc lần hai để học
+    lead: Bài mẫu là hình mẫu về cấu trúc và giọng — nội dung và trải nghiệm phải là của em.
+    kicker: CÂU 11 · PHẦN 08 · BÀI VĂN MẪU TRỌN VẸN
+  beats:
+  - label: LẦN 1
+    title: Nghe không dừng
+    body: Để cảm nhận nhịp và giọng.
+  - label: LẦN 2
+    title: Nghe cùng phân tích
+    body: Chỉ ra bảy kỹ năng ở đúng chỗ của chúng.
+  - label: LƯU Ý
+    title: Không chép
+    body: Bài chép bị nhận ra từ câu đầu. Sự thật là lợi thế của em.
+- say: 'Mở bài. Các em nghe. Trong một bữa cơm tối gần đây, em đếm được bốn người và bốn màn hình. Bố em xem tin tức, mẹ em trả lời tin nhắn công việc, em trai em chơi game, và em đang đọc một bài viết
+    dài. Không ai trong bốn người làm điều gì sai, và đó chính là điều đáng nói. Ba mươi phút cuối ngày mà mỗi chúng ta dành cho một màn hình — dù là để học, để làm việc, hay để giải trí — đang lấy đi của
+    chúng ta một thứ mà chúng ta không thể mua lại: giấc ngủ sâu, và những phút cuối ngày có thể dành cho một người khác. Bài viết này bàn về ba mươi phút ấy, và về điều chúng ta được nếu ta đổi nó lấy
+    một thứ khác. Các em thấy gì trong đoạn mở bài này? Thứ nhất, chương một và chương bảy: vấn đề được chọn là cụ thể, và mở bài chỉ ba câu — một trăm bốn mươi chữ, đúng tỉ lệ. Thứ hai, chương năm: đại
+    từ là chúng ta, không có câu phán xét nào — câu không ai làm điều gì sai là một câu đồng cảm. Thứ ba, chương hai: biểu hiện đầu tiên đã xuất hiện ngay trong mở bài, dưới dạng một tình huống — bốn người,
+    bốn màn hình. Và thứ tư, chương bảy lần nữa: ba câu, mỗi câu một việc — chi tiết, mâu thuẫn, vấn đề. Một mở bài tốt không cần dài; nó cần đúng.'
+  card:
+    display: 'Mở bài: ba câu, bốn kỹ năng'
+    lead: Vấn đề cụ thể · “chúng ta” · biểu hiện bằng tình huống · chi tiết→mâu thuẫn→vấn đề.
+    kicker: CÂU 11 · PHẦN 08 · BÀI VĂN MẪU TRỌN VẸN
+  beats:
+  - label: CÂU 1
+    title: Bốn người, bốn màn hình
+    body: Chi tiết + biểu hiện (ch.1, ch.2).
+  - label: CÂU 2
+    title: “Không ai làm gì sai”
+    body: Đồng cảm, không phán xét (ch.5).
+  - label: CÂU 3
+    title: “Điều chúng ta được”
+    body: Vấn đề + hướng mở (ch.7).
+- say: 'Thân bài, đoạn thứ nhất: biểu hiện. Các em nghe. Thói quen ấy không phải một hành vi đơn lẻ mà là một vòng lặp nhỏ khép kín. Mười lăm phút đầu thường có mục đích: xem một video được gửi từ chiều,
+    trả lời một tin nhắn còn dang dở. Nhưng mười lăm phút sau, mục đích không còn; người xem chỉ còn một ngón tay tiếp tục vuốt, và đến khi đặt máy xuống thì không còn nhớ mình đã xem những gì. Sáng hôm
+    sau, cảm giác mệt xuất hiện trước cả tiếng chuông báo thức, và câu tự nhủ tối nay sẽ không làm thế nữa lại được đặt vào hàng đợi của những lời hứa chưa thực hiện. Đến tối, vòng lặp lại bắt đầu từ đúng
+    chỗ nó đã dừng. Phân tích: đoạn này là chương hai áp dụng nguyên vẹn. Bốn tầng biểu hiện đều có mặt: thời gian — mười lăm phút đầu và mười lăm phút sau; hành vi — mục đích rồi trượt dài; cảm xúc — cái
+    mệt trước cả tiếng chuông; và vòng lặp — tối hôm sau bắt đầu lại. Chú ý câu cuối của đoạn: nó không nói thói quen khó bỏ; nó mô tả vòng lặp khép lại. Và nó không dùng một từ phán xét nào. Các em cũng
+    có thể thấy chương sáu ở đây: hàng đợi của những lời hứa chưa thực hiện là một bằng chứng trải nghiệm, không phải một con số. Nó khiến người đọc tin mà không cần kiểm chứng.'
+  card:
+    display: 'Biểu hiện: bốn tầng trong một đoạn'
+    lead: Thời gian · hành vi · cảm xúc · vòng lặp. Và một bằng chứng trải nghiệm ở câu cuối.
+    kicker: CÂU 11 · PHẦN 08 · BÀI VĂN MẪU TRỌN VẸN
+  beats:
+  - label: TẦNG 1–2
+    title: 15 phút mục đích → 15 phút trượt
+    body: Chương 2, tầng hành vi.
+  - label: TẦNG 3
+    title: “Mệt trước cả tiếng chuông”
+    body: Cảm xúc bằng một thời điểm chính xác.
+  - label: TẦNG 4
+    title: “Vòng lặp bắt đầu lại”
+    body: Kết đoạn bằng sự khép kín.
+  - label: CHƯƠNG 6
+    title: “Hàng đợi lời hứa”
+    body: Trải nghiệm — tin mà không cần kiểm chứng.
+- say: 'Thân bài, đoạn thứ hai: lí do. Các em nghe. Lí do thứ nhất thuộc về sức khỏe. Ánh sáng xanh từ màn hình làm chậm quá trình tiết melatonin, nên dù người xem nằm xuống đúng giờ, giấc ngủ vẫn đến muộn
+    hơn và nông hơn. Lí do thứ hai thuộc về thời gian. Ba mươi phút mỗi tối, nhân với ba trăm sáu mươi lăm ngày, là hơn một trăm tám mươi giờ mỗi năm — gần tám ngày liên tục, nhiều hơn thời gian của một
+    kỳ nghỉ hè. Lí do thứ ba thuộc về học tập. Giấc ngủ sâu là giai đoạn củng cố ký ức; khi nó bị rút ngắn, những gì học buổi tối khó chuyển vào bộ nhớ dài hạn, và người học mang theo cảm giác đã học rồi
+    mà không nhớ. Lí do thứ tư thuộc về quan hệ. Ba mươi phút ấy là ba mươi phút cuối ngày, khi mọi người đã về nhà; nếu nó được dành cho màn hình thay vì cho một câu hỏi thăm, thì khoảng cách giữa những
+    người thân không được tạo nên bởi một biến cố, mà bởi hàng nghìn lần nhỏ, lặp lại, không ai để ý. Và điều chúng ta được nếu ta đổi: ba mươi phút để ngủ sâu hơn, để hỏi thăm một người, và để bắt đầu
+    ngày mai với một cái đầu tỉnh. Phân tích: đây là chương ba, đầy đủ. Bốn nhịp, mỗi nhịp có câu kết luận và câu cơ chế. Nhịp thứ tư là nhịp nặng nhất và được đặt ở cuối. Và câu cuối cùng là lí do ở lại
+    — phần thưởng, không phải hình phạt. Chú ý cách các con số xuất hiện: chỉ một con số, và nó tính được từ dữ liệu ai cũng có — ba mươi phút nhân ba trăm sáu mươi lăm ngày. Không có con số bịa nào trong
+    đoạn này.'
+  card:
+    display: 'Lí do: bốn nhịp + một phần thưởng'
+    lead: Sức khỏe · thời gian · học tập · quan hệ + “điều chúng ta được”. Một con số, tự tính được.
+    kicker: CÂU 11 · PHẦN 08 · BÀI VĂN MẪU TRỌN VẸN
+  beats:
+  - label: NHỊP 1
+    title: Sức khỏe + cơ chế
+    body: Melatonin, giấc ngủ muộn và nông.
+  - label: NHỊP 2
+    title: 180 giờ ≈ 8 ngày
+    body: Con số tự tính — không cần nguồn.
+  - label: NHỊP 3
+    title: Học tập
+    body: “Đã học rồi mà không nhớ.”
+  - label: NHỊP 4 + Ở LẠI
+    title: Quan hệ + phần thưởng
+    body: “Hàng nghìn lần nhỏ” → “cái đầu tỉnh” ngày mai.
+- say: 'Thân bài, đoạn thứ ba: giải pháp. Các em nghe. Ở tầng thứ nhất, người có thói quen có thể bắt đầu bằng một việc rất nhỏ: đặt điện thoại vào ngăn kéo bàn học trước khi lên giường, và dùng một chiếc
+    đồng hồ báo thức riêng. Giải pháp này hiệu quả không phải vì nó đòi hỏi nhiều ý chí, mà vì nó loại bỏ dấu hiệu — khi điện thoại không còn trong tầm tay, hành vi lướt không còn được kích hoạt tự động.
+    Ở tầng thứ hai, một người bạn cùng phòng có thể nhắc trước giờ ngủ, và hai người cùng để điện thoại ở một chỗ chung ngoài phòng ngủ; một việc chung thì khó bỏ hơn một việc riêng. Ở tầng thứ ba, gia
+    đình có thể đặt một quy tắc cho ba mươi phút cuối ngày: không màn hình, chỉ nói chuyện. Ngày đầu tiên sẽ khó; người ta sẽ với tay tìm điện thoại theo phản xạ và không thấy gì. Nhưng nếu có một tối em
+    quên, đừng coi đó là bằng chứng rằng em không thể — hãy coi đó là dữ liệu để sửa dấu hiệu. Phân tích: chương bốn, đầy đủ ba tầng. Chú ý rằng mỗi giải pháp đều có một câu vì sao hiệu quả, và câu vì sao
+    ấy luôn nói về dấu hiệu hoặc bối cảnh, không bao giờ nói về ý chí. Và câu cuối cùng — nếu có một tối em quên — là chương bốn, bẫy thứ năm: chuẩn bị cho thất bại. Đoạn này không hứa hẹn một sự thay đổi
+    hoàn hảo; nó chuẩn bị cho một sự thay đổi có thể xảy ra.'
+  card:
+    display: 'Giải pháp: ba tầng, ba câu “vì sao”'
+    lead: Không câu nào nói về ý chí. Và câu cuối chuẩn bị cho ngày em quên.
+    kicker: CÂU 11 · PHẦN 08 · BÀI VĂN MẪU TRỌN VẸN
+  beats:
+  - label: CÁ NHÂN
+    title: Ngăn kéo + đồng hồ riêng
+    body: Loại bỏ dấu hiệu.
+  - label: TƯƠNG TÁC
+    title: Bạn cùng phòng nhắc
+    body: Việc chung khó bỏ hơn việc riêng.
+  - label: MÔI TRƯỜNG
+    title: Ba mươi phút không màn hình
+    body: Thay đổi bối cảnh.
+  - label: DỰ PHÒNG
+    title: “Nếu có một tối em quên”
+    body: Chuẩn bị cho thất bại — bẫy 5 của chương 4.
+- say: 'Thân bài, đoạn thứ tư: mở rộng. Các em nghe. Có một điều đáng nghĩ ở đây. Chúng ta thường nghĩ về thời gian như một thứ được chia thành những phần lớn — một học kỳ, một năm, một kỳ thi. Nhưng Thanh
+    Hải, trong bài thơ đã học ở Bài 2, lại nhìn thời gian theo cách khác: ông không xin một mùa xuân lớn, ông chỉ xin một mùa xuân nho nhỏ, và ông tin rằng chính những điều nhỏ ấy làm nên mùa xuân của đất
+    nước. Cách nhìn ấy áp dụng được cho những phút cuối ngày của chúng ta. Ba mươi phút không phải một khoảng thời gian lớn; nhưng nó là thứ duy nhất trong ngày mà chúng ta hoàn toàn tự quyết. Nếu chúng
+    ta đưa nó cho một màn hình, chúng ta đưa đi thứ cuối cùng còn lại. Nếu chúng ta giữ nó cho giấc ngủ, cho một người, hoặc cho một trang sách, chúng ta đang giữ lại một mùa xuân nho nhỏ của riêng mình.
+    Phân tích: đoạn mở rộng này không có trong bản đặc tả bắt buộc. Nhưng nó là chỗ bài văn vượt lên trên mức trung bình, và nó là chương bảy, điểm sáng. Nó nối một vấn đề đời sống với một bài thơ đã học,
+    và nó cho thấy người viết có một tầm nhìn. Chú ý rằng nó không lạc đề: nó quay lại đúng ba mươi phút cuối ngày, chỉ nhìn nó bằng một ánh sáng khác. Một đoạn mở rộng tốt luôn quay lại vấn đề; một đoạn
+    mở rộng lạc đề thì chỉ nói về bài thơ.'
+  card:
+    display: 'Mở rộng: nối vấn đề với Bài 2'
+    lead: “Một mùa xuân nho nhỏ” → ba mươi phút là thứ duy nhất trong ngày ta hoàn toàn tự quyết.
+    kicker: CÂU 11 · PHẦN 08 · BÀI VĂN MẪU TRỌN VẸN
+  beats:
+  - label: VẤN ĐỀ
+    title: Thời gian chia thành phần lớn
+    body: Học kỳ · năm · kỳ thi.
+  - label: THƠ
+    title: “Một mùa xuân nho nhỏ”
+    body: Điều nhỏ làm nên mùa xuân của đất nước.
+  - label: QUAY LẠI
+    title: Ba mươi phút tự quyết
+    body: Mở rộng mà không lạc đề.
+- say: 'Kết bài. Các em nghe. Ba mươi phút ấy không phải một kẻ thù; nó chỉ là một thói quen dễ, và thói quen dễ thì có thể đổi. Nếu tối nay em đặt điện thoại xuống sớm hơn mười lăm phút, em sẽ biết mình
+    có thể làm được nhiều hơn thế. Mùa xuân không đến từ một điều lớn — nó đến từ một việc nhỏ, lặp lại. Phân tích: chương bảy, kết bài ba câu. Câu một tóm bằng cách nói mới — không phải một kẻ thù, mà
+    một thói quen dễ. Câu hai mở ra một khả năng, và nó rất cụ thể: tối nay, mười lăm phút. Câu ba là một câu ngắn có nhịp, và nó dùng lại hình ảnh mùa xuân nho nhỏ — nghĩa là nó quay lại trục của cả bài.
+    Chú ý rằng kết bài này không lặp lại mở bài, không kêu gọi chung chung, và không nêu một ý mới. Ba câu, một trăm chữ. Đó là kết bài đúng. Và chú ý thêm một điều về giọng điệu: câu cuối là một quan sát,
+    không phải một mệnh lệnh. Bài văn kết thúc bằng một suy nghĩ mà người đọc có thể mang theo, không phải bằng một yêu cầu mà người đọc phải thực hiện.'
+  card:
+    display: 'Kết bài: ba câu, quay về trục'
+    lead: “Mùa xuân đến từ một việc nhỏ, lặp lại.” Quan sát, không mệnh lệnh.
+    kicker: CÂU 11 · PHẦN 08 · BÀI VĂN MẪU TRỌN VẸN
+  beats:
+  - label: CÂU 1
+    title: Tóm bằng cách mới
+    body: “Không phải một kẻ thù; một thói quen dễ.”
+  - label: CÂU 2
+    title: Mở một khả năng
+    body: “Tối nay … mười lăm phút.”
+  - label: CÂU 3
+    title: Câu ngắn có nhịp
+    body: Quay lại trục mùa xuân nho nhỏ.
+- say: 'Bây giờ hãy nhìn lại toàn bộ bài văn như một thể thống nhất. Tám chương của chúng ta đã đi qua, và trong bài mẫu này, mỗi chương đều để lại dấu vết. Chương một: vấn đề cụ thể, có thật, đo được.
+    Chương hai: biểu hiện bằng bốn tầng, không bằng danh sách. Chương ba: bốn nhịp lí do, mỗi nhịp có cơ chế, và một lí do ở lại. Chương bốn: ba tầng giải pháp, tấn công dấu hiệu. Chương năm: đại từ chúng
+    ta, không có câu phán xét nào. Chương sáu: một bằng chứng trải nghiệm, ba con số tự tính được. Chương bảy: bố cục một — ba — một, mở ba câu, kết ba câu, một trục xuyên suốt. Chương tám: chính là bài
+    văn này. Bây giờ các em hãy làm một việc. Hãy đọc lại bài văn của em và đánh dấu xem có đủ tám dấu vết ấy không. Nếu thiếu chương nào, em đã biết chỗ nào cần sửa. Và đây là điều quan trọng nhất của
+    cả khóa: một bài văn bốn điểm không phải một bài văn may mắn; nó là một bài văn có đủ tám yếu tố, và mỗi yếu tố đều có thể kiểm tra được. Khi em có một danh sách kiểm tra, em không cần cảm hứng để viết
+    tốt.'
+  card:
+    display: Tám dấu vết trong một bài văn
+    lead: Mỗi chương để lại một dấu vết có thể kiểm tra. Có danh sách → không cần cảm hứng.
+    kicker: CÂU 11 · PHẦN 08 · BÀI VĂN MẪU TRỌN VẸN
+  beats:
+  - label: CH 1–2
+    title: Vấn đề cụ thể · biểu hiện bốn tầng
+    body: Nền của bài.
+  - label: CH 3–4
+    title: Bốn nhịp lí do · ba tầng giải pháp
+    body: Hai điểm nặng nhất.
+  - label: CH 5–6
+    title: “Chúng ta” · bằng chứng trải nghiệm
+    body: Được nghe, được tin.
+  - label: CH 7
+    title: 1–3–1 · mở ba câu · kết ba câu
+    body: Một trục xuyên suốt.
+- say: 'Đề luyện tập cuối cùng. Bốn bài, mỗi bài sáu phút. Bài một: viết một bài văn hoàn chỉnh cho vấn đề của em, đúng một nghìn một trăm chữ, dùng bài mẫu như một khung. Bài hai: đổi vấn đề của bài mẫu
+    thành một thói quen khác — như trì hoãn, hoặc học tủ — và viết lại mở bài và đoạn lí do. Bài ba: chấm bài văn của em bằng tám dấu vết và cho điểm theo bốn mức của bản đặc tả. Bài bốn: viết lại đoạn
+    yếu nhất của bài em cho đến khi nó thành đoạn mạnh nhất. Bốn bài này là toàn bộ khóa học trong bốn bài tập. Hãy bắt đầu bằng bài một, nhưng đừng dừng ở đó. Bài ba là bài quan trọng nhất về lâu dài,
+    vì khi em chấm được bài của mình, em không còn cần một người chấm nào khác. Và đó là mục đích thật của mọi khóa học viết: không phải làm cho em viết tốt hơn một bài, mà làm cho em trở thành người có
+    thể tự dạy mình viết. Tám chương này chỉ có giá trị nếu nó biến thành một thói quen trong em — một thói quen tốt, lặp lại, nhỏ. Cũng như mọi thói quen, nó chỉ cần bắt đầu.'
+  card:
+    display: Tự chấm được bài mình
+    lead: Khi em chấm được bài của mình, em không còn cần ai chấm hộ.
+    kicker: CÂU 11 · PHẦN 08 · BÀI VĂN MẪU TRỌN VẸN
+  beats:
+  - label: BÀI 1
+    title: Bài văn trọn vẹn
+    body: 1.100 chữ, dùng bài mẫu như khung.
+  - label: BÀI 2
+    title: Đổi vấn đề
+    body: Thử với trì hoãn hoặc học tủ.
+  - label: BÀI 3
+    title: Chấm bằng tám dấu vết
+    body: Quan trọng nhất về lâu dài.
+  - label: BÀI 4
+    title: Đoạn yếu → đoạn mạnh
+    body: Viết lại cho đến khi thành thế mạnh.
+- say: 'Tổng kết phần Viết, và tổng kết cả đề thi. Chúng ta đã đi một chặng đường dài: từ câu một của phần Đọc hiểu — đơn vị văn bản, thể thơ, phương thức biểu đạt — đến bài văn bốn điểm của câu mười một.
+    Mười một câu, và mỗi câu là một kỹ năng. Nhưng có một điều xuyên suốt cả mười một câu ấy, và nó là điều môn Ngữ văn muốn dạy chúng ta: đọc và viết đều là những hành động có người ở trong đó. Khi em
+    đọc Mùa xuân nho nhỏ, Thanh Hải đang nói với em từ năm một chín tám mươi, và em đang trả lời bằng cách hiểu. Khi em viết bài văn nghị luận, em đang nói với một người trẻ mà em có thể đã gặp, và người
+    ấy sẽ trả lời bằng cách thay đổi hoặc không. Ngữ văn không phải một môn học về những bài thơ đã chết; nó là môn học về cách nói những điều quan trọng với người khác. Và câu mười một cho em một cơ hội
+    để làm điều ấy — trên giấy, nhưng thật. Các em đã có tám chương và mười câu trước đó. Bây giờ là lúc viết câu trả lời của chính mình.'
+  card:
+    display: Đọc và viết là những hành động có người ở trong đó
+    lead: 'Từ câu 1 đến câu 11: cách nói những điều quan trọng với người khác.'
+    kicker: CÂU 11 · PHẦN 08 · BÀI VĂN MẪU TRỌN VẸN
+  beats:
+  - label: ĐỌC
+    title: Thanh Hải nói với em từ 1980
+    body: Em trả lời bằng cách hiểu.
+  - label: VIẾT
+    title: Em nói với một người trẻ
+    body: Họ trả lời bằng cách thay đổi hoặc không.
+  - label: KẾT
+    title: Bây giờ là lúc viết
+    body: Câu trả lời của chính em.
