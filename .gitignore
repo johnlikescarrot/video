@@ -1,5 +1,10 @@
-# Rendered videos and temporary render outputs
-/dist/
+# Build artefacts — never commit rendered media
+output/
 *.mp4
+*.mp3
+*.wav
+*.m4a
+dist/
 __pycache__/
-*.py[cod]
+*.pyc
+.venv/

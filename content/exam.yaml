@@ -1,0 +1,133 @@
+# Nguồn chân lý cho đề kiểm tra — dùng để kiểm tra tự động rằng video
+# có ĐỦ 11 câu hỏi và đúng nội dung từng câu.
+# check_coverage.py so khớp trường `must_appear` với toàn bộ narration.
+
+exam:
+  title: "Đề kiểm tra cuối học kỳ I môn Ngữ văn lớp 10"
+  year: "Năm học 2026 – 2027"
+  duration: "90 phút"
+  form: "Tự luận 100%"
+  matrix_source: "MA TRẬN CUỐI HKI NGỮ VĂN 10 NĂM 2026-2027.docx"
+  total_marks: 10.0
+
+parts:
+  - id: doc-hieu
+    name: "PHẦN I. ĐỌC HIỂU"
+    marks: 6.0
+    text: "Mùa xuân nho nhỏ — Thanh Hải"
+
+  - id: viet
+    name: "PHẦN II. VIẾT"
+    marks: 4.0
+    text: "Viết bài văn nghị luận thuyết phục người khác từ bỏ một thói quen hay một quan niệm"
+
+questions:
+  - id: 1
+    part: doc-hieu
+    marks: "0,5"
+    level: "Biết"
+    prompt: "Xác định thể thơ và bố cục của bài thơ “Mùa xuân nho nhỏ”."
+    must_appear:
+      - "Xác định thể thơ và bố cục"
+      - "thể thơ năm chữ"
+      - "bố cục"
+
+  - id: 2
+    part: doc-hieu
+    marks: "0,5"
+    level: "Biết"
+    prompt: "Chỉ ra từ ngữ, hình ảnh tiêu biểu trong bài thơ và nêu tác dụng của chúng."
+    must_appear:
+      - "từ ngữ, hình ảnh tiêu biểu"
+      - "mùa xuân nho nhỏ"
+      - "tác dụng"
+
+  - id: 3
+    part: doc-hieu
+    marks: "0,5"
+    level: "Biết"
+    prompt: "Phân tích cách gieo vần và ngắt nhịp trong bài thơ."
+    must_appear:
+      - "gieo vần"
+      - "ngắt nhịp"
+
+  - id: 4
+    part: doc-hieu
+    marks: "0,5"
+    level: "Biết"
+    prompt: "Xác định nhân vật trữ tình (chủ thể trữ tình) và đối tượng trữ tình trong bài thơ."
+    must_appear:
+      - "nhân vật trữ tình"
+      - "đối tượng trữ tình"
+
+  - id: 5
+    part: doc-hieu
+    marks: "0,5"
+    level: "Biết"
+    prompt: "Chỉ ra những biểu hiện trực tiếp của tình cảm, cảm xúc và giọng điệu của nhân vật trữ tình."
+    must_appear:
+      - "biểu hiện trực tiếp"
+      - "giọng điệu"
+
+  - id: 6
+    part: doc-hieu
+    marks: "0,5"
+    level: "Biết"
+    prompt: "Kể tên các biện pháp tu từ được sử dụng trong bài thơ và cho ví dụ minh họa."
+    must_appear:
+      - "biện pháp tu từ"
+      - "điệp ngữ"
+      - "ẩn dụ"
+
+  - id: 7
+    part: doc-hieu
+    marks: "0,5"
+    level: "Hiểu"
+    prompt: "Phân tích giá trị thẩm mĩ và tác dụng biểu đạt của hình ảnh “mùa xuân nho nhỏ” trong bài thơ."
+    must_appear:
+      - "giá trị thẩm mĩ"
+      - "tác dụng biểu đạt"
+
+  - id: 8
+    part: doc-hieu
+    marks: "0,5"
+    level: "Hiểu"
+    prompt: "Lí giải tình cảm, cảm xúc của nhân vật trữ tình thể hiện qua ngôn từ và hình ảnh thơ."
+    must_appear:
+      - "lí giải"
+      - "tình cảm, cảm xúc"
+
+  - id: 9
+    part: doc-hieu
+    marks: "1,0"
+    level: "Hiểu"
+    prompt: "Nêu cảm hứng chủ đạo, chủ đề, tư tưởng và thông điệp mà tác giả muốn gửi gắm qua bài thơ."
+    must_appear:
+      - "cảm hứng chủ đạo"
+      - "chủ đề"
+      - "tư tưởng"
+      - "thông điệp"
+
+  - id: 10
+    part: doc-hieu
+    marks: "1,0"
+    level: "Vận dụng"
+    prompt: "Rút ra bài học về cách nghĩ, cách ứng xử có ý nghĩa đối với bản thân từ nội dung bài thơ. Liên hệ, so sánh với một tác phẩm thơ đã học trong Bài 2: Vẻ đẹp của thơ ca."
+    must_appear:
+      - "bài học"
+      - "cách ứng xử"
+      - "Vẻ đẹp của thơ ca"
+      - "liên hệ"
+
+  - id: 11
+    part: viet
+    marks: "4,0"
+    level: "Biết – Hiểu – Vận dụng"
+    prompt: "Viết bài văn nghị luận thuyết phục người khác từ bỏ một thói quen hay một quan niệm trong đời sống giới trẻ hiện nay."
+    must_appear:
+      - "thuyết phục người khác từ bỏ"
+      - "thói quen"
+      - "quan niệm"
+      - "Mở bài"
+      - "Thân bài"
+      - "Kết bài"
