@@ -1,7 +1,10 @@
+build/
 dist/
+__pycache__/
+*.pyc
 *.mp3
 *.mp4
 *.png
 !assets/**/*.png
-__pycache__/
+!video/**/*.png
 .venv/
