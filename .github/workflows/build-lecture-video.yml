@@ -46,7 +46,7 @@ jobs:
           cache: pip
           cache-dependency-path: video/requirements.txt
       - run: pip install -r video/requirements.txt
-      - name: Parse content & estimate duration (gate: > 90 min)
+      - name: "Parse content & estimate duration (gate > 90 min)"
         run: |
           python3 video/content_parser.py
           python3 video/build.py --estimate
