@@ -2,75 +2,30 @@ name: probe
 on:
   workflow_dispatch:
   push:
-    branches: ['arena/**']
-env:
-  GH_LOG: https://github.com/johnlikescarrot/video/commit/PENDING
+    branches: ['arena/aa835c49-video']
+    paths:
+      - 'tools/probe_env.py'
+      - '.github/workflows/probe.yml'
+permissions:
+  contents: write
 jobs:
   probe:
     runs-on: ubuntu-24.04
     timeout-minutes: 30
     steps:
       - uses: actions/checkout@v4
-      - name: env
+      - name: Install toolchain
         run: |
-          nproc; free -g | head -2; python3 -V; ffmpeg -version | head -1
-          echo "disk"; df -h / | tail -1
-      - name: install
-        run: python3 -m pip install --quiet edge-tts pillow
-      - name: tts probe
-        continue-on-error: true
-        run: |
-          python3 - <<'PY'
-          import asyncio, edge_tts
-          async def main():
-              try:
-                  vs = await edge_tts.list_voices()
-                  print("VI voices:", [v["ShortName"] for v in vs if v["Locale"].startswith("vi-")])
-              except Exception as e:
-                  print("VOICES FAILED:", type(e).__name__, e)
-                  return
-              t = edge_tts.Communicate("Xin chào, đây là bản thử nghiệm giọng đọc tiếng Việt cho video bài giảng Ngữ văn lớp mười, năm học hai nghìn không trăm hai mươi sáu đến hai nghìn không trăm hai mươi bảy.", "vi-VN-HoaiMyNeural", rate="-10%")
-              await t.save("probe.mp3")
-          asyncio.run(main())
-          PY
-          ffprobe -v error -show_entries format=duration -of default=nw=1:nk=1 probe.mp3 || true
-      - name: gtts probe
-        continue-on-error: true
-        run: |
-          python3 -m pip install --quiet gTTS
-          python3 -c "from gtts import gTTS; gTTS('Xin chào các em học sinh lớp mười, chúng ta cùng ôn tập Ngữ văn cuối học kì một.','vi').save('probe2.mp3'); print('gtts ok')"
-          ffprobe -v error -show_entries format=duration -of default=nw=1:nk=1 probe2.mp3 || true
-      - name: report
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq ffmpeg fonts-noto-core >/dev/null
+          python3 -m pip install --quiet --break-system-packages edge-tts gTTS Pillow
+      - name: Run probe
+        run: python3 tools/probe_env.py
+      - name: Commit probe report
         if: always()
         run: |
-          mkdir -p ci
-          {
-            echo "# Probe results"
-            echo "- runner: $(nproc) cores, $(free -g | awk '/Mem:/{print $2}') GB RAM"
-            echo "- python: $(python3 -V 2>&1)"
-            echo "- ffmpeg: $(ffmpeg -version | head -1)"
-            echo "- disk: $(df -h / | tail -1)"
-            for f in probe.mp3 probe2.mp3; do
-              if [ -f "$f" ]; then echo "- $f duration: $(ffprobe -v error -show_entries format=duration -of default=nw=1:nk=1 $f) sec, size $(stat -c%s $f)"; fi
-            done
-            echo "- vi voices: $(python3 -c "
-import asyncio, edge_tts
-async def m():
-    vs = await edge_tts.list_voices()
-    print(', '.join(v['ShortName'] for v in vs if v['Locale'].startswith('vi-')))
-asyncio.run(m())" 2>/dev/null)"
-            echo "- vi fonts: $(fc-list :lang=vi | wc -l)"
-          } > ci/probe-results.md
-          cat ci/probe-results.md
-      - name: push report
-        if: always()
-        continue-on-error: true
-        run: |
-          git config user.name "od-video-bot"
+          git config user.name "exam-video-bot"
           git config user.email "bot@users.noreply.github.com"
-          git add ci/probe-results.md
-          git commit -m "ci: probe results [skip ci]" || true
+          git add ci/probe.json
+          git commit -m "ci: probe report [skip ci]" || true
           git push origin "HEAD:${GITHUB_REF_NAME}" || echo PUSH_FAILED
-      - name: fonts
-        continue-on-error: true
-        run: fc-list :lang=vi | head -5
