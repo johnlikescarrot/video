@@ -1,0 +1,8 @@
+dist/
+build/
+__pycache__/
+*.pyc
+.venv/
+*.mp3
+*.wav
+!fonts/*.ttf

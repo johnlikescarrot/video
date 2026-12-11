@@ -1,0 +1,187 @@
+{
+  "exam": {
+    "title": "Đề kiểm tra cuối học kỳ I môn Ngữ văn lớp 10",
+    "school_year": "2026-2027",
+    "duration_minutes": 90,
+    "format": "Tự luận 100%",
+    "total_points": 10.0,
+    "source_file": "MA TRẬN CUỐI HKI NGỮ VĂN 10 NĂM 2026-2027.docx",
+    "structure": [
+      "Phần I — Ma trận đề kiểm tra",
+      "Phần II — Bản đặc tả đề kiểm tra"
+    ],
+    "skills": [
+      {
+        "id": "skill-1",
+        "name": "Đọc hiểu",
+        "content": "Văn bản thơ trữ tình hiện đại",
+        "points": 6.0,
+        "percent": 60,
+        "distribution": {
+          "Biết": {"questions": 6, "points": 3.0, "detail": "6 câu × 0,5đ"},
+          "Hiểu": {"questions": 3, "points": 2.0, "detail": "0,5 + 0,5 + 1,0"},
+          "Vận dụng": {"questions": 1, "points": 1.0, "detail": "1 câu × 1,0đ"}
+        }
+      },
+      {
+        "id": "skill-2",
+        "name": "Viết",
+        "content": "Thuyết phục người khác từ bỏ một thói quen hay một quan niệm",
+        "points": 4.0,
+        "percent": 40,
+        "distribution": {
+          "Biết": {"questions": 1, "points": 1.0, "detail": "1*"},
+          "Hiểu": {"questions": 1, "points": 1.0, "detail": "1*"},
+          "Vận dụng": {"questions": 1, "points": 2.0, "detail": "1*"}
+        }
+      }
+    ],
+    "cognitive_ratio": {
+      "Biết": {"percent": 40, "points": 4.0},
+      "Hiểu": {"percent": 30, "points": 3.0},
+      "Vận dụng": {"percent": 30, "points": 3.0},
+      "total": {"percent": 100, "points": 10.0}
+    }
+  },
+  "questions": [
+    {
+      "id": "q01",
+      "index": 1,
+      "skill": "Đọc hiểu",
+      "level": "Biết",
+      "points": 0.5,
+      "points_label": "0,5 điểm",
+      "requirement": "Nhận biết được thể thơ, bố cục của bài thơ trữ tình hiện đại.",
+      "spec_source": "Mục II.1 — Biết, bullet 1 (được tách từ tổ hợp 6 câu biết)"
+    },
+    {
+      "id": "q02",
+      "index": 2,
+      "skill": "Đọc hiểu",
+      "level": "Biết",
+      "points": 0.5,
+      "points_label": "0,5 điểm",
+      "requirement": "Nhận biết được từ ngữ, hình ảnh tiêu biểu được sử dụng trong bài thơ.",
+      "spec_source": "Mục II.1 — Biết, bullet 2 (phần từ ngữ, hình ảnh)"
+    },
+    {
+      "id": "q03",
+      "index": 3,
+      "skill": "Đọc hiểu",
+      "level": "Biết",
+      "points": 0.5,
+      "points_label": "0,5 điểm",
+      "requirement": "Nhận biết được cách gieo vần, ngắt nhịp trong bài thơ.",
+      "spec_source": "Mục II.1 — Biết, bullet 2 (phần gieo vần, ngắt nhịp)"
+    },
+    {
+      "id": "q04",
+      "index": 4,
+      "skill": "Đọc hiểu",
+      "level": "Biết",
+      "points": 0.5,
+      "points_label": "0,5 điểm",
+      "requirement": "Nhận biết được cách sử dụng đối và các biện pháp tu từ trong bài thơ.",
+      "spec_source": "Mục II.1 — Biết, bullet 2 (phần đối, biện pháp tu từ)"
+    },
+    {
+      "id": "q05",
+      "index": 5,
+      "skill": "Đọc hiểu",
+      "level": "Biết",
+      "points": 0.5,
+      "points_label": "0,5 điểm",
+      "requirement": "Xác định được nhân vật trữ tình (chủ thể trữ tình) và đối tượng trữ tình trong bài thơ.",
+      "spec_source": "Mục II.1 — Biết, bullet 3"
+    },
+    {
+      "id": "q06",
+      "index": 6,
+      "skill": "Đọc hiểu",
+      "level": "Biết",
+      "points": 0.5,
+      "points_label": "0,5 điểm",
+      "requirement": "Nhận biết được những biểu hiện trực tiếp của tình cảm, cảm xúc, giọng điệu của nhân vật trữ tình.",
+      "spec_source": "Mục II.1 — Biết, bullet 4"
+    },
+    {
+      "id": "q07",
+      "index": 7,
+      "skill": "Đọc hiểu",
+      "level": "Hiểu",
+      "points": 0.5,
+      "points_label": "0,5 điểm",
+      "requirement": "Phân tích và đánh giá được giá trị thẩm mĩ, tác dụng biểu đạt của một số yếu tố nghệ thuật đặc sắc trong thơ như: từ ngữ, hình ảnh, vần, nhịp, đối, các biện pháp tu từ.",
+      "spec_source": "Mục II.1 — Hiểu, bullet 1 (mức 0,5đ đầu tiên)"
+    },
+    {
+      "id": "q08",
+      "index": 8,
+      "skill": "Đọc hiểu",
+      "level": "Hiểu",
+      "points": 0.5,
+      "points_label": "0,5 điểm",
+      "requirement": "Lí giải được tình cảm, cảm xúc, tâm trạng của nhân vật trữ tình thể hiện qua ngôn từ, hình ảnh thơ.",
+      "spec_source": "Mục II.1 — Hiểu, bullet 2 (mức 0,5đ thứ hai)"
+    },
+    {
+      "id": "q09",
+      "index": 9,
+      "skill": "Đọc hiểu",
+      "level": "Hiểu",
+      "points": 1.0,
+      "points_label": "1,0 điểm",
+      "requirement": "Nêu được cảm hứng chủ đạo, chủ đề, tư tưởng và thông điệp mà tác giả muốn gửi gắm qua bài thơ.",
+      "spec_source": "Mục II.1 — Hiểu, bullet 3 (mức 1,0đ)"
+    },
+    {
+      "id": "q10",
+      "index": 10,
+      "skill": "Đọc hiểu",
+      "level": "Vận dụng",
+      "points": 1.0,
+      "points_label": "1,0 điểm",
+      "requirement": "Rút ra được bài học về cách nghĩ, cách ứng xử hoặc thông điệp có ý nghĩa đối với bản thân từ nội dung bài thơ; liên hệ, so sánh được điểm gần gũi về nội dung hoặc cách biểu đạt cảm xúc giữa bài thơ trong đề với một tác phẩm thơ đã học (trong Bài 2: Vẻ đẹp của thơ ca); bày tỏ được sự rung động, quan điểm cá nhân trước vẻ đẹp của thiên nhiên, con người, cuộc sống được gợi ra từ tác phẩm.",
+      "sub_requirements": [
+        "Rút ra bài học về cách nghĩ, cách ứng xử hoặc thông điệp có ý nghĩa đối với bản thân từ nội dung bài thơ.",
+        "Liên hệ, so sánh điểm gần gũi về nội dung hoặc cách biểu đạt cảm xúc với một tác phẩm thơ đã học (Bài 2: Vẻ đẹp của thơ ca).",
+        "Bày tỏ sự rung động, quan điểm cá nhân trước vẻ đẹp của thiên nhiên, con người, cuộc sống được gợi ra từ tác phẩm."
+      ],
+      "spec_source": "Mục II.1 — Vận dụng, bullet 1–3 (1 câu × 1,0đ)"
+    },
+    {
+      "id": "q11",
+      "index": 11,
+      "skill": "Viết",
+      "level": "Tích hợp (Biết + Hiểu + Vận dụng)",
+      "points": 4.0,
+      "points_label": "4,0 điểm (1* tích hợp: Biết 1,0 + Hiểu 1,0 + Vận dụng 2,0)",
+      "requirement": "Viết bài văn nghị luận thuyết phục người khác từ bỏ một thói quen hay một quan niệm.",
+      "levels": {
+        "Biết": [
+          "Xác định đúng vấn đề nghị luận liên quan đến tuổi trẻ (một thói quen hoặc một quan niệm cần từ bỏ/điều chỉnh trong đời sống giới trẻ hiện nay).",
+          "Xác định rõ mục đích nghị luận (thuyết phục người đọc/người trẻ từ bỏ thói quen hay quan niệm chưa phù hợp) và đối tượng hướng tới.",
+          "Đảm bảo cấu trúc 3 phần (Mở bài, Thân bài, Kết bài) của bài văn nghị luận xã hội; triển khai đúng kiểu bài thuyết phục người khác từ bỏ một thói quen hay một quan niệm."
+        ],
+        "Hiểu": [
+          "Triển khai vấn đề nghị luận thành hệ thống luận điểm rõ ràng, mạch lạc, logic (trình bày biểu hiện; phân tích lí do cần từ bỏ; đề xuất cách từ bỏ).",
+          "Kết hợp chặt chẽ giữa lí lẽ sắc bén và bằng chứng thực tiễn tiêu biểu, xác thực, gần gũi với đời sống tuổi trẻ để làm sáng tỏ từng luận điểm.",
+          "Đảm bảo tính mạch lạc, liên kết giữa các câu và các đoạn văn; diễn đạt đúng chuẩn chính tả, dùng từ, ngữ pháp tiếng Việt."
+        ],
+        "Vận dụng": [
+          "Lựa chọn giọng điệu thuyết phục phù hợp: cảm thông, hiểu biết về nguyên nhân; tôn trọng đối tượng thuyết phục, tránh hô hào chung chung hay áp đặt.",
+          "Nêu những bằng chứng tích cực mang tính khích lệ, động viên; dự đoán và hóa giải được tâm lí e ngại của người nghe.",
+          "Vận dụng linh hoạt các yếu tố biểu cảm, miêu tả hoặc tự sự và các biện pháp tu từ để tăng sức hấp dẫn, truyền cảm hứng; thể hiện suy nghĩ độc lập, góc nhìn sáng tạo, cá tính của người viết."
+        ]
+      },
+      "spec_source": "Mục II.2 — kí hiệu 1* (tích hợp 3 mức)"
+    }
+  ],
+  "note": "Kí hiệu (1*) ở phần Viết cho biết câu hỏi tự luận tích hợp cả 3 mức độ nhận thức (Biết: 1,0 điểm; Hiểu: 1,0 điểm; Vận dụng: 2,0 điểm) được chấm theo các tiêu chí cụ thể trong Hướng dẫn chấm để đảm bảo đúng tỉ lệ chuẩn hóa đánh giá năng lực 40% Biết – 30% Hiểu – 30% Vận dụng.",
+  "coverage": {
+    "total_questions": 11,
+    "reading_questions": 10,
+    "writing_questions": 1,
+    "all_question_ids": ["q01", "q02", "q03", "q04", "q05", "q06", "q07", "q08", "q09", "q10", "q11"]
+  }
+}
