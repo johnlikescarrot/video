@@ -49,7 +49,7 @@ và lệnh ffmpeg mà không phải chờ tổng hợp giọng nói.
 | `pipeline/content.py` | Parser kịch bản + kiểm tra nội dung |
 | `pipeline/speech.py` | TTS ba tầng: edge-tts → gTTS → espeak-ng, có cache |
 | `pipeline/build.py` | Dựng clip theo slide, ghép timeline, chương, mux, kiểm tra độ dài |
-| `pipeline/main.py` | CLI: `--check`, `--silent`, `--limit`, `--min-minutes` |
+| `pipeline/main.py` | CLI: `--check`, `--slides-only`, `--forecast`, `--silent`, `--limit`, `--min-minutes`, `--target-minutes` |
 | `.github/workflows/build-lecture-video.yml` | CI: smoke test → build đầy đủ → artifact + release |
 
 ## Design contract (tham chiếu nexu-io/open-design)
@@ -69,12 +69,24 @@ cảm tính:
 - **`design-systems/editorial/DESIGN.md`** — tinh thần "editorial paper": nền giấy ấm, mực đậm,
   đường kẻ mảnh, số thứ tự lớn làm điểm nhấn.
 
+## Hai khối thi thử có đồng hồ
+
+Video không chỉ giảng mà còn **mô phỏng phòng thi**: hai slide `!pause` giữ khung đồng hồ
+**10:00** (tự trả lời 10 câu đọc hiểu) và **30:00** (viết bài nghị luận), không lời bình. Đây là
+khoảng lặng có chủ đích — người học phải tự tạo ra đáp án trước khi so với đáp án mẫu. Cú pháp:
+`## !pause <tiêu đề>` + `PAUSE 1800` (giây).
+
 ## Bảo đảm thời lượng
 
-Độ dài video = tổng độ dài lời thuyết minh + khoảng nghỉ sau mỗi slide (1,15 s; 1,9 s với slide
-thơ; 2,2–2,6 s với slide chuyển phần). Với 91 slide và ~36.500 ký tự, thời lượng thực tế nằm
-quanh 100–130 phút tuỳ tốc độ đọc. Bước `Verify duration and coverage` trong CI **chặn merge**
-nếu kết quả ≤ 90 phút.
+Độ dài video = lời thuyết minh + khoảng nghỉ sau mỗi slide (1,5 s; 2,4 s với slide thơ; 2,6–2,8 s
+với slide chuyển phần) + hai khối thi thử (10 và 30 phút). Với **110 slide** và **44.355 ký tự**,
+lời nói chiếm khoảng 70–115 phút tuỳ tốc độ đọc, cộng 40 phút đồng hồ thi thử.
+
+Hai lớp bảo vệ:
+
+1. `--target-minutes 105` — nếu lời nói chưa đủ, mỗi slide được giữ thêm tối đa 6 s (adaptive pacing).
+2. Bước `Verify duration and coverage` đo lại bằng `ffprobe` và **làm đỏ CI** nếu ≤ 90 phút; bước
+   này chạy *sau* khi upload artifact, nên vẫn luôn có tệp để kiểm tra.
 
 Muốn dài thêm: thêm slide vào `content/script/` (mỗi slide ~35–60 giây), hoặc hạ tốc độ đọc
 bằng biến môi trường `VIDEO_RATE=-15%`.

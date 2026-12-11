@@ -463,6 +463,58 @@ def _draw_verse(d, lines, top, meta):
         d.text(((WIDTH - mw) / 2, top + card_h + 22), meta, font=f, fill=MUTED)
 
 
+def render_pause(title, lines, seconds, meta, out_path):
+    """A held frame for the timed practice block (silence is the content).
+
+    Layout is size-adaptive: the clock is the dominant entry point, so it
+    shrinks only as far as needed to keep the instruction list inside the frame.
+    """
+    img = background()
+    d = ImageDraw.Draw(img)
+    d.rectangle([MARGIN_X, 132, MARGIN_X + 108, 138], fill=ACCENT)
+    draw_tracked(d, (MARGIN_X, 172), "LÀM BÀI TẠI CHỖ", font("sans-bold", T_LABEL), ACCENT, tracking=2.4)
+
+    mins, secs = divmod(int(seconds), 60)
+    clock = f"{mins}:{secs:02d}" if mins >= 60 else f"{mins:02d}:{secs:02d}"
+
+    bottom_limit = HEIGHT - 210
+    clock_size = 260
+    title_size = 48
+    body_size = 28
+    for _ in range(40):
+        clock_h = int(clock_size * 1.02)
+        y = 200 + clock_h + 34
+        title_lines = _wrap_plain(d, title, font("serif-bold", title_size), WIDTH - 2 * MARGIN_X - 100)
+        y += len(title_lines) * int(title_size * 1.12) + 26
+        body_h = len(lines[:4]) * int(body_size * 1.5)
+        if y + body_h <= bottom_limit:
+            break
+        clock_size -= 12
+        title_size = max(38, title_size - 2)
+        body_size = max(24, body_size - 1)
+
+    d.text((MARGIN_X, 190), clock, font=font("serif-bold", clock_size), fill=INK)
+    y = 200 + clock_h + 34
+    for line in title_lines:
+        d.text((MARGIN_X, y), line, font=font("serif-bold", title_size), fill=INK)
+        y += int(title_size * 1.12)
+    y += 26
+    for line in lines[:4]:
+        d.text((MARGIN_X, y), "·  " + line, font=font("sans", body_size), fill=INK_SOFT)
+        y += int(body_size * 1.5)
+
+    d.line([(MARGIN_X, HEIGHT - 176), (WIDTH - MARGIN_X, HEIGHT - 176)], fill=RULE, width=1)
+    if meta:
+        meta_font = font("sans-italic", 22)
+        for ml in _wrap_plain(d, meta, meta_font, WIDTH - 2 * MARGIN_X - 340)[:2]:
+            d.text((MARGIN_X, HEIGHT - 152), ml, font=meta_font, fill=MUTED)
+            break
+    f = font("sans", 21)
+    label = "Đồng hồ của em đang chạy"
+    d.text((WIDTH - MARGIN_X - d.textlength(label, font=f), HEIGHT - 150), label, font=f, fill=MUTED)
+    img.save(out_path, quality=95)
+
+
 def render_outro(title, lines, out_path):
     img = background()
     d = ImageDraw.Draw(img)
