@@ -1,0 +1,39 @@
+{
+  "sections": [
+    {
+      "id": "sample",
+      "label": "Mẫu thử",
+      "slides": [
+        {
+          "id": "sample-title",
+          "kind": "title",
+          "title": "Ngữ văn 10 · Đề thi thử",
+          "subtitle": "Kiểm tra quy trình dựng video tự động",
+          "kicker": "MẪU THỬ · KHÔNG DÙNG TRONG BẢN CUỐI",
+          "meta": [
+            "1920 × 1080",
+            "Giọng đọc tiếng Việt",
+            "Piper TTS"
+          ],
+          "script": "Đây là bản mẫu thử cho quy trình dựng video tự động. Trong bản chính thức, slide này sẽ thay bằng lời chào mở đầu và phần hướng dẫn cách sử dụng video."
+        },
+        {
+          "id": "sample-bullets",
+          "kind": "bullets",
+          "title": "Ba bước chuẩn bị cho mỗi bài học",
+          "lead": "Nguyên tắc chung khi làm bài đọc hiểu thơ trữ tình.",
+          "bullets": [
+            "**Đọc chậm để nắm bầu không khí:** giọng điệu, không gian, thời gian của bài thơ.",
+            "**Đánh dấu từ ngữ gợi hình:** màu sắc, âm thanh, mùi vị và chuyển động.",
+            "**Trả lời theo đúng mức độ câu hỏi:** biết – hiểu – vận dụng."
+          ],
+          "callout": {
+            "label": "Mẹo",
+            "text": "Không cần đọc hết bài thơ mới bắt đầu phân tích; hãy xác định ngay chủ thể trữ tình và đối tượng trữ tình."
+          },
+          "script": "Ba bước chuẩn bị cho mỗi bài học. Thứ nhất, đọc chậm để nắm bầu không khí của bài thơ. Thứ hai, đánh dấu những từ ngữ gợi hình. Thứ ba, xác định đúng mức độ câu hỏi. Một mẹo nhỏ: không cần đọc hết bài thơ mới bắt đầu phân tích. Hãy xác định ngay chủ thể trữ tình và đối tượng trữ tình."
+        }
+      ]
+    }
+  ]
+}

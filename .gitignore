@@ -12,6 +12,11 @@ __pycache__/
 *.py[cod]
 .venv/
 venv/
+.pytest_cache/
+.ruff_cache/
+
+# TTS voice models (downloaded at build time)
+/models/
 
 # Local research cache and scratch
 .cache/
