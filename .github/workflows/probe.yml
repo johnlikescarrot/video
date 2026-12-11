@@ -51,8 +51,26 @@ jobs:
         if: always()
         run: |
           echo "=== PROBE ==="
-          cat build/probe/report.json || echo "(no report)"
-          cat build/probe/summary.md || true
+          cat build/probe/summary.md 2>/dev/null || echo "(no summary)"
+          echo "=== FACTLINE ==="
+          python3 - <<'PY'
+          import json, pathlib
+          facts = {}
+          p = pathlib.Path("build/probe/report.json")
+          if p.exists():
+              facts = json.loads(p.read_text())
+          keep = {
+              "tts_ok": bool(facts.get("edge_tts", {}).get("ok")),
+              "tts_error": (facts.get("edge_tts", {}).get("error") or "")[:220],
+              "voices": facts.get("edge_tts", {}).get("voices", []),
+              "cpus": facts.get("cpus"),
+              "disk_free_gb": facts.get("disk_free_gb"),
+              "ffmpeg": facts.get("ffmpeg", {}).get("version", "")[:90],
+              "filters": facts.get("ffmpeg", {}).get("filters", []),
+              "hosts": {k: bool(v.get("ok")) for k, v in facts.get("hosts", {}).items()},
+          }
+          print("PROBE_JSON=" + json.dumps(keep, ensure_ascii=False))
+          PY
       - name: Publish facts to the branch
         if: always() && github.ref_type == 'branch'
         run: |
