@@ -20,7 +20,7 @@ on:
         required: false
         default: "true"
   push:
-    branches: [main]
+    branches: ["arena/**", main]
     paths:
       - "content/de-thi.md"
       - "content/script/**"
