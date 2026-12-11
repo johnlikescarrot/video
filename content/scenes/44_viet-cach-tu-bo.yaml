@@ -1,0 +1,216 @@
+id: v04-cach-tu-bo
+kind: question
+question_no: 11
+tier: VIẾT
+marks: 4,0 điểm
+eyebrow: PHẦN II · VIẾT · CÂU 11 · PHẦN 04
+footer: Phần II · Viết · Cách từ bỏ
+date: viết 04/04
+question: Anh/Chị hãy viết một bài văn nghị luận thuyết phục người khác từ bỏ một thói quen hoặc một quan niệm chưa phù hợp trong đời sống của giới trẻ hiện nay.
+blocks:
+- say: 'Chương bốn: cách từ bỏ. Đây là phần giải pháp, và đây là phần bị đối xử tệ nhất trong toàn bài văn. Học sinh thường viết ba câu: cần nâng cao nhận thức, cần có ý chí, và toàn xã hội phải chung tay.
+    Ba câu ấy đúng về mặt từ ngữ và vô dụng về mặt thuyết phục, vì chúng không cho người đọc biết bắt đầu từ đâu. Một giải pháp tốt phải trả lời được câu hỏi: sáng mai, khi tôi tỉnh dậy, tôi làm gì. Nếu
+    câu trả lời là nâng cao nhận thức thì giải pháp ấy chưa tồn tại. Giải pháp phải có ba phẩm chất. Một, cụ thể: nói được hành động nào, vào lúc nào, trong bao lâu. Hai, khả thi: người bình thường có thể
+    làm được, không cần điều kiện đặc biệt. Ba, có thể đo: biết được mình đã làm hay chưa. Ba phẩm chất ấy là tiêu chí em dùng để tự kiểm tra phần giải pháp của mình, và cũng là tiêu chí giám khảo dùng
+    để chấm. Cả một chương này được xây quanh ba phẩm chất ấy.'
+  card:
+    display: Sáng mai, tôi làm gì?
+    lead: Giải pháp không trả lời được câu này thì chưa tồn tại.
+    kicker: CÂU 11 · PHẦN 04 · CÁCH TỪ BỎ
+  beats:
+  - label: CỤ THỂ
+    title: Hành động nào, lúc nào, bao lâu
+    body: “Nâng cao nhận thức” không phải hành động.
+  - label: KHẢ THI
+    title: Người bình thường làm được
+    body: Không cần điều kiện đặc biệt.
+  - label: ĐO ĐƯỢC
+    title: Biết mình đã làm hay chưa
+    body: Có dấu hiệu rõ ràng.
+- say: 'Vì sao giải pháp phải cụ thể đến thế? Vì sự thay đổi hành vi không xảy ra ở tầng nhận thức; nó xảy ra ở tầng thói quen, và thói quen được tạo nên bởi những dấu hiệu rất nhỏ. Có một mô hình đơn giản
+    rất hay dùng: mọi thói quen đều có ba phần — dấu hiệu, hành vi, phần thưởng. Muốn thay đổi một thói quen, đừng tấn công hành vi; hãy tấn công dấu hiệu. Với thói quen lướt điện thoại trước giờ ngủ, dấu
+    hiệu thường là chiếc điện thoại ở trên gối. Nếu chiếc điện thoại ở trên gối, hành vi sẽ xảy ra; ý chí không đủ mạnh để thắng một dấu hiệu nằm ngay trong tầm tay. Vì thế, giải pháp hiệu quả nhất không
+    phải là cố gắng nhiều hơn, mà là thay đổi dấu hiệu: đặt điện thoại ở một căn phòng khác, hoặc trong ngăn kéo, và mua một chiếc đồng hồ báo thức. Một giải pháp như thế có cả ba phẩm chất: cụ thể — đặt
+    điện thoại ở ngăn kéo; khả thi — ai cũng làm được; đo được — điện thoại ở ngăn kéo hoặc không. Và nó hiệu quả hơn mười câu kêu gọi ý chí, vì nó không đòi hỏi ý chí. Đây là điều mà một bài văn thuyết
+    phục giỏi phải biết: giải pháp tốt là giải pháp làm cho việc đúng trở nên dễ hơn, không phải giải pháp đòi hỏi người ta trở nên mạnh hơn.'
+  card:
+    display: Tấn công dấu hiệu, không tấn công ý chí
+    lead: Điện thoại trên gối → hành vi sẽ xảy ra. Đặt nó ở ngăn kéo → hành vi không xảy ra.
+    kicker: CÂU 11 · PHẦN 04 · CÁCH TỪ BỎ
+  beats:
+  - label: DẤU HIỆU
+    title: Điện thoại ở trên gối
+    body: Ý chí không thắng nổi một dấu hiệu trong tầm tay.
+  - label: HÀNH VI
+    title: Lướt ba mươi phút
+    body: Xảy ra tự động, không cần quyết định.
+  - label: PHẦN THƯỞNG
+    title: Cảm giác được cập nhật
+    body: Không thay bằng lời kêu gọi — thay bằng dấu hiệu.
+  - label: GIẢI PHÁP
+    title: Ngăn kéo + đồng hồ báo thức
+    body: Làm việc đúng trở nên dễ hơn.
+- say: 'Đọc kỹ để xây ba tầng giải pháp. Một bài văn hay không nêu một giải pháp; nó nêu một hệ giải pháp có ba tầng. Tầng thứ nhất: giải pháp cá nhân. Đó là việc người có thói quen tự làm — đặt điện thoại
+    ở ngăn kéo, đặt giờ tắt màn hình, thay thói quen lướt bằng một thói quen khác như đọc vài trang sách. Tầng thứ hai: giải pháp tương tác. Đó là việc người xung quanh làm — một người bạn cùng phòng nhắc,
+    một nhóm cùng nhau để điện thoại ra khỏi phòng ngủ, một gia đình cùng nhau ăn cơm không màn hình. Tầng thứ ba: giải pháp môi trường. Đó là việc làm thay đổi bối cảnh — nhà trường tổ chức những giờ không
+    điện thoại, ứng dụng có chế độ nhắc nghỉ, gia đình đặt một quy tắc chung cho giờ ăn. Ba tầng ấy tương ứng với ba mức độ trách nhiệm: cá nhân, cộng đồng gần, và môi trường. Một bài văn chỉ có tầng một
+    thì đặt toàn bộ gánh nặng lên vai người có thói quen — và điều ấy vừa không công bằng vừa không hiệu quả. Một bài văn có đủ ba tầng cho thấy em hiểu rằng thói quen không phải chuyện riêng của một người.
+    Đây là điểm mà mức Vận dụng của bản đặc tả đánh giá cao: khả năng đưa ra giải pháp phù hợp, có tính khả thi và có sức thuyết phục.'
+  card:
+    display: Ba tầng giải pháp, ba mức trách nhiệm
+    lead: Cá nhân · tương tác · môi trường. Chỉ tầng một = đặt hết gánh nặng lên một người.
+    kicker: CÂU 11 · PHẦN 04 · CÁCH TỪ BỎ
+  beats:
+  - label: TẦNG 1
+    title: Cá nhân
+    body: Ngăn kéo · giờ tắt màn hình · thay bằng đọc sách.
+  - label: TẦNG 2
+    title: Tương tác
+    body: Bạn cùng phòng nhắc · nhóm cùng để điện thoại ngoài phòng ngủ.
+  - label: TẦNG 3
+    title: Môi trường
+    body: Giờ không điện thoại · quy tắc giờ ăn · chế độ nhắc nghỉ.
+- say: 'Kỹ thuật viết phần giải pháp. Bước một: với mỗi tầng, chọn một giải pháp duy nhất — đừng liệt kê năm giải pháp cho một tầng. Một giải pháp được triển khai kỹ hơn năm giải pháp được kể tên. Bước
+    hai: với mỗi giải pháp, viết ba câu. Câu thứ nhất nói giải pháp là gì. Câu thứ hai nói vì sao nó hiệu quả — thường là vì nó thay đổi dấu hiệu hoặc thay đổi bối cảnh. Câu thứ ba nói ai làm và khi nào.
+    Bước ba: sắp xếp ba tầng từ gần đến xa, từ cá nhân đến môi trường. Bước bốn: kết thúc phần giải pháp bằng một câu nói về ngày đầu tiên — vì ngày đầu tiên là ngày khó nhất, và một bài thuyết phục tốt
+    luôn chuẩn bị cho ngày khó nhất. Một mẹo thực tế: hãy viết giải pháp bằng những động từ cụ thể — đặt, tắt, để, nhắc, đổi — thay vì những động từ trừu tượng — nâng cao, tăng cường, đẩy mạnh. Động từ
+    trừu tượng là dấu hiệu của một giải pháp chưa được nghĩ kỹ. Động từ cụ thể là dấu hiệu của một giải pháp đã được hình dung.'
+  card:
+    display: Động từ cụ thể, không động từ trừu tượng
+    lead: 'Đặt · tắt · để · nhắc · đổi. Không: nâng cao · tăng cường · đẩy mạnh.'
+    kicker: CÂU 11 · PHẦN 04 · CÁCH TỪ BỎ
+  beats:
+  - label: BƯỚC 1
+    title: Một giải pháp mỗi tầng
+    body: Triển khai kỹ hơn liệt kê nhiều.
+  - label: BƯỚC 2
+    title: Ba câu mỗi giải pháp
+    body: Là gì · vì sao hiệu quả · ai làm, khi nào.
+  - label: BƯỚC 3
+    title: Gần → xa
+    body: Cá nhân → tương tác → môi trường.
+  - label: BƯỚC 4
+    title: Kết bằng ngày đầu tiên
+    body: Ngày khó nhất — chuẩn bị cho nó.
+- say: 'Workshop: một đoạn giải pháp hoàn chỉnh. Các em nghe. Ở tầng thứ nhất, người có thói quen có thể bắt đầu bằng một việc rất nhỏ: đặt điện thoại vào ngăn kéo bàn học trước khi lên giường, và dùng
+    một chiếc đồng hồ báo thức riêng. Giải pháp này hiệu quả không phải vì nó đòi hỏi nhiều ý chí, mà vì nó loại bỏ dấu hiệu — khi điện thoại không còn trong tầm tay, hành vi lướt không còn được kích hoạt
+    một cách tự động. Ở tầng thứ hai, một người bạn cùng phòng có thể nhắc trước giờ ngủ, và hai người có thể cùng để điện thoại ở một chỗ chung ngoài phòng ngủ. Giải pháp này hiệu quả vì nó biến một việc
+    riêng thành một việc chung, và một việc chung thì khó bỏ hơn một việc riêng. Ở tầng thứ ba, gia đình có thể đặt một quy tắc cho ba mươi phút cuối ngày: không màn hình, chỉ nói chuyện. Giải pháp này
+    hiệu quả vì nó thay đổi bối cảnh — khi cả nhà cùng làm, việc đúng không còn là một nỗ lực cá nhân mà là một thói quen của cả căn nhà. Ngày đầu tiên sẽ khó; người ta sẽ với tay tìm điện thoại theo phản
+    xạ và không thấy gì. Nhưng ngày thứ hai sẽ khó hơn một chút, và ngày thứ bảy sẽ trở thành bình thường. Các em thấy không? Ba tầng, mỗi tầng một giải pháp, mỗi giải pháp có lý do hiệu quả. Không có câu
+    nào là nâng cao nhận thức.'
+  card:
+    display: Ba tầng, ba giải pháp, ba lý do
+    lead: Loại bỏ dấu hiệu · biến việc riêng thành việc chung · thay đổi bối cảnh.
+    kicker: CÂU 11 · PHẦN 04 · CÁCH TỪ BỎ
+  beats:
+  - label: CÁ NHÂN
+    title: Ngăn kéo + đồng hồ riêng
+    body: Hiệu quả vì loại bỏ dấu hiệu, không đòi ý chí.
+  - label: TƯƠNG TÁC
+    title: Cùng để điện thoại ngoài phòng
+    body: Việc chung khó bỏ hơn việc riêng.
+  - label: MÔI TRƯỜNG
+    title: 'Ba mươi phút cuối ngày: không màn hình'
+    body: Thay đổi bối cảnh — cả nhà cùng làm.
+  - label: NGÀY 1
+    title: Với tay, không thấy gì
+    body: 'Ngày 7: bình thường.'
+- say: 'Nhận xét của giám khảo về phần giải pháp. Ba điều giám khảo tìm. Thứ nhất: giải pháp có cụ thể không? Câu nâng cao nhận thức bị đánh dấu ngay; câu đặt điện thoại vào ngăn kéo được ghi nhận. Thứ
+    hai: giải pháp có khả thi không? Một giải pháp như cấm hoàn toàn điện thoại với người trẻ là không khả thi, và giám khảo trừ điểm vì thiếu thực tế. Một giải pháp như đặt một khung giờ không màn hình
+    thì khả thi. Thứ ba: giải pháp có ba tầng không? Đây là tiêu chí phân biệt. Hầu hết học sinh chỉ có tầng cá nhân; một bài có tầng tương tác và tầng môi trường cho thấy người viết hiểu rằng thay đổi
+    hành vi là một việc có hệ thống. Có một lỗi rất phổ biến cần tránh: đưa ra giải pháp mà chính người viết không làm được. Giám khảo không kiểm tra điều này bằng cách hỏi, nhưng họ nhận ra qua giọng văn
+    — một giải pháp không được tin sẽ được viết bằng giọng điệu của một khẩu hiệu. Giải pháp tốt nhất là giải pháp em đã từng thử, dù chỉ một lần. Khi em viết về một điều mình đã làm, câu văn có một sức
+    nặng mà câu chép không có. Đó là lí do vì sao chương này luôn khuyên: hãy thử giải pháp trước khi viết về nó.'
+  card:
+    display: Cụ thể · khả thi · ba tầng
+    lead: 'Và lỗi phổ biến nhất: giải pháp mà chính người viết không làm được.'
+    kicker: CÂU 11 · PHẦN 04 · CÁCH TỪ BỎ
+  beats:
+  - label: CỤ THỂ
+    title: Động từ hành động
+    body: “Nâng cao nhận thức” bị đánh dấu ngay.
+  - label: KHẢ THI
+    title: Không cực đoan
+    body: “Cấm hoàn toàn điện thoại” = thiếu thực tế.
+  - label: BA TẦNG
+    title: Tiêu chí phân biệt
+    body: Chỉ tầng cá nhân = bài phổ thông.
+  - label: CHÂN THÀNH
+    title: Giải pháp em đã thử
+    body: Câu văn có sức nặng mà câu chép không có.
+- say: 'Liên hệ với Bài 2 — Vẻ đẹp của thơ ca. Chúng ta đã học rằng thơ hay không phải vì nó nói điều lớn lao, mà vì nó làm cho điều nhỏ trở nên có nghĩa. Một mùa xuân nho nhỏ không phải một mùa xuân lớn;
+    nó là một mùa xuân vừa đủ để người ta có thể dâng. Đó chính là phẩm chất của một giải pháp tốt. Một giải pháp vừa đủ — đặt điện thoại vào ngăn kéo — có sức mạnh hơn một giải pháp lớn — thay đổi hoàn
+    toàn lối sống — vì giải pháp vừa đủ là giải pháp người ta thật sự làm. Thanh Hải không viết ta làm mặt trời; ông viết ta làm con chim hót. Một con chim hót, một cành hoa, một nốt trầm — ba giải pháp
+    vừa đủ, và cả ba đều khả thi. Hãy nhìn cả bài thơ như một mô hình giải pháp: nhỏ, cụ thể, và có thể làm ngay. Khi em viết phần giải pháp cho bài văn của mình, hãy tự hỏi: giải pháp này có kích thước
+    của một cành hoa, hay của cả một mùa xuân. Nếu là cả một mùa xuân, hãy thu nhỏ nó lại cho đến khi nó vừa tầm tay. Sự vừa tầm là điều kiện của mọi thay đổi thật, và thơ ca đã biết điều ấy từ rất lâu.'
+  card:
+    display: Giải pháp nên có kích thước một cành hoa
+    lead: “Một con chim hót”, không phải “mặt trời”. Vừa tầm tay là điều kiện của thay đổi thật.
+    kicker: CÂU 11 · PHẦN 04 · CÁCH TỪ BỎ
+  beats:
+  - label: VỪA ĐỦ
+    title: Một mùa xuân nho nhỏ
+    body: Vừa đủ để có thể dâng.
+  - label: BA HÌNH ẢNH
+    title: Chim · hoa · nốt trầm
+    body: Ba giải pháp khả thi, không phải một giải pháp lớn.
+  - label: TỰ HỎI
+    title: Cành hoa hay cả mùa xuân?
+    body: Lớn quá → thu nhỏ cho vừa tầm tay.
+- say: 'Bẫy nâng cao ở phần giải pháp. Bẫy thứ nhất: giải pháp không có chủ thể. Câu cần nâng cao nhận thức của giới trẻ không nói ai nâng, nâng thế nào, khi nào. Bẫy thứ hai: giải pháp chỉ dựa vào ý chí.
+    Hãy quyết tâm, hãy kiên trì — đây không phải giải pháp mà là một lời động viên, và lời động viên không thay đổi được dấu hiệu. Bẫy thứ ba: giải pháp phủ nhận tự do của người đọc. Những câu như phải
+    cấm ngay lập tức khiến người đọc phản ứng, vì không ai muốn bị ra lệnh. Bẫy thứ tư: giải pháp chỉ có một tầng và tầng ấy lại là tầng xa nhất — toàn xã hội cần chung tay — trong khi người đọc không kiểm
+    soát được xã hội. Bẫy thứ năm, quan trọng nhất: giải pháp không được chuẩn bị cho thất bại. Người ta sẽ làm sai vào ngày thứ ba; nếu bài văn không nói gì về điều ấy, người đọc sẽ bỏ cuộc khi thất bại.
+    Một câu như nếu có một tối em quên, đừng coi đó là bằng chứng rằng em không thể — hãy coi đó là dữ liệu để sửa dấu hiệu sẽ làm bài văn của em khác hẳn. Nó cho thấy em hiểu con người, không chỉ hiểu
+    vấn đề. Và hiểu con người là điều kiện cuối cùng của mọi thuyết phục.'
+  card:
+    display: Chuẩn bị cho ngày thứ ba
+    lead: Người ta sẽ làm sai. “Đừng coi đó là bằng chứng rằng em không thể.”
+    kicker: CÂU 11 · PHẦN 04 · CÁCH TỪ BỎ
+  beats:
+  - label: BẪY 1
+    title: Không có chủ thể
+    body: Ai nâng? Nâng thế nào? Khi nào?
+  - label: BẪY 2
+    title: Chỉ dựa vào ý chí
+    body: “Hãy quyết tâm” là động viên, không phải giải pháp.
+  - label: BẪY 3
+    title: Phủ nhận tự do người đọc
+    body: “Phải cấm ngay” → phản ứng.
+  - label: BẪY 4
+    title: Chỉ tầng xa nhất
+    body: “Toàn xã hội chung tay” — người đọc không kiểm soát.
+  - label: BẪY 5
+    title: Không chuẩn bị cho thất bại
+    body: Ngày thứ ba sẽ hỏng — hãy nói trước.
+- say: 'Đề luyện tập. Bốn bài, mỗi bài bốn phút. Bài một: viết một giải pháp cá nhân bằng ba câu — là gì, vì sao hiệu quả, ai làm khi nào. Bài hai: viết một giải pháp tương tác, cũng bằng ba câu. Bài ba:
+    viết một giải pháp môi trường. Bài bốn: viết lại một câu giải pháp trừu tượng thành một câu giải pháp cụ thể bằng cách thay động từ. Bốn bài này luyện bốn thao tác của chương bốn. Hãy chú ý bài thứ
+    tư, vì bài này rèn một phản xạ quan trọng: mỗi khi em viết một động từ trừu tượng, dừng lại và hỏi động từ cụ thể tương ứng là gì. Nâng cao nhận thức thành tổ chức một buổi nói chuyện. Tăng cường ý
+    chí thành đặt một lời nhắc trên màn hình. Đẩy mạnh phong trào thành lập một nhóm ba người cùng làm. Phản xạ ấy sẽ theo em đến mọi bài văn nghị luận sau này, và nó là một trong những kỹ năng có giá trị
+    lâu dài nhất của môn Ngữ văn.'
+  card:
+    display: Thay động từ trừu tượng bằng động từ cụ thể
+    lead: Nâng cao → tổ chức buổi nói chuyện. Tăng cường → đặt lời nhắc. Đẩy mạnh → lập nhóm ba người.
+    kicker: CÂU 11 · PHẦN 04 · CÁCH TỪ BỎ
+  beats:
+  - label: BÀI 1
+    title: Giải pháp cá nhân
+    body: 'Ba câu: là gì · vì sao · ai, khi nào.'
+  - label: BÀI 2
+    title: Giải pháp tương tác
+    body: Ba câu, cùng cấu trúc.
+  - label: BÀI 3
+    title: Giải pháp môi trường
+    body: Ba câu, cùng cấu trúc.
+  - label: BÀI 4
+    title: Dịch trừu tượng → cụ thể
+    body: Phản xạ theo em đến mọi bài nghị luận.
+- say: 'Tổng kết chương bốn. Giải pháp là phần mà bài văn chuyển từ chẩn đoán sang điều trị. Ba tầng: cá nhân, tương tác, môi trường. Ba phẩm chất: cụ thể, khả thi, đo được. Và một nguyên tắc: tấn công
+    dấu hiệu, không tấn công ý chí. Hãy nhớ hình ảnh cành hoa — giải pháp vừa tầm tay là giải pháp được làm. Chương tiếp theo — chương năm — chúng ta sẽ đi vào một chủ đề ít được nói đến nhất trong các
+    lớp văn: giọng điệu. Một bài thuyết phục có thể đúng về mọi mặt mà vẫn thất bại, chỉ vì giọng điệu. Giọng điệu là thứ giám khảo cảm nhận trước khi họ kịp phân tích lập luận, và nó quyết định liệu họ
+    có đọc bài của em với thiện chí hay không. Hẹn gặp các em ở chương năm — chương về cách nói.'
+  card:
+    display: Ba tầng · ba phẩm chất · một nguyên tắc
+    lead: Cá nhân/tương tác/môi trường · cụ thể/khả thi/đo được · tấn công dấu hiệu, không tấn công ý chí.
+    kicker: CÂU 11 · PHẦN 04 · CÁCH TỪ BỎ

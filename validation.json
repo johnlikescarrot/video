@@ -17,9 +17,9 @@
  "questions_covered": 11,
  "required_minutes": 90.0,
  "projection": {
-  "blocks": 220,
-  "words": 37880,
-  "estimated_minutes": 229.8,
+  "blocks": 240,
+  "words": 42493,
+  "estimated_minutes": 257.8,
   "scenes": [
    "c00-loi-noi-dau",
    "c01-dan-y",
@@ -46,7 +46,9 @@
    "d11-cau-9-sau",
    "d12-cau-10-sau",
    "v01-de-bai",
-   "v02-bieu-hien"
+   "v02-bieu-hien",
+   "v03-li-do",
+   "v04-cach-tu-bo"
   ]
  },
  "errors": []

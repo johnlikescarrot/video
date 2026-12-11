@@ -1,0 +1,221 @@
+id: v03-li-do
+kind: question
+question_no: 11
+tier: VIẾT
+marks: 4,0 điểm
+eyebrow: PHẦN II · VIẾT · CÂU 11 · PHẦN 03
+footer: Phần II · Viết · Lí do cần từ bỏ
+date: viết 03/04
+question: Anh/Chị hãy viết một bài văn nghị luận thuyết phục người khác từ bỏ một thói quen hoặc một quan niệm chưa phù hợp trong đời sống của giới trẻ hiện nay.
+blocks:
+- say: 'Chương ba: lí do cần từ bỏ. Đây là phần nặng nhất của bài văn, và cũng là phần hầu hết học sinh viết sơ sài nhất. Vì sao? Vì học sinh nghĩ rằng chỉ cần nói thói quen ấy có hại là đủ. Nhưng có hại
+    là một kết luận, không phải một lập luận. Một lập luận phải đi từ chỗ người đọc đồng ý đến chỗ người đọc chưa đồng ý. Với vấn đề lướt điện thoại trước giờ ngủ, chỗ người đọc đồng ý là: à, tôi có làm
+    thế. Chỗ người đọc chưa đồng ý là: nhưng nó không hại gì đâu. Nhiệm vụ của chương này là bắc cầu giữa hai chỗ ấy. Và cây cầu có bốn nhịp, tương ứng với bốn loại lí do: lí do về sức khỏe, lí do về thời
+    gian, lí do về chất lượng học tập, và lí do về quan hệ với người khác. Học sinh thường chỉ dùng nhịp đầu — sức khỏe — rồi dừng lại. Một bài văn có đủ bốn nhịp thuyết phục hơn một bài văn chỉ có một
+    nhịp, và nó cũng cho thấy em hiểu vấn đề một cách hệ thống — điều mà mức Hiểu của bản đặc tả yêu cầu. Bốn nhịp, bốn lí do, một cây cầu.'
+  card:
+    display: Bốn nhịp của cây cầu thuyết phục
+    lead: Sức khỏe · thời gian · học tập · quan hệ. Học sinh thường chỉ xây nhịp đầu.
+    kicker: CÂU 11 · PHẦN 03 · LÍ DO CẦN TỪ BỎ
+  beats:
+  - label: NHỊP 1
+    title: Sức khỏe
+    body: Nhịp dễ nhất — và cũng dễ bị dừng lại ở đây.
+  - label: NHỊP 2
+    title: Thời gian
+    body: Ba mươi phút × 365 ngày.
+  - label: NHỊP 3
+    title: Học tập
+    body: Giấc ngủ kém → trí nhớ kém.
+  - label: NHỊP 4
+    title: Quan hệ
+    body: Nhịp ít ai nghĩ tới, và thuyết phục nhất.
+- say: 'Vì sao phải có bốn lí do, không phải một? Vì mỗi người nghe có một nút thắt khác nhau. Có người quan tâm sức khỏe; có người không, vì họ thấy mình vẫn khỏe. Có người quan tâm thời gian; có người
+    không, vì họ thấy ba mươi phút chẳng là gì. Có người quan tâm kết quả học tập; có người không, vì họ vẫn đủ điểm. Có người quan tâm người khác; và đây là nút thắt mà hầu như ai cũng có, vì không ai
+    muốn trở thành người xa cách. Khi em viết đủ bốn lí do, em không cần biết người đọc mình là ai; một trong bốn nhịp sẽ chạm đúng chỗ. Đó là nguyên tắc bốn chìa khóa cho bốn ổ. Và có một lợi ích thứ hai:
+    bốn lí do tạo nên nhịp điệu cho bài văn. Một bài có một lí do thì đơn điệu; một bài có bốn lí do thì có nhịp, và nhịp là thứ giữ người đọc ở lại. Hãy nhớ: đối tượng của đề là giới trẻ, và giới trẻ là
+    nhóm người có rất nhiều nút thắt khác nhau. Một bài thuyết phục viết cho giới trẻ phải là một bài có nhiều cửa vào. Bốn nhịp cầu chính là bốn cửa vào ấy.'
+  card:
+    display: Bốn chìa khóa cho bốn ổ
+    lead: Không biết người đọc là ai → một trong bốn nhịp sẽ chạm đúng chỗ.
+    kicker: CÂU 11 · PHẦN 03 · LÍ DO CẦN TỪ BỎ
+  beats:
+  - label: SỨC KHỎE
+    title: Ổ 1
+    body: “Tôi vẫn khỏe” — nhịp này có thể trượt.
+  - label: THỜI GIAN
+    title: Ổ 2
+    body: “Ba mươi phút chẳng là gì” — cần con số năm.
+  - label: HỌC TẬP
+    title: Ổ 3
+    body: “Tôi vẫn đủ điểm” — cần chỉ ra mức đủ ấy thấp hơn mức có thể.
+  - label: QUAN HỆ
+    title: Ổ 4
+    body: “Không ai muốn xa cách” — ổ gần như ai cũng có.
+- say: 'Đọc kỹ để tìm lí do trong chính vấn đề em chọn. Với thói quen lướt điện thoại ba mươi phút cuối ngày, hãy triển khai bốn nhịp cụ thể. Nhịp một, sức khỏe: ánh sáng xanh từ màn hình làm chậm việc
+    tiết melatonin, nên người xem khó đi vào giấc ngủ sâu, và giấc ngủ ngắn lại. Nhịp hai, thời gian: ba mươi phút mỗi tối là hơn một trăm tám mươi giờ mỗi năm — gần tám ngày liên tục. Nhịp ba, học tập:
+    giấc ngủ kém làm giảm khả năng ghi nhớ, nên những gì em học buổi tối sẽ khó vào bộ nhớ dài hạn. Nhịp bốn, quan hệ: ba mươi phút ấy thường là ba mươi phút cuối ngày, khi cả nhà đã về, và nếu nó được
+    dành cho màn hình thay vì cho một câu hỏi thăm, thì khoảng cách lớn dần theo năm tháng. Bốn nhịp, bốn lí do, và mỗi lí do đều có một cơ chế giải thích — không chỉ một kết luận. Chú ý chữ cơ chế: người
+    đọc tin một lí do khi họ hiểu vì sao nó xảy ra, không phải chỉ biết rằng nó xảy ra. Vì thế, mỗi nhịp nên có một câu vì. Vì ánh sáng xanh làm chậm melatonin. Vì ba mươi phút nhân ba trăm sáu mươi lăm
+    ngày. Vì giấc ngủ là giai đoạn củng cố ký ức. Vì khoảng cách được tạo nên bởi những lần nhỏ, lặp lại. Bốn câu vì ấy là bốn trụ của phần lí do.'
+  card:
+    display: Mỗi lí do cần một cơ chế
+    lead: Người đọc tin khi hiểu VÌ SAO, không chỉ biết RẰNG. Mỗi nhịp một câu “vì”.
+    kicker: CÂU 11 · PHẦN 03 · LÍ DO CẦN TỪ BỎ
+  beats:
+  - label: SỨC KHỎE
+    title: Ánh sáng xanh, melatonin
+    body: Khó vào giấc ngủ sâu → giấc ngủ ngắn lại.
+  - label: THỜI GIAN
+    title: 30 phút × 365 = 180 giờ
+    body: Gần tám ngày liên tục mỗi năm.
+  - label: HỌC TẬP
+    title: Giấc ngủ củng cố ký ức
+    body: Học buổi tối khó vào bộ nhớ dài hạn.
+  - label: QUAN HỆ
+    title: Ba mươi phút cuối ngày
+    body: Câu hỏi thăm bị thay bằng màn hình — khoảng cách lớn dần.
+- say: 'Kỹ thuật viết phần lí do. Bước một: chọn bốn nhịp và với mỗi nhịp, viết một câu kết luận và một câu cơ chế. Bước hai: sắp xếp bốn nhịp theo thứ tự tăng dần về sức nặng. Thường thì sức khỏe là nhịp
+    nhẹ nhất, quan hệ là nhịp nặng nhất. Đặt nhịp nặng ở cuối để lại dư âm. Bước ba: với mỗi nhịp, thêm một chi tiết cụ thể hoặc một con số. Con số làm lí do có trọng lượng, nhưng chỉ dùng những con số
+    em chắc chắn hoặc những con số tính được từ dữ liệu đơn giản — như ba mươi phút nhân ba trăm sáu mươi lăm ngày. Bước bốn: đọc lại và gạch bỏ mọi câu có thể áp dụng cho bất kỳ thói quen nào. Những câu
+    như thói quen này ảnh hưởng xấu đến sức khỏe là câu chết; chúng không chứng minh gì. Một mẹo rất hiệu quả: sau mỗi lí do, tự hỏi người đọc có thể nói nhưng mà không. Nếu họ có thể nói nhưng mà không
+    quá dễ dàng, lí do ấy chưa đủ. Hãy thêm cơ chế hoặc thêm chi tiết cho đến khi câu nhưng mà không trở nên khó nói. Đó là tiêu chuẩn của một lí do đã đủ độ.'
+  card:
+    display: Kết luận + cơ chế + chi tiết
+    lead: 'Tiêu chuẩn: người đọc khó nói “nhưng mà không”.'
+    kicker: CÂU 11 · PHẦN 03 · LÍ DO CẦN TỪ BỎ
+  beats:
+  - label: BƯỚC 1
+    title: Bốn nhịp
+    body: 'Mỗi nhịp: một câu kết luận, một câu cơ chế.'
+  - label: BƯỚC 2
+    title: Tăng dần sức nặng
+    body: Sức khỏe → … → quan hệ. Nhịp nặng để cuối.
+  - label: BƯỚC 3
+    title: Thêm chi tiết / con số
+    body: Chỉ số em chắc chắn hoặc tính được.
+  - label: BƯỚC 4
+    title: Gạch câu chết
+    body: Câu áp dụng cho mọi thói quen = không chứng minh gì.
+- say: 'Workshop: một đoạn lí do hoàn chỉnh. Các em nghe. Lí do thứ nhất thuộc về sức khỏe. Ánh sáng xanh phát ra từ màn hình làm chậm quá trình tiết melatonin — hormone báo hiệu cho cơ thể biết đã đến
+    lúc ngủ — nên dù người xem nằm xuống đúng giờ, giấc ngủ vẫn đến muộn hơn và nông hơn. Lí do thứ hai thuộc về thời gian. Ba mươi phút mỗi tối, nhân với ba trăm sáu mươi lăm ngày, là hơn một trăm tám
+    mươi giờ mỗi năm; con số ấy tương đương gần tám ngày liên tục, và nó lớn hơn thời gian của một kỳ nghỉ hè. Lí do thứ ba thuộc về học tập. Giấc ngủ sâu là giai đoạn củng cố ký ức; khi giai đoạn ấy bị
+    rút ngắn, những gì được học buổi tối khó chuyển vào bộ nhớ dài hạn, và người học mang theo cảm giác đã học rồi mà không nhớ. Lí do thứ tư thuộc về quan hệ. Ba mươi phút ấy là ba mươi phút cuối ngày,
+    khi mọi người đã về nhà; nếu nó được dành cho màn hình thay vì cho một câu hỏi thăm, thì khoảng cách giữa những người thân không được tạo nên bởi một biến cố, mà bởi hàng nghìn lần nhỏ, lặp lại, không
+    ai để ý. Các em thấy cấu trúc không? Mỗi lí do có một câu kết luận và một câu cơ chế, và câu cuối cùng của cả đoạn là lí do nặng nhất. Đoạn văn ấy dài khoảng hai trăm hai mươi chữ. Đó là kích thước
+    đúng cho phần lí do của một bài bốn điểm.'
+  card:
+    display: Kết luận → cơ chế, bốn lần
+    lead: 'Câu cuối là nhịp nặng nhất: “hàng nghìn lần nhỏ, lặp lại, không ai để ý”.'
+    kicker: CÂU 11 · PHẦN 03 · LÍ DO CẦN TỪ BỎ
+  beats:
+  - label: SỨC KHỎE
+    title: Melatonin chậm → ngủ muộn, nông
+    body: “Nằm xuống đúng giờ mà giấc ngủ vẫn đến muộn.”
+  - label: THỜI GIAN
+    title: 180 giờ ≈ 8 ngày
+    body: “Lớn hơn thời gian của một kỳ nghỉ hè.”
+  - label: HỌC TẬP
+    title: “Đã học rồi mà không nhớ”
+    body: Ký ức không chuyển vào bộ nhớ dài hạn.
+  - label: QUAN HỆ
+    title: Hàng nghìn lần nhỏ
+    body: Khoảng cách không do biến cố — do lặp lại.
+- say: 'Nhận xét của giám khảo về phần lí do. Đây là phần giám khảo dùng để phân biệt bài khá với bài giỏi. Bài khá nói được hai lí do; bài giỏi nói được bốn lí do có cơ chế; bài xuất sắc nói được bốn lí
+    do có cơ chế và có một lí do mà giám khảo chưa từng nghĩ tới. Lí do thứ tư — về quan hệ — thường là lí do ấy, vì hầu hết học sinh chỉ nghĩ đến sức khỏe và thời gian. Khi giám khảo đọc một bài có lí
+    do về quan hệ được triển khai bằng cơ chế hàng nghìn lần nhỏ, họ ghi nhận đó là một bài có chiều sâu. Có ba lỗi cần tránh. Lỗi thứ nhất: lí do không có cơ chế — chỉ nêu kết luận. Lỗi thứ hai: lí do
+    không liên quan đến đối tượng giới trẻ — ví dụ nói về tác hại với trẻ nhỏ. Lỗi thứ ba: lí do quá nặng, biến bài văn thành một bản cáo trạng. Một bài thuyết phục không dọa người đọc; nó cho người đọc
+    thấy mình được gì khi thay đổi. Vì thế, bên cạnh bốn lí do từ bỏ, luôn luôn phải có một lí do ở lại: nếu em từ bỏ ba mươi phút ấy, em được ba mươi phút để ngủ sâu hơn, để hỏi thăm một người, và để bắt
+    đầu ngày mai với một cái đầu tỉnh. Lí do ở lại là phần thưởng của cuộc thuyết phục, và phần thưởng luôn có sức mạnh hơn hình phạt.'
+  card:
+    display: Bài giỏi có bốn lí do + một lí do ở lại
+    lead: Phần thưởng mạnh hơn hình phạt. “Từ bỏ thì em ĐƯỢC gì?”
+    kicker: CÂU 11 · PHẦN 03 · LÍ DO CẦN TỪ BỎ
+  beats:
+  - label: KHÁ
+    title: Hai lí do
+    body: Thường là sức khỏe và thời gian.
+  - label: GIỎI
+    title: Bốn lí do có cơ chế
+    body: Mỗi lí do trả lời được “vì sao”.
+  - label: XUẤT SẮC
+    title: Một lí do mới
+    body: “Hàng nghìn lần nhỏ, lặp lại” — quan hệ.
+  - label: LỖI
+    title: Chỉ toàn hình phạt
+    body: Không có lí do ở lại → bài thành cáo trạng.
+- say: 'Liên hệ với Bài 2 — Vẻ đẹp của thơ ca. Các em có thể ngạc nhiên: phần lí do của một bài nghị luận thuyết phục thì liên quan gì đến thơ? Câu trả lời nằm ở cấu trúc lập luận trong thơ. Hãy đọc lại
+    khổ thơ của Thanh Hải: Ta làm con chim hót, ta làm một cành hoa, ta làm một nốt trầm xao xuyến. Ba câu, ba hình ảnh, và cả ba đều cùng một cấu trúc: ta làm. Nhưng chú ý câu thứ tư: một mùa xuân nho
+    nhỏ, lặng lẽ dâng cho đời. Đến đây, cấu trúc thay đổi — không còn ta làm mà là dâng. Sự thay đổi ấy là một bước lập luận: ba hình ảnh nhỏ không phải là đích; chúng dẫn đến một kết luận lớn hơn. Đó chính
+    là cấu trúc mà phần lí do của em cần. Ba hình ảnh nhỏ là ba lí do cụ thể; dâng cho đời là kết luận lớn. Hãy xem Đồng chí cũng vậy: từ những chi tiết nhỏ — anh với tôi đôi người xa lạ — Chính Hữu dẫn
+    đến một kết luận lớn: đồng chí. Cả hai nhà thơ đều xây từ chi tiết đến kết luận, không đi ngược lại. Bài văn của em cũng thế: từ bốn lí do cụ thể, em dẫn đến một kết luận: thói quen này cần được thay
+    đổi, không phải vì nó xấu, mà vì nó nhỏ và lặp lại. Kết luận ấy mạnh hơn một lời kêu gọi, và nó có cùng một lô-gíc với thơ.'
+  card:
+    display: Từ chi tiết đến kết luận, như thơ
+    lead: Ba “ta làm” … rồi “dâng cho đời”. Bốn lí do cụ thể … rồi một kết luận lớn.
+    kicker: CÂU 11 · PHẦN 03 · LÍ DO CẦN TỪ BỎ
+  beats:
+  - label: THANH HẢI
+    title: Ba “ta làm” → “dâng cho đời”
+    body: Hình ảnh nhỏ không phải đích — chúng dẫn đến kết luận.
+  - label: CHÍNH HỮU
+    title: “Đôi người xa lạ” → “đồng chí”
+    body: Chi tiết trước, kết luận sau.
+  - label: BÀI CỦA EM
+    title: Bốn lí do → một kết luận
+    body: “Không phải vì nó xấu, mà vì nó nhỏ và lặp lại.”
+- say: 'Bẫy nâng cao ở phần lí do. Bẫy thứ nhất: chỉ nói tác hại mà không nói lợi ích của việc từ bỏ. Đây là bẫy phổ biến nhất, và nó biến bài thuyết phục thành bài phê phán. Bẫy thứ hai: dùng lí do đạo
+    đức thay vì lí do thực tế. Những câu như thế là thiếu ý thức, thế là vô trách nhiệm khiến người đọc phòng thủ ngay lập tức — vì không ai muốn bị gọi là vô trách nhiệm. Bẫy thứ ba: lí do quá lớn so với
+    vấn đề, khiến người đọc thấy không đáng tin. Nếu em nói lướt điện thoại ba mươi phút sẽ phá hủy tương lai, người đọc biết điều ấy không đúng. Một lí do đúng mức luôn đáng tin hơn một lí do phóng đại.
+    Bẫy thứ tư: lí do lặp lại cùng một ý bằng bốn cách nói khác nhau. Nếu bốn nhịp của em thật ra chỉ là một nhịp được diễn đạt lại, giám khảo sẽ thấy bài văn quẩn quanh. Bẫy thứ năm, tinh vi nhất: lí do
+    không có người. Những lí do hay nhất trong bài văn thuyết phục luôn có một người trong đó — một người bạn, một người em, một người mẹ đang chờ một câu hỏi thăm. Khi lí do có người, nó không còn là một
+    luận điểm; nó là một câu chuyện, và câu chuyện thì đi qua được hàng rào phòng thủ mà luận điểm không đi qua được.'
+  card:
+    display: Lí do hay nhất có một người trong đó
+    lead: Luận điểm bị chặn ở hàng rào phòng thủ. Câu chuyện thì không.
+    kicker: CÂU 11 · PHẦN 03 · LÍ DO CẦN TỪ BỎ
+  beats:
+  - label: BẪY 1
+    title: Chỉ có tác hại
+    body: Không có lợi ích → thành bài phê phán.
+  - label: BẪY 2
+    title: Lí do đạo đức
+    body: “Thiếu ý thức” → người đọc phòng thủ.
+  - label: BẪY 3
+    title: Lí do phóng đại
+    body: “Phá hủy tương lai” → không ai tin.
+  - label: BẪY 4
+    title: Bốn cách nói một ý
+    body: Quẩn quanh — giám khảo thấy ngay.
+  - label: BẪY 5
+    title: Lí do không có người
+    body: Một người mẹ chờ câu hỏi thăm — câu chuyện đi qua hàng rào.
+- say: 'Đề luyện tập. Bốn bài, mỗi bài bốn phút. Bài một: với vấn đề em chọn, viết bốn lí do theo bốn nhịp — sức khỏe, thời gian, học tập, quan hệ. Bài hai: với mỗi lí do, viết thêm một câu vì giải thích
+    cơ chế. Bài ba: viết một lí do ở lại — nếu từ bỏ, em được gì. Bài bốn: viết lại lí do nặng nhất thành một câu có người trong đó. Bốn bài này luyện bốn thao tác của chương ba. Hãy chú ý bài thứ tư, vì
+    nó là bài khó nhất và cũng là bài tạo ra khác biệt lớn nhất về điểm số. Một câu như khoảng cách lớn dần theo năm tháng sẽ khác hoàn toàn với một câu như có một tối em nhận ra mẹ đã hỏi em ba lần cùng
+    một câu hỏi, và cả ba lần em đều trả lời khi mắt vẫn nhìn xuống. Câu thứ hai không phán xét ai; nó chỉ kể. Và chính vì không phán xét, nó được nghe. Đó là toàn bộ bí quyết của phần lí do trong một câu.'
+  card:
+    display: Bốn bài, bốn thao tác
+    lead: 'Bài khó nhất: viết lí do thành một câu có người trong đó.'
+    kicker: CÂU 11 · PHẦN 03 · LÍ DO CẦN TỪ BỎ
+  beats:
+  - label: BÀI 1
+    title: Bốn lí do, bốn nhịp
+    body: Sức khỏe · thời gian · học tập · quan hệ.
+  - label: BÀI 2
+    title: Thêm câu “vì”
+    body: Cơ chế, không chỉ kết luận.
+  - label: BÀI 3
+    title: Lí do ở lại
+    body: Từ bỏ thì được gì.
+  - label: BÀI 4
+    title: Câu có người
+    body: “Mẹ hỏi ba lần, mắt em vẫn nhìn xuống.”
+- say: 'Tổng kết chương ba. Phần lí do là phần nặng nhất của bài văn, và nó xứng đáng được đầu tư nhiều nhất. Bốn nhịp: sức khỏe, thời gian, học tập, quan hệ. Mỗi nhịp có một câu kết luận, một câu cơ chế,
+    và nếu có thể, một câu có người. Luôn có một lí do ở lại để cuộc thuyết phục có phần thưởng, không chỉ có hình phạt. Và tiêu chuẩn để biết một lí do đã đủ: người đọc khó nói nhưng mà không. Chương tiếp
+    theo — chương bốn — chúng ta sẽ đi vào phần thứ ba của thân bài: cách từ bỏ, tức là giải pháp. Đây là phần mà nhiều học sinh bỏ qua hoặc viết bằng ba câu chung chung, trong khi bản đặc tả yêu cầu rõ
+    ràng: phải nêu được giải pháp phù hợp. Một bài thuyết phục thiếu giải pháp là một bài chỉ biết chẩn đoán mà không biết điều trị. Hẹn gặp các em ở chương bốn.'
+  card:
+    display: Chẩn đoán mà không điều trị thì chưa xong
+    lead: Bốn nhịp · một lí do ở lại · tiêu chuẩn “khó nói nhưng mà không”.
+    kicker: CÂU 11 · PHẦN 03 · LÍ DO CẦN TỪ BỎ
