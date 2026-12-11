@@ -1,0 +1,11 @@
+# build outputs
+work/
+dist/
+*.mp4
+*.wav
+*.mp3
+*.part
+
+__pycache__/
+*.pyc
+.DS_Store
