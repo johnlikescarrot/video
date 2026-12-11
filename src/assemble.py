@@ -20,7 +20,7 @@ FFMPEG = (
     else (shutil.which("ffmpeg") or "ffmpeg")
 )
 
-FPS = 25
+FPS = 24
 CRF = 18
 PRESET = "veryfast"
 
