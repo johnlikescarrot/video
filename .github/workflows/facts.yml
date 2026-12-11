@@ -1,0 +1,46 @@
+name: Facts · echo probe report into a git ref
+
+# GitHub's job logs and artifacts are served from a CDN that some networks
+# cannot reach. A git ref is always reachable, so this tiny bridge commits the
+# last probe report to the branch `ci-facts` (main is the default branch; this
+# ref is intentionally orphan so it never pollutes the film source).
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '23 * * * *'
+
+permissions:
+  contents: write
+
+jobs:
+  facts:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Re-run the capability probe
+        continue-on-error: true
+        run: |
+          python -m pip install --quiet edge-tts
+          python scripts/probe.py --json build/probe/report.json
+      - name: Commit facts to ci-facts branch
+        run: |
+          mkdir -p /tmp/facts
+          cp build/probe/report.json /tmp/facts/report.json 2>/dev/null || echo '{}' > /tmp/facts/report.json
+          cp build/probe/summary.md /tmp/facts/summary.md 2>/dev/null || true
+          echo "${GITHUB_SHA}" > /tmp/facts/source-commit.txt
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git checkout --orphan ci-facts-tmp 2>/dev/null || git checkout ci-facts-tmp
+          git rm -r --cached . >/dev/null 2>&1 || true
+          rm -rf .github assets content scripts build dist docs 2>/dev/null || true
+          cp -r /tmp/facts/* .
+          git add -A
+          git commit -m "facts: probe report for ${GITHUB_SHA::7}" --allow-empty
+          git push -f origin HEAD:ci-facts
