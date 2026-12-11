@@ -145,59 +145,78 @@ def stretch_to_minimum(timeline: list[Segment], min_minutes: float) -> float:
 # music bed
 # --------------------------------------------------------------------------- #
 def synth_bed(path: Path, seconds: float, seed: int = 20261211) -> None:
-    """A very quiet, slowly-moving drone + soft piano-ish plucks.
+    """A very quiet, slowly-moving drone + soft plucks, streamed to disk.
 
-    Music must not compete with narration: the bed sits at about -34 dBFS RMS
-    with a slow 4-bar swell, and it is high-passed so it never muddies speech.
+    Music must not compete with narration: the bed sits around -34 dBFS with a
+    slow ~26 s swell, and it is high-passed at mux time so it never muddies
+    speech.
+
+    It is synthesised in 30-second blocks and written incrementally. The first
+    version built the whole buffer as float64 (~1 GB for a 95-minute film) and
+    was OOM-killed on a 3 GB runner; streaming keeps peak memory at a few MB.
     """
+    import wave
+
     rng = np.random.default_rng(seed)
     sr = 22050
-    n = int(sr * seconds)
-    if n <= 0:
+    block = 30.0
+    n_total = int(sr * seconds)
+    if n_total <= 0:
         raise ValueError("bed needs positive duration")
 
-    t = np.arange(n) / sr
-    # harmonic drone on D minor (D2, A2, F3, C4) with slow detune
     freqs = [73.42, 110.0, 174.61, 261.63]
     amps = [0.42, 0.26, 0.18, 0.10]
-    sig = np.zeros(n, dtype=np.float64)
-    for f, a in zip(freqs, amps):
-        drift = 1.0 + 0.0015 * np.sin(2 * np.pi * 0.017 * t + f)
-        sig += a * np.sin(2 * np.pi * f * drift * t)
-    # breathing filter: amplitude swells every ~26 s
-    swell = 0.55 + 0.45 * (0.5 + 0.5 * np.sin(2 * np.pi * t / 26.0 - 1.2))
-    sig *= swell
-
-    # sparse plucks, one every 3.7-6.1 s, using a plucked-string envelope
-    pos = 4.0
     pluck_freqs = [293.66, 349.23, 440.0, 523.25, 587.33]
-    while pos < seconds - 4:
-        f = float(rng.choice(pluck_freqs))
-        ln = int(sr * 2.4)
-        env = np.exp(-np.arange(ln) / (sr * 0.55))
-        start = int(pos * sr)
-        end = min(n, start + ln)
-        if end > start:
-            k = end - start
-            tone = np.sin(2 * np.pi * f * np.arange(k) / sr) * env[:k]
-            tone += 0.35 * np.sin(2 * np.pi * 2 * f * np.arange(k) / sr) * env[:k]
-            sig[start:end] += 0.05 * tone
+
+    # Pre-roll the pluck schedule so a pluck that starts in one block can
+    # finish in the next: (start_sample, freq, remaining_envelope_len).
+    plucks: list[tuple[int, float]] = []
+    pos = 4.0
+    while pos < seconds - 1:
+        plucks.append((int(pos * sr), float(rng.choice(pluck_freqs))))
         pos += float(rng.uniform(3.7, 6.1))
+    pluck_len = int(sr * 2.4)
 
-    # gentle low-pass by cumulative smoothing (no scipy dependency)
     kernel = 24
-    sig = np.convolve(sig, np.ones(kernel) / kernel, mode="same")
-    sig /= max(1e-9, np.max(np.abs(sig)))
-    sig *= 0.062
-
-    pcm = (np.clip(sig, -1, 1) * 32767).astype("<i2")
-    import wave
+    tail = np.zeros(kernel - 1, dtype=np.float64)
 
     with wave.open(str(path), "wb") as wf:
         wf.setnchannels(1)
         wf.setsampwidth(2)
         wf.setframerate(sr)
-        wf.writeframes(pcm.tobytes())
+        written = 0
+        while written < n_total:
+            n = min(int(sr * block), n_total - written)
+            t = (written + np.arange(n)) / sr
+            sig = np.zeros(n, dtype=np.float64)
+
+            for f, a in zip(freqs, amps):
+                drift = 1.0 + 0.0015 * np.sin(2 * np.pi * 0.017 * t + f)
+                sig += a * np.sin(2 * np.pi * f * drift * t)
+            sig *= 0.55 + 0.45 * (0.5 + 0.5 * np.sin(2 * np.pi * t / 26.0 - 1.2))
+
+            for start, f in plucks:
+                if start >= written + n or start + pluck_len <= written:
+                    continue
+                lo = max(start, written)
+                hi = min(start + pluck_len, written + n)
+                k = np.arange(lo - start, hi - start)
+                env = np.exp(-k / (sr * 0.55))
+                ph = 2 * np.pi * f * k / sr
+                sig[lo - written:hi - written] += 0.05 * (
+                    np.sin(ph) + 0.35 * np.sin(2 * ph)
+                ) * env
+
+            # block-local smoothing, keeping the last kernel-1 samples so no
+            # seam is audible between blocks
+            padded = np.concatenate([tail, sig])
+            sig = np.convolve(padded, np.ones(kernel) / kernel, mode="same")[len(tail):]
+            tail = padded[-(kernel - 1):]
+
+            sig *= 0.062
+            pcm = (np.clip(sig, -1, 1) * 32767).astype("<i2")
+            wf.writeframes(pcm.tobytes())
+            written += n
 
 
 # --------------------------------------------------------------------------- #
@@ -303,6 +322,32 @@ def main() -> int:
     print(f"[plan] {len(timeline)} pages, planned {planned / 60:.1f} min "
           f"(stretch x{factor:.2f})")
 
+    report_path = Path(args.report)
+    # Persist the timeline before encoding so subtitles and diagnostics still
+    # work if a later stage fails (an OOM once cost us the whole report).
+    def write_report(final_seconds: float = 0.0, size_mb: float = 0.0) -> dict:
+        rep = {
+            "pages": len(timeline),
+            "planned_minutes": round(planned / 60, 2),
+            "stretch_factor": round(factor, 3),
+            "final_seconds": round(final_seconds, 3),
+            "final_minutes": round(final_seconds / 60, 3),
+            "size_mb": round(size_mb, 2),
+            "crf": args.crf,
+            "fps": FPS,
+            "resolution": f"{W}x{H}",
+            "pages_detail": [
+                {"no": s.page_no, "kind": s.page.kind, "act": s.act,
+                 "title": s.page.title, "seconds": round(s.seconds, 2)}
+                for s in timeline
+            ],
+        }
+        report_path.write_text(json.dumps(rep, ensure_ascii=False, indent=2),
+                               encoding="utf-8")
+        return rep
+
+    write_report()
+
     tmp = Path(tempfile.mkdtemp(prefix="segs_", dir=str(OUT))).resolve()
     segments: list[Path] = []
     try:
@@ -338,7 +383,7 @@ def main() -> int:
         run([ffmpeg_bin(), "-y", "-hide_banner", "-loglevel", "error", "-i", video_only,
              "-i", bed, "-filter_complex",
              "[1:a]highpass=f=90,lowpass=f=3600,volume=0.9[bed];"
-             "[0:a][bed]amix=inputs=2:duration=first:dropout_transition=0:normalize=0[a]",
+             "[0:a][bed]amix=inputs=2:duration=first:dropout_transition=0[a]",
              "-map", "0:v", "-map", "[a]", "-c:v", "copy", "-c:a", "aac", "-b:a", "128k",
              "-ac", "1", "-shortest", "-movflags", "+faststart", final])
     else:
@@ -346,23 +391,7 @@ def main() -> int:
 
     final_dur = duration_of(final)
     size_mb = final.stat().st_size / 1e6
-    report = {
-        "pages": len(timeline),
-        "planned_minutes": round(planned / 60, 2),
-        "stretch_factor": round(factor, 3),
-        "final_seconds": round(final_dur, 3),
-        "final_minutes": round(final_dur / 60, 3),
-        "size_mb": round(size_mb, 2),
-        "crf": args.crf,
-        "fps": FPS,
-        "resolution": f"{W}x{H}",
-        "pages_detail": [
-            {"no": s.page_no, "kind": s.page.kind, "act": s.act, "title": s.page.title,
-             "seconds": round(s.seconds, 2)}
-            for s in timeline
-        ],
-    }
-    Path(args.report).write_text(json.dumps(report, ensure_ascii=False, indent=2), encoding="utf-8")
+    write_report(final_dur, size_mb)
     print(f"[done] {final} · {final_dur / 60:.1f} min · {size_mb:.0f} MB")
     if final_dur <= 90 * 60:
         print(f"[FAIL] film is {final_dur / 60:.1f} min, requirement is > 90 min", file=sys.stderr)

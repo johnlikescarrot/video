@@ -335,7 +335,7 @@ def _prose_block(draw, page: Page, y: int, scale: float = 1.0) -> int:
 
 def render_lecture(page: Page, page_no: int, total: int) -> Image.Image:
     img, draw = C.new_frame()
-    _chrome(draw, page_no, page.act_short or "BÀI GIẢNG", total)
+    _chrome(draw, page_no, "Bài giảng", total)
     label = page.level or page.act_short
     y = _title_block(draw, page, 190, label.upper() if label else None, display_size=P.px("text-h1") - 10)
     y = max(y, 320)
