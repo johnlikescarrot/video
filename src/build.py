@@ -70,7 +70,14 @@ def load_content() -> tuple[dict[str, Any], list[dict[str, Any]], list[dict[str,
         if path.name == "meta.json":
             continue
         data = json.loads(path.read_text(encoding="utf-8"))
-        for raw_section in data.get("sections", []):
+        raw_sections = data.get("sections") if isinstance(data, dict) else None
+        if not raw_sections:
+            LOG.debug("Skipping %s: no sections array", path.name)
+            continue
+        for raw_section in raw_sections:
+            if not raw_section.get("slides"):
+                LOG.debug("Skipping empty section in %s", path.name)
+                continue
             section = dict(raw_section)
             section.setdefault("id", path.stem)
             section.setdefault("label", section["id"])
