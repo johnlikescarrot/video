@@ -15,10 +15,9 @@ from typing import Any, Mapping, Sequence
 LOG = logging.getLogger("assemble")
 
 FFMPEG = (
-    shutil.which("ffmpeg")
-    or shutil.which("/usr/bin/ffmpeg")
-    or shutil.which("/usr/local/bin/ffmpeg")
-    or "ffmpeg"
+    "/usr/bin/ffmpeg"
+    if Path("/usr/bin/ffmpeg").exists()
+    else (shutil.which("ffmpeg") or "ffmpeg")
 )
 
 FPS = 25
