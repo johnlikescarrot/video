@@ -1,5 +1,8 @@
 # Rendered videos and temporary render outputs
 /dist/
+/output/
 *.mp4
+*.wav
 __pycache__/
 *.py[cod]
+.venv/

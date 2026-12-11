@@ -15,20 +15,34 @@
 
 # PHẦN I: ĐỌC HIỂU (6,0 điểm)
 
-**Văn bản thơ minh hoạ — TRÍCH ĐOẠN "ĐÂY THÔN VĨ DẠ" – HÀN MẶC TỬ**
+**Văn bản thơ minh hoạ — "ĐÂY THÔN VĨ DẠ" – HÀN MẶC TỬ** *(toàn bài, đối chiếu bản gốc)*
 
 > Sao anh không về chơi thôn Vĩ
 > Nhìn nắng hàng cau nắng mới lên
-> Vườn ai mướt quá một màu xanh non
-> Đứng chân không nổi bướm vàng đập cánh
+> Vườn ai mướt quá xanh như ngọc
+> Lá trúc che ngang mặt chữ điền
+>
+> Gió theo lối gió mây đường mây
+> Dòng nước buồn thiu hoa bắp lay
+> Thuyền ai đậu bến sông trăng đó
+> Có chở trăng về kịp tối nay
+>
+> Mơ khách đường xa khách đường xa
+> Áo em trắng quá nhìn không ra
+> Ở đây sương khói mờ nhân ảnh
+> Ai biết tình ai có đậm đà
 
-*(Khổ I — bốn dòng; toàn bài gồm ba khổ, viết theo thể thơ tự do phóng khoáng,
-phảng phất linh hồn của thể lục bát.)*
+*(Thể thơ thất ngôn — mỗi dòng bảy chữ; bài gồm 3 khổ, mỗi khổ 4 dòng, tổng cộng
+12 dòng. Sáng tác năm 1938, in trong tập Thơ điên — sau đổi thành Đau thương.)*
+
+> **Hiệu đính (2026-12-11):** bản trích trước đó ghi hai dòng lệch bản gốc
+> ("Vườn ai mướt quá một màu xanh non / Đứng chân không nổi bướm vàng đập cánh")
+> và nhận diện nhầm thể thơ tự do. Video sử dụng đúng toàn bài 12 dòng trên.
 
 **Đọc văn bản thơ và trả lời các câu hỏi sau:**
 
 ### Câu 1 (0,5 điểm) — Mức Biết
-Nhận biết **thể thơ** của bài thơ (đoạn thơ trích).
+Nhận biết **thể thơ** của bài thơ.
 
 ### Câu 2 (0,5 điểm) — Mức Biết
 Nhận biết **bố cục** của bài thơ: số khổ, số dòng, cách sắp xếp các khổ thơ.

@@ -1,42 +1,92 @@
 {
   "title": "Đề kiểm tra cuối học kỳ I · Ngữ văn 10",
-  "subtitle": "Năm học 2026–2027 · Đề luyện tập theo ma trận",
-  "provenance": "Bộ câu hỏi và văn bản thơ dưới đây được biên soạn mới theo ma trận trong tài liệu đính kèm; tài liệu nguồn không cung cấp đề chính thức hay ngữ liệu thơ cụ thể.",
+  "subtitle": "Năm học 2026–2027 · Bản minh hoạ bám sát ma trận & bản đặc tả chính thức",
+  "provenance": "Tài liệu 'MA TRẬN CUỐI HKI NGỮ VĂN 10 NĂM 2026-2027.docx' cung cấp ma trận và bản đặc tả (số câu, điểm, mức độ) chứ không kèm đề chính thức hay ngữ liệu. Video này dựng bản minh hoạ 13 câu hỏi đúng đặc tả, với ngữ liệu thơ được đối chiếu bản gốc 'Đây thôn Vĩ Dạ' – Hàn Mặc Tử (thơ thất ngôn, 3 khổ, 12 dòng, thuộc phạm vi công cộng). Khi có đề chính thức của tổ bộ môn, chỉ thay ngữ liệu – cấu trúc câu hỏi giữ nguyên.",
   "exam_minutes": 90,
-  "opening_minutes": 2,
+  "opening_minutes": 5,
+  "poem_pause_minutes": 3,
   "closing_minutes": 8,
+  "tts": {
+    "voice": "vi-VN-NamMinhNeural",
+    "rate": "-10%",
+    "fallback_voices": ["vi-VN-HoaiMyNeural"],
+    "chars_per_second": 13.5,
+    "lead_seconds": 0.6,
+    "tail_seconds": 1.4
+  },
+  "clock": {
+    "overview_minutes": 5,
+    "reading_minutes": 40,
+    "reading_split_minutes": [3, 3, 3, 3, 3, 3, 4, 4, 5, 9],
+    "writing_minutes": 45,
+    "writing_segments": [
+      {"minutes": 15, "cue": "Bắt đầu phần viết. Đọc kĩ đề, chọn một thói quen hoặc quan niệm quen thuộc với giới trẻ, rồi lập dàn ý ba phần: mở bài, thân bài, kết bài."},
+      {"minutes": 15, "cue": "Đã hết mười lâm phút đầu. Còn ba mươi phút — kiểm tra lại dàn ý, bảo đảm mỗi luận điểm có lí lẽ và một bằng chứng cụ thể."},
+      {"minutes": 10, "cue": "Còn mười lăm phút. Hãy hoàn thiện thân bài và viết kết bài ngắn gọn, có lời kêu gọi chân thành."},
+      {"minutes": 5, "cue": "Còn năm phút. Đọc lại toàn bài: sửa chính tả, kiểm tra giọng điệu cảm thông và đừng quên khẳng định lại vấn đề ở kết bài."}
+    ]
+  },
   "poem": {
-    "title": "BẬC THỀM SAU MƯA",
-    "author": "Ngữ liệu biên soạn cho video luyện tập",
+    "title": "ĐÂY THÔN VĨ DẠ",
+    "author": "Hàn Mặc Tử (1912–1940)",
+    "form": "Thất ngôn (bảy chữ) · 3 khổ · 12 dòng",
+    "note": "Thuộc tập Thơ điên (sau đổi thành Đau thương), sáng tác năm 1938. Ngữ liệu công cộng, đối chiếu bản gốc.",
     "stanzas": [
-      ["Mưa vừa khép cửa ngoài hiên,", "Mầm non nghiêng giọt, trời lên sắc ngà."],
-      ["Mẹ hong một nhánh hương hoa,", "Bàn tay thơm đất đi qua tháng ngày."],
-      ["Con nghe ngõ nhỏ đầy mây,", "Tiếng chim khâu nắng vào cây trước nhà."],
-      ["Bậc thềm còn đọng phù sa,", "Dấu chân ai mở lối xa dịu dàng."],
-      ["Mai dù gió cuốn mây ngàn,", "Xin gìn một hạt bình an trong lòng."]
+      ["Sao anh không về chơi thôn Vĩ", "Nhìn nắng hàng cau nắng mới lên", "Vườn ai mướt quá xanh như ngọc", "Lá trúc che ngang mặt chữ điền"],
+      ["Gió theo lối gió mây đường mây", "Dòng nước buồn thiu hoa bắp lay", "Thuyền ai đậu bến sông trăng đó", "Có chở trăng về kịp tối nay"],
+      ["Mơ khách đường xa khách đường xa", "Áo em trắng quá nhìn không ra", "Ở đây sương khói mờ nhân ảnh", "Ai biết tình ai có đậm đà"]
     ]
   },
   "reading_questions": [
-    {"id": 1, "level": "Nhận biết", "points": 0.5, "minutes": 2, "text": "Văn bản được viết theo thể thơ nào? Nêu một căn cứ hình thức giúp em xác định thể thơ ấy."},
-    {"id": 2, "level": "Nhận biết", "points": 0.5, "minutes": 2, "text": "Xác định nhân vật trữ tình và đối tượng được hướng tới trong bài thơ."},
-    {"id": 3, "level": "Nhận biết", "points": 0.5, "minutes": 2, "text": "Chỉ ra hai hình ảnh gợi tả thiên nhiên sau cơn mưa trong văn bản."},
-    {"id": 4, "level": "Nhận biết", "points": 0.5, "minutes": 2, "text": "Tìm một từ ngữ hoặc hình ảnh thể hiện trực tiếp sự nâng niu, yêu thương của người con dành cho mẹ."},
-    {"id": 5, "level": "Nhận biết", "points": 0.5, "minutes": 2, "text": "Chỉ ra một biện pháp tu từ trong câu thơ “Tiếng chim khâu nắng vào cây trước nhà” và nêu dấu hiệu nhận biết."},
-    {"id": 6, "level": "Nhận biết", "points": 0.5, "minutes": 2, "text": "Nhận xét cách gieo vần ở các dòng thơ trong một khổ thơ em chọn."},
-    {"id": 7, "level": "Thông hiểu", "points": 0.5, "minutes": 5, "text": "Phân tích tác dụng của hình ảnh nhân hóa “Tiếng chim khâu nắng” trong việc gợi tả không gian và cảm xúc của bài thơ."},
-    {"id": 8, "level": "Thông hiểu", "points": 0.5, "minutes": 5, "text": "Những chi tiết về bàn tay người mẹ và bậc thềm gợi cho em hiểu gì về tình cảm gia đình, quê nhà trong bài thơ?"},
-    {"id": 9, "level": "Thông hiểu", "points": 1, "minutes": 5, "text": "Nêu cảm hứng chủ đạo và thông điệp của bài thơ. Lí giải bằng ít nhất hai chi tiết cụ thể trong văn bản."},
-    {"id": 10, "level": "Vận dụng", "points": 1, "minutes": 8, "text": "Từ lời nhắn “Xin gìn một hạt bình an trong lòng”, hãy rút ra một bài học có ý nghĩa với em và liên hệ với một trải nghiệm hoặc tác phẩm thơ đã học. Trình bày khoảng 5–7 câu."}
+    {"id": 1, "level": "Biết", "points": 0.5, "minutes": 3, "text": "Xác định thể thơ của bài thơ “Đây thôn Vĩ Dạ”. Nêu ít nhất một căn cứ hình thức (số chữ trong dòng thơ, cách gieo vần…) giúp em nhận biết thể thơ đó.", "hint": "Nhìn vào số chữ của mỗi dòng và cách dòng thơ kết thúc: dòng nào cũng bằng nhau hay thay đổi? Một căn cứ rõ nhất là số bảy chữ đều đặn."},
+    {"id": 2, "level": "Biết", "points": 0.5, "minutes": 3, "text": "Nhận biết bố cục của bài thơ: bài thơ gồm mấy khổ, mỗi khổ mấy dòng? Các khổ được sắp xếp như thế nào và mỗi khổ gợi mở nội dung gì?", "hint": "Đếm khổ, đếm dòng, rồi nhanh gọn nêu nội dung từng khổ: vườn sáng – sông đêm – nỗi nhớ."},
+    {"id": 3, "level": "Biết", "points": 0.5, "minutes": 3, "text": "Nêu những từ ngữ, hình ảnh tiêu biểu được sử dụng trong bài thơ (ít nhất ba ví dụ).", "hint": "Chọn hình ảnh thấy rõ nhất: nắng hàng cau, vườn xanh như ngọc, lá trúc, sông trăng, sương khói… rồi ghi đúng nguyên văn."},
+    {"id": 4, "level": "Biết", "points": 0.5, "minutes": 3, "text": "Chỉ ra cách gieo vần, cách ngắt nhịp, các cặp từ đối (nếu có) và các biện pháp tu từ được sử dụng trong bài thơ.", "hint": "Vần ở cuối dòng (Vĩ – lên – ngọc…), nhịp 4 – 3, cặp đối “lối gió – đường mây”, tu từ: so sánh “xanh như ngọc”, hỏi tu từ, lặp từ."},
+    {"id": 5, "level": "Biết", "points": 0.5, "minutes": 3, "text": "Xác định nhân vật trữ tình (chủ thể trữ tình) và đối tượng trữ tình trong bài thơ.", "hint": "Chữ “anh” mở đầu và chữ “em” ở khổ cuối là ai? Người nói lời thơ hướng về ai?"},
+    {"id": 6, "level": "Biết", "points": 0.5, "minutes": 3, "text": "Nêu những biểu hiện trực tiếp của tình cảm, cảm xúc và giọng điệu của nhân vật trữ tình trong bài thơ.", "hint": "Câu hỏi “Sao anh không về…” mang giọng vừa mời vừa trách; ba câu hỏi tu từ cuối cho thấy khắc khoải, mong nhớ."},
+    {"id": 7, "level": "Hiểu", "points": 0.5, "minutes": 4, "text": "Phân tích giá trị thẩm mĩ và tác dụng biểu đạt của một yếu tố nghệ thuật tiêu biểu (từ ngữ hoặc hình ảnh) mà em cảm nhận sâu sắc nhất trong bài thơ.", "hint": "Chọn một chi tiết (ví dụ “xanh như ngọc”) rồi triển khai ba bước: hình ảnh – thủ pháp – tác dụng gợi tả và biểu cảm."},
+    {"id": 8, "level": "Hiểu", "points": 0.5, "minutes": 4, "text": "Lí giải tình cảm, cảm xúc, tâm trạng của nhân vật trữ tình được thể hiện qua ngôn từ và hình ảnh thơ.", "hint": "Từ nghi vấn, từ láy “buồn thiu”, hình ảnh đêm trăng và sương khói → tâm trạng nhớ thương, bâng khuâng, hoài vọng."},
+    {"id": 9, "level": "Hiểu", "points": 1.0, "minutes": 5, "text": "Nêu cảm hứng chủ đạo, chủ đề, tư tưởng và thông điệp mà tác giả muốn gửi gắm qua bài thơ. Lí giải bằng dẫn chứng từ văn bản.", "hint": "Cảm hứng: nhớ thương, hoài vọng. Thông điệp: trân trọng vẻ đẹp thôn Vĩ và con người xứ Huế, xót xa cho duyên phận chưa thành."},
+    {"id": 10, "level": "Vận dụng", "points": 1.0, "minutes": 9, "text": "Trả lời đầy đủ ba yêu cầu: a) Rút ra bài học về cách nghĩ, cách ứng xử hoặc thông điệp có ý nghĩa đối với bản thân từ nội dung bài thơ. b) Liên hệ, so sánh điểm gần gũi về nội dung hoặc cách biểu đạt cảm xúc giữa bài thơ trong đề với một tác phẩm thơ đã học (Bài 2: Vẻ đẹp của thơ ca). c) Bày tỏ sự rung động, quan điểm cá nhân trước vẻ đẹp của thiên nhiên, con người, cuộc sống được gợi ra từ tác phẩm.", "hint": "Trả lời đủ ba ý a – b – c, mỗi ý 1 – 2 câu; ý b nhớ ngay một bài thơ ở Bài 2: Vẻ đẹp của thơ ca."}
   ],
   "writing": {
     "points": 4,
-    "minutes": 47,
-    "prompt": "Viết bài văn nghị luận (khoảng 500–600 chữ) thuyết phục một người bạn từ bỏ thói quen trì hoãn việc học. Bài viết cần nêu biểu hiện và nguyên nhân của thói quen; phân tích những hệ quả; đề xuất cách thay đổi khả thi; dùng lí lẽ, dẫn chứng phù hợp; thể hiện sự cảm thông, tôn trọng và khích lệ người được thuyết phục. Em có thể lựa chọn một trải nghiệm gần gũi để làm dẫn chứng."
+    "minutes": 45,
+    "prompt": "Viết bài văn nghị luận (khoảng 500–600 chữ) thuyết phục người khác từ bỏ một thói quen hay một quan niệm chưa phù hợp trong đời sống giới trẻ hiện nay — ví dụ: thói quen dành quá nhiều thời gian cho điện thoại và mạng xã hội mỗi ngày. Bài viết cần nêu biểu hiện và nguyên nhân của thói quen; phân tích lí do và hệ quả cần từ bỏ; đề xuất cách thay đổi khả thi; dùng lí lẽ, bằng chứng phù hợp; thể hiện sự cảm thông, tôn trọng và khích lệ người được thuyết phục.",
+    "subquestions": [
+      {"id": 11, "level": "Biết", "points": 1.0, "text": "Câu 1* (mức Biết): a) Xác định đúng vấn đề nghị luận liên quan đến tuổi trẻ (một thói quen hoặc quan niệm cần từ bỏ). (0,3 điểm) b) Xác định rõ mục đích nghị luận và đối tượng hướng tới. (0,3 điểm) c) Đảm bảo cấu trúc ba phần Mở bài – Thân bài – Kết bài, triển khai đúng kiểu bài thuyết phục người khác từ bỏ một thói quen hay một quan niệm. (0,4 điểm)"},
+      {"id": 12, "level": "Hiểu", "points": 1.0, "text": "Câu 2* (mức Hiểu): a) Triển khai vấn đề thành hệ thống luận điểm rõ ràng, mạch lạc, logic: trình bày biểu hiện – phân tích lí do cần từ bỏ – đề xuất cách từ bỏ. (0,4 điểm) b) Kết hợp chặt chẽ lí lẽ sắc bén với bằng chứng thực tiễn tiêu biểu, xác thực, gần gũi đời sống tuổi trẻ. (0,3 điểm) c) Bảo đảm mạch lạc, liên kết giữa câu và đoạn; diễn đạt đúng chuẩn chính tả, dùng từ, ngữ pháp tiếng Việt. (0,3 điểm)"},
+      {"id": 13, "level": "Vận dụng", "points": 2.0, "text": "Câu 3* (mức Vận dụng): a) Lựa chọn giọng điệu thuyết phục phù hợp: cảm thông, hiểu biết nguyên nhân; tôn trọng đối tượng; tránh hô hào, áp đặt. (0,6 điểm) b) Nêu bằng chứng tích cực mang tính khích lệ; dự đoán và hóa giải tâm lí e ngại của người nghe. (0,7 điểm) c) Vận dụng linh hoạt yếu tố biểu cảm, miêu tả, tự sự và biện pháp tu từ; thể hiện suy nghĩ độc lập, góc nhìn sáng tạo, cá tính của người viết. (0,7 điểm)"}
+    ]
   },
+  "narration_dir": "content/narration",
+  "narration_files": [
+    "00_mo-dau.md",
+    "01_ngu-lieu.md",
+    "02_huong-dan-lam-bai.md",
+    "10_cau-1.md",
+    "11_cau-2.md",
+    "12_cau-3.md",
+    "13_cau-4.md",
+    "14_cau-5.md",
+    "15_cau-6.md",
+    "16_cau-7.md",
+    "17_cau-8.md",
+    "18_cau-9.md",
+    "19_cau-10.md",
+    "20_cau-11.md",
+    "21_cau-12.md",
+    "22_cau-13.md",
+    "23_bai-van-mau.md",
+    "24_nhan-xet-bai-van.md",
+    "25_mo-rong-lien-he.md",
+    "26_dan-y-chi-tiet.md",
+    "30_tong-ket.md"
+  ],
   "reflection": [
-    {"title": "Tự rà soát phần Đọc hiểu", "text": "Kiểm tra câu trả lời có bám sát ngữ liệu; phân biệt nhận biết với lí giải; dùng dẫn chứng ngắn, chính xác; diễn đạt rõ tác dụng nghệ thuật và thông điệp."},
-    {"title": "Tự rà soát bài Viết", "text": "Đủ mở bài, thân bài, kết bài? Luận điểm có mạch lạc? Có phân tích nguyên nhân, hệ quả và giải pháp? Giọng điệu có thấu hiểu, không áp đặt? Đã soát chính tả và câu văn?"},
-    {"title": "Gợi ý phân bổ điểm", "text": "Đọc hiểu: 6,0 điểm (10 câu: 3,0 nhận biết · 2,0 thông hiểu · 1,0 vận dụng). Viết: 4,0 điểm, tích hợp xác định vấn đề, lập luận – bằng chứng và khả năng thuyết phục sáng tạo."},
-    {"title": "Một lời nhắn trước khi kết thúc", "text": "Đây là đề luyện tập, không phải đề thi chính thức. Hãy đối chiếu câu trả lời với ma trận và tiêu chí của giáo viên; xem mỗi lần viết lại là một cơ hội tìm được tiếng nói riêng."}
+    {"title": "Tự rà soát phần Đọc hiểu", "text": "Câu trả lời có bám sát ngữ liệu? Đã phân biệt nhận biết với lí giải? Dẫn chứng có ngắn gọn, chính xác? Diễn đạt đã nêu rõ tác dụng nghệ thuật và thông điệp?"},
+    {"title": "Tự rà soát bài Viết", "text": "Đủ mở bài, thân bài, kết bài? Luận điểm có mạch lạc? Có lí lẽ và bằng chứng cụ thể? Giọng điệu có cảm thông, không áp đặt? Đã soát chính tả và câu văn?"},
+    {"title": "Gợi ý phân bổ điểm", "text": "Đọc hiểu 6,0 điểm (10 câu: 3,0 Biết · 2,0 Hiểu · 1,0 Vận dụng). Viết 4,0 điểm tích hợp ba mức: Biết 1,0 · Hiểu 1,0 · Vận dụng 2,0. Tổng chuẩn 40% – 30% – 30%."},
+    {"title": "Lời nhắn trước khi kết thúc", "text": "Đây là bản minh hoạ theo ma trận, không phải đề chính thức. Hãy đối chiếu lời giải với ma trận và tiêu chí của giáo viên; mỗi lần viết lại là một cơ hội tìm được tiếng nói riêng."}
   ]
 }

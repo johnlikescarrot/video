@@ -1,19 +1,15 @@
 name: Render Vietnamese literature exam video
 
+# Kích hoạt thủ công (workflow_dispatch) trong khi pipeline chuẩn hoá
+# đang được xây dựng qua các PR — tránh tự động kết xuất đầy đủ sau mỗi lần merge.
 on:
   workflow_dispatch:
     inputs:
       preview:
-        description: Render a short validation preview instead of the full 100-minute video
+        description: Render a short validation preview instead of the full video
         type: boolean
         default: false
         required: false
-  push:
-    branches: [main]
-    paths:
-      - 'content/**'
-      - 'scripts/render_exam.py'
-      - '.github/workflows/render-exam.yml'
 
 permissions:
   contents: read
