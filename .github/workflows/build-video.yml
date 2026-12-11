@@ -55,6 +55,18 @@ jobs:
             -o models/vi_VN-vais1000-medium.onnx.json \
             https://github.com/quangminh1212/MythLab/releases/download/piper-models/vi_VN-vais1000-medium.onnx.json
 
+      - name: Smoke test Chromium renderer
+        run: python scripts/smoke_render.py
+
+      - name: Smoke test Piper voice
+        run: |
+          python scripts/smoke_voice.py \
+            --model models/vi_VN-vais1000-medium.onnx \
+            --config models/vi_VN-vais1000-medium.onnx.json
+
+      - name: Smoke test FFmpeg
+        run: ffmpeg -version | head -1
+
       - name: Build video
         env:
           MAX_SLIDES_ARG: ${{ inputs.max_slides }}
@@ -67,25 +79,6 @@ jobs:
             args+=(--max-slides "${MAX_SLIDES_ARG}")
           fi
           python src/build.py "${args[@]}"
-
-      - name: Write job summary
-        if: always()
-        run: |
-          if [ -f dist/manifest.json ]; then
-            python - <<'PY'
-          import json
-          m = json.load(open('dist/manifest.json', encoding='utf-8'))
-          lines = [
-              '## Exam lecture video',
-              '',
-              f"- Slides: **{m['slide_count']}**",
-              f"- Duration: **{m['duration_seconds'] / 60:.1f} minutes**",
-              f"- Language: {m['language']}",
-              f"- Generated: {m['generated_at']}",
-          ]
-          open('$GITHUB_STEP_SUMMARY', 'a', encoding='utf-8').write('\n'.join(lines) + '\n')
-          PY
-          fi
 
       - name: Upload video package
         uses: actions/upload-artifact@v4
