@@ -61,6 +61,9 @@ jobs:
         run: |
           python -c "import sys; sys.path.insert(0, 'src'); from build import load_content; m, s, sl = load_content(); print(f'content OK: {len(sl)} slides, {len(s)} sections')"
 
+      - name: Render check (overflow gate)
+        run: python scripts/render_check.py
+
       - name: Build timed video
         env:
           MAX_SLIDES_ARG: ${{ inputs.max_slides }}
