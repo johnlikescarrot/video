@@ -1,0 +1,139 @@
+name: Build final video (> 90 minutes)
+
+on:
+  workflow_dispatch:
+    inputs:
+      build_seconds:
+        description: "Limit video length in seconds (0 = full build)"
+        required: false
+        default: "0"
+      fps:
+        description: "Frames per second"
+        required: false
+        default: "12"
+      publish_release:
+        description: "Attach the MP4 to a GitHub Release"
+        required: false
+        default: "true"
+  # This narration pipeline is retained as an optional, manually-run path.
+  # The checked-in script corpus is not the source of the selected 150-minute
+  # silent study video, which is built by render-exam.yml.
+
+# One build at a time: the full render is hours of CPU.
+concurrency:
+  group: build-video-${{ github.ref }}
+  cancel-in-progress: true
+
+permissions:
+  contents: write
+
+env:
+  PYTHONUNBUFFERED: "1"
+  TTS_MODE: edge
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 330
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - name: Install ffmpeg
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq ffmpeg
+          ffmpeg -version | head -1
+
+      - name: Install Python deps
+        run: |
+          python -m pip install --upgrade pip
+          pip install -r requirements.txt
+
+      - name: Validate scripts
+        run: python -m renderer.merge_scripts
+
+      - name: Pre-flight duration estimate
+        run: python -m renderer estimate | tee estimate.json
+
+      - name: Fail early if the script is too short for a > 90 min video
+        run: |
+          python - <<'EOF'
+          import json, sys
+          est = json.load(open("estimate.json"))
+          minutes = est["estimated_video_minutes"]
+          print(f"estimated video: {minutes} minutes")
+          if minutes < 90:
+              sys.exit(f"Script would only produce {minutes} min; need > 90 min. Add content.")
+          EOF
+
+      - name: Cache narration audio
+        uses: actions/cache@v4
+        with:
+          path: build/audio
+          key: tts-${{ hashFiles('content/script/**/*.md') }}-${{ hashFiles('renderer/audio.py') }}
+          restore-keys: |
+            tts-
+
+      - name: Render video
+        env:
+          LIMIT: ${{ github.event.inputs.build_seconds || '0' }}
+          FPS: ${{ github.event.inputs.fps || '12' }}
+        run: |
+          LIMIT="${LIMIT:-0}"; FPS="${FPS:-12}"
+          ARGS="--fps $FPS --crf 23 --preset veryfast"
+          if [ "$LIMIT" != "0" ]; then ARGS="$ARGS --limit-seconds $LIMIT"; fi
+          python -m renderer build $ARGS | tee build-log.txt
+
+      - name: Verify duration
+        run: |
+          python - <<'EOF'
+          import json, subprocess
+          stats = json.load(open("build/build-stats.json"))
+          dur = float(subprocess.run(
+              ["ffprobe", "-v", "error", "-show_entries", "format=duration",
+               "-of", "default=noprint_wrappers=1:nokey=1", "build/final_video.mp4"],
+              capture_output=True, text=True, check=True).stdout.strip())
+          print(f"ffprobe duration: {dur/60:.2f} min, size {stats['file_mb']} MB")
+          with open("build/DURATION.txt", "w") as fh:
+              fh.write(f"{dur/60:.2f} minutes\n")
+          limit = "${{ github.event.inputs.build_seconds || '0' }}"
+          if limit in ("0", ""):
+              assert dur > 90 * 60, f"video is only {dur/60:.1f} min, needs > 90"
+          print("duration check OK")
+          EOF
+
+      - name: Export poster frames
+        run: python -m renderer poster --count 12 --out build/posters || true
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: final-video
+          path: |
+            build/final_video.mp4
+            build/posters
+            build/build-stats.json
+            build/timeline.json
+            build-log.txt
+            estimate.json
+          retention-days: 30
+          compression-level: 0
+
+      - name: Publish GitHub Release
+        if: github.event_name == 'push' && github.ref == 'refs/heads/main' && github.event.inputs.publish_release != 'false'
+        uses: softprops/action-gh-release@v2
+        with:
+          tag_name: video-hki-2026-2027-v1
+          name: "Ngữ văn 10 — Đề & đáp án cuối học kì I 2026–2027 (video > 90 phút)"
+          body: |
+            Video ôn tập và chữa đề **kiểm tra cuối học kì I môn Ngữ văn lớp 10, năm học 2026–2027**.
+
+            - Toàn bộ **11 câu hỏi** theo Ma trận & Bản đặc tả: 10 câu Đọc hiểu + 1 câu Viết.
+            - Ngữ liệu: *Mùa xuân chín* — Hàn Mặc Tử (Bài 2, Vẻ đẹp của thơ ca).
+            - Thời lượng thực tế: xem `build/DURATION.txt` trong artifact `final-video`.
+          files: build/final_video.mp4
+          fail_on_unmatched_files: true

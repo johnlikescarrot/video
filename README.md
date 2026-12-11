@@ -1,56 +1,57 @@
-# Video luyện tập Ngữ văn 10 — Cuối học kì I (2026–2027)
+# Video ôn tập Ngữ văn 10 — cuối học kì I (2026–2027)
 
-Dự án tạo video học tập 1080p bằng GitHub Actions, dựa trên **ma trận và bản đặc tả** trong `MA TRẬN CUỐI HKI NGỮ VĂN 10 NĂM 2026-2027.docx`.
+Kho này dùng GitHub Actions để dựng video luyện tập dựa trên **ma trận và bản đặc tả** trong `MA TRẬN CUỐI HKI NGỮ VĂN 10 NĂM 2026-2027.docx`.
 
-> **Lưu ý về nguồn đề:** DOCX chỉ cung cấp ma trận/bản đặc tả; không có ngữ liệu đọc hiểu, nguyên văn câu hỏi hay hướng dẫn chấm chi tiết của một đề chính thức. Vì vậy video dùng một đề luyện tập mô phỏng do dự án biên soạn theo số câu, dạng năng lực và điểm số trong ma trận — **không phải đề chính thức**. Bài thơ cũng là ngữ liệu tự biên soạn. Khi có đề gốc do nhà trường cung cấp, có thể thay nội dung trong `content/exam.json`.
+> **Giới hạn nguồn:** DOCX chỉ có ma trận/bản đặc tả; không có bài thơ đọc hiểu, nguyên văn đề thi hay hướng dẫn chấm chi tiết. Video chính vì vậy dùng một đề luyện tập mô phỏng do dự án biên soạn — **không phải đề chính thức**. Nội dung có 10 câu đọc hiểu và một bài viết tích hợp ba mức độ; xem `content/exam.json` và [`docs/ngu-van-10/ma-tran-va-ban-dac-ta.md`](docs/ngu-van-10/ma-tran-va-ban-dac-ta.md) để biết cách đối chiếu.
 
-## Nội dung và thời lượng
+## Video chính: bài luyện tập dài 2 giờ 30 phút
 
-- **Phần I — Đọc hiểu:** 10 câu trên một bài thơ trữ tình hiện đại tự biên soạn, gồm 6 câu Biết (3 điểm), 3 câu Hiểu (2 điểm) và 1 câu Vận dụng (1 điểm).
-- **Phần II — Viết:** 1 bài nghị luận thuyết phục (4 điểm), tích hợp đủ các tiêu chí Biết 1 điểm, Hiểu 1 điểm và Vận dụng 2 điểm theo ma trận.
-- Video trình bày nguyên văn từng yêu cầu của đề mô phỏng, giữ đúng **90 phút làm bài**, sau đó có phần tự thử, gợi ý trả lời và phòng luyện viết.
-- **Mục tiêu storyboard:** 150 phút 45 giây (2 giờ 30 phút 45 giây). Đây là thời lượng dự kiến từ lịch cảnh; workflow đo MP4 hoàn tất bằng `ffprobe` và ghi số đo vào `manifest.json`.
+Workflow **Build Vietnamese Literature Study Video** dùng `scripts/build_video.py` để tạo MP4 1920×1080, 24 fps, theo bố cục editorial ấm. Video có 70 cảnh: giới thiệu, toàn bộ yêu cầu đề, **đúng 90 phút làm bài**, rồi phần tự thử, gợi ý trả lời và phòng luyện viết. Không có nhạc nền; trong phần làm bài khung hình giữ tĩnh và bộ đếm cập nhật để người học làm trên giấy.
 
-## Tạo video qua GitHub Actions
+- **Mục tiêu storyboard:** 150 phút 45 giây (2 giờ 30 phút 45 giây). Đây là thời lượng dự kiến theo lịch cảnh, không phải số đo MP4.
+- Khi render, `ffprobe` đo thời lượng tệp thật; bước dựng sẽ dừng nếu thời lượng lệch khỏi storyboard hoặc video đầy đủ không vượt 90 phút. Số đo và SHA-256 được ghi trong `manifest.json`.
+- Câu hỏi, bài thơ và gợi ý là nội dung mô phỏng vì DOCX không cung cấp đề gốc.
 
-1. Mở tab **Actions** của repository.
-2. Chọn **Build Vietnamese Literature Study Video** rồi chọn **Run workflow**.
-3. Để `preview=false` để dựng video đầy đủ; đặt `preview=true` để dựng bản smoke ngắn.
-4. Sau khi job hoàn tất, tải artifact `ngu-van-10-study-video` (hoặc `ngu-van-10-study-preview`). Artifact gồm MP4, manifest thời lượng đã đo, bản đề, gợi ý đáp án và mốc chương.
+### Dựng qua Actions
 
-Workflow cũng tự chạy sau khi nội dung hoặc mã dựng được cập nhật trên `main`. Video đầu ra không được commit vào Git; artifact lưu tối đa 90 ngày.
+1. Mở **Actions → Build Vietnamese Literature Study Video → Run workflow**.
+2. Để `preview=false` để dựng bản đầy đủ; đặt `preview=true` để tạo smoke preview khoảng 72 giây.
+3. Tải artifact `ngu-van-10-study-video` (hoặc `ngu-van-10-study-preview`). Artifact gồm MP4, manifest, bản đề, gợi ý đáp án và mốc chương; lưu tối đa 90 ngày.
+
+Workflow đầy đủ cũng tự chạy khi thay đổi nội dung hoặc mã dựng được đưa vào `main`. MP4 và tệp build nằm ngoài Git.
+
+## Các pipeline khác trong kho
+
+Một bộ dựng có thuyết minh (`renderer/`, edge-TTS) và một bộ dựng mô phỏng 120 phút (`scripts/render_video.py`) đã được giữ lại từ các PR trước. Chúng là pipeline riêng, không được dùng để thay thế số đo hoặc artifact của video chính ở trên. Để tránh nhiều bản dựng dài chạy cùng lúc, hai workflow này chỉ chạy khi được gọi thủ công; workflow kiểm tra nhanh vẫn chạy trên PR.
+
+Nghiên cứu OpenDesign được ghi tại [`docs/open-design-research.md`](docs/open-design-research.md), cùng phần tổng hợp ngắn tại [`docs/research-open-design.md`](docs/research-open-design.md).
 
 ## Chạy cục bộ
 
-Cần Python 3.12+, Pillow, FFmpeg/ffprobe và font Noto Sans hoặc DejaVu hỗ trợ tiếng Việt.
+Cần Python 3.12+, Pillow, FFmpeg/ffprobe và font Noto Sans hoặc DejaVu có hỗ trợ tiếng Việt.
 
 ```bash
 python -m pip install -r scripts/requirements.txt
 python scripts/validate_content.py
 python -m unittest discover -s tests -v
-python scripts/build_video.py --scale 0.001 --preview  # smoke test ngắn
+python scripts/build_video.py --scale 0.001 --preview  # smoke MP4
 python scripts/build_video.py                         # bản đầy đủ
 ```
 
 Đầu ra mặc định nằm trong `output/`:
 
 - `final_video.mp4` — H.264, 1920×1080, 24 fps.
-- `manifest.json` — thời lượng MP4 thực đo, thông tin video, nguồn và SHA-256.
-- `de-thi.md`, `goi-y-dap-an.md` — bản văn bản để in hoặc tự đối chiếu.
+- `manifest.json` — thời lượng MP4 thực đo, nguồn, thông số video và SHA-256.
+- `de-thi.md`, `goi-y-dap-an.md` — tài liệu để in hoặc tự đối chiếu.
 - `chapters.txt` — mốc thời gian theo từng phần.
 
-Video không dùng nhạc nền; trong thời gian làm bài, khung hình giữ tĩnh và chỉ bộ đếm cập nhật để người học có thể làm bài trên giấy.
+## Mã nguồn chính
 
-## Thiết kế và cấu trúc
-
-Thiết kế editorial ấm dùng nền giấy ngà, serif cho tiêu đề, sans cho nội dung, nhãn mono và màu đất nung tiết chế. Câu hỏi, gợi ý, lịch dựng và tài liệu đầu ra đều được quản lý trong kho để có thể kiểm tra tự động.
-
-```text
-content/exam.json            Nội dung mô phỏng, câu hỏi, gợi ý và lịch video
-scripts/build_video.py       Vẽ cảnh, dựng MP4 và xuất manifest/tài liệu
-scripts/validate_content.py  Kiểm tra ma trận, điểm số, nguồn và thời lượng
-scripts/requirements.txt     Thư viện Python tối thiểu
-.github/workflows/           Workflow kiểm tra và dựng video
-```
-
-Nghiên cứu OpenDesign và cách áp dụng các nguyên tắc typography, bố cục, chuyển động và khả năng đọc được ghi tại [`docs/open-design-research.md`](docs/open-design-research.md).
+| Đường dẫn | Vai trò |
+|---|---|
+| `content/exam.json` | Đề mô phỏng, ma trận, gợi ý và lịch video |
+| `scripts/build_video.py` | Dựng cảnh 1080p, MP4, manifest, bản đề và đáp án |
+| `scripts/validate_content.py` | Kiểm tra nguồn, số câu, điểm và lịch 90 phút |
+| `scripts/render_exam.py` | Entry point tương thích, chuyển tiếp đến bộ dựng hiện tại |
+| `.github/workflows/` | Render video chính và kiểm tra nhanh |
+| `design-systems/ngu-van-10/` | Design tokens từ pipeline đã có trong repo |
