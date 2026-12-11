@@ -91,19 +91,9 @@ jobs:
           github-token: ${{ secrets.GITHUB_TOKEN }}
           run-id: ${{ github.event.inputs.narration_run_id }}
 
-      - name: Synthesise Vietnamese narration
-        if: github.event.inputs.skip_audio != 'true'
+      - name: Synthesise any missing narration
         timeout-minutes: 120
         run: python scripts/build.py --stage audio
-
-      - name: Save narration cache
-        if: github.event.inputs.skip_audio != 'true'
-        uses: actions/cache/save@v4
-        with:
-          path: |
-            work/audio
-            work/tts-cache
-          key: narration-${{ github.ref_name }}-${{ github.run_id }}
 
       - name: Render slides
         timeout-minutes: 25
