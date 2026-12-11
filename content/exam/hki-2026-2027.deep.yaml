@@ -849,3 +849,289 @@ questions:
         card:
           display: "Đọc cái được viết trước"
           lead: "Đếm màu, đếm âm, đếm hướng chuyển động — rồi mới diễn giải."
+  4:
+    orbit:
+      o1:
+        say: >-
+          Vì sao đề hỏi về vần và nhịp? Bởi vì vần và nhịp là hai thứ đầu tiên ta cảm nhận được
+          khi nghe một bài thơ, trước cả khi hiểu nghĩa. Một đứa trẻ chưa biết chữ vẫn ngân nga
+          được một bài đồng dao vì nó nghe được nhịp. Một người nước ngoài không hiểu tiếng Việt
+          vẫn có thể cảm được bài thơ này đang buồn hay vui, vì nhịp điệu mang cảm xúc đi trước
+          ngôn từ. Câu hỏi về vần và nhịp vì thế là câu hỏi về cái nền vật lý của cảm xúc. Nó
+          cũng là câu hỏi kiểm tra một kỹ năng rất cụ thể: kỹ năng nghe. Học sinh thường học thơ
+          bằng mắt — đọc trên giấy, chép vào vở — mà quên mất rằng thơ được viết ra để đọc to.
+          Khi em đọc to hai dòng thơ Mọc giữa dòng sông xanh, một bông hoa tím biếc, em sẽ nghe
+          thấy chỗ ngắt, chỗ ngân, và cái âm vang ở cuối mỗi dòng. Đó chính là những gì câu hỏi
+          này muốn em chỉ ra. Và trong bản đặc tả, đây là câu hỏi thuộc mức độ Biết: em chỉ cần
+          gọi đúng tên hiện tượng, không phải phân tích dài. Nhưng để gọi đúng tên, em phải thật
+          sự nghe được.
+        card:
+          display: "Vần và nhịp — nền vật lý của cảm xúc"
+          lead: "Em cảm nhận được vần nhịp trước khi hiểu nghĩa. Đề hỏi điều nghe được."
+        beats:
+          - label: "VẦN"
+            title: "Âm vang ở cuối dòng"
+            body: "Cái tai nghe thấy trước khi mắt đọc nghĩa."
+          - label: "NHỊP"
+            title: "Chỗ ngắt của hơi thở"
+            body: "Nhịp là hơi thở của bài thơ, không phải dấu câu."
+
+      o2:
+        say: >-
+          Kiến thức nền về vần và nhịp trong thơ Việt Nam. Trước hết là vần. Vần là sự trùng
+          nhau hoặc gần nhau về âm ở vị trí cuối dòng hoặc giữa dòng. Có bốn loại vần các em cần
+          phân biệt. Vần chân: vần ở chữ cuối cùng của dòng thơ — loại phổ biến nhất. Vần lưng
+          hay vần yêu: vần ở giữa dòng, thường gặp trong thơ lục bát. Vần liền: hai dòng liền nhau
+          hiệp vần. Vần cách: các dòng không liền nhau hiệp vần, thường cách một dòng. Về mức độ
+          trùng khớp, có vần chính — trùng hoàn toàn cả âm đầu, âm đệm, âm chính và âm cuối, như
+          sông và hồng; và vần thông — chỉ trùng một phần, như anh và iếc trong hai dòng thơ
+          chúng ta đang xét. Trong thơ hiện đại, vần thông được dùng rất nhiều vì nó mềm hơn,
+          tự nhiên hơn. Bây giờ là nhịp. Nhịp là cách ngắt dòng thơ khi đọc, thường dựa trên số
+          chữ mỗi nhịp. Nhịp phổ biến của thơ năm chữ là hai trên ba hoặc ba trên hai. Nhịp hai
+          trên ba tạo cảm giác khoan thai, nhịp ba trên hai tạo cảm giác dồn dập. Các em cần nhớ
+          một điều quan trọng: nhịp không được đánh dấu bằng dấu câu. Nhịp là hơi thở của người
+          đọc, nên cùng một dòng thơ có thể ngắt khác nhau tùy cảm nhận. Điều giám khảo muốn
+          thấy là em biết cách ngắt thông thường nhất, và biết vì sao.
+        card:
+          display: "Bốn loại vần, hai kiểu nhịp"
+          lead: "Chân · lưng · liền · cách. Nhịp 2/3 khoan thai, 3/2 dồn dập."
+        beats:
+          - label: "VẦN CHÂN"
+            title: "Cuối dòng"
+            body: "Phổ biến nhất — sông xanh / tím biếc."
+          - label: "VẦN THÔNG"
+            title: "Trùng một phần"
+            body: "Mềm hơn vần chính — đặc trưng của thơ hiện đại."
+          - label: "NHỊP 2/3"
+            title: "Khoan thai"
+            body: "Mọc giữa / dòng sông xanh."
+          - label: "NHỊP 3/2"
+            title: "Dồn dập"
+            body: "Hót chi mà / vang trời."
+
+      o3:
+        say: >-
+          Đọc kỹ hai dòng thơ trong đề. Dòng thứ nhất: Mọc giữa dòng sông xanh. Dòng thứ hai:
+          một bông hoa tím biếc. Chúng ta bắt đầu với vần. Chữ cuối dòng một là xanh. Chữ cuối
+          dòng hai là biếc. Xanh có vần anh, gồm âm a, âm nh. Biếc có vần iêc, gồm âm iê và âm c.
+          Hai chữ này không trùng âm đầu trong vần: một bên là anh, một bên là iêc. Vậy chúng
+          không hiệp vần hoàn toàn. Nhưng khi đọc to lên, ta vẫn nghe một sự vang vọng — vì xanh
+          và biếc đều là âm đóng, đều có phần âm cuối cản hơi. Đó là vần thông, hay còn gọi là
+          vần hỗn hợp. Đây là cách gieo vần rất đặc trưng của thơ hiện đại: không theo khuôn âm
+          chính xác của Đường luật, mà theo cái nghe. Bây giờ là nhịp. Đọc dòng một tự nhiên:
+          Mọc giữa / dòng sông xanh. Hai chữ mọc giữa dính vào nhau thành một khối, ba chữ sau
+          chảy thành một dòng. Nhịp hai trên ba. Đọc dòng hai: một bông / hoa tím biếc. Cũng hai
+          trên ba. Nhịp này giữ cho hai dòng thơ đi song song, đều đặn, như hai bước chân đầu
+          tiên bước vào một khu vườn. Các em thử đọc ngược lại theo nhịp ba trên hai: mọc giữa
+          dòng / sông xanh. Nghe khác hẳn, phải không? Nó dứt khoát hơn, ít mềm hơn. Chính sự
+          khác biệt ấy chứng minh rằng nhịp mang nghĩa.
+        card:
+          display: "Xanh — biếc: vần thông"
+          lead: "Không trùng âm hoàn toàn, vang lên vì cùng là âm đóng. Nhịp 2/3 đều như bước chân."
+        beats:
+          - label: "VẦN"
+            title: "xanh — biếc"
+            body: "anh / iêc — vần thông, không phải vần chính."
+          - label: "NHỊP"
+            title: "2/3 + 2/3"
+            body: "Hai dòng đi song song như hai bước chân đầu tiên."
+          - label: "THỬ"
+            title: "Đọc 3/2"
+            body: "Nghe dứt khoát hơn, ít mềm hơn — nhịp mang nghĩa."
+
+      o4:
+        say: >-
+          Kỹ thuật làm bài. Câu hỏi về vần và nhịp là câu hỏi kỹ thuật, nên câu trả lời cũng phải
+          có cấu trúc kỹ thuật. Bước một: đọc to hai dòng thơ, đặt tay trước miệng để cảm được
+          chỗ hơi ra. Bước hai: khoanh tròn hai chữ cuối dòng, và đánh vần phần vần của chúng —
+          anh, iêc. So sánh và gọi tên loại vần. Bước ba: gõ nhẹ ngón tay xuống bàn theo từng
+          nhịp đọc tự nhiên, đếm xem mỗi nhịp có mấy chữ. Bước bốn: viết câu trả lời theo cấu
+          trúc hai phần rõ ràng — phần vần và phần nhịp. Một mẹo nhỏ: đừng bao giờ trả lời
+          chung chung là bài thơ có vần. Luôn nêu tên loại vần và chỉ ra đúng hai chữ hiệp vần.
+          Với nhịp cũng vậy, đừng nói bài thơ có nhịp hay; hãy nêu con số cụ thể hai trên ba.
+          Con số là bằng chứng, và bằng chứng là điểm. Ngoài ra, nếu em thấy hai dòng thơ này
+          ngắt nhịp không hoàn toàn giống nhau, hãy nói ra: dòng một có thể đọc hai trên ba,
+          dòng hai có thể đọc hai trên ba hoặc ba trên hai. Sự linh hoạt ấy cũng là một nhận xét
+          đáng giá, miễn là em chỉ ra được nó.
+        card:
+          display: "Đọc to – đánh vần – gõ nhịp – viết hai phần"
+          lead: "Nêu tên loại vần và con số nhịp. Con số là bằng chứng."
+        beats:
+          - label: "BƯỚC 1"
+            title: "Đọc to, cảm hơi ra"
+            body: "Đặt tay trước miệng để nghe chỗ ngắt."
+          - label: "BƯỚC 2"
+            title: "Đánh vần phần vần"
+            body: "anh / iêc → vần thông."
+          - label: "BƯỚC 3"
+            title: "Gõ nhịp, đếm chữ"
+            body: "2/3 cho cả hai dòng."
+          - label: "BƯỚC 4"
+            title: "Viết hai phần"
+            body: "Phần vần, phần nhịp — mỗi phần một câu."
+
+      o5:
+        say: >-
+          Workshop: bài làm mẫu. Các em nghe một bài làm hoàn chỉnh. Về cách gieo vần: hai dòng
+          thơ sử dụng vần chân — tức vần ở chữ cuối cùng của mỗi dòng. Chữ xanh ở cuối dòng một
+          và chữ biếc ở cuối dòng hai hiệp vần với nhau theo lối vần thông: tuy không trùng âm
+          hoàn toàn, hai chữ cùng thuộc nhóm âm đóng và tạo được sự vang vọng khi đọc lên. Về
+          cách ngắt nhịp: cả hai dòng đều được ngắt theo nhịp hai trên ba. Dòng Mọc giữa dòng
+          sông xanh ngắt sau hai chữ mọc giữa, dòng một bông hoa tím biếc ngắt sau hai chữ một
+          bông. Nhịp hai trên ba tạo cảm giác khoan thai, chậm rãi, phù hợp với hình ảnh một bông
+          hoa nhỏ đang mọc lên giữa dòng sông rộng. Các em thấy cấu trúc không? Bốn câu, chia
+          đều hai phần, mỗi phần có tên hiện tượng, dẫn chứng, và một câu nhận xét ngắn. Chú ý
+          câu cuối — nhịp hai trên ba tạo cảm giác khoan thai, phù hợp với hình ảnh bông hoa nhỏ.
+          Câu ấy không bắt buộc đối với mức Biết, nhưng nó nâng câu trả lời từ gọi tên lên lí
+          giải. Và chính những câu như thế làm nên khác biệt giữa một học sinh đủ điểm và một
+          học sinh giỏi.
+        card:
+          display: "Bốn câu, hai phần đều nhau"
+          lead: "Tên hiện tượng + dẫn chứng + một câu nhận xét nối nhịp với hình ảnh."
+        beats:
+          - label: "PHẦN VẦN"
+            title: "Vần chân, vần thông"
+            body: "xanh / biếc — cùng nhóm âm đóng, vang khi đọc."
+          - label: "PHẦN NHỊP"
+            title: "2/3 cả hai dòng"
+            body: "Mọc giữa | một bông — đều như bước chân."
+          - label: "CÂU CUỐI"
+            title: "Nhịp → hình ảnh"
+            body: "Khoan thai, phù hợp bông hoa nhỏ giữa sông rộng."
+
+      o6:
+        say: >-
+          Nhận xét của giám khảo cho câu này có ba điểm chấm. Điểm chấm một: em có gọi đúng loại
+          vần không? Nếu em nói vần chân, đó là đúng. Nếu em nói vần chính, giám khảo sẽ trừ, vì
+          anh và iêc không cùng vần. Nếu em nói vần thông, giám khảo ghi nhận là em biết phân
+          loại vần. Điểm chấm hai: em có chỉ ra đúng hai chữ không? Câu trả lời không có dẫn chứng
+          vẫn được điểm nhưng giám khảo ghi là thiếu chứng cứ. Điểm chấm ba: em có nêu con số nhịp
+          không? Học sinh thường viết câu thơ ngắt nhịp nhịp nhàng, một cụm từ vô nghĩa về mặt
+          kỹ thuật. Giám khảo chỉ chấp nhận con số. Bây giờ hãy xét một trường hợp thú vị: nhiều
+          học sinh đọc dòng một theo nhịp ba trên hai và dòng hai theo nhịp hai trên ba. Cách
+          đọc ấy sai hay đúng? Thực ra nó không sai, vì nhịp là hơi thở của người đọc. Nhưng
+          trong bài thi, giám khảo chấm theo cách ngắt phổ biến nhất. Vì vậy, nếu em chọn cách
+          ngắt khác, hãy giải thích ngay: theo cách đọc của em, nhịp là ba trên hai vì lí do này.
+          Giải thích rồi, em vẫn được điểm. Đây là nguyên tắc chung của môn Văn: câu trả lời mới
+          lạ không bị trừ điểm nếu có lí lẽ; câu trả lời lạ mà không có lí lẽ thì bị trừ.
+        card:
+          display: "Ba điểm chấm"
+          lead: "Tên loại vần · hai chữ dẫn chứng · con số nhịp. Câu mới lạ phải kèm lí lẽ."
+        beats:
+          - label: "CHẤM 1"
+            title: "Tên loại vần"
+            body: "Vần chân ✓ · vần chính ✗ · vần thông ✓."
+          - label: "CHẤM 2"
+            title: "Hai chữ dẫn chứng"
+            body: "Không có xanh / biếc = thiếu chứng cứ."
+          - label: "CHẤM 3"
+            title: "Con số nhịp"
+            body: "“Nhịp nhàng” không phải câu trả lời kỹ thuật."
+
+      o7:
+        say: >-
+          So sánh liên văn bản. Vần và nhịp trong Mùa xuân nho nhỏ thuộc về một truyền thống rất
+          dài. Trong bài Đồng chí của Chính Hữu — cũng ở Bài 2 — hai dòng mở đầu ngắt nhịp rất
+          lạ: Quê hương anh nước mặn đồng chua, Làng tôi nghèo đất cày lên sỏi đá. Mỗi dòng bảy
+          chữ nhưng được ngắt thành hai vế gần như đối nhau, tạo nhịp như câu tục ngữ. Đó là
+          mượn nhịp của ca dao để đưa vào thơ hiện đại. Trong Tây Tiến, Quang Dũng dùng nhịp bảy
+          chữ rất dồn dập, có khi bốn trên ba, có khi hai trên năm, tạo cảm giác đường núi gập
+          ghềnh. Trong Đây thôn Vĩ Dạ, Hàn Mặc Tử dùng nhịp nhiều khi chậm rãi, đều đặn, như một
+          giấc mơ lặp lại. Còn Mùa xuân nho nhỏ chọn nhịp hai trên ba rất ổn định ở khổ đầu, rồi
+          thay đổi linh hoạt về sau. Nếu các em xếp bốn bài cạnh nhau, các em sẽ thấy một quy
+          luật: nhà thơ chọn nhịp trước khi chọn vần, vì nhịp là sinh lý của cảm xúc còn vần là
+          trang điểm của âm thanh. Nhịp nói câu thơ đi nhanh hay chậm, nặng hay nhẹ. Vần chỉ nói
+          câu thơ có vang lên hay không. Nắm được điều này, khi phân tích bất kỳ bài thơ nào, em
+          hãy bắt đầu từ nhịp trước, vần sau.
+        card:
+          display: "Nhịp trước, vần sau"
+          lead: "Nhịp là sinh lý của cảm xúc; vần là trang điểm của âm thanh."
+        beats:
+          - label: "ĐỒNG CHÍ"
+            title: "Mượn nhịp ca dao"
+            body: "Bảy chữ ngắt hai vế — như tục ngữ."
+          - label: "TÂY TIẾN"
+            title: "Nhịp gập ghềnh"
+            body: "4/3, 2/5 — đường núi trong câu chữ."
+          - label: "VĨ DẠ"
+            title: "Nhịp của giấc mơ"
+            body: "Chậm, đều, lặp lại như mộng du."
+          - label: "MÙA XUÂN"
+            title: "2/3 ổn định"
+            body: "Rồi thay đổi linh hoạt ở các khổ sau."
+
+      o8:
+        say: >-
+          Bẫy nâng cao và các biến thể. Dạng câu hỏi này có thể hỏi: Phân tích tác dụng của cách
+          gieo vần. — biến thể này đã lên mức Hiểu, và câu trả lời phải nói vì sao vần ấy phù hợp
+          với cảm xúc. Hoặc: Chỉ ra sự độc đáo trong cách ngắt nhịp của tác giả. — biến thể này
+          yêu cầu em so sánh nhịp của dòng này với dòng khác trong bài. Bẫy thứ nhất: nhầm vần
+          với điệp âm. Điệp âm là lặp lại phụ âm đầu, như mọc — một — màu mè, còn vần là trùng
+          phần cuối của âm tiết. Bẫy thứ hai: nhầm nhịp với dấu câu. Nhịp không cần dấu câu; nhịp
+          là hơi thở. Bẫy thứ ba: đọc theo nhịp của bản dịch hoặc của một bài hát phổ thơ, rồi
+          tưởng đó là nhịp của tác giả. Bẫy thứ tư: trả lời chung chung là bài thơ giàu nhạc điệu
+          mà không chỉ ra bất kỳ con số hay cặp vần nào. Đây là lỗi phổ biến nhất vì nó nghe rất
+          văn chương mà không có thông tin. Với môn Ngữ văn, câu trả lời đúng luôn có thể được
+          kiểm chứng: chỉ ra được chữ, chỉ ra được dòng, chỉ ra được số. Nếu không kiểm chứng
+          được, đó là cảm nhận chung, không phải câu trả lời.
+        card:
+          display: "Kiểm chứng được mới là câu trả lời"
+          lead: "Vần ≠ điệp âm. Nhịp ≠ dấu câu. “Giàu nhạc điệu” không phải bằng chứng."
+        beats:
+          - label: "BẪY 1"
+            title: "Vần / điệp âm"
+            body: "Vần = phần cuối âm tiết. Điệp âm = phụ âm đầu."
+          - label: "BẪY 2"
+            title: "Nhịp / dấu câu"
+            body: "Nhịp là hơi thở, không phải chỗ có dấu."
+          - label: "BẪY 3"
+            title: "Nhịp của bản phổ nhạc"
+            body: "Không phải nhịp của tác giả."
+          - label: "BẪY 4"
+            title: "“Giàu nhạc điệu”"
+            body: "Không có chữ, dòng, số — không có điểm."
+
+      o9:
+        say: >-
+          Đề luyện tập tự viết. Bốn bài tập ngắn. Bài một: Tìm trong ba khổ thơ đầu của Mùa
+          xuân nho nhỏ ba cặp vần chân, và phân loại xem cặp nào là vần chính, cặp nào là vần
+          thông. Bài hai: Chọn một dòng thơ trong bài và đọc nó theo hai cách ngắt nhịp khác
+          nhau; viết một câu giải thích sự khác biệt về cảm xúc giữa hai cách đọc. Bài ba: Đọc
+          to toàn bộ khổ thơ thứ tư, đánh dấu chỗ ngắt hơi tự nhiên, rồi so sánh với cách ngắt
+          của khổ thơ đầu. Bài bốn: Tìm một bài thơ khác trong Bài 2 có cùng thể thơ năm chữ,
+          rồi so sánh cách gieo vần của hai bài. Bốn bài tập này đi theo bậc thang tư duy: nhận
+          diện, phân tích, so sánh, đánh giá. Đó cũng chính là bốn bậc mà đề thi sẽ hỏi em ở
+          các câu khác nhau. Làm xong bốn bài này, em đã đi trước một vòng quanh cả đề. Hãy dành
+          khoảng hai mươi phút, đừng vội. Kỹ năng nghe nhịp không thể học nhanh, nhưng một khi
+          đã có, nó theo em suốt những năm học văn còn lại.
+        card:
+          display: "Bốn bậc: nhận diện → phân tích → so sánh → đánh giá"
+          lead: "Hai mươi phút, bốn bài tập, một vòng quanh cả đề."
+        beats:
+          - label: "BÀI 1"
+            title: "Ba cặp vần"
+            body: "Chính hay thông? Phân loại từng cặp."
+          - label: "BÀI 2"
+            title: "Hai cách ngắt"
+            body: "Viết một câu về khác biệt cảm xúc."
+          - label: "BÀI 3"
+            title: "Khổ 4 so với khổ 1"
+            body: "Nhịp thay đổi thế nào khi cảm xúc chuyển?"
+          - label: "BÀI 4"
+            title: "So sánh liên bài"
+            body: "Cùng năm chữ, vần có giống nhau không?"
+
+      o10:
+        say: >-
+          Tổng kết câu hỏi số bốn. Hai dòng thơ, bốn thông tin: vần chân, vần thông, nhịp hai
+          trên ba, và một nhận xét về cảm giác khoan thai. Đó là câu trả lời đủ điểm. Nhưng điều
+          các em mang theo sau câu hỏi này lớn hơn nhiều: một phương pháp nghe. Đọc to trước,
+          đánh vần sau, đếm nhịp bằng tay, rồi mới viết. Phương pháp ấy áp dụng cho mọi bài thơ
+          trong chương trình, không chỉ bài này. Nó cũng thay đổi cách em đọc thơ ngoài giờ học:
+          thay vì lướt mắt qua chữ, em sẽ nghe thấy bài thơ đang đi nhanh hay chậm, đang buồn
+          hay vui, trước cả khi hiểu vì sao. Đó là món quà lớn nhất mà một bài học về vần nhịp
+          có thể trao cho người học. Hẹn gặp các em ở câu hỏi số năm, nơi chúng ta học cách gọi
+          tên một biện pháp tu từ — một kỹ năng mà chỉ cần nhớ đúng tên là đã có nửa điểm.
+        card:
+          display: "Một phương pháp nghe"
+          lead: "Đọc to → đánh vần → đếm nhịp → viết. Áp dụng được cho mọi bài thơ."

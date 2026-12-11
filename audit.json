@@ -1,16 +1,16 @@
 {
- "blocks": 130,
- "words": 15801,
- "avg_words_per_block": 121.5,
- "sentences": 742,
- "repeated_sentence_ratio": 0.0863,
+ "blocks": 140,
+ "words": 18109,
+ "avg_words_per_block": 129.3,
+ "sentences": 869,
+ "repeated_sentence_ratio": 0.0759,
  "deep_units": [
   1,
   2,
-  3
+  3,
+  4
  ],
  "deep_units_missing": [
-  4,
   5,
   6,
   7,
@@ -27,7 +27,7 @@
  },
  "errors": [],
  "warnings": [
-  "sentence repetition 8.6% (23 repeated lines)"
+  "sentence repetition 7.6% (24 repeated lines)"
  ],
  "warning_count": 1
 }
