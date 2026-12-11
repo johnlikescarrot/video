@@ -1,0 +1,182 @@
+name: Build Lecture Video (Ngữ văn 10 · HK I · 2026–2027)
+
+on:
+  workflow_dispatch:
+    inputs:
+      engine:
+        description: "TTS engine (auto = edge-tts → espeak-ng → tone)"
+        default: auto
+        required: false
+        type: choice
+        options: [auto, edge, espeak, tone]
+      fps:
+        description: "Frame rate"
+        default: "25"
+        required: false
+  push:
+    branches: [main]
+    paths:
+      - "video/**"
+      - ".github/workflows/build-lecture-video.yml"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: lecture-video-${{ github.ref }}
+  cancel-in-progress: false
+
+env:
+  PYTHONUNBUFFERED: "1"
+  VN_RATE: "-12%"
+
+jobs:
+  plan:
+    name: Plan & duration estimate
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    outputs:
+      fps: ${{ steps.cfg.outputs.fps }}
+      engine: ${{ steps.cfg.outputs.engine }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+          cache: pip
+          cache-dependency-path: video/requirements.txt
+      - run: pip install -r video/requirements.txt
+      - name: Parse content & estimate duration (gate: > 90 min)
+        run: |
+          python3 video/content_parser.py
+          python3 video/build.py --estimate
+      - name: Config
+        id: cfg
+        run: |
+          echo "fps=${{ github.event.inputs.fps || '25' }}" >> "$GITHUB_OUTPUT"
+          echo "engine=${{ github.event.inputs.engine || 'auto' }}" >> "$GITHUB_OUTPUT"
+
+  build-segment:
+    name: Build segment ${{ matrix.seg }}
+    needs: plan
+    runs-on: ubuntu-24.04
+    timeout-minutes: 300
+    strategy:
+      fail-fast: false
+      matrix:
+        seg: [1, 2, 3, 4, 5, 6]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+          cache: pip
+          cache-dependency-path: video/requirements.txt
+      - name: Install tools (espeak-ng fallback TTS)
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq espeak-ng ffmpeg
+      - run: pip install -r video/requirements.txt
+      - name: Synthesize narration & timeline (segment ${{ matrix.seg }})
+        run: python3 video/build.py --seg ${{ matrix.seg }} --engine ${{ needs.plan.outputs.engine }}
+      - name: Render frames → mp4 (segment ${{ matrix.seg }})
+        run: python3 video/render.py --seg ${{ matrix.seg }} --fps ${{ needs.plan.outputs.fps }} --out "dist/seg${{ matrix.seg }}.mp4"
+      - name: Segment report
+        run: |
+          python3 - << 'PY'
+          import json, os, subprocess, sys
+          seg = os.environ["SEG"]
+          p = f"dist/seg{seg}.mp4"
+          out = subprocess.run(["ffprobe","-v","quiet","-show_entries","format=duration,size","-of","json",p],
+                               capture_output=True, text=True, check=True)
+          f = json.loads(out.stdout)["format"]
+          dur, size = float(f["duration"]), int(f["size"])
+          meta = json.load(open(f"build/seg{seg}/blocks.json"))
+          engines = meta.get("engines", {})
+          with open(os.environ["GITHUB_STEP_SUMMARY"], "a") as fh:
+              fh.write(f"### Segment {seg} — {meta['name']}\n")
+              fh.write(f"- blocks: {meta['n_blocks']} · TTS engines: {engines}\n")
+              fh.write(f"- duration: **{dur/60:.2f} min** · size: {size/1e6:.0f} MB\n\n")
+          print(f"seg{seg}: {dur/60:.2f} min, {size/1e6:.0f} MB, engines={engines}")
+          PY
+        env:
+          SEG: ${{ matrix.seg }}
+      - uses: actions/upload-artifact@v4
+        with:
+          name: seg-${{ matrix.seg }}
+          path: dist/seg${{ matrix.seg }}.mp4
+          retention-days: 6
+          if-no-files-found: error
+
+  assemble:
+    name: Assemble full video (> 90 min gate)
+    needs: build-segment
+    runs-on: ubuntu-24.04
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+          cache: pip
+          cache-dependency-path: video/requirements.txt
+      - run: pip install -r video/requirements.txt
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: seg-*
+          merge-multiple: true
+          path: dist
+      - name: Concat segments & verify duration
+        run: |
+          ls -la dist/
+          python3 video/assemble.py \
+            --parts dist/seg1.mp4 dist/seg2.mp4 dist/seg3.mp4 dist/seg4.mp4 dist/seg5.mp4 dist/seg6.mp4 \
+            --out dist/ngu-van-10-hki-2026-2027-full.mp4 \
+            --min-minutes 90
+      - name: Summary
+        run: |
+          python3 - << 'PY'
+          import json
+          r = json.load(open("dist/build-report.json"))
+          with open("dist/RELEASE-NOTES.md", "w") as fh:
+              fh.write(f"# Video tổng ôn Ngữ văn 10 — Kiểm tra cuối HK I (2026–2027)\n\n")
+              fh.write(f"- **Thời lượng: {r['total_minutes']:.1f} phút** ({r['total_seconds']:.0f} giây)\n")
+              fh.write(f"- Dung lượng: {r['size_mb']:.0f} MB · 1920×1080 · 25 fps · H.264/AAC\n")
+              fh.write(f"- Cột mốc: > 90 phút — {'ĐẠT' if r['pass'] else 'KHÔNG ĐẠT'}\n\n")
+              fh.write("| Phân đoạn | Thời lượng |\n|---|---|\n")
+              for s in r["segments"]:
+                  fh.write(f"| {s['file']} | {s['minutes']:.1f} min |\n")
+              fh.write("\nNội dung: đủ 13/13 câu hỏi của đề kiểm tra cuối HK I (10 câu Đọc hiểu + 3 câu Viết), "
+                       "bám sát ma trận 40% Biết – 30% Hiểu – 30% Vận dụng.\n")
+          with open("dist/RELEASE-NOTES.md") as fh:
+              print(fh.read())
+          PY
+          cat dist/build-report.json >> "$GITHUB_STEP_SUMMARY"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: full-video
+          path: |
+            dist/ngu-van-10-hki-2026-2027-full.mp4
+            dist/build-report.json
+            dist/RELEASE-NOTES.md
+          retention-days: 30
+      - name: Publish GitHub Release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          TAG="video-hki-ngu-van-10-2026"
+          SIZE=$(stat -c%s dist/ngu-van-10-hki-2026-2027-full.mp4)
+          if ! gh release view "$TAG" >/dev/null 2>&1; then
+            gh release create "$TAG" --title "Video tổng ôn Ngữ văn 10 — Cuối HK I 2026–2027" \
+              --notes-file dist/RELEASE-NOTES.md || true
+          fi
+          if [ "$SIZE" -lt 1950000000 ]; then
+            gh release upload "$TAG" dist/ngu-van-10-hki-2026-2027-full.mp4 --clobber
+          else
+            split -b 1900m -d dist/ngu-van-10-hki-2026-2027-full.mp4 dist/full-part-
+            gh release upload "$TAG" dist/full-part-* --clobber
+          fi
+          gh release upload "$TAG" dist/build-report.json dist/RELEASE-NOTES.md --clobber
+          gh release edit "$TAG" --notes-file dist/RELEASE-NOTES.md
+          echo "Release $TAG updated."

@@ -55,3 +55,17 @@ Tài liệu nguồn là **ma trận và bản đặc tả**, không kèm đề c
 trong video là bản biên soạn mới, tuân thủ đúng các con số của ma trận. Ngữ liệu thơ là văn
 bản hư cấu phục vụ luyện tập. Xem `docs/open-design-research.md` để biết các nguyên tắc
 thiết kế lấy từ OpenDesign.
+
+---
+
+## Pipeline song song: `video/` + `build-lecture-video.yml`
+
+Bổ sung bởi nhánh `arena/e4e4834f-video`: một pipeline dựng video bài giảng **thứ hai**
+(tên file workflow riêng để không xung đột pipeline trên), phủ **đủ 13/13 câu hỏi**
+(10 câu Đọc hiểu + 3 câu Viết theo kí hiệu 1\*) của ma trận, ước lượng **~92–112 phút**.
+
+- Kịch bản block-based: `video/content/seg1…seg6.txt` (~14.500 từ lời giảng tiếng Việt)
+- Renderer PIL/ffmpeg theo nguyên tắc HyperFrames của open-design: `video/README.md`
+- Tài liệu: `docs/ngu-van-10/` (đề minh hoạ, ma trận) · `docs/research-open-design.md`
+- Chạy: `.github/workflows/build-lecture-video.yml` → 6 segment song song → assemble
+  (gate > 90 phút) → GitHub Release `video-hki-ngu-van-10-2026`
