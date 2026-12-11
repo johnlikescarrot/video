@@ -16,14 +16,17 @@ on:
   push:
     branches: [main]
     paths:
-      - "video/**"
+      - "video/content/**"
+      - "video/fonts/**"
+      - "video/*.py"
+      - "video/requirements.txt"
       - ".github/workflows/build-lecture-video.yml"
 
 permissions:
   contents: write
 
 concurrency:
-  group: lecture-video-${{ github.ref }}
+  group: lecture-video-${{ github.run_id }}
   cancel-in-progress: false
 
 env:
