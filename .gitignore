@@ -1,10 +1,22 @@
-.cache/
-build/
-dist/
-render/
-out/
+# Generated media and render intermediates
+/dist/
+/build/
+/render/
+/render-output/
+/out/
+*.mp4
+*.part
+
+# Python
 __pycache__/
-*.pyc
+*.py[cod]
+.venv/
+venv/
+
+# Local research cache and scratch
+.cache/
 *.tmp
 *.log
-*.part
+
+# OS/editor
+.DS_Store
