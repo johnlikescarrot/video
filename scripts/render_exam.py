@@ -95,11 +95,10 @@ def question_slide(q, total):
 
 def countdown_filter(duration):
     # Countdown and progress bar are evaluated over presentation timestamps.
-    mins=duration//60
     return ("fps=15,drawbox=x=80:y=700:w=1120:h=6:color=0x34485A:t=fill,"
             f"drawbox=x=80:y=700:w='1120*(1-t/{duration})':h=6:color=0xE2A85D:t=fill,"
             "drawtext=fontfile='/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf':"
-            f"text='%{{eif\\:trunc(max(0\\,{duration}-t)/60)\\:d\\:2}}:%{{eif\\:trunc(max(0\\,{duration}-t))%60\\:d\\:2}}':"
+            f"text='%{{eif\\:trunc(({duration}-t)/60)\\:d}} phút còn':"
             "x=1070:y=612:fontsize=28:fontcolor=0x1B2733:box=1:boxcolor=0xF4EFDE@0.8:boxborderw=10:"
             "enable='between(t,1,999999)'")
 
@@ -122,7 +121,7 @@ def render(data, output, preview=False):
         add(card("PHẦN II · VIẾT",data["writing"]["prompt"],"VIẾT · 4,0 ĐIỂM",f"{data['writing']['minutes']} PHÚT", "Câu 11 · Bài văn nghị luận","Đọc lại bài, sửa câu chữ trước khi nộp"),data["writing"]["minutes"]*60,"Viết")
         for item in data["reflection"]: add(card(item["title"],item["text"],"TỰ ĐÁNH GIÁ","SAU GIỜ LÀM BÀI", "Phần tham khảo sau thời gian làm bài"),data["closing_minutes"]*60//len(data["reflection"]),"Tự đánh giá")
         if preview:
-            scenes=[(p,min(4,s)) for p,s,_ in scenes]
+            scenes=[(p,min(4,s),label) for p,s,label in scenes]
         segments=[]
         for idx,(img,seconds,label) in enumerate(scenes):
             out=tmp/f"part-{idx:02d}.mp4"
