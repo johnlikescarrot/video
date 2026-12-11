@@ -1,0 +1,28 @@
+name: probe
+on:
+  workflow_dispatch:
+  push:
+    branches: ['arena/**']
+jobs:
+  probe:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - name: env
+        run: |
+          nproc; free -g | head -2; python3 -V; ffmpeg -version | head -1
+      - name: tts probe
+        run: |
+          python3 -m pip install --quiet edge-tts
+          python3 - <<'PY'
+          import asyncio, edge_tts
+          async def main():
+              vs = await edge_tts.list_voices()
+              vi = [v["ShortName"] for v in vs if v["Locale"].startswith("vi-")]
+              print("VI voices:", vi)
+              t = edge_tts.Communicate("Xin chào, đây là bản thử nghiệm giọng đọc tiếng Việt cho video bài giảng Ngữ văn lớp mười.", vi[0], rate="-10%")
+              await t.save("probe.mp3")
+          asyncio.run(main())
+          PY
+          ffprobe -v error -show_entries format=duration -of default=nw=1:nk=1 probe.mp3
