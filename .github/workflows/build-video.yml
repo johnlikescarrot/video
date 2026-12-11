@@ -72,6 +72,27 @@ jobs:
           ffmpeg -version | head -1
           python -c "import shutil; print('python which:', shutil.which('ffmpeg'))"
 
+      - name: Measure TTS rate
+        run: |
+          mkdir -p build
+          python scripts/measure_tts.py \
+            --model models/vi_VN-vais1000-medium.onnx \
+            --config models/vi_VN-vais1000-medium.onnx.json > build/tts-rate.log 2>&1 || true
+          cat build/tts-rate.log
+
+      - name: Report measurement
+        if: always()
+        uses: actions/github-script@v7
+        with:
+          script: |
+            const fs = require('fs');
+            if (fs.existsSync('build/tts-rate.log')) {
+              await github.rest.issues.createComment({
+                owner: context.repo.owner, repo: context.repo.repo, issue_number: 5,
+                body: '### TTS rate\n```\n' + fs.readFileSync('build/tts-rate.log', 'utf8') + '\n```'
+              });
+            }
+
       - name: Validate content model
         run: |
           python -c "import sys; sys.path.insert(0, 'src'); from build import load_content; m, s, sl = load_content(); print(f'content OK: {len(sl)} slides, {len(s)} sections')"
