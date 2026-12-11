@@ -271,7 +271,7 @@ def assemble(
 
 def parse_args(argv: Sequence[str] | None = None) -> argparse.Namespace:
     parser = argparse.ArgumentParser(description="Build the Ngữ văn 10 lecture video")
-    parser.add_argument("--voice-model", required=True, help="Path to the Piper .onnx model")
+    parser.add_argument("--voice-model", default=None, help="Path to the Piper .onnx model (narrated mode)")
     parser.add_argument("--voice-config", help="Path to the Piper .onnx.json config")
     parser.add_argument("--length-scale", type=float, default=1.0, help="Piper length scale (>1 slower)")
     parser.add_argument("--max-slides", type=int, default=0, help="Render only the first N slides (0 = all)")
@@ -322,6 +322,8 @@ def main(argv: Sequence[str] | None = None) -> int:
         return 0
 
     if not args.skip_audio:
+        if not args.voice_model:
+            raise SystemExit("--voice-model is required in narrated mode")
         from piper import PiperVoice
 
         model = Path(args.voice_model)
