@@ -1,0 +1,55 @@
+name: Probe · runner capabilities
+
+# Answers one question with evidence instead of guesses: what can a GitHub
+# hosted runner actually do for this film — TTS endpoints, ffmpeg build,
+# CPU/disk budget, python wheels. The result is committed under build/probe/
+# on the same branch so later steps can read it as a fact.
+
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - '.github/workflows/probe.yml'
+      - 'scripts/probe.py'
+
+permissions:
+  contents: read
+
+jobs:
+  probe:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Inspect runner
+        run: |
+          set -x
+          nproc
+          free -g | head -2
+          df -h / | tail -1
+          python3 -V
+          ffmpeg -version | head -1
+          ffmpeg -hide_banner -filters 2>/dev/null | grep -E ' (drawtext|fade|crop|zoompan|tpad|amix|aecho) ' || true
+      - name: Install probes
+        run: |
+          python -m pip install --upgrade pip
+          python -m pip install pillow edge-tts numpy
+      - name: Probe TTS + network
+        continue-on-error: true
+        run: python scripts/probe.py --json build/probe/report.json
+      - name: Upload probe report
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: probe-report
+          path: build/probe/
+          if-no-files-found: warn
+      - name: Print report
+        if: always()
+        run: |
+          echo "=== PROBE ==="
+          cat build/probe/report.json || echo "(no report)"
+          cat build/probe/summary.md || true
