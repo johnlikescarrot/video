@@ -54,14 +54,14 @@ jobs:
       - name: Build timeline (estimated durations, no network)
         run: |
           python scripts/build_film.py --timeline dist/timeline.json \
-            --no-tts --manifest dist/narration-manifest.json --target 130
+            --no-tts --manifest dist/plan-manifest.json --target 130
       - name: Upload plan
         uses: actions/upload-artifact@v4
         with:
           name: film-plan
           path: |
             dist/timeline.json
-            dist/narration-manifest.json
+            dist/plan-manifest.json
           if-no-files-found: error
           retention-days: 30
       - name: Summary
@@ -103,6 +103,18 @@ jobs:
           python scripts/build_film.py --timeline dist/timeline.json \
             --manifest dist/narration-manifest.json \
             --cache audio-cache --target 130
+      - name: Narration summary
+        run: |
+          python - <<'PY' >> "$GITHUB_STEP_SUMMARY"
+          import json, pathlib
+          d = json.load(open("dist/narration-manifest.json", encoding="utf-8"))
+          real = [s for s in d["scenes"] if s.get("audio") and pathlib.Path(s["audio"]).exists()]
+          total = d["total"]
+          print("## Narration\n")
+          print(f"- Scenes with a real audio file: **{len(real)}/{len(d['scenes'])}**")
+          print(f"- Runtime from narration: **{int(total//3600)}:{int(total%3600//60):02d}:{int(total%60):02d}**")
+          print(f"- Words: **{sum(s['narration_words'] for s in d['scenes'])}**")
+          PY
       - name: Upload narration
         uses: actions/upload-artifact@v4
         with:
@@ -135,12 +147,28 @@ jobs:
         with:
           name: narration
           path: .
+      - name: Expected runtime
+        run: |
+          python - <<'PY'
+          import json
+          d = json.load(open("dist/narration-manifest.json", encoding="utf-8"))
+          t = d["total"]; print(f"manifest total: {int(t//3600)}h {int(t%3600//60)}m {t%60:.0f}s over {len(d['scenes'])} scenes")
+          PY
       - name: Render frames, segments and mux
         run: |
           python scripts/build_film.py --render --manifest dist/narration-manifest.json \
             --cache audio-cache --out dist/ngu-van-10-2026-2027.mp4
-      - name: Report duration
-        run: ffprobe -v error -show_entries format=duration,size -of default=nw=1 dist/ngu-van-10-2026-2027.mp4
+      - name: Report duration and enforce the 90-minute contract
+        run: |
+          ffprobe -v error -show_entries format=duration,size -of default=nw=1 dist/ngu-van-10-2026-2027.mp4
+          D=$(ffprobe -v error -show_entries format=duration -of default=nw=1:nk=1 dist/ngu-van-10-2026-2027.mp4)
+          python - "$D" <<'PY'
+          import sys, datetime
+          d = float(sys.argv[1])
+          print(f"**Runtime: {datetime.timedelta(seconds=int(d))}** ({d/3600:.2f} h)")
+          assert d > 90 * 60, f"film is only {d/60:.1f} min, must exceed 90"
+          print("90-minute contract satisfied.")
+          PY
       - uses: actions/upload-artifact@v4
         with:
           name: ngu-van-10-final-video
