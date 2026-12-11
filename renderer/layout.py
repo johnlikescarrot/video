@@ -6,9 +6,27 @@ from PIL import Image, ImageDraw, ImageFilter
 from .tokens import (W, H, INK_0, INK_1, INK_2, CREAM, CREAM_DIM, MUTED, GOLD,
                      GOLD_SOFT, SAGE, AMBER, TERRA, BLUE, font, STILL_DIR)
 
+# Glyph fallbacks: none of the bundled faces carry an arrow, so arrows are drawn
+# as a thin rule glyph that every face does have.
+GLYPH_FALLBACK = {
+    "\u2192": "\u203a",   # →
+    "\u2190": "\u2039",   # ←
+    "\u2191": "\u2191",
+    "\u2193": "\u2193",
+    "\u2265": "\u2265",
+}
+
+
+def safe_glyphs(text):
+    for bad, good in GLYPH_FALLBACK.items():
+        text = text.replace(bad, good)
+    return text
+
+
 # ---------------------------------------------------------------- rich text
 def parse_rich(text):
     """Parse **bold**, *italic*, __accent__ into [(text, style)] runs."""
+    text = safe_glyphs(text)
     markers = [("**", "bold"), ("__", "accent"), ("*", "italic")]
     runs, i, n = [], 0, len(text)
     while i < n:
@@ -202,11 +220,15 @@ def vertical_fade(img, top=0.0, bottom=0.0):
 
 
 def chrome(img, meta, progress, show_chrome=True):
+    if show_chrome:
+        img.paste(alpha_layer(img, lambda g: g.line(
+            [(120, 96), (W - 120, 96)], fill=(190, 205, 225, 42), width=1)))
     d = ImageDraw.Draw(img)
     if show_chrome:
-        d.line([(120, 96), (W - 120, 96)], fill=(190, 205, 225, 42), width=1)
-        d.text((120, 56), meta.get("kicker", ""), font=font("sans-semibold", 22), fill=GOLD)
-        label = "NGỮ VĂN 10  ·  HỌC KÌ I  ·  2026–2027"
+        d.text((120, 52), "NGỮ VĂN 10", font=font("sans-bold", 24), fill=GOLD)
+        d.text((120 + font("sans-bold", 24).getlength("NGỮ VĂN 10") + 16, 52),
+               "·  ĐỀ CUỐI HỌC KÌ I 2026–2027", font=font("sans", 22), fill=MUTED)
+        label = meta.get("kicker", "").upper()
         f = font("sans", 21)
         d.text((W - 120 - f.getlength(label), 57), label, font=f, fill=MUTED)
         d.text((120, H - 58), meta.get("chapter_title", ""), font=font("sans", 21), fill=MUTED)
@@ -231,8 +253,9 @@ def chip(img, text, xy, color=None, size=23):
     tw = font("sans-semibold", size).getlength(text)
     pad = 17
     box = [xy[0], xy[1], xy[0] + tw + pad * 2, xy[1] + size + 20]
-    d.rounded_rectangle(box, radius=7, outline=color, width=2,
-                        fill=(color[0], color[1], color[2], 26))
+    img.paste(alpha_layer(img, lambda g: g.rounded_rectangle(
+        box, radius=7, outline=color, width=2,
+        fill=(color[0], color[1], color[2], 26))))
     d.text((xy[0] + pad, xy[1] + 7), text, font=font("sans-semibold", size), fill=color)
     return box
 
@@ -242,6 +265,10 @@ def alpha_layer(img, fn):
     lay = Image.new("RGBA", img.size, (0, 0, 0, 0))
     fn(ImageDraw.Draw(lay))
     return Image.alpha_composite(img.convert("RGBA"), lay).convert("RGB")
+
+
+def numeral_width(text, size):
+    return font("display-bold", size).getlength(text)
 
 
 def big_numeral(img, text, xy, size, color=GOLD, alpha=52):
