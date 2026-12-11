@@ -23,6 +23,7 @@ def duration(path: Path) -> float:
 
 
 def main() -> None:
+    OUT.parent.mkdir(parents=True, exist_ok=True)
     res["cpu"] = os.cpu_count()
     res["python"] = os.sys.version.split()[0]
     rc, out, _ = sh("ffmpeg -version | head -1")
