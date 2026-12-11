@@ -135,12 +135,11 @@ def _adsr(n: int, a: float, d: float, s: float, r: float, sr: int) -> np.ndarray
     return env
 
 
-def synth_bed(seconds: float, seed: int = 7) -> np.ndarray:
+def synth_bed(seconds: float, seed: int = 7, sr: int = 22050) -> np.ndarray:
     """A quiet, slow D-major pad: detuned sines, soft swells, long tails.
 
     Designed to sit ~22 dB under narration: it should be felt, not heard.
     """
-    sr = AUDIO_SR
     n = int(seconds * sr)
     rng = random.Random(seed)
     out = np.zeros(n, dtype=np.float32)
@@ -189,13 +188,21 @@ def synth_bed(seconds: float, seed: int = 7) -> np.ndarray:
             out[i0:i0 + nn] += tone * env
         t += bar * 2 + rng.uniform(-0.4, 0.4)
         k += 1
-    # gentle low-pass (one-pole) and dither
-    a = math.exp(-2 * math.pi * 2600 / sr)
-    y = 0.0
-    for i in range(0, n, 1):  # numba-free: pure Python on purpose, ~7s for 2h
-        y = (1 - a) * out[i] + a * y
-        out[i] = y
-    out += np.random.default_rng(seed).normal(0, 0.0006, n).astype(np.float32)
+    # soft top-end roll-off via a short FIR, applied in 1M-sample blocks so a
+    # multi-hour bed never needs a second full-length copy (np.convolve would
+    # otherwise allocate ~2x the timeline and OOM a 4 GB runner)
+    kernel = (np.hanning(31) / np.hanning(31).sum()).astype(np.float32)
+    pad = len(kernel) // 2
+    block = 1_000_000
+    for start in range(0, n, block):
+        stop = min(n, start + block)
+        lo, hi = max(0, start - pad), min(n, stop + pad)
+        seg = np.convolve(out[lo:hi], kernel, mode="same")
+        out[start:stop] = seg[start - lo:stop - lo]
+    rng_np = np.random.default_rng(seed)
+    for start in range(0, n, block):
+        stop = min(n, start + block)
+        out[start:stop] += rng_np.normal(0, 0.0004, stop - start).astype(np.float32)
     peak = float(np.max(np.abs(out))) or 1.0
     return (out / peak * 0.30).astype(np.float32)
 
@@ -209,16 +216,41 @@ def write_wav(path: Path, mono: np.ndarray, sr: int = AUDIO_SR) -> None:
         w.writeframes(data.tobytes())
 
 
-def build_bed(seconds: float, path: Path) -> Path:
-    mono = synth_bed(seconds)
-    # stereo with a touch of width (delayed right channel)
+LOOP_BARS = 8          # 8 bars x 7.2 s = 57.6 s of music, then looped
+BAR = 7.2
+
+
+def bed_loop(seed: int = 7) -> np.ndarray:
+    """One seamless music loop (8 bars), generated at 44.1 kHz stereo.
+
+    The bed is looped by FFmpeg rather than synthesised for the full runtime:
+    a two-hour stereo signal is ~3 GB of float32, which OOMs a 4 GB runner.
+    A whole number of bars plus a circular cross-fade keeps the seam
+    inaudible.
+    """
+    loop_seconds = LOOP_BARS * BAR
+    tail = 3.0
+    mono = synth_bed(loop_seconds + tail, seed=seed, sr=AUDIO_SR)
+    xf = int(2.4 * AUDIO_SR)
+    loop = mono[: int(loop_seconds * AUDIO_SR)].copy()
+    ramp = np.linspace(0, 1, xf, dtype=np.float32)
+    loop[:xf] = loop[:xf] * ramp + mono[int(loop_seconds * AUDIO_SR): int(loop_seconds * AUDIO_SR) + xf] * (1 - ramp)
+    peak = float(np.max(np.abs(loop))) or 1.0
+    loop = (loop / peak * 0.30).astype(np.float32)
     delay = int(0.018 * AUDIO_SR)
-    right = np.concatenate([np.zeros(delay, dtype=np.float32), mono[:-delay]]) * 0.92
-    st = np.stack([mono, right], axis=1)
-    data = (np.clip(st, -1, 1) * 32767).astype("<i2")
+    right = np.zeros_like(loop)
+    right[delay:] = loop[: loop.shape[0] - delay] * 0.86
+    return np.stack([loop, right], axis=1)
+
+
+def build_bed(path: Path, seed: int = 7) -> Path:
+    st = bed_loop(seed)
     with wave.open(str(path), "wb") as w:
         w.setnchannels(2)
         w.setsampwidth(2)
         w.setframerate(AUDIO_SR)
-        w.writeframes(data.tobytes())
+        block = 1 << 20
+        for start in range(0, st.shape[0], block):
+            chunk = (np.clip(st[start:start + block], -1, 1) * 32767).astype("<i2")
+            w.writeframes(chunk.tobytes())
     return path
