@@ -30,6 +30,9 @@ def main(argv: list[str] | None = None) -> int:
     e = sub.add_parser("estimate", help="pre-flight duration estimate")
     e.add_argument("--scripts", type=Path, default=CONTENT / "script")
 
+    s = sub.add_parser("srt", help="write SRT/VTT/chapters from an existing timeline")
+    s.add_argument("--out", type=Path, default=BUILD)
+
     p = sub.add_parser("poster", help="export a few PNG frames for review")
     p.add_argument("--count", type=int, default=12)
     p.add_argument("--out", type=Path, default=BUILD / "posters")
@@ -46,6 +49,15 @@ def main(argv: list[str] | None = None) -> int:
         return 0
     if args.cmd == "estimate":
         print(json.dumps(estimates(args.scripts), indent=1, ensure_ascii=False))
+        return 0
+    if args.cmd == "srt":
+        from .subtitles import write_chapters, write_srt, write_vtt
+        from .build import _load_timeline
+
+        tl = _load_timeline(args.out / "timeline.json")
+        print(write_srt(tl, args.out / "final_video.srt"))
+        print(write_vtt(tl, args.out / "final_video.vtt"))
+        print(write_chapters(tl, args.out / "chapters.txt"))
         return 0
     if args.cmd == "poster":
         from .poster import export_posters
