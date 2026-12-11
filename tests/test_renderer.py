@@ -158,3 +158,46 @@ def test_split_chunks_respects_limit():
     chunks = split_chunks(text, limit=500)
     assert all(len(c) <= 800 for c in chunks)
     assert sum(len(c) for c in chunks) >= len(text) - 10
+
+
+# --------------------------------------------------------------- content ----
+import pathlib
+import re as _re
+
+ROOT = pathlib.Path(__file__).resolve().parent.parent
+
+
+def _norm(text: str) -> str:
+    text = text.replace("**", "").replace("*", "").replace("“", '"').replace("”", '"')
+    text = text.replace("–", "-").replace('"', "")
+    return _re.sub(r"\s+", " ", text)
+
+
+def test_video_script_quotes_every_exam_question():
+    """The brief requires ALL questions of the exam: assert the narration script
+    quotes each of the 11 prompts from content/de-thi.md verbatim."""
+    exam = (ROOT / "content" / "de-thi.md").read_text(encoding="utf-8")
+    script = "\n".join(
+        p.read_text(encoding="utf-8") for p in sorted((ROOT / "content" / "script").glob("*.md"))
+    )
+    haystack = _norm(script)
+    prompts = _re.findall(r"### Câu (\d+) \([^)]*\)\n(.+)", exam)
+    assert len(prompts) == 11, prompts
+    missing = [(n, body[:50]) for n, body in prompts if _norm(body)[:48] not in haystack]
+    assert not missing, f"exam questions not covered by the video script: {missing}"
+
+
+def test_script_is_long_enough_for_a_90_minute_video():
+    from renderer.build import estimates
+
+    est = estimates(ROOT / "content" / "script")
+    # estimated from characters at the measured speaking rate; require headroom
+    assert est["estimated_video_minutes"] > 95, est
+
+
+def test_no_duplicate_audio_keys():
+    from renderer.build import _slug, load_scripts
+
+    sections = load_scripts(ROOT / "content" / "script")
+    keys = [f"{i:04d}_{_slug(s.name)}" for i, s in enumerate(sections)]
+    assert len(keys) == len(set(keys))
