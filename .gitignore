@@ -1,7 +1,7 @@
 # Generated media and render intermediates
 /dist/
 /render-output/
-/*.mp4
+*.mp4
 
 # Python
 __pycache__/
