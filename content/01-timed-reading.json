@@ -1,0 +1,112 @@
+{
+  "sections": [
+    {
+      "id": "pham-i",
+      "label": "Phần I · Đọc hiểu",
+      "slides": [
+        {
+          "id": "timed-section-i",
+          "kind": "section",
+          "duration": 20,
+          "number": "01",
+          "title": "PHẦN I · ĐỌC HIỂU",
+          "subtitle": "Văn bản thơ trữ tình hiện đại · 6 câu hỏi · 3,0 điểm",
+          "items": ["Câu 1–3 · Mức Biết", "Câu 4–5 · Mức Hiểu", "Câu 6 · Mức Vận dụng"]
+        },
+        {
+          "id": "timed-poem",
+          "kind": "quote",
+          "duration": 180,
+          "lines": [
+            "Chiều buông xuống trên mái ngói rêu",
+            "Nắng nhuộm một tầng vàng mờ",
+            "Con đường đất chạy dài phía trước",
+            "Nghe trong gió tiếng bước chân xa.",
+            "",
+            "Người mẹ ngồi bên thềm cũ",
+            "Tay thoăn thoắt vá tấm áo rách",
+            "Mắt cô dõi theo con đường",
+            "Như dõi một nỗi nhớ chưa tên.",
+            "",
+            "Tôi đi qua cánh đồng cỏ thơm",
+            "Mang theo hơi nắng trên vai thon",
+            "Cô ngẩng lên, môi mỉm cười",
+            "Như cả mùa chiều bỗng lặng.",
+            "",
+            "Cổng mở, tôi chạy vào bên cô",
+            "Vòng tay quấn quanh eo nhỏ",
+            "Nụ cười nở giữa chiều tà",
+            "Nắng hôm ấy ấm như hơi thở."
+          ],
+          "note": "Bài thơ nguyên tác biên soạn cho đề luyện tập. Đọc chậm một lượt, ghi chú từ ngữ gợi hình và giọng điệu."
+        },
+        {
+          "id": "timed-q1",
+          "kind": "question",
+          "duration": 420,
+          "question": {
+            "badge": "CÂU 1",
+            "points": "1,0 điểm · Mức Biết",
+            "title": "Thể thơ, bố cục, chủ thể và cảm xúc",
+            "text": "Qua bài thơ, em nhận diện được:\n\na) Thể thơ và bố cục của bài thơ (số khổ, số dòng, cách sắp xếp các khổ).\n\nb) Chủ thể trữ tình và đối tượng trữ tình.\n\nc) Hai biểu hiện trực tiếp của tình cảm, cảm xúc và giọng điệu của chủ thể trữ tình."
+          }
+        },
+        {
+          "id": "timed-q2",
+          "kind": "question",
+          "duration": 360,
+          "question": {
+            "badge": "CÂU 2",
+            "points": "0,5 điểm · Mức Biết",
+            "title": "Hình ảnh “nắng nhuộm”",
+            "text": "Trong khổ 1, hình ảnh “Nắng nhuộm một tầng vàng mờ” có hiệu quả gì đối với việc khắc họa không gian và bầu không khí của bài thơ?"
+          }
+        },
+        {
+          "id": "timed-q3",
+          "kind": "question",
+          "duration": 360,
+          "question": {
+            "badge": "CÂU 3",
+            "points": "0,5 điểm · Mức Biết",
+            "title": "Biện pháp tu từ trong câu thơ",
+            "text": "Ở khổ 4, câu “Nắng hôm ấy ấm như hơi thở” sử dụng biện pháp tu từ gì? Hiệu quả của biện pháp ấy được thể hiện như thế nào?"
+          }
+        },
+        {
+          "id": "timed-q4",
+          "kind": "question",
+          "duration": 420,
+          "question": {
+            "badge": "CÂU 4",
+            "points": "0,5 điểm · Mức Hiểu",
+            "title": "Hiệu quả của hình ảnh âm thanh",
+            "text": "Phân tích hiệu quả của hình ảnh “tiếng bước chân xa” ở khổ 1 đối với bầu không khí và khả năng gợi dự báo nội dung của bài thơ."
+          }
+        },
+        {
+          "id": "timed-q5",
+          "kind": "question",
+          "duration": 480,
+          "question": {
+            "badge": "CÂU 5",
+            "points": "1,0 điểm · Mức Hiểu",
+            "title": "Tình cảm, tâm trạng và thông điệp",
+            "text": "Lí giải tình cảm, tâm trạng của chủ thể trữ tình qua các khổ thơ. Từ đó, nêu cảm hứng chủ đạo, chủ đề và thông điệp mà bài thơ muốn gửi gắm."
+          }
+        },
+        {
+          "id": "timed-q6",
+          "kind": "question",
+          "duration": 480,
+          "question": {
+            "badge": "CÂU 6",
+            "points": "1,0 điểm · Mức Vận dụng",
+            "title": "Bài học, liên hệ và cảm nhận",
+            "text": "a) Rút ra một bài học có ý nghĩa về cách ứng xử với gia đình từ nội dung bài thơ.\n\nb) Liên hệ, so sánh với một cách thể hiện tình cảm trong một bài thơ đã học (Bài 2: Vẻ đẹp của thơ ca).\n\nc) Chia sẻ cảm nhận cá nhân về vẻ đẹp của khoảnh khắc sum họp được gợi ra trong bài thơ."
+          }
+        }
+      ]
+    }
+  ]
+}

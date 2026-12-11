@@ -1,0 +1,41 @@
+{
+  "sections": [
+    {
+      "id": "mo-dau",
+      "label": "Mở đầu",
+      "slides": [
+        {
+          "id": "timed-title",
+          "kind": "title",
+          "duration": 90,
+          "title": "Ngữ văn 10\nĐề thi thử cuối học kỳ I",
+          "subtitle": "Phiên bản đầy đủ theo ma trận đề thi 2026–2027 · Thời lượng mô phỏng 90 phút làm bài",
+          "kicker": "ĐỀ LUYỆN TẬP · KHÔNG CHÍNH THỨC",
+          "meta": [
+            "6 câu đọc hiểu · 3,0 điểm",
+            "1 bài văn · 4,0 điểm",
+            "Thơ trữ tình hiện đại"
+          ]
+        },
+        {
+          "id": "timed-instructions",
+          "kind": "bullets",
+          "duration": 60,
+          "title": "Cách sử dụng video",
+          "lead": "Video mô phỏng đúng thời lượng làm bài. Các em có thể tạm dừng, ghi chú hoặc tua lại khi cần.",
+          "bullets": [
+            "**Phần I — Đọc hiểu:** 45 phút, gồm 6 câu hỏi (3,0 điểm).",
+            "**Phần II — Viết:** 45 phút, 1 bài văn nghị luận (4,0 điểm).",
+            "**Trước khi trả lời:** đọc kỹ đề, gạch chân yêu cầu và xác định mức độ câu hỏi.",
+            "**Khi viết:** trình bày rõ mở bài – thân bài – kết bài; kiểm soát chính tả và mạch lạc.",
+            "**Lưu ý:** đây là đề luyện tập biên soạn theo ma trận, không phải đề chính thức."
+          ],
+          "callout": {
+            "label": "Mẹo",
+            "text": "Đừng cố trả lời vội. Với câu hỏi đọc hiểu, trích dẫn ngắn và giải thích đúng trọng tâm thường hiệu quả hơn việc viết quá dài."
+          }
+        }
+      ]
+    }
+  ]
+}
