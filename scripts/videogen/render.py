@@ -226,8 +226,8 @@ def render_question(page: Page, page_no: int, total: int) -> Image.Image:
     eyebrow = f"CÂU {page.number or page_no}  ·  {marks}"
     if page.level:
         eyebrow += f"  ·  MỨC {page.level.upper()}"
-    y = _title_block(draw, page, 214, eyebrow)
-    y = max(y, 470)
+    y = _title_block(draw, page, 200, eyebrow)
+    y = max(y + 10, 420)
     if page.quote:
         band_h = 92 + len(page.quote) * 58
         C.quote_band(img, draw, y - 30, y + band_h)
@@ -242,13 +242,7 @@ def render_question(page: Page, page_no: int, total: int) -> Image.Image:
 
 
 def _answer_block(draw, page: Page, y: int, scale: float = 1.0) -> int:
-    y = _answer_ladder(draw, page, y, scale=scale)
-    if page.criteria:
-        y += 10
-        C.hairline(draw, y, color=P.Palette.border_soft)
-        y += 24
-        y = _criteria_table(draw, page, y, scale=scale)
-    return y
+    return _answer_ladder(draw, page, y, scale=scale)
 
 
 def _question_block(draw, page: Page, y: int, scale: float = 1.0) -> int:
@@ -268,7 +262,15 @@ def render_answer(page: Page, page_no: int, total: int) -> Image.Image:
     draw.rectangle([P.MARGIN_LEFT * C.SS, y * C.SS, (P.MARGIN_LEFT + 120) * C.SS, (y + 5) * C.SS],
                    fill=P.Palette.accent)
     y += 52
-    _fit(_answer_block, draw, page, y)
+    end = _fit(_answer_block, draw, page, y)
+    if page.criteria:
+        # Only keep the marking table on this page when it fits cleanly;
+        # otherwise the build emits a dedicated thang-điểm page for it.
+        probe = _ProbeDraw(draw)
+        bottom = _criteria_table(probe, page, end + 40, scale=0.9)
+        if bottom <= _LIMIT_Y:
+            C.hairline(draw, end + 14, color=P.Palette.border_soft)
+            _criteria_table(draw, page, end + 40, scale=0.9)
     return C.finish(C.apply_paper(img))
 
 
