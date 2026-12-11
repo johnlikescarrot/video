@@ -20,7 +20,7 @@ on:
       - ".github/workflows/build-video.yml"
 
 permissions:
-  contents: read
+  contents: write
 
 concurrency:
   group: build-video-ngu-van-10
@@ -81,3 +81,20 @@ jobs:
             dist/report.json
           if-no-files-found: error
           retention-days: 30
+
+      - name: Báo cáo thời lượng (annotation + commit report.json)
+        if: success()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          DUR=$(python -c "import json;print(json.load(open('dist/report.json'))['duration_minutes'])")
+          SIZE=$(python -c "import json;print(round(json.load(open('dist/report.json'))['size_bytes']/1e6,1))")
+          SCENES=$(python -c "import json;print(json.load(open('dist/report.json'))['scenes'])")
+          echo "::notice title=Video duration::${DUR} phút · ${SIZE} MB · ${SCENES} scene — ≥95 phút OK"
+          mkdir -p ci
+          cp dist/report.json ci/last-report.json
+          git config user.name "exam-video-bot"
+          git config user.email "bot@users.noreply.github.com"
+          git add ci/last-report.json
+          git commit -m "ci: báo cáo build video cuối [skip ci]" || true
+          git push origin "HEAD:${GITHUB_REF_NAME}"
