@@ -17,6 +17,26 @@ aloud. The pipeline is deterministic and runs entirely on GitHub Actions.
 5. `dist/` receives the MP4, `captions.srt`, `manifest.json` and
    `chapters.ffmetadata`.
 
+## Timed exam mode
+
+For the 100-minute exam video, each slide carries a `duration` field (in
+seconds). Run:
+
+```bash
+python src/build.py --mode timed
+```
+
+In this mode the pipeline skips TTS, renders every slide, and encodes one
+still-image segment per slide with a progress bar. The video is 24 fps; the
+sum of `duration` values is the final runtime. The build warns (and CI fails
+if you make it strict) when the total is below 90 minutes.
+
+## Narrated mode
+
+`--mode narrated` (the default) synthesizes each slide's `script` with Piper
+and uses the audio duration as the segment duration. Use this for explainer
+videos; the timed exam video does not need narration.
+
 ## Local build
 
 ```bash
