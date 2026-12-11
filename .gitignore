@@ -24,6 +24,8 @@ venv/
 .cache/
 *.tmp
 *.log
+exam_extracted.txt
+open-design-README.md
 
 # OS / editors
 .DS_Store
