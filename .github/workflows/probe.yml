@@ -40,6 +40,37 @@ jobs:
           python3 -m pip install --quiet gTTS
           python3 -c "from gtts import gTTS; gTTS('Xin chào các em học sinh lớp mười, chúng ta cùng ôn tập Ngữ văn cuối học kì một.','vi').save('probe2.mp3'); print('gtts ok')"
           ffprobe -v error -show_entries format=duration -of default=nw=1:nk=1 probe2.mp3 || true
+      - name: report
+        if: always()
+        run: |
+          mkdir -p ci
+          {
+            echo "# Probe results"
+            echo "- runner: $(nproc) cores, $(free -g | awk '/Mem:/{print $2}') GB RAM"
+            echo "- python: $(python3 -V 2>&1)"
+            echo "- ffmpeg: $(ffmpeg -version | head -1)"
+            echo "- disk: $(df -h / | tail -1)"
+            for f in probe.mp3 probe2.mp3; do
+              if [ -f "$f" ]; then echo "- $f duration: $(ffprobe -v error -show_entries format=duration -of default=nw=1:nk=1 $f) sec, size $(stat -c%s $f)"; fi
+            done
+            echo "- vi voices: $(python3 -c "
+import asyncio, edge_tts
+async def m():
+    vs = await edge_tts.list_voices()
+    print(', '.join(v['ShortName'] for v in vs if v['Locale'].startswith('vi-')))
+asyncio.run(m())" 2>/dev/null)"
+            echo "- vi fonts: $(fc-list :lang=vi | wc -l)"
+          } > ci/probe-results.md
+          cat ci/probe-results.md
+      - name: push report
+        if: always()
+        continue-on-error: true
+        run: |
+          git config user.name "od-video-bot"
+          git config user.email "bot@users.noreply.github.com"
+          git add ci/probe-results.md
+          git commit -m "ci: probe results [skip ci]" || true
+          git push origin "HEAD:${GITHUB_REF_NAME}" || echo PUSH_FAILED
       - name: fonts
         continue-on-error: true
         run: fc-list :lang=vi | head -5
