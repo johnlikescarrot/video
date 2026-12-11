@@ -158,7 +158,7 @@ jobs:
           SEGMENT_MODE: parallel
           SEGMENT_WORKERS: "6"
         run: |
-          time python scripts/render.py segment --out-dir dist \
+          python scripts/render.py segment --out-dir dist \
             --preset "${{ github.event.inputs.preset || 'veryfast' }}" \
             --crf "${{ github.event.inputs.crf || '23' }}" \
             --shard "${{ matrix.shard }}"
@@ -212,7 +212,7 @@ jobs:
       - name: Concat + mix + mux
         run: |
           python scripts/render.py concat --out-dir dist --audio-dir dist/audio \
-            --output "dist/ngu-van-10-hki-2026-2027.mp4"
+            --output dist/ngu-van-10-hki-2026-2027.mp4
       - name: Build transcript and manifest
         run: python scripts/report.py --out-dir dist
       - name: Verify final runtime
@@ -230,7 +230,7 @@ jobs:
           import subprocess
           subprocess.run(["ffmpeg", "-hide_banner", "-loglevel", "error", "-y",
                           "-i", "dist/ngu-van-10-hki-2026-2027.mp4",
-                          "-i", "dist/chapters.txt", "-map_metadata", "1",
+                          "-f", "ffmetadata", "-i", "dist/chapters.txt", "-map_metadata", "1",
                           "-codec", "copy", "dist/final.mp4"], check=True)
           PY
           mv dist/final.mp4 dist/ngu-van-10-hki-2026-2027.mp4
