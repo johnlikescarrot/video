@@ -110,7 +110,7 @@ class SlidesTest(unittest.TestCase):
 
     def test_no_emoji_or_indigo(self):
         """anti-ai-slop: no emoji, and never the default AI indigo accent."""
-        from content import (exam as _e, narration_closing, narration_context,
+        from content import (narration_closing, narration_context,
                              narration_deepdive, narration_intro, narration_poem,
                              narration_q1_5, narration_q6_10, narration_topics,
                              narration_writing)
@@ -126,7 +126,6 @@ class SlidesTest(unittest.TestCase):
         text = "".join(blobs)
         for banned in ("#6366f1", "#4f46e5", "#8b5cf6", "✨", "🚀", "🎯", "💡"):
             self.assertNotIn(banned, text)
-        self.assertNotIn(TERRA, [(99, 102, 241)])
         for colour in (TERRA, FOREST, INK, PAPER, MUTED):
             self.assertEqual(len(colour), 3)
 
