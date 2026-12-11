@@ -35,6 +35,11 @@ jobs:
           python -m pip install Pillow
       - name: Check exam blueprint and runtime
         run: python -m unittest discover -s tests -v
+      - name: Smoke-test MP4 encoding
+        if: inputs.preview != true
+        run: |
+          python scripts/render_exam.py --preview --output dist/preview-smoke.mp4
+          rm dist/preview-smoke.mp4
       - name: Render MP4
         run: |
           if [[ "${{ inputs.preview }}" == "true" ]]; then
