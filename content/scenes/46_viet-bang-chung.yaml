@@ -1,0 +1,202 @@
+id: v06-bang-chung
+kind: question
+question_no: 11
+tier: VIẾT
+marks: 4,0 điểm
+eyebrow: PHẦN II · VIẾT · CÂU 11 · PHẦN 06
+footer: Phần II · Viết · Bằng chứng
+date: viết 06/06
+question: Anh/Chị hãy viết một bài văn nghị luận thuyết phục người khác từ bỏ một thói quen hoặc một quan niệm chưa phù hợp trong đời sống của giới trẻ hiện nay.
+blocks:
+- say: 'Chương sáu: bằng chứng. Bản đặc tả của đề yêu cầu rõ: cần lựa chọn được những dẫn chứng tiêu biểu, xác thực, gần gũi với đời sống tuổi trẻ. Ba tính từ ấy — tiêu biểu, xác thực, gần gũi — là ba tiêu
+    chí chấm điểm của chương này. Tiêu biểu nghĩa là bằng chứng ấy phải đại diện cho điều em đang nói, không phải một trường hợp cá biệt. Xác thực nghĩa là nó phải có thật, và người đọc có thể kiểm chứng
+    hoặc ít nhất tin được. Gần gũi nghĩa là nó thuộc về đời sống của người trẻ, không phải của một nhóm người nào khác. Học sinh thường bị điểm thấp ở phần này vì hai lí do. Lí do thứ nhất: không có bằng
+    chứng nào cả — bài văn chỉ có những khẳng định chung. Lí do thứ hai: có bằng chứng nhưng là bằng chứng mượn — chép từ một bài mẫu hoặc một bài báo, không liên quan gì đến điều em đang nói. Cả hai lí
+    do đều dẫn đến cùng một kết quả: bài văn nghe hợp lí mà không thuyết phục. Bằng chứng là thứ biến một ý kiến thành một lập luận.'
+  card:
+    display: Tiêu biểu · xác thực · gần gũi
+    lead: Ba tính từ trong bản đặc tả chính là ba tiêu chí chấm điểm của chương này.
+    kicker: CÂU 11 · PHẦN 06 · BẰNG CHỨNG
+  beats:
+  - label: TIÊU BIỂU
+    title: Đại diện, không phải ngoại lệ
+    body: Một trường hợp cá biệt không chứng minh được gì.
+  - label: XÁC THỰC
+    title: Có thật, tin được
+    body: Người đọc kiểm chứng được hoặc tin được.
+  - label: GẦN GŨI
+    title: Thuộc đời sống người trẻ
+    body: Không phải của một nhóm nào khác.
+- say: 'Vì sao bằng chứng lại quan trọng đến thế trong một bài văn bốn điểm? Vì mức Vận dụng của bản đặc tả chấm chính ở đây. Mức Biết chấm em có biết vấn đề; mức Hiểu chấm em có hiểu cấu trúc; mức Vận
+    dụng chấm em có làm cho người đọc tin. Và niềm tin không đến từ sự trôi chảy của câu văn; nó đến từ bằng chứng. Có ba loại bằng chứng, và mỗi loại có một sức mạnh khác nhau. Loại thứ nhất: bằng chứng
+    số liệu. Một con số làm một khẳng định trở nên đo được, nhưng nó dễ bị bịa và dễ bị nghi ngờ. Loại thứ hai: bằng chứng sự kiện — một việc đã xảy ra, có thể kể lại. Loại thứ ba: bằng chứng trải nghiệm
+    — một điều em đã thấy, đã làm, đã sống. Ba loại ấy có sức mạnh tăng dần trong một bài văn thuyết phục viết cho giới trẻ, vì loại thứ ba là loại duy nhất không thể bị nghi ngờ về tính xác thực. Một người
+    có thể tranh cãi với một con số; không ai tranh cãi với ký ức của người khác. Và trong một bài văn bốn điểm, một trải nghiệm cụ thể có giá trị hơn ba con số mượn.'
+  card:
+    display: Ba loại bằng chứng, sức mạnh tăng dần
+    lead: Số liệu (đo được, dễ bị nghi) · sự kiện (kể lại) · trải nghiệm (không ai tranh cãi với ký ức).
+    kicker: CÂU 11 · PHẦN 06 · BẰNG CHỨNG
+  beats:
+  - label: SỐ LIỆU
+    title: Đo được, dễ bị nghi
+    body: Mạnh khi có nguồn; yếu khi không.
+  - label: SỰ KIỆN
+    title: Một việc đã xảy ra
+    body: Có thể kể lại, có thể kiểm chứng.
+  - label: TRẢI NGHIỆM
+    title: Đã thấy, đã làm, đã sống
+    body: Không ai tranh cãi với ký ức của người khác.
+- say: 'Đọc kỹ để tìm ba bằng chứng cho mỗi lí do. Một nguyên tắc đơn giản: mỗi lí do cần ít nhất một bằng chứng, và mỗi bằng chứng cần một câu dẫn. Với vấn đề lướt điện thoại trước giờ ngủ, hãy xem ba
+    bằng chứng mẫu. Bằng chứng thứ nhất, loại sự kiện: một cuộc khảo sát nhỏ trong lớp em cho thấy hai mươi trong ba mươi bạn có mở điện thoại sau khi đã nằm xuống giường. Đây là bằng chứng có thật, và
+    nó tiêu biểu vì nó đến từ chính môi trường của em. Bằng chứng thứ hai, loại trải nghiệm: có một tối em quyết định để điện thoại ở bàn học, và em nhận ra mình đã nằm im mười phút mà không biết làm gì
+    — đó là bằng chứng cho thấy thói quen đã chiếm chỗ của một khoảng trống mà em chưa có gì để lấp. Bằng chứng thứ ba, loại quan sát: trong một bữa cơm, em đếm được bốn người và bốn màn hình. Ba bằng chứng
+    ấy khác loại nhau, và chính sự đa dạng ấy làm bài văn đáng tin. Chú ý: cả ba đều không cần con số lớn, không cần nguồn trích dẫn, và cả ba đều có thể kiểm chứng trong đời sống của người đọc.'
+  card:
+    display: Mỗi lí do một bằng chứng, mỗi loại một lần
+    lead: Khảo sát nhỏ trong lớp · một tối thử · bốn người, bốn màn hình.
+    kicker: CÂU 11 · PHẦN 06 · BẰNG CHỨNG
+  beats:
+  - label: SỰ KIỆN
+    title: 20/30 bạn trong lớp
+    body: Có thật, tiêu biểu, đến từ môi trường của em.
+  - label: TRẢI NGHIỆM
+    title: “Mười phút không biết làm gì”
+    body: Thói quen chiếm chỗ của một khoảng trống.
+  - label: QUAN SÁT
+    title: Bốn người, bốn màn hình
+    body: Một hình ảnh, không cần số liệu.
+- say: 'Kỹ thuật đưa bằng chứng vào bài trong bốn bước. Bước một: chọn bằng chứng trước khi viết đoạn, không phải sau. Nếu em viết một lí do rồi mới đi tìm bằng chứng, em sẽ dùng bằng chứng không khớp.
+    Bước hai: với mỗi bằng chứng, viết theo cấu trúc ba phần — dẫn, kể, nối. Phần dẫn chuẩn bị cho người đọc biết sắp có bằng chứng. Phần kể nêu bằng chứng bằng một hoặc hai câu cụ thể. Phần nối giải thích
+    bằng chứng ấy chứng minh điều gì. Bước ba: giới hạn số lượng. Ba bằng chứng cho cả bài là đủ nếu mỗi bằng chứng được triển khai đúng. Mười bằng chứng được liệt kê sẽ làm bài văn loãng. Bước bốn: kiểm
+    tra tính xác thực của từng bằng chứng — nếu em không chắc nó có thật, bỏ nó đi. Một bằng chứng bị nghi ngờ làm mất uy tín của cả bài, trong khi một bài có ít bằng chứng nhưng chắc chắn vẫn đáng tin
+    hơn. Nguyên tắc là: ít mà chắc. Ba cái chắc luôn hơn mười cái mơ hồ.'
+  card:
+    display: Dẫn — Kể — Nối
+    lead: 'Ba phần cho mỗi bằng chứng. Và: ít mà chắc.'
+    kicker: CÂU 11 · PHẦN 06 · BẰNG CHỨNG
+  beats:
+  - label: BƯỚC 1
+    title: Chọn bằng chứng trước
+    body: Viết lí do sau — bằng chứng dẫn dắt lí do.
+  - label: BƯỚC 2
+    title: Dẫn · Kể · Nối
+    body: Chuẩn bị · nêu cụ thể · chứng minh điều gì.
+  - label: BƯỚC 3
+    title: Ba là đủ
+    body: Mười bằng chứng liệt kê = loãng.
+  - label: BƯỚC 4
+    title: Kiểm tra xác thực
+    body: Không chắc có thật → bỏ. Ba cái chắc > mười cái mơ hồ.
+- say: 'Workshop: một đoạn có bằng chứng hoàn chỉnh. Các em nghe. Có một chi tiết khiến em nghĩ mãi về thói quen này. Trong một bữa cơm tối, em đếm được bốn người và bốn màn hình: bố em xem tin tức, mẹ
+    em trả lời tin nhắn công việc, em trai em chơi game, và em đang đọc một bài viết dài. Không ai nói với ai câu nào trong suốt hai mươi phút. Điều đáng chú ý là không ai trong bốn người cảm thấy mình
+    đang làm điều gì sai; mỗi người đều đang làm một việc có ích hoặc cần thiết. Nhưng tổng của bốn việc có ích ấy lại là một bữa cơm im lặng. Chi tiết này chứng minh một điều mà một con số không chứng
+    minh được: thói quen lướt điện thoại không phải một hành vi cá nhân lẻ loi, mà là một mẫu hình chung — và chính vì nó chung, nó khó bị nhận ra. Các em thấy cấu trúc ba phần không? Phần dẫn: có một chi
+    tiết khiến em nghĩ mãi. Phần kể: bốn người, bốn màn hình, hai mươi phút im lặng. Phần nối: chi tiết này chứng minh một điều mà một con số không chứng minh được. Ba phần, khoảng một trăm bốn mươi chữ,
+    và đoạn văn đã có sức nặng. Đó là kích thước đúng cho một bằng chứng trong bài bốn điểm.'
+  card:
+    display: Bốn người, bốn màn hình, một bữa cơm im lặng
+    lead: Không ai làm gì sai. Tổng của bốn việc có ích lại là im lặng.
+    kicker: CÂU 11 · PHẦN 06 · BẰNG CHỨNG
+  beats:
+  - label: DẪN
+    title: “Có một chi tiết khiến em nghĩ mãi”
+    body: Chuẩn bị người đọc, không tiết lộ vội.
+  - label: KỂ
+    title: Bốn người, bốn màn hình
+    body: Hai mươi phút, không ai nói câu nào.
+  - label: NỐI
+    title: “Chung, nên khó bị nhận ra”
+    body: Điều con số không chứng minh được.
+- say: 'Nhận xét của giám khảo về bằng chứng. Giám khảo chấm phần này bằng ba câu hỏi. Câu hỏi thứ nhất: bằng chứng ấy có thật không? Giám khảo đọc hàng trăm bài và họ có một khứu giác rất tốt với những
+    con số bịa. Câu hỏi thứ hai: bằng chứng ấy có phục vụ lí do không, hay nó chỉ đứng đó cho đẹp? Nhiều học sinh đưa vào một câu danh ngôn nổi tiếng rồi không nối nó với luận điểm nào. Giám khảo coi đó
+    là trang trí, không phải bằng chứng. Câu hỏi thứ ba: bằng chứng ấy có gần gũi với đời sống tuổi trẻ không? Một nghiên cứu của một trường đại học nước ngoài có thể rất uy tín, nhưng nó ở xa người đọc
+    của em. Một chi tiết trong bữa cơm của gia đình em thì ở rất gần. Đây là điểm mà bản đặc tả nhấn mạnh bằng chữ gần gũi, và cũng là điểm mà học sinh hay bỏ qua vì nghĩ rằng bằng chứng phải là một cái
+    gì đó to lớn. Sự thật là ngược lại: trong một bài văn thuyết phục viết cho giới trẻ, bằng chứng càng gần thì càng mạnh. Gần nghĩa là người đọc có thể đối chiếu với đời mình ngay khi đọc xong câu văn
+    ấy.'
+  card:
+    display: Ba câu hỏi của giám khảo
+    lead: Có thật? Có phục vụ lí do? Có gần gũi với tuổi trẻ?
+    kicker: CÂU 11 · PHẦN 06 · BẰNG CHỨNG
+  beats:
+  - label: '1'
+    title: Có thật?
+    body: Họ có khứu giác tốt với con số bịa.
+  - label: '2'
+    title: Có phục vụ lí do?
+    body: Danh ngôn không nối với luận điểm = trang trí.
+  - label: '3'
+    title: Có gần gũi?
+    body: Bữa cơm của gia đình em > nghiên cứu ở nửa vòng trái đất.
+- say: 'Liên hệ với Bài 2 — Vẻ đẹp của thơ ca. Thơ ca là nghệ thuật chọn bằng chứng, và không có bài thơ nào dạy điều ấy rõ hơn Đây thôn Vĩ Dạ của Hàn Mặc Tử. Để nói về một nỗi nhớ, nhà thơ không viết tôi
+    nhớ em rất nhiều; ông viết sao anh không về chơi thôn Vĩ. Một câu hỏi, và cả một nỗi nhớ nằm trong đó. Để nói về một khoảnh khắc đã mất, ông không viết tôi tiếc; ông viết mơ khách đường xa, khách đường
+    xa. Ba chữ khách đường xa lặp lại, và sự lặp lại ấy là bằng chứng của một nỗi xa cách. Đó chính là điều mà phần bằng chứng của bài văn nghị luận cần học: chọn một chi tiết cụ thể và để nó mang cả một
+    ý lớn. Bốn người, bốn màn hình trong bữa cơm là một chi tiết như thế. Một câu hỏi của người mẹ cũng là một chi tiết như thế. Và trong bài văn của em, mỗi bằng chứng nên có phẩm chất ấy — nhỏ, cụ thể,
+    và mang được một điều lớn hơn nó. Khi bằng chứng có phẩm chất ấy, người đọc không cần tin em; họ tin điều họ vừa thấy.'
+  card:
+    display: Chọn một chi tiết để mang cả một ý lớn
+    lead: “Sao anh không về chơi thôn Vĩ” — một câu hỏi chở cả nỗi nhớ.
+    kicker: CÂU 11 · PHẦN 06 · BẰNG CHỨNG
+  beats:
+  - label: VĨ DẠ
+    title: Không “tôi nhớ”, mà một câu hỏi
+    body: “Sao anh không về chơi thôn Vĩ?”
+  - label: LẶP LẠI
+    title: “Khách đường xa” × 2
+    body: Sự lặp lại là bằng chứng của xa cách.
+  - label: BÀI CỦA EM
+    title: Một chi tiết, một ý lớn
+    body: Người đọc không cần tin em — họ tin điều họ vừa thấy.
+- say: 'Bẫy nâng cao về bằng chứng. Bẫy thứ nhất: bịa số liệu cụ thể. Không có gì phá hỏng một bài văn nhanh hơn một con số không nguồn, và giám khảo đã đọc đủ nhiều để nhận ra. Bẫy thứ hai: dùng bằng chứng
+    quá lớn so với vấn đề — một nghiên cứu về kinh tế vĩ mô để nói về một thói quen nhỏ. Bẫy thứ ba: liệt kê nhiều bằng chứng nhưng không triển khai cái nào. Ba bằng chứng được kể tên trong một câu là ba
+    bằng chứng không tồn tại. Bẫy thứ tư: dùng bằng chứng chỉ để gây sốc. Những con số rất lớn, những câu chuyện rất bi thảm — chúng gây ấn tượng nhưng không thuyết phục, vì người đọc cảm thấy mình đang
+    bị thao túng. Bẫy thứ năm, và đây là bẫy tinh vi nhất: dùng bằng chứng mà không nối. Một câu chuyện hay đặt vào bài mà không có câu nối sẽ khiến người đọc tự hỏi tại sao lại kể chuyện này. Không có
+    câu nối, bằng chứng đẹp nhất cũng trở thành lạc đề. Và lạc đề là lỗi nặng nhất trong một bài văn có giới hạn chặt về vấn đề và đối tượng.'
+  card:
+    display: Không nối = lạc đề
+    lead: Bằng chứng đẹp nhất mà thiếu câu nối vẫn bị tính là lạc đề.
+    beats:
+    - label: BẪY 1
+      title: Bịa số liệu
+      body: Giám khảo đã đọc đủ nhiều để nhận ra.
+    - label: BẪY 2
+      title: Bằng chứng quá lớn
+      body: Kinh tế vĩ mô cho một thói quen nhỏ.
+    - label: BẪY 3
+      title: Liệt kê mà không triển khai
+      body: Ba bằng chứng trong một câu = không có bằng chứng nào.
+    - label: BẪY 4
+      title: Gây sốc
+      body: Ấn tượng nhưng người đọc thấy bị thao túng.
+    - label: BẪY 5
+      title: Không nối
+      body: “Tại sao lại kể chuyện này?” — lạc đề.
+    kicker: CÂU 11 · PHẦN 06 · BẰNG CHỨNG
+- say: 'Đề luyện tập. Bốn bài, mỗi bài bốn phút. Bài một: viết một bằng chứng số liệu từ dữ liệu em tự có — số bạn trong lớp, số giờ trong tuần — và một câu nối giải thích nó chứng minh gì. Bài hai: viết
+    một bằng chứng trải nghiệm theo cấu trúc dẫn, kể, nối. Bài ba: lấy một danh ngôn em hay dùng, và viết câu nối nó với luận điểm của em — nếu không nối được, bỏ danh ngôn ấy. Bài bốn: đọc lại bài văn
+    của em và đánh dấu mọi bằng chứng thiếu câu nối. Bốn bài này luyện bốn thao tác. Bài thứ ba là bài gây ngạc nhiên nhất, vì hầu hết học sinh sẽ phát hiện rằng có ít nhất một danh ngôn trong bài mà mình
+    không nối được vào luận điểm nào. Phát hiện ấy là một bước tiến lớn: nó có nghĩa là em bắt đầu đọc bài của mình bằng con mắt của người chấm. Và khi em đọc được bài của mình bằng con mắt ấy, em sẽ tự
+    sửa được nhiều lỗi mà không cần ai chỉ.'
+  card:
+    display: 'Bài 3: danh ngôn không nối được thì bỏ'
+    lead: Đọc bài mình bằng con mắt người chấm — đó là bước tiến lớn nhất.
+    kicker: CÂU 11 · PHẦN 06 · BẰNG CHỨNG
+  beats:
+  - label: BÀI 1
+    title: Số liệu tự có
+    body: Từ lớp em, từ tuần của em — kèm câu nối.
+  - label: BÀI 2
+    title: Trải nghiệm đủ ba phần
+    body: Dẫn · kể · nối.
+  - label: BÀI 3
+    title: Danh ngôn + câu nối
+    body: Không nối được → bỏ.
+  - label: BÀI 4
+    title: Đánh dấu bằng chứng thiếu nối
+    body: Đọc bằng con mắt người chấm.
+- say: 'Tổng kết chương sáu. Bằng chứng là thứ biến ý kiến thành lập luận. Ba loại — số liệu, sự kiện, trải nghiệm — với sức mạnh tăng dần. Ba phần — dẫn, kể, nối — và câu nối là phần hay bị bỏ nhất. Ba
+    tiêu chí của bản đặc tả — tiêu biểu, xác thực, gần gũi. Và một nguyên tắc: ít mà chắc. Chương tiếp theo — chương bảy — chúng ta sẽ ráp tất cả lại thành bố cục: mở bài, thân bài, kết bài, và tỉ lệ giữa
+    các phần. Bố cục là nơi mọi kỹ năng của sáu chương trước gặp nhau. Hẹn gặp các em ở chương bảy.'
+  card:
+    display: 'Bằng chứng: ít mà chắc'
+    lead: Ba loại · ba phần (dẫn–kể–nối) · ba tiêu chí. Chương 7 ráp tất cả thành bố cục.
+    kicker: CÂU 11 · PHẦN 06 · BẰNG CHỨNG

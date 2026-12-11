@@ -1191,3 +1191,556 @@ chapters:
         card:
           display: "Ba tầng · ba phẩm chất · một nguyên tắc"
           lead: "Cá nhân/tương tác/môi trường · cụ thể/khả thi/đo được · tấn công dấu hiệu, không tấn công ý chí."
+
+  # ── CHƯƠNG 5 ────────────────────────────────────────────────────────────────
+  - id: giong-dieu
+    title: "Giọng điệu"
+    orbit:
+      o1:
+        say: >-
+          Chương năm: giọng điệu. Đây là chương mà ít lớp văn nào dạy, và cũng là chương quyết
+          định liệu bài văn của em có được đọc với thiện chí hay không. Giám khảo là người đọc
+          hàng trăm bài trong một buổi. Sau bài thứ hai mươi, họ không còn đọc từng câu — họ
+          cảm nhận giọng. Và giọng điệu ấy xuất hiện ngay từ câu đầu tiên, trước khi họ kịp đánh
+          giá một luận điểm nào. Ba giọng điệu phổ biến trong bài thuyết phục: giọng thẩm phán,
+          giọng giáo viên, và giọng người bạn. Giọng thẩm phán nói: thói quen này là sai, những
+          người làm thế là có lỗi. Giọng giáo viên nói: các em cần hiểu rằng, các em phải nhận
+          thức được rằng. Giọng người bạn nói: em hiểu vì sao bạn làm thế, vì em cũng đã từng.
+          Ba giọng, ba kết quả: giọng thẩm phán khiến người đọc phòng thủ, giọng giáo viên khiến
+          người đọc nghe nhưng không tin rằng điều đó liên quan đến mình, và giọng người bạn
+          khiến người đọc đọc tiếp. Đề bài yêu cầu thuyết phục, và thuyết phục chỉ xảy ra giữa
+          những người bình đẳng. Giọng người bạn là giọng của sự bình đẳng ấy.
+        card:
+          display: "Ba giọng, ba kết quả"
+          lead: "Thẩm phán → phòng thủ. Giáo viên → không liên quan đến tôi. Người bạn → đọc tiếp."
+        beats:
+          - label: "THẨM PHÁN"
+            title: "“Những người làm thế là có lỗi”"
+            body: "Người đọc dựng hàng rào."
+          - label: "GIÁO VIÊN"
+            title: "“Các em cần nhận thức rằng”"
+            body: "Đúng, nhưng nghe như không nói với tôi."
+          - label: "NGƯỜI BẠN"
+            title: "“Em cũng đã từng”"
+            body: "Bình đẳng — và thuyết phục chỉ xảy ra giữa bình đẳng."
+
+      o2:
+        say: >-
+          Vì sao giọng điệu lại có sức mạnh đến thế? Vì con người không thay đổi khi bị đánh
+          giá; họ thay đổi khi cảm thấy được hiểu. Đây không phải một quan niệm mềm yếu về giáo
+          dục; nó là một phát hiện tâm lý rất cũ và rất vững. Khi một người cảm thấy bị phán
+          xét, họ dồn năng lượng để bảo vệ bản thân, không phải để xem xét hành vi. Khi một
+          người cảm thấy được hiểu, họ có năng lượng rảnh rỗi để tự hỏi. Vì thế, câu đầu tiên
+          của một bài thuyết phục nên làm một việc duy nhất: cho người đọc biết em hiểu họ. Không
+          phải đồng ý với họ; chỉ là hiểu. Có một câu mẫu rất hữu dụng: em hiểu vì sao chúng ta
+          làm thế, vì nó dễ và vì nó cho ta cảm giác được cập nhật. Câu ấy không tha thứ cho
+          thói quen; nó chỉ thừa nhận lí do của thói quen. Và chính sự thừa nhận ấy mở cánh cửa
+          cho những câu tiếp theo. Một bài văn thuyết phục giỏi là một bài văn mà người đọc thấy
+          mình được tôn trọng ngay cả khi mình là người đang bị thuyết phục từ bỏ điều gì đó.
+        card:
+          display: "Người ta thay đổi khi được hiểu, không khi bị đánh giá"
+          lead: "Bị phán xét → năng lượng dồn vào tự vệ. Được hiểu → năng lượng rảnh để tự hỏi."
+        beats:
+          - label: "BỊ ĐÁNH GIÁ"
+            title: "Dồn năng lượng tự vệ"
+            body: "Không còn chỗ để xem xét hành vi."
+          - label: "ĐƯỢC HIỂU"
+            title: "Có chỗ để tự hỏi"
+            body: "“Em hiểu vì sao chúng ta làm thế.”"
+          - label: "LƯU Ý"
+            title: "Hiểu ≠ đồng ý"
+            body: "Thừa nhận lí do, không tha thứ thói quen."
+
+      o3:
+        say: >-
+          Đọc kỹ để tìm giọng của mình. Giọng điệu không phải một lớp sơn phủ lên bài văn; nó
+          là kết quả của những lựa chọn rất cụ thể về từ ngữ. Hãy so sánh ba cách nói cùng một
+          ý. Cách một: những người lướt điện thoại trước giờ ngủ đang tự hủy hoại sức khỏe của
+          mình. Cách hai: việc lướt điện thoại trước giờ ngủ có ảnh hưởng tiêu cực đến sức khỏe.
+          Cách ba: ba mươi phút ấy lấy đi của chúng ta một thứ mà chúng ta không mua lại được —
+          giấc ngủ sâu. Cách một dùng đại từ những người, biến người đọc thành một nhóm ở ngoài.
+          Cách hai dùng cấu trúc bị động, biến hành vi thành một hiện tượng không có ai. Cách
+          ba dùng đại từ chúng ta, biến người viết và người đọc thành một nhóm trong đó. Ba cách,
+          ba giọng. Và chú ý: cách ba không hề yếu hơn về mặt lập luận; nó chỉ bỏ đi một thứ
+          — sự phán xét. Bỏ phán xét không làm mất lập luận; nó làm lập luận dễ được nghe hơn.
+          Đây là toàn bộ kỹ thuật của chương này: chọn đại từ, chọn động từ, chọn cấu trúc — và
+          giọng điệu sẽ theo những lựa chọn ấy. Hãy đọc lại bài văn của em và tìm những chỗ có
+          chữ những người. Mỗi chỗ ấy là một cơ hội để đổi thành chúng ta.
+        card:
+          display: "Giọng là kết quả của lựa chọn từ ngữ"
+          lead: "“Những người” → ngoài nhóm. “Chúng ta” → trong nhóm. Cùng một ý, khác một trời giọng."
+        beats:
+          - label: "CÁCH 1"
+            title: "“Những người … đang tự hủy hoại”"
+            body: "Đại từ tách nhóm — người đọc ở ngoài."
+          - label: "CÁCH 2"
+            title: "“Có ảnh hưởng tiêu cực”"
+            body: "Bị động — hành vi không có ai."
+          - label: "CÁCH 3"
+            title: "“Lấy đi của chúng ta”"
+            body: "Cùng nhóm — bỏ phán xét, giữ lập luận."
+
+      o4:
+        say: >-
+          Kỹ thuật xây giọng điệu trong bốn bước. Bước một: chọn đại từ chủ đạo cho cả bài —
+          thường là chúng ta, hoặc em và bạn. Đừng đổi đại từ giữa bài; sự đổi đại từ là một
+          tín hiệu vô thức rằng người viết đang thay đổi vị trí. Bước hai: loại bỏ mọi câu phán
+          xét trực tiếp. Những câu như thế là sai, thế là vô trách nhiệm, thế là thiếu ý thức.
+          Nếu em muốn nói một điều gì đó là sai, hãy để người đọc tự kết luận từ dữ liệu. Bước
+          ba: thay lệnh bằng lựa chọn. Thay vì em phải từ bỏ, hãy viết em có thể chọn một cách
+          khác. Lệnh đóng cửa; lựa chọn mở cửa. Bước bốn: đọc to bài văn và nghe xem mình đang
+          nói với ai. Nếu giọng nghe như đang đứng trên bục giảng, viết lại. Nếu giọng nghe như
+          đang ngồi cạnh một người bạn, giữ nguyên. Đọc to là công cụ kiểm tra giọng điệu tốt
+          nhất mà không cần bất kỳ lý thuyết nào. Tai của em biết nhiều hơn em tưởng.
+        card:
+          display: "Một đại từ · không phán xét · lựa chọn thay lệnh"
+          lead: "Và đọc to lên. Tai biết nhiều hơn em tưởng."
+        beats:
+          - label: "BƯỚC 1"
+            title: "Chọn một đại từ"
+            body: "“Chúng ta” hoặc “em và bạn” — đừng đổi giữa bài."
+          - label: "BƯỚC 2"
+            title: "Bỏ câu phán xét"
+            body: "Để dữ liệu tự kết luận."
+          - label: "BƯỚC 3"
+            title: "Lệnh → lựa chọn"
+            body: "“Em phải từ bỏ” → “Em có thể chọn một cách khác”."
+          - label: "BƯỚC 4"
+            title: "Đọc to"
+            body: "Bục giảng? Viết lại. Bạn bên cạnh? Giữ."
+
+      o5:
+        say: >-
+          Workshop: hai đoạn văn, hai giọng điệu, cùng một nội dung. Đoạn thứ nhất. Giới trẻ
+          ngày nay đang mắc phải một thói quen rất xấu: lướt điện thoại trước giờ ngủ. Thói quen
+          này hủy hoại sức khỏe, làm mất thời gian và khiến các bạn trở nên xa cách với gia đình.
+          Mỗi người cần nhận thức rõ tác hại và quyết tâm từ bỏ. Đoạn thứ hai. Có lẽ ai trong
+          chúng ta cũng biết cảm giác ấy: nằm xuống, định ngủ, và rồi mười lăm phút sau vẫn còn
+          một ngón tay đang vuốt. Em không nghĩ đó là một thói quen xấu; em nghĩ đó là một thói
+          quen dễ. Và chính vì nó dễ, nó lấy đi của chúng ta một thứ khó lấy lại — giấc ngủ sâu,
+          và ba mươi phút cuối ngày có thể dành cho một người khác. Cả hai đoạn nói cùng một
+          điều. Đoạn thứ nhất có thể khiến người đọc gật đầu và không làm gì. Đoạn thứ hai có
+          thể khiến người đọc đọc tiếp và, có lẽ, nghĩ lại. Sự khác biệt không nằm ở thông tin;
+          nó nằm ở đại từ, ở chỗ có hay không có một câu phán xét, và ở chỗ câu cuối mở ra một
+          khả năng thay vì đóng lại bằng một mệnh lệnh. Các em hãy chọn đoạn thứ hai làm mẫu
+          cho bài của mình. Không phải vì nó mềm hơn, mà vì nó đến được nơi cần đến.
+        card:
+          display: "Cùng nội dung, hai số phận"
+          lead: "Đoạn 1: gật đầu rồi thôi. Đoạn 2: đọc tiếp, và có lẽ nghĩ lại."
+        beats:
+          - label: "ĐOẠN 1"
+            title: "“Rất xấu … cần quyết tâm”"
+            body: "Thông tin đủ, nhưng đóng cửa ngay từ câu đầu."
+          - label: "ĐOẠN 2"
+            title: "“Em không nghĩ đó là thói quen xấu; nó là thói quen dễ”"
+            body: "Một câu định nghĩa lại — và mở cửa."
+          - label: "KHÁC BIỆT"
+            title: "Đại từ · phán xét · kết mở"
+            body: "Không phải thông tin — là giọng."
+
+      o6:
+        say: >-
+          Nhận xét của giám khảo về giọng điệu. Giám khảo hiếm khi viết nhận xét giọng điệu chưa
+          phù hợp, nhưng họ luôn cảm nhận được. Ba dấu hiệu cho thấy giọng điệu đã hỏng. Thứ
+          nhất: bài văn mở đầu bằng một định nghĩa hoặc một câu chân lý chung — ngày nay, trong
+          xã hội hiện đại, ai cũng biết rằng. Đó là giọng của một bài tập làm văn, không phải
+          giọng của một người đang nói. Thứ hai: bài văn dùng quá nhiều từ mang tính phán xét —
+          sai trái, vô bổ, độc hại, thiếu ý thức. Những từ ấy có sức mạnh nhưng sức mạnh ấy
+          tiêu hao vào việc làm người đọc phòng thủ. Thứ ba: bài văn không có một chỗ nào cho
+          thấy người viết đã từng ở trong hoàn cảnh của người đọc. Không có sự đồng cảm ấy,
+          giọng điệu luôn là giọng từ bên ngoài. Điều đáng chú ý: cả ba dấu hiệu đều không liên
+          quan đến việc người viết đúng hay sai. Một bài văn có thể đúng hoàn toàn về lập luận
+          mà vẫn mất điểm vì giọng. Và ngược lại, một bài văn có giọng tốt nhưng lập luận yếu
+          sẽ được đọc với thiện chí — và thiện chí thường chuyển thành điểm.
+        card:
+          display: "Ba dấu hiệu giọng đã hỏng"
+          lead: "Mở bằng chân lý chung · từ ngữ phán xét · không có chỗ nào cho sự đồng cảm."
+        beats:
+          - label: "1"
+            title: "“Ngày nay, ai cũng biết rằng”"
+            body: "Giọng bài tập, không phải giọng người nói."
+          - label: "2"
+            title: "“Sai trái, độc hại, vô bổ”"
+            body: "Sức mạnh bị tiêu vào việc làm người đọc phòng thủ."
+          - label: "3"
+            title: "Không có sự đồng cảm"
+            body: "Không chỗ nào cho thấy em đã từng ở đó."
+
+      o7:
+        say: >-
+          Liên hệ với Bài 2 — Vẻ đẹp của thơ ca. Giọng điệu là thứ thơ Việt Nam rất giỏi, và các
+          em có thể học trực tiếp từ ba bài trong chương trình. Hãy nghe Thanh Hải: ta làm con
+          chim hót. Chữ ta ở đây không phải ta của một cá nhân đang khoe mẽ; nó là ta của một
+          người đã đặt mình vào dòng chảy chung. Đó là giọng chúng ta trong hình thức thơ. Hãy
+          nghe Chính Hữu: anh với tôi đôi người xa lạ. Chữ anh với tôi là một cách nói rất khéo
+          — nó vừa là hai người, vừa là một cặp, và nó tạo ra đúng cái khoảng cách rồi xóa
+          khoảng cách ấy trong cùng một câu. Hãy nghe Hàn Mặc Tử: ai biết tình ai có đậm đà.
+          Câu hỏi tu từ ấy không hỏi ai cả; nó là một cách nói với chính mình, và chính vì thế
+          nó chạm được vào người đọc. Ba bài thơ, ba cách chọn đại từ, ba giọng điệu — và cả
+          ba đều tránh xa giọng phán xét. Khi em viết bài văn thuyết phục, hãy nhớ rằng thơ ca
+          Việt Nam đã giải quyết bài toán này từ lâu: muốn nói với một người, hãy nói như thể
+          em đang nói với chính mình. Giọng ấy đi qua được mọi hàng rào, vì nó không dựng hàng
+          rào nào.
+        card:
+          display: "Ba bài thơ, ba cách chọn đại từ"
+          lead: "Muốn nói với một người, hãy nói như đang nói với chính mình."
+        beats:
+          - label: "THANH HẢI"
+            title: "“Ta làm con chim hót”"
+            body: "“Ta” của một người đã ở trong dòng chảy chung."
+          - label: "CHÍNH HỮU"
+            title: "“Anh với tôi đôi người xa lạ”"
+            body: "Hai người và một cặp — trong cùng một câu."
+          - label: "HÀN MẶC TỬ"
+            title: "“Ai biết tình ai có đậm đà”"
+            body: "Hỏi chính mình — nên chạm được người đọc."
+
+      o8:
+        say: >-
+          Bẫy nâng cao về giọng điệu. Bẫy thứ nhất: giọng quá thân mật, đến mức mất trang trọng.
+          Những câu như bạn ơi, mình nói thật nhé có thể phù hợp với một bài nói, nhưng trong
+          một bài văn thi, chúng làm giảm độ tin cậy. Giọng người bạn không có nghĩa là giọng
+          suồng sã; nó là giọng tôn trọng không khoảng cách. Bẫy thứ hai: giọng quá trang trọng,
+          đến mức xa cách. Những câu như thiết nghĩ rằng, theo quan điểm cá nhân của bản thân tôi
+          khiến người đọc cảm thấy mình đang đọc một văn bản hành chính. Bẫy thứ ba: giọng thay
+          đổi giữa bài — mở đầu thân mật, thân bài giáo điều, kết bài kêu gọi. Sự thay đổi ấy
+          khiến bài văn mất tính nhất quán, và giám khảo cảm nhận được dù không gọi tên được.
+          Bẫy thứ tư, tinh vi nhất: giọng đồng cảm giả tạo. Câu em hiểu vì sao bạn làm thế đặt
+          vào đầu bài, rồi cả bài còn lại phán xét — người đọc nhận ra sự giả tạo ấy ngay, và
+          nó còn tệ hơn không đồng cảm từ đầu. Giọng điệu phải nhất quán từ câu đầu đến câu
+          cuối, nếu không nó sẽ trở thành một chiến thuật, và mọi chiến thuật đều bị nhận ra.
+        card:
+          display: "Nhất quán từ câu đầu đến câu cuối"
+          lead: "Đồng cảm ở câu đầu rồi phán xét cả bài = tệ hơn không đồng cảm."
+        beats:
+          - label: "BẪY 1"
+            title: "Quá suồng sã"
+            body: "“Bạn ơi, mình nói thật nhé” — mất độ tin cậy."
+          - label: "BẪY 2"
+            title: "Quá hành chính"
+            body: "“Thiết nghĩ rằng” — người đọc thấy mình đọc công văn."
+          - label: "BẪY 3"
+            title: "Đổi giọng giữa bài"
+            body: "Thân mật → giáo điều → kêu gọi = mất nhất quán."
+          - label: "BẪY 4"
+            title: "Đồng cảm giả tạo"
+            body: "Chiến thuật luôn bị nhận ra."
+
+      o9:
+        say: >-
+          Đề luyện tập. Bốn bài, mỗi bài bốn phút. Bài một: viết ba phiên bản của cùng một câu,
+          một bằng giọng thẩm phán, một bằng giọng giáo viên, một bằng giọng người bạn. Bài hai:
+          lấy bài văn của em và gạch bỏ mọi câu phán xét; viết lại những câu ấy bằng dữ liệu. Bài
+          ba: đổi mọi chữ những người thành chúng ta ở những chỗ có thể, và xem nghĩa thay đổi
+          thế nào. Bài bốn: đọc to phần mở bài của em và viết một câu nhận xét về giọng — em
+          đang nói với ai. Bốn bài này luyện bốn thao tác. Hãy chú ý bài thứ ba, vì nó đơn giản
+          nhất mà hiệu quả nhất. Chỉ một chữ thay đổi, và cả một đoạn văn đổi giọng. Đó là bằng
+          chứng cho thấy giọng điệu không phải một phẩm chất bí ẩn; nó là kết quả của những lựa
+          chọn nhỏ mà em có thể kiểm soát hoàn toàn. Và khi em kiểm soát được giọng điệu, em
+          kiểm soát được cách bài văn của mình được đón nhận.
+        card:
+          display: "Bốn bài, bốn thao tác"
+          lead: "Bài 3 đơn giản nhất mà hiệu quả nhất: đổi “những người” thành “chúng ta”."
+        beats:
+          - label: "BÀI 1"
+            title: "Ba giọng cho một câu"
+            body: "Thẩm phán · giáo viên · người bạn."
+          - label: "BÀI 2"
+            title: "Gạch câu phán xét"
+            body: "Viết lại bằng dữ liệu."
+          - label: "BÀI 3"
+            title: "“Những người” → “chúng ta”"
+            body: "Một chữ đổi, cả đoạn đổi giọng."
+          - label: "BÀI 4"
+            title: "Đọc to mở bài"
+            body: "Em đang nói với ai?"
+
+      o10:
+        say: >-
+          Tổng kết chương năm. Giọng điệu không phải trang trí; nó là điều kiện để bài văn được
+          nghe. Chọn một đại từ, bỏ câu phán xét, thay lệnh bằng lựa chọn, và đọc to để kiểm tra.
+          Giọng người bạn là giọng của sự bình đẳng, và thuyết phục chỉ xảy ra giữa những người
+          bình đẳng. Chương tiếp theo — chương sáu — chúng ta sẽ đi vào phần mà giọng điệu phục
+          vụ: bằng chứng. Một bài văn có giọng tốt mà không có bằng chứng là một bài văn dễ nghe
+          nhưng không đáng tin; một bài có bằng chứng mà không có giọng là một bài văn đáng tin
+          nhưng không ai đọc. Cần cả hai. Hẹn gặp các em ở chương sáu — chương về dẫn chứng tiêu
+          biểu, xác thực, và gần gũi.
+        card:
+          display: "Giọng tốt để được nghe, bằng chứng để được tin"
+          lead: "Cần cả hai. Chương 6: dẫn chứng tiêu biểu, xác thực, gần gũi."
+
+  # ── CHƯƠNG 6 ────────────────────────────────────────────────────────────────
+  - id: bang-chung
+    title: "Bằng chứng"
+    orbit:
+      o1:
+        say: >-
+          Chương sáu: bằng chứng. Bản đặc tả của đề yêu cầu rõ: cần lựa chọn được những dẫn
+          chứng tiêu biểu, xác thực, gần gũi với đời sống tuổi trẻ. Ba tính từ ấy — tiêu biểu,
+          xác thực, gần gũi — là ba tiêu chí chấm điểm của chương này. Tiêu biểu nghĩa là bằng
+          chứng ấy phải đại diện cho điều em đang nói, không phải một trường hợp cá biệt. Xác
+          thực nghĩa là nó phải có thật, và người đọc có thể kiểm chứng hoặc ít nhất tin được.
+          Gần gũi nghĩa là nó thuộc về đời sống của người trẻ, không phải của một nhóm người
+          nào khác. Học sinh thường bị điểm thấp ở phần này vì hai lí do. Lí do thứ nhất: không
+          có bằng chứng nào cả — bài văn chỉ có những khẳng định chung. Lí do thứ hai: có bằng
+          chứng nhưng là bằng chứng mượn — chép từ một bài mẫu hoặc một bài báo, không liên quan
+          gì đến điều em đang nói. Cả hai lí do đều dẫn đến cùng một kết quả: bài văn nghe hợp
+          lí mà không thuyết phục. Bằng chứng là thứ biến một ý kiến thành một lập luận.
+        card:
+          display: "Tiêu biểu · xác thực · gần gũi"
+          lead: "Ba tính từ trong bản đặc tả chính là ba tiêu chí chấm điểm của chương này."
+        beats:
+          - label: "TIÊU BIỂU"
+            title: "Đại diện, không phải ngoại lệ"
+            body: "Một trường hợp cá biệt không chứng minh được gì."
+          - label: "XÁC THỰC"
+            title: "Có thật, tin được"
+            body: "Người đọc kiểm chứng được hoặc tin được."
+          - label: "GẦN GŨI"
+            title: "Thuộc đời sống người trẻ"
+            body: "Không phải của một nhóm nào khác."
+
+      o2:
+        say: >-
+          Vì sao bằng chứng lại quan trọng đến thế trong một bài văn bốn điểm? Vì mức Vận dụng
+          của bản đặc tả chấm chính ở đây. Mức Biết chấm em có biết vấn đề; mức Hiểu chấm em có
+          hiểu cấu trúc; mức Vận dụng chấm em có làm cho người đọc tin. Và niềm tin không đến
+          từ sự trôi chảy của câu văn; nó đến từ bằng chứng. Có ba loại bằng chứng, và mỗi loại
+          có một sức mạnh khác nhau. Loại thứ nhất: bằng chứng số liệu. Một con số làm một
+          khẳng định trở nên đo được, nhưng nó dễ bị bịa và dễ bị nghi ngờ. Loại thứ hai: bằng
+          chứng sự kiện — một việc đã xảy ra, có thể kể lại. Loại thứ ba: bằng chứng trải nghiệm
+          — một điều em đã thấy, đã làm, đã sống. Ba loại ấy có sức mạnh tăng dần trong một bài
+          văn thuyết phục viết cho giới trẻ, vì loại thứ ba là loại duy nhất không thể bị nghi
+          ngờ về tính xác thực. Một người có thể tranh cãi với một con số; không ai tranh cãi
+          với ký ức của người khác. Và trong một bài văn bốn điểm, một trải nghiệm cụ thể có giá
+          trị hơn ba con số mượn.
+        card:
+          display: "Ba loại bằng chứng, sức mạnh tăng dần"
+          lead: "Số liệu (đo được, dễ bị nghi) · sự kiện (kể lại) · trải nghiệm (không ai tranh cãi với ký ức)."
+        beats:
+          - label: "SỐ LIỆU"
+            title: "Đo được, dễ bị nghi"
+            body: "Mạnh khi có nguồn; yếu khi không."
+          - label: "SỰ KIỆN"
+            title: "Một việc đã xảy ra"
+            body: "Có thể kể lại, có thể kiểm chứng."
+          - label: "TRẢI NGHIỆM"
+            title: "Đã thấy, đã làm, đã sống"
+            body: "Không ai tranh cãi với ký ức của người khác."
+
+      o3:
+        say: >-
+          Đọc kỹ để tìm ba bằng chứng cho mỗi lí do. Một nguyên tắc đơn giản: mỗi lí do cần ít
+          nhất một bằng chứng, và mỗi bằng chứng cần một câu dẫn. Với vấn đề lướt điện thoại
+          trước giờ ngủ, hãy xem ba bằng chứng mẫu. Bằng chứng thứ nhất, loại sự kiện: một cuộc
+          khảo sát nhỏ trong lớp em cho thấy hai mươi trong ba mươi bạn có mở điện thoại sau khi
+          đã nằm xuống giường. Đây là bằng chứng có thật, và nó tiêu biểu vì nó đến từ chính
+          môi trường của em. Bằng chứng thứ hai, loại trải nghiệm: có một tối em quyết định để
+          điện thoại ở bàn học, và em nhận ra mình đã nằm im mười phút mà không biết làm gì —
+          đó là bằng chứng cho thấy thói quen đã chiếm chỗ của một khoảng trống mà em chưa có
+          gì để lấp. Bằng chứng thứ ba, loại quan sát: trong một bữa cơm, em đếm được bốn người
+          và bốn màn hình. Ba bằng chứng ấy khác loại nhau, và chính sự đa dạng ấy làm bài văn
+          đáng tin. Chú ý: cả ba đều không cần con số lớn, không cần nguồn trích dẫn, và cả ba
+          đều có thể kiểm chứng trong đời sống của người đọc.
+        card:
+          display: "Mỗi lí do một bằng chứng, mỗi loại một lần"
+          lead: "Khảo sát nhỏ trong lớp · một tối thử · bốn người, bốn màn hình."
+        beats:
+          - label: "SỰ KIỆN"
+            title: "20/30 bạn trong lớp"
+            body: "Có thật, tiêu biểu, đến từ môi trường của em."
+          - label: "TRẢI NGHIỆM"
+            title: "“Mười phút không biết làm gì”"
+            body: "Thói quen chiếm chỗ của một khoảng trống."
+          - label: "QUAN SÁT"
+            title: "Bốn người, bốn màn hình"
+            body: "Một hình ảnh, không cần số liệu."
+
+      o4:
+        say: >-
+          Kỹ thuật đưa bằng chứng vào bài trong bốn bước. Bước một: chọn bằng chứng trước khi
+          viết đoạn, không phải sau. Nếu em viết một lí do rồi mới đi tìm bằng chứng, em sẽ dùng
+          bằng chứng không khớp. Bước hai: với mỗi bằng chứng, viết theo cấu trúc ba phần — dẫn,
+          kể, nối. Phần dẫn chuẩn bị cho người đọc biết sắp có bằng chứng. Phần kể nêu bằng
+          chứng bằng một hoặc hai câu cụ thể. Phần nối giải thích bằng chứng ấy chứng minh điều
+          gì. Bước ba: giới hạn số lượng. Ba bằng chứng cho cả bài là đủ nếu mỗi bằng chứng được
+          triển khai đúng. Mười bằng chứng được liệt kê sẽ làm bài văn loãng. Bước bốn: kiểm
+          tra tính xác thực của từng bằng chứng — nếu em không chắc nó có thật, bỏ nó đi. Một
+          bằng chứng bị nghi ngờ làm mất uy tín của cả bài, trong khi một bài có ít bằng chứng
+          nhưng chắc chắn vẫn đáng tin hơn. Nguyên tắc là: ít mà chắc. Ba cái chắc luôn hơn
+          mười cái mơ hồ.
+        card:
+          display: "Dẫn — Kể — Nối"
+          lead: "Ba phần cho mỗi bằng chứng. Và: ít mà chắc."
+        beats:
+          - label: "BƯỚC 1"
+            title: "Chọn bằng chứng trước"
+            body: "Viết lí do sau — bằng chứng dẫn dắt lí do."
+          - label: "BƯỚC 2"
+            title: "Dẫn · Kể · Nối"
+            body: "Chuẩn bị · nêu cụ thể · chứng minh điều gì."
+          - label: "BƯỚC 3"
+            title: "Ba là đủ"
+            body: "Mười bằng chứng liệt kê = loãng."
+          - label: "BƯỚC 4"
+            title: "Kiểm tra xác thực"
+            body: "Không chắc có thật → bỏ. Ba cái chắc > mười cái mơ hồ."
+
+      o5:
+        say: >-
+          Workshop: một đoạn có bằng chứng hoàn chỉnh. Các em nghe. Có một chi tiết khiến em
+          nghĩ mãi về thói quen này. Trong một bữa cơm tối, em đếm được bốn người và bốn màn
+          hình: bố em xem tin tức, mẹ em trả lời tin nhắn công việc, em trai em chơi game, và
+          em đang đọc một bài viết dài. Không ai nói với ai câu nào trong suốt hai mươi phút.
+          Điều đáng chú ý là không ai trong bốn người cảm thấy mình đang làm điều gì sai; mỗi
+          người đều đang làm một việc có ích hoặc cần thiết. Nhưng tổng của bốn việc có ích ấy
+          lại là một bữa cơm im lặng. Chi tiết này chứng minh một điều mà một con số không
+          chứng minh được: thói quen lướt điện thoại không phải một hành vi cá nhân lẻ loi, mà
+          là một mẫu hình chung — và chính vì nó chung, nó khó bị nhận ra. Các em thấy cấu
+          trúc ba phần không? Phần dẫn: có một chi tiết khiến em nghĩ mãi. Phần kể: bốn người,
+          bốn màn hình, hai mươi phút im lặng. Phần nối: chi tiết này chứng minh một điều mà
+          một con số không chứng minh được. Ba phần, khoảng một trăm bốn mươi chữ, và đoạn văn
+          đã có sức nặng. Đó là kích thước đúng cho một bằng chứng trong bài bốn điểm.
+        card:
+          display: "Bốn người, bốn màn hình, một bữa cơm im lặng"
+          lead: "Không ai làm gì sai. Tổng của bốn việc có ích lại là im lặng."
+        beats:
+          - label: "DẪN"
+            title: "“Có một chi tiết khiến em nghĩ mãi”"
+            body: "Chuẩn bị người đọc, không tiết lộ vội."
+          - label: "KỂ"
+            title: "Bốn người, bốn màn hình"
+            body: "Hai mươi phút, không ai nói câu nào."
+          - label: "NỐI"
+            title: "“Chung, nên khó bị nhận ra”"
+            body: "Điều con số không chứng minh được."
+
+      o6:
+        say: >-
+          Nhận xét của giám khảo về bằng chứng. Giám khảo chấm phần này bằng ba câu hỏi. Câu
+          hỏi thứ nhất: bằng chứng ấy có thật không? Giám khảo đọc hàng trăm bài và họ có một
+          khứu giác rất tốt với những con số bịa. Câu hỏi thứ hai: bằng chứng ấy có phục vụ lí
+          do không, hay nó chỉ đứng đó cho đẹp? Nhiều học sinh đưa vào một câu danh ngôn nổi
+          tiếng rồi không nối nó với luận điểm nào. Giám khảo coi đó là trang trí, không phải
+          bằng chứng. Câu hỏi thứ ba: bằng chứng ấy có gần gũi với đời sống tuổi trẻ không? Một
+          nghiên cứu của một trường đại học nước ngoài có thể rất uy tín, nhưng nó ở xa người
+          đọc của em. Một chi tiết trong bữa cơm của gia đình em thì ở rất gần. Đây là điểm mà
+          bản đặc tả nhấn mạnh bằng chữ gần gũi, và cũng là điểm mà học sinh hay bỏ qua vì nghĩ
+          rằng bằng chứng phải là một cái gì đó to lớn. Sự thật là ngược lại: trong một bài văn
+          thuyết phục viết cho giới trẻ, bằng chứng càng gần thì càng mạnh. Gần nghĩa là người
+          đọc có thể đối chiếu với đời mình ngay khi đọc xong câu văn ấy.
+        card:
+          display: "Ba câu hỏi của giám khảo"
+          lead: "Có thật? Có phục vụ lí do? Có gần gũi với tuổi trẻ?"
+        beats:
+          - label: "1"
+            title: "Có thật?"
+            body: "Họ có khứu giác tốt với con số bịa."
+          - label: "2"
+            title: "Có phục vụ lí do?"
+            body: "Danh ngôn không nối với luận điểm = trang trí."
+          - label: "3"
+            title: "Có gần gũi?"
+            body: "Bữa cơm của gia đình em > nghiên cứu ở nửa vòng trái đất."
+
+      o7:
+        say: >-
+          Liên hệ với Bài 2 — Vẻ đẹp của thơ ca. Thơ ca là nghệ thuật chọn bằng chứng, và không
+          có bài thơ nào dạy điều ấy rõ hơn Đây thôn Vĩ Dạ của Hàn Mặc Tử. Để nói về một nỗi
+          nhớ, nhà thơ không viết tôi nhớ em rất nhiều; ông viết sao anh không về chơi thôn Vĩ.
+          Một câu hỏi, và cả một nỗi nhớ nằm trong đó. Để nói về một khoảnh khắc đã mất, ông
+          không viết tôi tiếc; ông viết mơ khách đường xa, khách đường xa. Ba chữ khách đường xa
+          lặp lại, và sự lặp lại ấy là bằng chứng của một nỗi xa cách. Đó chính là điều mà phần
+          bằng chứng của bài văn nghị luận cần học: chọn một chi tiết cụ thể và để nó mang cả
+          một ý lớn. Bốn người, bốn màn hình trong bữa cơm là một chi tiết như thế. Một câu hỏi
+          của người mẹ cũng là một chi tiết như thế. Và trong bài văn của em, mỗi bằng chứng nên
+          có phẩm chất ấy — nhỏ, cụ thể, và mang được một điều lớn hơn nó. Khi bằng chứng có
+          phẩm chất ấy, người đọc không cần tin em; họ tin điều họ vừa thấy.
+        card:
+          display: "Chọn một chi tiết để mang cả một ý lớn"
+          lead: "“Sao anh không về chơi thôn Vĩ” — một câu hỏi chở cả nỗi nhớ."
+        beats:
+          - label: "VĨ DẠ"
+            title: "Không “tôi nhớ”, mà một câu hỏi"
+            body: "“Sao anh không về chơi thôn Vĩ?”"
+          - label: "LẶP LẠI"
+            title: "“Khách đường xa” × 2"
+            body: "Sự lặp lại là bằng chứng của xa cách."
+          - label: "BÀI CỦA EM"
+            title: "Một chi tiết, một ý lớn"
+            body: "Người đọc không cần tin em — họ tin điều họ vừa thấy."
+
+      o8:
+            say: >-
+              Bẫy nâng cao về bằng chứng. Bẫy thứ nhất: bịa số liệu cụ thể. Không có gì phá hỏng
+              một bài văn nhanh hơn một con số không nguồn, và giám khảo đã đọc đủ nhiều để nhận
+              ra. Bẫy thứ hai: dùng bằng chứng quá lớn so với vấn đề — một nghiên cứu về kinh tế
+              vĩ mô để nói về một thói quen nhỏ. Bẫy thứ ba: liệt kê nhiều bằng chứng nhưng không
+              triển khai cái nào. Ba bằng chứng được kể tên trong một câu là ba bằng chứng không
+              tồn tại. Bẫy thứ tư: dùng bằng chứng chỉ để gây sốc. Những con số rất lớn, những
+              câu chuyện rất bi thảm — chúng gây ấn tượng nhưng không thuyết phục, vì người đọc
+              cảm thấy mình đang bị thao túng. Bẫy thứ năm, và đây là bẫy tinh vi nhất: dùng
+              bằng chứng mà không nối. Một câu chuyện hay đặt vào bài mà không có câu nối sẽ
+              khiến người đọc tự hỏi tại sao lại kể chuyện này. Không có câu nối, bằng chứng đẹp
+              nhất cũng trở thành lạc đề. Và lạc đề là lỗi nặng nhất trong một bài văn có giới
+              hạn chặt về vấn đề và đối tượng.
+            card:
+              display: "Không nối = lạc đề"
+              lead: "Bằng chứng đẹp nhất mà thiếu câu nối vẫn bị tính là lạc đề."
+              beats:
+                - label: "BẪY 1"
+                  title: "Bịa số liệu"
+                  body: "Giám khảo đã đọc đủ nhiều để nhận ra."
+                - label: "BẪY 2"
+                  title: "Bằng chứng quá lớn"
+                  body: "Kinh tế vĩ mô cho một thói quen nhỏ."
+                - label: "BẪY 3"
+                  title: "Liệt kê mà không triển khai"
+                  body: "Ba bằng chứng trong một câu = không có bằng chứng nào."
+                - label: "BẪY 4"
+                  title: "Gây sốc"
+                  body: "Ấn tượng nhưng người đọc thấy bị thao túng."
+                - label: "BẪY 5"
+                  title: "Không nối"
+                  body: "“Tại sao lại kể chuyện này?” — lạc đề."
+
+      o9:
+        say: >-
+          Đề luyện tập. Bốn bài, mỗi bài bốn phút. Bài một: viết một bằng chứng số liệu từ dữ
+          liệu em tự có — số bạn trong lớp, số giờ trong tuần — và một câu nối giải thích nó
+          chứng minh gì. Bài hai: viết một bằng chứng trải nghiệm theo cấu trúc dẫn, kể, nối.
+          Bài ba: lấy một danh ngôn em hay dùng, và viết câu nối nó với luận điểm của em — nếu
+          không nối được, bỏ danh ngôn ấy. Bài bốn: đọc lại bài văn của em và đánh dấu mọi bằng
+          chứng thiếu câu nối. Bốn bài này luyện bốn thao tác. Bài thứ ba là bài gây ngạc nhiên
+          nhất, vì hầu hết học sinh sẽ phát hiện rằng có ít nhất một danh ngôn trong bài mà mình
+          không nối được vào luận điểm nào. Phát hiện ấy là một bước tiến lớn: nó có nghĩa là em
+          bắt đầu đọc bài của mình bằng con mắt của người chấm. Và khi em đọc được bài của mình
+          bằng con mắt ấy, em sẽ tự sửa được nhiều lỗi mà không cần ai chỉ.
+        card:
+          display: "Bài 3: danh ngôn không nối được thì bỏ"
+          lead: "Đọc bài mình bằng con mắt người chấm — đó là bước tiến lớn nhất."
+        beats:
+          - label: "BÀI 1"
+            title: "Số liệu tự có"
+            body: "Từ lớp em, từ tuần của em — kèm câu nối."
+          - label: "BÀI 2"
+            title: "Trải nghiệm đủ ba phần"
+            body: "Dẫn · kể · nối."
+          - label: "BÀI 3"
+            title: "Danh ngôn + câu nối"
+            body: "Không nối được → bỏ."
+          - label: "BÀI 4"
+            title: "Đánh dấu bằng chứng thiếu nối"
+            body: "Đọc bằng con mắt người chấm."
+
+      o10:
+        say: >-
+          Tổng kết chương sáu. Bằng chứng là thứ biến ý kiến thành lập luận. Ba loại — số liệu,
+          sự kiện, trải nghiệm — với sức mạnh tăng dần. Ba phần — dẫn, kể, nối — và câu nối là
+          phần hay bị bỏ nhất. Ba tiêu chí của bản đặc tả — tiêu biểu, xác thực, gần gũi. Và
+          một nguyên tắc: ít mà chắc. Chương tiếp theo — chương bảy — chúng ta sẽ ráp tất cả
+          lại thành bố cục: mở bài, thân bài, kết bài, và tỉ lệ giữa các phần. Bố cục là nơi
+          mọi kỹ năng của sáu chương trước gặp nhau. Hẹn gặp các em ở chương bảy.
+        card:
+          display: "Bằng chứng: ít mà chắc"
+          lead: "Ba loại · ba phần (dẫn–kể–nối) · ba tiêu chí. Chương 7 ráp tất cả thành bố cục."
