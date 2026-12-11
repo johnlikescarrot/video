@@ -1,0 +1,105 @@
+{
+  "intro": {
+    "title": "ĐỀ KIỂM TRA CUỐI HỌC KỲ I\nNGỮ VĂN LỚP 10",
+    "subtitle": "Năm học 2026 – 2027 • Video ôn tập toàn bộ 11 câu hỏi của đề",
+    "chips": ["Môn: Ngữ văn", "Lớp: 10", "Thời gian: 90 phút", "Hình thức: Tự luận 100%", "Tổng điểm: 10,0"],
+    "speech": "Chào mừng các em đến với video ôn tập đề kiểm tra cuối học kỳ I môn Ngữ văn lớp 10, năm học hai nghìn hai mươi sáu – hai nghìn hai mươi bảy. Đây là video hướng dẫn chi tiết toàn bộ nội dung đề kiểm tra, dựa trên ma trận đề và bản đặc tả đề chính thức. Trong video này, chúng ta sẽ cùng nhau đi qua tất cả mười một câu hỏi của đề: mười câu đọc hiểu văn bản thơ trữ tình hiện đại, và một câu viết bài văn nghị luận thuyết phục. Mỗi câu hỏi sẽ có đề bài, cách làm, đáp án mẫu và lưu ý khi chấm. Video còn có phần mô phỏng làm bài theo đúng thời gian chín mươi phút của buổi thi. Hãy chuẩn bị vở và bút, và bắt đầu nào."
+  },
+  "overview": {
+    "title": "TỔNG QUAN VỀ ĐỀ KIỂM TRA",
+    "bullets": [
+      "Thời gian làm bài: 90 phút – Hình thức: Tự luận 100% – Tổng điểm: 10,0 điểm.",
+      "Kĩ năng 1 – Đọc hiểu (6,0 điểm, 60%): văn bản thơ trữ tình hiện đại, 10 câu hỏi.",
+      "Kĩ năng 2 – Viết (4,0 điểm, 40%): bài văn nghị luận thuyết phục người khác từ bỏ một thói quen hay một quan niệm.",
+      "Tỉ lệ nhận thức chuẩn hóa: Biết 40% (4,0 điểm) – Hiểu 30% (3,0 điểm) – Vận dụng 30% (3,0 điểm)."
+    ],
+    "speech": "Hãy bắt đầu bằng tổng quan. Đề kiểm tra cuối học kỳ I môn Ngữ văn lớp 10 có thời gian làm bài chín mươi phút, hình thức tự luận một trăm phần trăm, tổng điểm mười. Đề gồm hai kĩ năng. Kĩ năng đọc hiểu chiếm sáu điểm, tức sáu mươi phần trăm, với mười câu hỏi xoay quanh một văn bản thơ trữ tình hiện đại. Kĩ năng viết chiếm bốn điểm, tức bốn mươi phần trăm, với một bài văn nghị luận thuyết phục người khác từ bỏ một thói quen hay một quan niệm chưa phù hợp. Về mặt nhận thức, đề chuẩn hóa theo tỉ lệ: mức biết bốn mươi phần trăm, tức bốn điểm; mức hiểu ba mươi phần trăm, tức ba điểm; mức vận dụng ba mươi phần trăm, tức ba điểm. Hiểu rõ ma trận này, các em sẽ phân bố thời gian làm bài hợp lý nhất."
+  },
+  "matrix_intro": {
+    "title": "I. MA TRẬN ĐỀ KIỂM TRA",
+    "speech": "Ma trận đề gồm hai dòng. Dòng một: kĩ năng đọc hiểu, đối tượng là văn bản thơ trữ tình hiện đại, với sáu câu mức biết, ba câu mức hiểu và một câu mức vận dụng, tổng sáu điểm. Dòng hai: kĩ năng viết, với một câu tự luận duy nhất được đánh dấu sao, tích hợp cả ba mức: biết một điểm, hiểu một điểm và vận dụng hai điểm, tổng bốn điểm. Hàng cuối cùng là tổng tỉ lệ phần trăm: bốn mươi, ba mươi, ba mươi và một trăm phần trăm với mười điểm. Kí hiệu sao ở phần viết có nghĩa là câu hỏi tích hợp ba mức độ, được chấm theo tiêu chí riêng để đảm bảo đúng chuẩn bốn mươi ba mươi ba mươi."
+  },
+  "competencies_intro": {
+    "title": "II. BẢN ĐẶC TẢ ĐỀ KIỂM TRA",
+    "speech": "Bản đặc tả đề liệt kê cụ thể những năng lực mà mỗi câu hỏi kiểm tra. Đây chính là kim chỉ nam cho cách làm bài: câu hỏi mức biết đòi hỏi nhận biết chính xác, câu mức hiểu đòi hỏi phân tích và lí giải, câu mức vận dụng đòi hỏi liên hệ và sáng tạo. Chúng ta sẽ cùng đọc qua từng yêu cầu của hai kĩ năng."
+  },
+  "competency_card": {
+    "speech_prefix": "Yêu cầu mức {level}, kĩ năng {skill}: ",
+    "speech_suffix": " Đây là nội dung mà các câu hỏi tương ứng sẽ kiểm tra, hãy ghi nhớ để áp dụng khi làm bài."
+  },
+  "reading_part_intro": {
+    "title": "PHẦN I – 10 CÂU HỎI ĐỌC HIỂU",
+    "speech": "Giờ đến phần lớn nhất của đề: mười câu hỏi đọc hiểu văn bản thơ trữ tình hiện đại, tổng sáu điểm. Thứ tự đúng như trong bản đặc tả: sáu câu mức biết, mỗi câu nửa điểm; ba câu mức hiểu, gồm hai câu nửa điểm và một câu một điểm; và một câu mức vận dụng, một điểm. Chúng ta sẽ đi từng câu: đề bài, cách làm, đáp án mẫu và lưu ý. Sau mỗi câu, video sẽ dành một khoảng thời gian ngắn để các em tự suy ngẫm và ghi đáp án vào vở."
+  },
+  "question_card": {
+    "speech_prefix": "Câu {id}, mức {level}, {points} điểm. "
+  },
+  "approach_card": {
+    "title_suffix": " – CÁCH LÀM",
+    "speech_prefix": "Cách làm câu này: "
+  },
+  "answer_card": {
+    "title_suffix": " – ĐÁP ÁN MẪU",
+    "speech_prefix": "Đáp án mẫu tham khảo: "
+  },
+  "notes_card": {
+    "title_suffix": " – LƯU Ý & LỖI THƯỜNG GẶP",
+    "speech_prefix": "Lưu ý khi làm và chấm câu này: "
+  },
+  "pause_card": {
+    "title": "SUY NGẪM & GHI ĐÁP ÁN",
+    "subtitle": "Hãy tự trả lời câu này trong vở trước khi xem đáp án",
+    "duration_seconds": 75
+  },
+  "essay_intro": {
+    "title": "PHẦN II – CÂU HỎI VIẾT (4,0 ĐIỂM)",
+    "speech": "Sau mười câu đọc hiểu là câu hỏi lớn nhất của đề: câu mười một, bài văn nghị luận thuyết phục, bốn điểm, chiếm bốn mươi phần trăm toàn bài. Đây là câu tự luận tích hợp cả ba mức nhận thức: biết một điểm, hiểu một điểm, vận dụng hai điểm. Chúng ta sẽ đi qua đề bài, yêu cầu, cách làm, dàn ý chi tiết, bài văn mẫu, tiêu chí chấm và những lỗi thường gặp."
+  },
+  "recap": {
+    "title": "TỔNG KẾT – TẤT CẢ 11 CÂU HỎI",
+    "speech": "Hãy cùng tổng kết lại toàn bộ. Đề có mười một câu hỏi. Câu một: thể thơ và bố cục, nửa điểm, mức biết. Câu hai: từ ngữ và hình ảnh tiêu biểu, nửa điểm. Câu ba: gieo vần, ngắt nhịp và đối, nửa điểm. Câu bốn: biện pháp tu từ, nửa điểm. Câu năm: nhân vật và đối tượng trữ tình, nửa điểm. Câu sáu: cảm xúc và giọng điệu trực tiếp, nửa điểm. Sáu câu mức biết này cộng lại ba điểm. Câu bảy: giá trị thẩm mĩ của yếu tố nghệ thuật, nửa điểm, mức hiểu. Câu tám: lí giải tình cảm qua ngôn từ, nửa điểm. Câu chín: cảm hứng, chủ đề, tư tưởng và thông điệp, một điểm. Ba câu hiểu cộng lại hai điểm. Câu mười: bài học, liên hệ và rung động cá nhân, một điểm, mức vận dụng. Đọc hiểu cộng lại sáu điểm. Và câu mười một: bài văn thuyết phục, bốn điểm. Tổng cộng mười điểm."
+  },
+  "tips": {
+    "title": "CHIẾN LƯỢC LÀM BÀI 90 PHÚT",
+    "bullets": [
+      "0 – 5 phút: Đọc toàn đề, đánh dấu các câu, xác định câu dễ ăn điểm trước.",
+      "5 – 40 phút: Làm 10 câu đọc hiểu (mỗi câu 3–4 phút), ưu tiên 6 câu mức biết.",
+      "40 – 45 phút: Lập dàn ý cho bài văn (chọn thói quen/quan niệm cụ thể).",
+      "45 – 85 phút: Viết bài văn đủ 3 phần, mỗi luận điểm có lí lẽ và bằng chứng.",
+      "85 – 90 phút: Rà soát chính tả, dùng từ, kiểm tra đủ 11 câu."
+    ],
+    "speech": "Chiến lược làm bài trong chín mươi phút. Năm phút đầu: đọc toàn bộ đề, đánh dấu các câu và xác định trình tự làm – hãy bắt đầu từ những câu mức biết vì đó là điểm dễ lấy. Từ phút thứ năm đến phút thứ bốn mươi: làm mười câu đọc hiểu, mỗi câu khoảng ba đến bốn phút, hoàn thành sáu câu mức biết trước, rồi đến ba câu hiểu và câu vận dụng. Từ phút bốn mươi đến bốn mươi lăm: lập dàn ý cho bài văn, chọn một thói quen hoặc một quan niệm thật cụ thể, gần gũi. Từ phút bốn mươi lăm đến tám mươi lăm: viết bài văn đủ ba phần, mỗi luận điểm đi kèm lí lẽ và bằng chứng. Năm phút cuối: rà soát chính tả, dùng từ, và kiểm tra lại xem mình đã trả lời đủ cả mười một câu hay chưa."
+  },
+  "mock_intro": {
+    "title": "PHẦN THỰC HÀNH – MÔ PHỎNG LÀM BÀI",
+    "subtitle": "Đúng 90 phút như buổi thi thật • Có nhắc giờ theo từng mốc",
+    "speech": "Và bây giờ là phần thực hành quan trọng nhất: mô phỏng làm bài thi thật. Video sẽ chạy đồng hồ chín mươi phút đúng như buổi thi. Phần đọc hiểu dành ba mươi phút cho mười câu hỏi. Phần viết dành năm mươi lăm phút cho bài văn thuyết phục. Năm phút cuối để rà soát. Trên màn hình sẽ xuất hiện đồng hồ đếm ngược, và thỉnh thoảng sẽ có lời nhắc giờ. Hãy chuẩn bị vở, bút và làm bài nghiêm túc cùng video nhé. Bây giờ, bắt đầu phần đọc hiểu, ba mươi phút."
+  },
+  "mock_sections": [
+    { "title": "MÔ PHỎNG – PHẦN ĐỌC HIỂU (30 PHÚT)", "minutes": 30, "speech": "Phần đọc hiểu bắt đầu. Các em có ba mươi phút cho mười câu hỏi. Đọc kĩ từng câu, trả lời ngắn gọn, đủ ý. Cố gắng hoàn thành ít nhất tám câu trong khoảng thời gian này." },
+    { "title": "MÔ PHỎNG – PHẦN VIẾT (55 PHÚT)", "minutes": 55, "speech": "Hết ba mươi phút phần đọc hiểu. Chuyển sang phần viết. Các em có năm mươi lăm phút cho bài văn thuyết phục. Lập dàn ý trước khi viết, và nhớ bảo đảm ba phần: mở bài, thân bài, kết bài. Làm bài nào!" },
+    { "title": "MÔ PHỎNG – RÀ SOÁT (5 PHÚT)", "minutes": 5, "speech": "Còn lại năm phút cuối cùng. Hãy dừng viết, đọc lại bài làm, kiểm tra chính tả, kiểm tra xem đã trả lời đủ mười một câu của đề hay chưa. Kiểm tra lại nào các em." }
+  ],
+  "mock_cues": [
+    "Đã trôi qua mười phút. Tiếp tục nhé các em.",
+    "Đã trôi qua hai mươi phút. Còn mười phút cho phần đọc hiểu.",
+    "Hết ba mươi phút phần đọc hiểu. Chuyển sang bài viết nào.",
+    "Đã trôi qua mười phút của phần viết. Hãy chắc chắn em đã có dàn ý.",
+    "Còn bốn mươi phút. Giữ nhịp độ đều đặn các em nhé.",
+    "Còn ba mươi phút. Đã đi được hơn một nửa chặng đường.",
+    "Còn hai mươi phút. Bắt đầu nghĩ đến phần kết bài nào.",
+    "Còn mười phút. Hoàn thành ý cuối cùng và chuẩn bị rà soát.",
+    "Còn năm phút. Dừng viết và kiểm tra lại bài làm.",
+    "Đã hết chín mươi phút. Bài thi mô phỏng kết thúc. Cảm ơn các em đã làm bài nghiêm túc."
+  ],
+  "outro": {
+    "title": "LỜI KẾT & LỜI CHÚC",
+    "bullets": [
+      "Video đã ôn tập TẤT CẢ 11 câu hỏi của đề theo đúng ma trận và bản đặc tả.",
+      "Nhớ lại: 6 câu Biết (3,0đ) – 3 câu Hiểu (2,0đ) – 1 câu Vận dụng (1,0đ) – 1 bài Viết (4,0đ).",
+      "Hãy làm lại phần mô phỏng mỗi khi cần để quen với áp lực 90 phút.",
+      "Chúc các em ôn tập hiệu quả và đạt kết quả tốt trong đề kiểm tra cuối HKI!"
+    ],
+    "speech": "Như vậy, chúng ta đã cùng nhau ôn tập tất cả các câu hỏi của đề kiểm tra cuối học kỳ I môn Ngữ văn lớp 10, năm học hai nghìn hai mươi sáu – hai nghìn hai mươi bảy, dựa trên ma trận đề và bản đặc tả chính thức. Hãy nhớ công thức điểm: sáu câu mức biết ba điểm, ba câu mức hiểu hai điểm, một câu mức vận dụng một điểm, và bài viết bốn điểm. Trước ngày thi, hãy xem lại phần đáp án mẫu, sau đó chạy lại phần mô phỏng chín mươi phút để thật sự quen với nhịp độ của buổi thi. Chúc các em ôn tập hiệu quả và đạt kết quả thật tốt. Hẹn gặp lại các em trong video tiếp theo!"
+  }
+}
