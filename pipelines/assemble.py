@@ -102,10 +102,9 @@ def build_chapter(idx: int, blocks, meta) -> str:
         if not os.path.exists(still):
             raise SystemExit(f"missing still {still} — run render_stills.py first")
         v = os.path.join(WORK, f"ch{idx:02d}_seg{j:02d}.mp4")
-        a = os.path.join(WORK, f"ch{idx:02d}_seg{j:02d}.m4a")
-        if not os.path.exists(v):
+        a = os.path.join(WORK, f"ch{idx:02d}_seg{j:02d}.m4b")
+        if not os.path.exists(v) or not os.path.exists(a):
             ken_burns(b, still, v)
-        if not os.path.exists(a):
             audio_block(b, a, meta)
         segs.append(v)
         audio_segs.append(a)
@@ -145,13 +144,20 @@ def build_chapter(idx: int, blocks, meta) -> str:
         subprocess.run(cmd, check=True, capture_output=True, text=True)
         video_only = os.path.join(WORK, f"ch{idx:02d}_video.mp4")
 
-    ffmpeg(["-f", "concat", "-safe", "0", "-i", audio_list, "-c", "copy",
-            os.path.join(WORK, f"ch{idx:02d}_audio.m4a")])
+    chapter_audio = os.path.join(WORK, f"ch{idx:02d}_audio.m4b")
+    ffmpeg(["-f", "concat", "-safe", "0", "-i", audio_list, "-c", "copy", chapter_audio])
 
     chapter = os.path.join(WORK, f"chapter_{idx:02d}.mp4")
-    ffmpeg(["-i", video_only, "-i", os.path.join(WORK, f"ch{idx:02d}_audio.m4a"),
-            "-c:v", "copy", "-c:a", "copy", "-shortest",
-            "-movflags", "+faststart", chapter])
+    ffmpeg(["-i", video_only, "-i", chapter_audio,
+            "-c:v", "copy", "-c:a", "aac", "-b:a", "160k", "-ac", "1", "-ar", "48000",
+            "-shortest", "-movflags", "+faststart", chapter])
+    # free the per-segment intermediates: a 150-block film would otherwise keep
+    # ~1.5 GB of segments on disk while the later chapters render
+    for f in segs + audio_segs:
+        try:
+            os.remove(f)
+        except OSError:
+            pass
     return chapter
 
 
@@ -162,12 +168,16 @@ def _mp4_duration(path: str) -> float:
 def main() -> int:
     ap = argparse.ArgumentParser()
     ap.add_argument("--only", type=int, default=None, help="build a single chapter index")
+    ap.add_argument("--max-chapter-seconds", type=int, default=None,
+                    help="match the value used by the planner job")
     ap.add_argument("--no-final", action="store_true")
     args = ap.parse_args()
     meta_path = os.path.join(bs.CACHE, "audio_meta.json")
     meta = json.load(open(meta_path)) if os.path.exists(meta_path) else {}
     plan = json.load(open(os.path.join(bs.CACHE, "plan.json"))) if os.path.exists(
         os.path.join(bs.CACHE, "plan.json")) else bs.build_plan()
+    if args.max_chapter_seconds:
+        globals()["CHAPTER_SECONDS"] = args.max_chapter_seconds
     chapters = chapter_index(plan)
     print(f"[assemble] {len(chapters)} chapters, {len(plan)} blocks, "
           f"{sum(b['duration'] for b in plan)/60:.1f} min of narration")

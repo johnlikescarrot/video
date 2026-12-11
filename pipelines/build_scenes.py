@@ -231,9 +231,17 @@ def scene_for(block: dict) -> pr.Scene:
     return _chapter_scene(src, b, block["index"])
 
 
+def write_plan(plan: List[dict], path: str = None) -> str:
+    path = path or os.path.join(CACHE, "plan.json")
+    os.makedirs(os.path.dirname(path), exist_ok=True)
+    json.dump(plan, open(path, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+    return path
+
+
 if __name__ == "__main__":
     plan = build_plan()
     total = sum(p["duration"] for p in plan)
+    write_plan(plan)
     print(json.dumps({"blocks": len(plan), "words": sum(p["words"] for p in plan),
                       "estimated_seconds": round(total, 1),
                       "estimated_minutes": round(total / 60, 1)}, ensure_ascii=False, indent=2))

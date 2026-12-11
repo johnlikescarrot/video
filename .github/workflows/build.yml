@@ -22,11 +22,6 @@ on:
       - "build.py"
   workflow_dispatch:
     inputs:
-      mode:
-        description: "render mode"
-        type: choice
-        options: [full, preview]
-        default: full
       publish_release:
         description: "publish the MP4 as a GitHub Release asset"
         type: boolean
@@ -42,16 +37,22 @@ concurrency:
 
 env:
   PYTHONUNBUFFERED: "1"
-  INK_LUA_FPS: "25"
   TTS_VOICE: "vi-VN-HoaiMyNeural"
   TTS_RATE: "+5%"
-  TTS_WORKERS: "3"
+  TTS_WORKERS: "5"
+  CHAPTER_SECONDS: "780"
 
 jobs:
-  build:
-    name: Render film
+  # ── 1. plan ────────────────────────────────────────────────────────────────
+  plan:
+    name: Plan & prepare assets
     runs-on: ubuntu-latest
-    timeout-minutes: 350
+    timeout-minutes: 40
+    outputs:
+      chapters: ${{ steps.split.outputs.chapters }}
+      blocks: ${{ steps.split.outputs.blocks }}
+      words: ${{ steps.split.outputs.words }}
+      minutes: ${{ steps.split.outputs.minutes }}
     steps:
       - uses: actions/checkout@v4
 
@@ -61,83 +62,233 @@ jobs:
           cache: pip
           cache-dependency-path: requirements.txt
 
-      - name: System dependencies
-        run: |
-          sudo apt-get update -qq
-          sudo apt-get install -y -qq ffmpeg fonts-dejavu-core > /dev/null
-          ffmpeg -version | head -1
-
       - name: Python dependencies
         run: |
           python -m pip install --upgrade pip
           pip install -r requirements.txt
 
-      - name: Subset + instance fonts
+      - name: Subset + instance Vietnamese fonts
         run: python3 pipelines/tools/subset_fonts.py
 
-      - name: Validate corpus
+      - name: Validate exam corpus
         run: python3 validate.py --report validation.json
 
-      - name: Expand content
+      - name: Expand exam corpus into scenes
         run: |
           python3 scripts/expand_exam.py --force
           python3 scripts/expand_deep.py --force
 
+      - name: Editorial audit
+        run: python3 pipelines/audit_content.py
+
       - name: Build plan
         run: python3 pipelines/build_scenes.py | tee plan-summary.json
 
-      - name: Restore content-hashed caches
+      - name: Split into chapters
+        id: split
+        run: |
+          python3 - <<'PY'
+          import json, os, sys
+          sys.path.insert(0, "pipelines")
+          import assemble as a
+          plan = json.load(open(".cache/plan.json"))
+          a.CHAPTER_SECONDS = int(os.environ.get("CHAPTER_SECONDS", "780"))
+          chapters = a.chapter_index(plan)
+          spec = [{"index": i, "blocks": len(c)} for i, c in enumerate(chapters)]
+          json.dump(spec, open("chapter-spec.json", "w"), indent=1)
+          print(json.dumps(spec, indent=1))
+          words = sum(p["words"] for p in plan)
+          with open(os.environ["GITHUB_OUTPUT"], "a") as fh:
+              fh.write(f"chapters={json.dumps([c['index'] for c in spec])}\n")
+              fh.write(f"blocks={len(plan)}\n")
+              fh.write(f"words={words}\n")
+              fh.write(f"minutes={round(words*a.bs.SEC_PER_WORD/60,1)}\n")
+
+          PY
+
+      - name: Share plan with the render jobs
+        uses: actions/upload-artifact@v4
+        with:
+          name: plan
+          path: |
+            .cache/plan.json
+            chapter-spec.json
+            validation.json
+            plan-summary.json
+          retention-days: 3
+
+      - name: Upload fonts
+        uses: actions/upload-artifact@v4
+        with:
+          name: fonts
+          path: assets/fonts/
+          retention-days: 3
+
+  # ── 2a. stills (single job — it is fast and cacheable) ─────────────────────
+  stills:
+    name: Render stills
+    needs: plan
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+          cache-dependency-path: requirements.txt
+      - run: pip install -r requirements.txt
+      - uses: actions/download-artifact@v4
+        with:
+          name: fonts
+          path: assets/fonts
+      - name: Restore still cache
+        uses: actions/cache@v4
+        with:
+          path: .cache/stills
+          key: stills-${{ hashFiles('content/**', 'pipelines/palette/*.py', 'assets/fonts/*.ttf') }}
+          restore-keys: stills-
+      - run: python3 scripts/expand_exam.py --force && python3 scripts/expand_deep.py --force
+      - name: Render
+        run: python3 pipelines/render_stills.py --jobs 4
+      - name: Upload stills
+        uses: actions/upload-artifact@v4
+        with:
+          name: stills
+          path: .cache/stills/
+          retention-days: 3
+
+  # ── 2b. narration (parallel with stills) ──────────────────────────────────
+  narration:
+    name: Synthesize narration
+    needs: plan
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+          cache-dependency-path: requirements.txt
+      - run: pip install -r requirements.txt
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg > /dev/null
+      - name: Restore narration cache
         uses: actions/cache@v4
         with:
           path: |
-            .cache/stills
             output/audio
             .cache/audio_meta.json
-          key: ink-lua-${{ hashFiles('content/**', 'pipelines/**', 'assets/fonts/*.ttf') }}
-          restore-keys: |
-            ink-lua-
-
-      - name: Render stills
-        run: python3 pipelines/render_stills.py --jobs 4
-
+          key: audio-${{ hashFiles('content/**') }}
+          restore-keys: audio-
+      - run: python3 scripts/expand_exam.py --force && python3 scripts/expand_deep.py --force
       - name: TTS probe
         continue-on-error: true
-        run: python3 pipelines/tts.py --probe-only --voice "$TTS_VOICE" --rate "$TTS_RATE"
-
-      - name: Synthesize narration
-        run: python3 pipelines/tts.py --voice "$TTS_VOICE" --rate "$TTS_RATE"
-
-      - name: Persist narration cache
-        uses: actions/cache/save@v4
-        if: always()
+        run: python3 pipelines/tts.py --probe-only
+      - name: Synthesize
+        run: python3 pipelines/tts.py
+      - name: Upload narration
+        uses: actions/upload-artifact@v4
         with:
+          name: audio
           path: |
-            .cache/stills
-            output/audio
+            output/audio/
             .cache/audio_meta.json
-          key: ink-lua-${{ hashFiles('content/**', 'pipelines/**', 'assets/fonts/*.ttf') }}
+          retention-days: 3
 
-      - name: Assemble chapters
-        run: python3 pipelines/assemble.py
+  # ── 3. chapters (matrix, one job per chapter) ─────────────────────────────
+  chapter:
+    name: Chapter ${{ matrix.chapter }}
+    needs: [plan, stills, narration]
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    strategy:
+      fail-fast: false
+      matrix:
+        chapter: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+          cache-dependency-path: requirements.txt
+      - run: pip install -r requirements.txt
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg > /dev/null
+      - uses: actions/download-artifact@v4
+        with:
+          name: plan
+          path: .cache
+      - uses: actions/download-artifact@v4
+        with:
+          name: fonts
+          path: assets/fonts
+      - uses: actions/download-artifact@v4
+        with:
+          name: stills
+          path: .cache/stills
+      - uses: actions/download-artifact@v4
+        with:
+          name: audio
+          path: .
+      - run: python3 scripts/expand_exam.py --force && python3 scripts/expand_deep.py --force
+      - name: Render chapter ${{ matrix.chapter }}
+        run: python3 pipelines/assemble.py --only ${{ matrix.chapter }} --max-chapter-seconds 780
+      - uses: actions/upload-artifact@v4
+        with:
+          name: chapter-${{ matrix.chapter }}
+          path: output/work/chapter_*.mp4
+          retention-days: 3
+
+  # ── 4. final ──────────────────────────────────────────────────────────────
+  finalize:
+    name: Concatenate & publish
+    needs: [plan, chapter]
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg > /dev/null
+      - uses: actions/download-artifact@v4
+        with:
+          name: plan
+          path: .cache
+      - name: Collect chapters
+        uses: actions/download-artifact@v4
+        with:
+          pattern: chapter-*
+          path: output/work
+          merge-multiple: true
+      - name: Concatenate
+        run: |
+          set -euo pipefail
+          ls -la output/work
+          printf "file '%s'\n" $(ls output/work/chapter_*.mp4 | sort) > output/concat.txt
+          mkdir -p output
+          ffmpeg -hide_banner -loglevel error -y -f concat -safe 0 -i output/concat.txt \
+            -c copy -movflags +faststart output/final.mp4
+          ls -la output/final.mp4
 
       - name: Verify duration
         run: |
           python3 - <<'PY'
-          import json, subprocess, sys
+          import json, os, subprocess
           out = subprocess.run(["ffprobe","-v","error","-show_entries","format=duration",
-                                "-of","json","output/final.mp4"],capture_output=True,text=True,check=True)
+                                "-of","json","output/final.mp4"], capture_output=True, text=True, check=True)
           secs = float(json.loads(out.stdout)["format"]["duration"])
-          print(f"final duration: {secs/60:.2f} min ({secs:.1f}s)")
-          print(f"file size: {__import__('os').path.getsize('output/final.mp4')/1e6:.1f} MB")
+          size = os.path.getsize("output/final.mp4")
+          print(f"final duration: {secs/60:.2f} min  ({secs:.1f}s)  {size/1e6:.1f} MB")
           assert secs > 90*60, f"FAIL: {secs/60:.2f} min is not longer than 90 minutes"
-          json.dump({"duration_seconds": secs, "minutes": round(secs/60,2),
-                     "bytes": __import__('os').path.getsize('output/final.mp4')},
-                    open("output/manifest.json","w"), indent=1)
+          json.dump({"duration_seconds": round(secs, 2), "minutes": round(secs/60, 2),
+                     "bytes": size, "sha": os.environ.get("GITHUB_SHA")},
+                    open("output/manifest.json", "w"), indent=1)
           print("PASS: longer than 90 minutes")
           PY
 
-      - name: Upload MP4 artifact
-        uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v4
         with:
           name: ngu-van-10-hki-final
           path: |
@@ -145,30 +296,24 @@ jobs:
             output/manifest.json
           retention-days: 90
 
-      - name: Upload build reports
-        if: always()
-        uses: actions/upload-artifact@v4
-        with:
-          name: build-reports
-          path: |
-            validation.json
-            plan-summary.json
-          if-no-files-found: warn
-
       - name: Write release notes
         run: |
           python3 - <<'PY'
-          import json, os
+          import json
           m = json.load(open("output/manifest.json"))
-          sha = os.environ["GITHUB_SHA"][:7]
-          notes = f"""Bản dựng tự động từ commit `{sha}`.
+          notes = f"""Bản dựng tự động từ commit `{m['sha'][:7]}`.
 
           **Thời lượng: {m['minutes']} phút** · 1920×1080 · 25 fps · H.264/AAC
           **Dung lượng:** {m['bytes']/1e6:.1f} MB
 
           Toàn bộ 11 câu hỏi của đề kiểm tra cuối học kì I môn Ngữ văn lớp 10 (2026–2027),
-          theo Ma trận và Bản đặc tả: 10 câu Đọc hiểu (trắc nghiệm nhận biết – hiểu – vận dụng)
+          theo Ma trận và Bản đặc tả: 10 câu Đọc hiểu (theo ba mức Biết – Hiểu – Vận dụng)
           và 1 câu Viết (nghị luận thuyết phục, 4,0 điểm).
+
+          Mỗi câu được dạy ở tầng trả lời chuẩn cộng với một đơn vị ôn sâu mười quỹ đạo:
+          vì sao câu hỏi tồn tại · kiến thức nền · đọc kỹ văn bản · kỹ thuật làm bài ·
+          workshop bài mẫu · nhận xét của giám khảo · so sánh liên văn bản · bẫy nâng cao ·
+          đề luyện tập · tổng kết.
 
           Tải xuống: `final.mp4` bên dưới."""
           open("output/release_notes.md", "w", encoding="utf-8").write(notes)
