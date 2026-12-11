@@ -307,3 +307,58 @@ Hãy nhớ rằng một bài thi tốt không phải là bài thi hoàn hảo, m
 Các em cũng đừng quên chăm sóc bản thân trong những ngày thi. Hãy ngủ đủ giấc, ăn uống đầy đủ, dành thời gian nghỉ ngơi giữa các buổi ôn tập. Một tinh thần thoải mái và một cơ thể khỏe mạnh sẽ giúp các em làm bài tốt hơn. Và nếu có một hôm nào đó các em cảm thấy áp lực, hãy nhớ đến lời nhắn của bài thơ: xin gìn một hạt bình an trong lòng. Sự bình an ấy không phải là điều gì xa xôi; nó có thể đến từ một bữa cơm gia đình, một cuộc trò chuyện với bạn bè, một buổi chiều đi dạo.
 
 Cảm ơn các em đã đồng hành cùng video này. Chúc các em ôn tập hiệu quả, bình tĩnh và tự tin trong kì thi cuối học kì một. Hẹn gặp lại các em trong những video tiếp theo.
+
+## 21 · Ôn nhanh kiến thức nền
+> Thiết kế: ba cột — thể thơ, tu từ, nghị luận.
+
+Trước khi kết thúc, chúng ta dành thêm một cảnh để ôn nhanh những kiến thức nền đã dùng xuyên suốt đề. Đây là phần dành cho các em muốn hệ thống hóa lại trước khi vào phòng thi. Chúng ta sẽ đi qua ba nhóm kiến thức: thể thơ và các yếu tố hình thức, biện pháp tu từ, và kĩ năng viết bài nghị luận xã hội.
+
+Nhóm thứ nhất là thể thơ và các yếu tố hình thức. Khi xác định thể thơ, các em cần nhìn vào bốn dấu hiệu: số chữ trong mỗi dòng, số dòng trong mỗi khổ, cách gieo vần và cách ngắt nhịp. Thơ lục bát có cặp sáu tám, vần chân nối tiếp, nhịp chẵn. Thơ song thất lục bát có thêm hai dòng bảy chữ. Thơ Đường luật có số chữ cố định, niêm luật chặt chẽ và phép đối ở hai câu thực, hai câu luận. Thơ tự do không bị ràng buộc bởi số chữ và số dòng. Thơ văn xuôi có câu thơ dài ngắn như văn xuôi nhưng vẫn có nhịp điệu và hình ảnh. Nắm được bốn dấu hiệu này, các em có thể nhận diện hầu hết các bài thơ trong chương trình.
+
+Cùng với thể thơ, các em cần chú ý đến bố cục của bài thơ. Bố cục là cách sắp xếp các phần của bài thơ để thể hiện nội dung và cảm xúc. Có bài thơ có bố cục theo trình tự thời gian, có bài theo mạch cảm xúc, có bài theo cấu trúc vòng tròn như bài thơ trong đề. Khi phân tích bố cục, các em nên chỉ ra các phần và chức năng của từng phần, chứ không chỉ đếm số khổ. Bố cục là một căn cứ để hiểu tư tưởng của tác giả, nên đừng bỏ qua khi làm bài.
+
+Nhóm thứ hai là biện pháp tu từ. Các em cần phân biệt bốn biện pháp thường gặp nhất: so sánh, nhân hóa, ẩn dụ và hoán dụ. So sánh có từ so sánh như như, tựa, là, giống và có hai vế được đặt cạnh nhau. Nhân hóa dùng những từ ngữ chỉ người để tả vật, khiến vật có hành động, cảm xúc, tính cách như người. Ẩn dụ đặt hai sự vật cạnh nhau mà không có từ so sánh, dựa trên nét tương đồng. Hoán dụ cũng đặt hai sự vật cạnh nhau nhưng dựa trên mối quan hệ gần gũi, như bộ phận với toàn thể, vật chứa với vật được chứa. Ngoài ra còn có điệp ngữ, đảo ngữ, câu hỏi tu từ, liệt kê. Mỗi biện pháp đều có dấu hiệu nhận biết riêng, và các em nên học theo bảng để tránh nhầm lẫn.
+
+Khi phân tích biện pháp tu từ, các em cần đi theo ba bước: gọi tên biện pháp, chỉ ra dấu hiệu và phân tích hiệu quả. Hiệu quả thường được phân tích trên hai phương diện: gợi tả và gợi cảm. Gợi tả là làm cho sự vật hiện lên cụ thể, sinh động hơn. Gợi cảm là thể hiện được tình cảm, thái độ của người viết. Ngoài ra, biện pháp tu từ còn có thể góp phần tạo nhịp điệu, tạo âm hưởng, nhấn mạnh một ý tưởng. Các em nên tránh cách phân tích chung chung như làm câu thơ hay hơn, mà hãy nói rõ hay ở chỗ nào, gợi ra điều gì, thể hiện tình cảm gì.
+
+Nhóm thứ ba là kĩ năng viết bài nghị luận xã hội. Một bài nghị luận xã hội tốt cần có ba yếu tố: vấn đề rõ ràng, luận điểm mạch lạc và dẫn chứng thuyết phục. Vấn đề rõ ràng nghĩa là các em xác định đúng điều mình bàn luận, không lan sang vấn đề khác. Luận điểm mạch lạc nghĩa là các ý được sắp xếp theo một trình tự hợp lí, mỗi đoạn một ý, các đoạn nối với nhau bằng câu chuyển ý. Dẫn chứng thuyết phục nghĩa là các em đưa ra những ví dụ cụ thể, gần gũi, có phân tích, chứ không chỉ nêu tên một hiện tượng rồi bỏ đó.
+
+Với kiểu bài thuyết phục, các em cần chú ý thêm yếu tố giọng điệu. Giọng điệu thuyết phục không phải là giọng ra lệnh, cũng không phải là giọng giảng giải. Đó là giọng của một người bạn đồng hành: hiểu, cảm thông, tôn trọng và khích lệ. Các em có thể dùng những từ như mình hiểu, mình tin, chúng ta có thể để tạo sự gần gũi. Các em nên tránh những từ mang tính phán xét như lười biếng, vô trách nhiệm, thất bại. Một lời khuyên chân thành luôn có sức nặng hơn một lời chỉ trích.
+
+Một kĩ năng nữa cần ôn lại là kĩ năng lập dàn ý nhanh. Trong phòng thi, các em chỉ có vài phút để lập dàn ý, nên hãy lập dàn ý bằng những cụm từ ngắn, không cần viết thành câu hoàn chỉnh. Dàn ý nhanh gồm ba phần: mở bài nêu vấn đề, thân bài liệt kê các luận điểm và dẫn chứng dự kiến, kết bài nêu lời khẳng định và lời nhắn. Dàn ý giúp các em không bị lạc đề và không bỏ sót ý, đồng thời giúp bài viết có bố cục rõ ràng ngay từ đầu.
+
+Cuối cùng, hãy ôn lại kĩ năng quản lí thời gian. Một đề tự luận chín mươi phút thường được chia thành ba chặng: đọc và phân tích đề, viết bài, rà soát. Mỗi chặng có một mục tiêu riêng. Chặng đọc đề cần xác định đúng yêu cầu và chọn hướng làm. Chặng viết bài cần triển khai đủ ý, viết đúng dung lượng. Chặng rà soát cần sửa lỗi chính tả, lỗi câu và kiểm tra lại bố cục. Nếu các em luyện tập với đồng hồ nhiều lần, các em sẽ hình thành được nhịp làm bài ổn định, và sự tự tin trong phòng thi phần lớn đến từ nhịp làm bài ấy.
+
+Những kiến thức nền này không thay thế được việc luyện tập, nhưng chúng giúp các em có một bản đồ rõ ràng khi ôn thi. Hãy ghi chúng vào một trang giấy, dán ở nơi dễ thấy, và mỗi ngày đọc lại một lần. Kiến thức được nhắc lại đều đặn sẽ ở lại lâu hơn kiến thức học một lần rồi bỏ. Bây giờ, chúng ta chuyển sang một cảnh đặc biệt: tự viết bài trong bốn mươi phút.
+
+## 22 · Tự viết bài — 40 phút
+> Thiết kế: đề bài bên trái, đồng hồ đếm ngược lớn bên phải.
+
+Đây là cảnh đặc biệt của video: một khoảng lặng để các em tự viết. Trên màn hình là đề bài của phần viết và một chiếc đồng hồ đếm ngược bốn mươi phút. Các em hãy dừng video lại nếu cần, lấy giấy bút và viết bài của mình. Hãy viết như trong phòng thi: có mở bài, thân bài, kết bài, có luận điểm và dẫn chứng, có giọng điệu thuyết phục. Đừng đọc bài mẫu trước; hãy để bài mẫu trở thành một cuộc đối chiếu sau khi các em đã viết xong.
+
+Trong bốn mươi phút này, các em nên chia thời gian thành ba chặng. Năm phút đầu để đọc lại đề, xác định vấn đề, mục đích và đối tượng, rồi lập dàn ý nhanh. Ba mươi phút tiếp theo để viết bài, đi từ mở bài đến kết bài, giữ cho mỗi đoạn tập trung vào một luận điểm. Năm phút cuối để đọc lại và sửa lỗi. Nếu các em viết chậm hơn, hãy giảm số ý trong mỗi đoạn thay vì bỏ hẳn một luận điểm, vì đủ luận điểm quan trọng hơn viết dài.
+
+Khi viết, các em hãy nhớ ba lời nhắc. Thứ nhất, mỗi đoạn chỉ nên có một ý chính, và ý chính ấy nên được nêu ngay ở câu đầu đoạn. Thứ hai, mỗi luận điểm cần có ít nhất một dẫn chứng cụ thể, và dẫn chứng ấy phải được phân tích chứ không chỉ kể lại. Thứ ba, giọng điệu phải giữ được sự tôn trọng và khích lệ, kể cả khi các em đang phân tích những hệ quả tiêu cực của thói quen. Một bài văn thuyết phục hay là bài văn khiến người đọc thấy được hiểu và muốn thay đổi.
+
+Nếu các em không có đủ bốn mươi phút, hãy dùng mười lăm phút để viết một dàn ý chi tiết thay vì một bài hoàn chỉnh. Dàn ý chi tiết vẫn giúp các em luyện được kĩ năng quan trọng nhất là triển khai luận điểm. Nếu các em có nhiều thời gian hơn, hãy viết xong rồi đọc lại một lần nữa, sửa từng câu, thay những từ chưa hay bằng những từ chính xác hơn. Việc sửa bài là một phần của viết bài, và nó thường mang lại nhiều điểm hơn việc viết thêm ý mới.
+
+Đồng hồ trên màn hình sẽ đếm ngược từ bốn mươi phút về không. Các em không cần phải chờ hết thời gian; nếu đã viết xong, các em có thể tua đến cảnh tiếp theo. Nhưng nếu các em chưa viết bao giờ, hãy thử một lần. Viết trong im lặng, không có ai chấm, không có áp lực điểm số, là cách tốt nhất để các em nhìn thấy mình đang ở đâu và cần luyện thêm điều gì.
+
+Khi hết thời gian, các em hãy đặt bút xuống và tự trả lời ba câu hỏi: bài của mình đã đủ ba phần chưa, đã có đủ bốn luận điểm chưa, giọng điệu đã đủ mềm mỏng chưa. Sau đó, chúng ta sẽ cùng đọc bài mẫu ở cảnh sau để đối chiếu. Đừng so sánh để thấy mình kém hơn, mà so sánh để thấy mình có thể học được gì từ cách triển khai của người viết mẫu. Mỗi bài viết là một bước tiến, kể cả khi nó chưa hoàn hảo.
+
+## 23 · Tổng kết toàn bộ đề
+> Thiết kế: bảng tổng hợp 11 câu và thang điểm.
+
+Chúng ta đã đi hết toàn bộ đề kiểm tra. Hãy cùng tổng kết lại một lần nữa để các em có một cái nhìn trọn vẹn. Đề gồm hai phần: đọc hiểu sáu điểm với mười câu, và viết bốn điểm với một bài văn. Phần đọc hiểu đi từ nhận biết hình thức và dẫn chứng, đến thông hiểu và phân tích, rồi đến vận dụng và liên hệ. Phần viết yêu cầu một bài nghị luận thuyết phục, tích hợp cả ba mức độ nhận thức.
+
+Điểm số của từng câu phản ánh mức độ công việc mà đề mong đợi. Sáu câu nhận biết, mỗi câu nửa điểm, chỉ cần trả lời ngắn gọn nhưng phải đúng và đủ ý. Ba câu thông hiểu gồm hai câu nửa điểm và một câu một điểm, đòi hỏi phân tích và lí giải. Câu vận dụng một điểm đòi hỏi sự kết nối giữa văn bản và đời sống. Bài viết bốn điểm đòi hỏi một bài văn hoàn chỉnh, có bố cục, luận điểm, dẫn chứng và giọng điệu.
+
+Nếu các em muốn đạt điểm cao, hãy nhớ ba nguyên tắc. Nguyên tắc thứ nhất là đọc kĩ đề trước khi viết, vì rất nhiều điểm bị mất không phải vì không biết mà vì trả lời thiếu yêu cầu. Nguyên tắc thứ hai là bám sát văn bản, vì mọi nhận định đều cần được neo vào một từ ngữ, một hình ảnh hoặc một chi tiết cụ thể. Nguyên tắc thứ ba là viết bằng sự chân thành, vì người chấm có thể cảm nhận được khi người viết thực sự hiểu và thực sự rung động.
+
+Ba nguyên tắc này nghe đơn giản nhưng lại là điều khác biệt giữa một bài làm trung bình và một bài làm tốt. Đọc kĩ đề giúp các em không lạc hướng. Bám sát văn bản giúp các em không nói những điều chung chung. Viết chân thành giúp các em có một giọng điệu riêng, và giọng điệu riêng là thứ mà không một bài giải mẫu nào có thể thay thế được. Các em có thể học cách triển khai của bài mẫu, nhưng hãy viết bằng trải nghiệm của chính mình.
+
+Hãy nhìn lại hành trình chúng ta đã đi. Ở cảnh đầu tiên, chúng ta đọc cấu trúc của đề. Sau đó, chúng ta đọc ngữ liệu thơ và đi qua từng câu hỏi, từ thể thơ đến nhân vật trữ tình, từ hình ảnh thiên nhiên đến biện pháp tu từ, từ nhân hóa đến bậc thềm và bàn tay mẹ, từ cảm hứng đến bài học vận dụng. Chúng ta đã lập dàn ý, đọc bài văn mẫu, sửa lỗi và tự đánh giá. Mỗi cảnh là một mảnh ghép, và bây giờ các em đã có một bức tranh khá đầy đủ.
+
+Điều quan trọng nhất các em mang ra khỏi video này không phải là một bài giải cụ thể, mà là một cách làm bài. Đó là cách đọc đề, cách tìm dẫn chứng, cách triển khai luận điểm và cách giữ bình tĩnh dưới áp lực thời gian. Khi các em đã có cách làm, mọi đề mới đều trở nên quen thuộc hơn. Đề có thể thay đổi ngữ liệu, thay đổi câu hỏi, nhưng kĩ năng thì ở lại với các em.
+
+Cảm ơn các em đã kiên nhẫn đi hết video này. Một video dài như vậy là một nỗ lực không nhỏ, và việc các em đến được đây đã cho thấy sự nghiêm túc của các em với việc học. Hãy giữ sự nghiêm túc ấy trong những ngày ôn thi cuối cùng. Hãy học đều mỗi ngày, nghỉ ngơi đủ, và tin vào những gì mình đã chuẩn bị. Chúc các em một kì thi thành công.

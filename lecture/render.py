@@ -27,6 +27,7 @@ from pathlib import Path
 from . import theme as t
 from .audio import build_bed, cache_name, duration_of, ffmpeg_exe, pick_provider, run, synthesise, write_wav
 from .parse_script import Scene, parse
+from .subtitles import build as build_subtitles
 from .slides import load_topic, render_scene, scene_kind
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -42,6 +43,7 @@ class ScenePlan:
     kind: str
     narration: Path | None = None
     narration_duration: float = 0.0
+    hold: float = 0.0          # extra screen time that is not narration
 
     @property
     def narrated(self) -> bool:
@@ -80,18 +82,43 @@ def motion_filter(kind: str, duration: float, fps: int) -> str:
         kind, breath
     )
     fade_out = max(0.0, duration - 0.6)
+    # a real countdown for the "write it yourself" interlude
+    timer = ""
+    if kind == "countdown":
+        style = (
+            "fontfile=fixtures/corpus/bevietnampro/BeVietnamPro-Bold.ttf:"
+            "x=1180:y=482:fontsize=104:fontcolor=0xC9A227"
+        )
+        style_shadow = (
+            "fontfile=fixtures/corpus/bevietnampro/BeVietnamPro-Bold.ttf:"
+            "x=1184:y=486:fontsize=104:fontcolor=0x000000@0.35"
+        )
+        mm = f"%{{eif\\:trunc(max(0\\,{duration:.0f}-t)/60)\\:d\\:2}}"
+        ss = f"%{{eif\\:mod(trunc(max(0\\,{duration:.0f}-t))\\,60)\\:d\\:2}}"
+        timer = (
+            f",drawtext={style_shadow}:text='{mm}\:{ss}'"
+            f",drawtext={style}:text='{mm}\:{ss}'"
+        )
     return (
-        f"{base},setsar=1,fade=t=in:st=0:d=0.6,fade=t=out:st={fade_out:.3f}:d=0.6,"
-        "format=yuv420p"
+        f"{base},setsar=1,fade=t=in:st=0:d=0.6,fade=t=out:st={fade_out:.3f}:d=0.6"
+        f"{timer},format=yuv420p"
     )
 
 
-def encode_plate(plate: Path, out: Path, duration: float, kind: str, fps: int, crf: int) -> None:
+def encode_plate(plate: Path, out: Path, duration: float, kind: str, fps: int, crf: int,
+                 subtitles: Path | None = None) -> None:
+    vf = motion_filter(kind, duration, fps)
+    if subtitles is not None:
+        vf = (
+            vf.replace(",format=yuv420p", "")
+            + f",subtitles='{subtitles.as_posix()}':fontsdir=fixtures/corpus/bevietnampro"
+            + ",format=yuv420p"
+        )
     run([
         ffmpeg_exe(), "-hide_banner", "-loglevel", "error", "-y",
         "-loop", "1", "-framerate", str(fps), "-i", str(plate),
         "-t", f"{duration:.3f}",
-        "-vf", motion_filter(kind, duration, fps),
+        "-vf", vf,
         "-c:v", "libx264", "-preset", "veryfast", "-tune", "stillimage",
         "-crf", str(crf), "-maxrate", "2600k", "-bufsize", "5200k",
         "-x264-params", f"keyint={fps * 2}:min-keyint={fps * 2}:scenecut=0",
@@ -130,11 +157,20 @@ def build_plan(scenes: list[Scene], work: Path, *, tts: bool, cache: Path,
             if audio.exists():
                 plan.narration = audio
                 plan.narration_duration = duration_of(audio)
+                ass = work / f"subs-{i:02d}.ass"
+                ass.write_text(
+                    build_subtitles(scene.sentences, plan.narration_duration, lead=LEAD_IN),
+                    encoding="utf-8",
+                )
+        if kind == "countdown":
+            # a real writing interlude: the full 40 minutes, timer running
+            window = load_topic(ROOT / "content" / "topic.json").get("writing_window", {})
+            plan.hold = float(window.get("minutes", 40)) * 60.0
         if plan.narrated:
-            plan.duration = plan.narration_duration + LEAD_IN + TAIL
+            plan.duration = plan.narration_duration + LEAD_IN + TAIL + plan.hold
         else:
             wpm = float(os.environ.get("NARRATION_WPM", 146))
-            plan.duration = max(18.0, scene.words / wpm * 60.0 + LEAD_IN + TAIL)
+            plan.duration = max(18.0, scene.words / wpm * 60.0 + LEAD_IN + TAIL) + plan.hold
         plans.append(plan)
         print(f"[plan] {i:02d}/{total} {scene.title[:36]:38s} {plan.duration / 60:6.2f} min "
               f"({'tts' if plan.narrated else 'read-time'})", flush=True)
@@ -183,13 +219,19 @@ def concat_audio(plans: list[ScenePlan], out: Path, work: Path) -> None:
 
 def mux(plans: list[ScenePlan], video: Path, narration: Path, out: Path, work: Path,
         music_gain: float = 0.15) -> None:
+    """Mix narration + a looped music bed over the silent film.
+
+    The bed is a short seamless loop reused with ``-stream_loop -1`` (a
+    full-length synthesised bed would be gigabytes); ``-t`` cuts it at the
+    film length and the fades land on real seconds.
+    """
     total = sum(p.duration for p in plans)
     bed = work / "bed.wav"
     if not bed.exists():
-        build_bed(total, bed)
+        build_bed(bed)
     graph = (
-        f"[2:a]volume={music_gain},afade=t=in:st=0:d=3,"
-        f"afade=t=out:st={max(0.0, total - 6):.2f}:d=6,"
+        f"[0:a]volume={music_gain},"
+        f"afade=t=in:st=0:d=3,afade=t=out:st={max(0.0, total - 6):.2f}:d=6,"
         "aformat=sample_fmts=fltp:sample_rates=44100:channel_layouts=stereo[bed];"
         "[1:a]aformat=sample_fmts=fltp:sample_rates=44100:channel_layouts=mono,"
         "aformat=channel_layouts=stereo[nar];"
@@ -197,10 +239,14 @@ def mux(plans: list[ScenePlan], video: Path, narration: Path, out: Path, work: P
         "dynaudnorm=f=250:g=7:p=0.9:m=12,alimiter=limit=0.95[aout]"
     )
     run([ffmpeg_exe(), "-hide_banner", "-loglevel", "error", "-y",
-         "-i", str(video), "-i", str(narration), "-i", str(bed),
-         "-filter_complex", graph, "-map", "0:v", "-map", "[aout]",
-         "-c:v", "copy", "-c:a", "aac", "-b:a", "128k", "-shortest",
-         "-movflags", "+faststart", str(out)])
+         "-stream_loop", "-1", "-i", str(bed),
+         "-i", str(narration),
+         "-i", str(video),
+         "-filter_complex", graph,
+         "-map", "2:v", "-map", "[aout]",
+         "-t", f"{total:.3f}",
+         "-c:v", "copy", "-c:a", "aac", "-b:a", "128k", "-movflags", "+faststart",
+         str(out)])
 
 
 # ------------------------------------------------------------------ driver
@@ -255,8 +301,10 @@ def main(argv: list[str] | None = None) -> int:
     parts: list[Path] = []
     for i, p in enumerate(plans, 1):
         part = work / f"part-{i:02d}.mp4"
+        subs = (work / f"subs-{i:02d}.ass") if p.narrated else None
         if not part.exists():
-            encode_plate(p.plate, part, p.duration, p.kind, args.fps, args.crf)
+            encode_plate(p.plate, part, p.duration, p.kind, args.fps, args.crf,
+                         subtitles=subs if subs and subs.exists() else None)
         parts.append(part)
         print(f"[encode] {i:02d}/{len(plans)} {p.duration / 60:5.2f} min", flush=True)
     lst = work / "concat.txt"

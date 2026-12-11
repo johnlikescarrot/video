@@ -94,6 +94,8 @@ jobs:
           with open("dist/DURATION.txt", "w") as fh:
               fh.write(f"{minutes:.2f} minutes\n")
           assert minutes >= 90, f"film is only {minutes:.1f} minutes"
+          assert narrated > 0 or "${{ inputs.preview }}" == "true", "no narration produced"
+          
           EOF
 
       - name: Poster sheet
