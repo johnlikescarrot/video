@@ -54,6 +54,16 @@ def test_narratable_includes_exam_question():
     assert "Hướng dẫn đọc đề." in text
 
 
+def test_quote_is_narrated_exactly_once():
+    quote = parse_script(
+        'SCENE: quote\n[TITLE: MÙA XUÂN CHÍN]\n[SUB: Khổ 1]\n'
+        "Trong làn nắng ửng: khói mơ tan,\nĐôi mái nhà tranh lấm tấm vàng.\n"
+    )[0].scene
+    text = narratable_text(quote)
+    assert text.count("khói mơ tan") == 1
+    assert text.count("Khổ 1") == 1
+
+
 def test_wrap_never_splits_vietnamese_words():
     f = tu.font("body", 34)
     text = "Nghệ thuật xây dựng hình ảnh mùa xuân trong thơ Hàn Mặc Tử"
