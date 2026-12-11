@@ -1,0 +1,83 @@
+name: Build Ngữ văn 10 Final Video
+
+on:
+  workflow_dispatch:
+    inputs:
+      preview:
+        description: "Số scene preview (0 = build đầy đủ)"
+        required: false
+        default: "0"
+      rate:
+        description: "edge-tts rate, ví dụ -12%"
+        required: false
+        default: "-12%"
+  push:
+    branches: [arena/3c0e9e42-video]
+    paths:
+      - "content/**"
+      - "scripts/video/**"
+      - "tests/test_content_coverage.py"
+      - ".github/workflows/build-video.yml"
+
+permissions:
+  contents: read
+
+concurrency:
+  group: build-video-ngu-van-10
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 330
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Cài công cụ (ffmpeg, font tiếng Việt, edge-tts)
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq ffmpeg fonts-noto-core espeak-ng
+          python -m pip install --quiet --upgrade pip
+          python -m pip install --quiet edge-tts==7.4.2
+
+      - name: Kiểm tra nội dung — phủ toàn bộ câu hỏi đề
+        run: python -m unittest discover -s tests -v
+
+      - name: Xác định chế độ build
+        id: mode
+        env:
+          COMMIT_MSG: ${{ github.event.head_commit.message }}
+          IN_PREVIEW: ${{ github.event.inputs.preview }}
+          IN_RATE: ${{ github.event.inputs.rate }}
+        run: |
+          RATE="${IN_RATE:--12%}"
+          echo "rate=$RATE" >> "$GITHUB_OUTPUT"
+          if [[ -n "$IN_PREVIEW" && "$IN_PREVIEW" != "0" ]]; then
+            echo "args=--preview $IN_PREVIEW --min-minutes 0" >> "$GITHUB_OUTPUT"
+          elif [[ "$COMMIT_MSG" == *"[preview]"* ]]; then
+            echo "args=--preview 12 --min-minutes 0" >> "$GITHUB_OUTPUT"
+          else
+            echo "args=--min-minutes 95" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Build video (TTS + slide 1080p + encode, yêu cầu ≥ 95 phút)
+        run: |
+          python scripts/video/build_video.py \
+            ${{ steps.mode.outputs.args }} \
+            --rate "${{ steps.mode.outputs.rate }}" \
+            --jobs 8 \
+            --output dist/de-ngu-van-10-hki-2026-2027.mp4
+
+      - name: Đăng tải video artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: ngu-van-10-hki-video
+          path: |
+            dist/*.mp4
+            dist/report.json
+          if-no-files-found: error
+          retention-days: 30
