@@ -33,7 +33,9 @@ jobs:
     env:
       TTS_VOICE: vi-VN-NamMinhNeural
       TTS_RATE: '-8%'
-      TTS_CONCURRENCY: '4'
+      TTS_CONCURRENCY: '6'
+      TTS_CLIP_TIMEOUT: '45'
+      TTS_RETRIES: '3'
       VIDEO_PRESET: veryfast
       VIDEO_CRF: '21'
       LIMIT_SLIDES: ${{ github.event.inputs.limit_slides || '0' }}
@@ -62,15 +64,19 @@ jobs:
           python scripts/build.py --stage plan | head -5
 
       - name: Synthesise Vietnamese narration
+        timeout-minutes: 200
         run: python scripts/build.py --stage audio
 
       - name: Render slides
+        timeout-minutes: 25
         run: python scripts/build.py --stage slides
 
       - name: Encode segments
+        timeout-minutes: 150
         run: python scripts/build.py --stage render
 
       - name: Assemble final film
+        timeout-minutes: 30
         run: python scripts/build.py --stage assemble --out dist/ngu-van-10-hki.mp4
 
       - name: Verify duration and streams

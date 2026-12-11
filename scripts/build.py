@@ -62,6 +62,7 @@ def seg_path(i: int) -> str:
 
 # ---------------------------------------------------------------- audio -----
 def stage_audio(slides: list[Slide]) -> list[float]:
+    """Synthesise missing narration, then join each slide's audio with padding."""
     """Synthesise, normalise and join each slide's narration. Returns durations."""
     from scripts.videokit import tts
 
@@ -73,8 +74,15 @@ def stage_audio(slides: list[Slide]) -> list[float]:
             continue
         jobs.append((s.narration, os.path.join(AUDIO_DIR, f"raw-{i:04d}.mp3")))
     log(f"TTS: {len(jobs)} clips to synthesise ({len(slides) - len(jobs)} already on disk)")
+    failed: list[str] = []
     if jobs:
-        asyncio.run(tts.synth_all(jobs, os.path.join(WORK, "tts-cache")))
+        log(f"TTS voice={tts.VOICE} rate={tts.RATE} per-clip timeout={tts.CLIP_TIMEOUT}s")
+        failed = asyncio.run(tts.synth_all(jobs, os.path.join(WORK, "tts-cache")))
+    if failed:
+        with open(os.path.join(WORK, "tts-failed.json"), "w", encoding="utf-8") as fh:
+            json.dump([os.path.basename(f) for f in failed], fh, indent=2)
+        log(f"!! {len(failed)} clips still missing; they must be re-run")
+        return []
 
     durs: list[float] = []
     silence_lead = os.path.join(WORK, "sil-lead.wav")
@@ -207,6 +215,9 @@ def main() -> int:
     if args.stage == "slides":
         stage_slides(slides)
         return 0
+    if os.environ.get("AUDIO_ONLY") == "1":
+        stage_audio(slides)
+        return 0
     if os.environ.get("SKIP_VIDEO") == "1":
         durs = stage_audio(slides)
         stage_slides(slides)
@@ -214,6 +225,9 @@ def main() -> int:
 
     if args.stage in ("all", "audio"):
         durs = stage_audio(slides)
+        if not durs:
+            log("audio incomplete — stopping before render")
+            return 2
     else:
         durs = [media.probe_duration(wav_path(s.page)) for s in slides]
     if args.stage in ("all", "slides", "render"):

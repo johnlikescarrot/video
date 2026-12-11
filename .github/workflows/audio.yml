@@ -1,0 +1,90 @@
+name: Narration audio
+
+# Stage 1 of the film build. Produces one WAV per slide and caches it, so the
+# heavy render job can start from finished audio instead of re-hitting the TTS
+# endpoint (which throttles long sequential sessions).
+on:
+  push:
+    branches: ['arena/**']
+    paths:
+      - 'content/**'
+      - 'scripts/videokit/tts.py'
+      - 'scripts/build.py'
+      - '.github/workflows/audio.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  actions: read
+
+concurrency:
+  group: audio-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  narration:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 120
+    env:
+      TTS_VOICE: vi-VN-NamMinhNeural
+      TTS_RATE: '-8%'
+      TTS_CONCURRENCY: '6'
+      TTS_CLIP_TIMEOUT: '40'
+      TTS_RETRIES: '3'
+      AUDIO_ONLY: '1'
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Install ffmpeg
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq ffmpeg
+
+      - name: Install Python deps
+        run: python -m pip install -q edge-tts Pillow
+
+      - name: Restore previous narration cache
+        uses: actions/cache/restore@v4
+        with:
+          path: |
+            work/audio
+            work/tts-cache
+          key: narration-${{ github.run_id }}
+          restore-keys: |
+            narration-
+
+      - name: Synthesise narration
+        run: python scripts/build.py --stage audio
+
+      - name: Report narration length
+        run: |
+          python - <<'PY'
+          import glob, subprocess
+          total = 0.0
+          files = sorted(glob.glob("work/audio/slide-*.wav"))
+          for f in files:
+              d = subprocess.run(["ffprobe","-v","error","-show_entries","format=duration",
+                                  "-of","default=nw=1:nk=1",f], capture_output=True, text=True).stdout
+              total += float(d)
+          print(f"{len(files)} clips · {total/60:.1f} minutes of narration")
+          PY
+
+      - name: Save narration cache
+        uses: actions/cache/save@v4
+        with:
+          path: |
+            work/audio
+            work/tts-cache
+          key: narration-${{ github.run_id }}
+
+      - name: Upload narration
+        uses: actions/upload-artifact@v4
+        with:
+          name: narration-audio
+          path: work/audio/*.wav
+          retention-days: 14
+          compression-level: 0

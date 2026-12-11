@@ -197,7 +197,7 @@ FRAMES = [
         "eyebrow": "BÀI VĂN MẪU · TIẾP",
         "essay_label": "THÂN BÀI — CÁCH TỪ BỎ VÀ HÓA GIẢI E NGẠI",
         "title": "Một lộ trình nhỏ, không phải một lời hứa lớn",
-        "essay_pages": [3, 4, 5],
+        "essay_pages": [3, 4],
         "narration": "",  # filled at import time
     },
     {
@@ -205,7 +205,7 @@ FRAMES = [
         "eyebrow": "BÀI VĂN MẪU · KẾT",
         "essay_label": "KẾT BÀI",
         "title": "Một lựa chọn khác, nằm trong tay bạn",
-        "essay_pages": [6, 7],
+        "essay_pages": [5, 6],
         "narration": "",  # filled at import time
     },
 ]
