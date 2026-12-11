@@ -1,0 +1,7 @@
+# Runtime — pinned for reproducible Actions builds
+pillow==13.0.0
+PyYAML==6.0.2
+fonttools==4.59.0
+edge-tts==7.0.2
+mutagen==1.47.0
+numpy==2.2.6

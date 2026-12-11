@@ -1,0 +1,71 @@
+id: hki-2026-2027
+title: "Đề kiểm tra cuối học kì I — Môn Ngữ văn — Lớp 10"
+school_year: "2026–2027"
+duration_minutes: 90
+format: "Tự luận 100%"
+matrix:
+  doc_hieu: {questions: 10, marks: 6.0, tiers: {biet: 6, hieu: 3, van_dung: 1}}
+  viet: {questions: 1, marks: 4.0}
+  distribution: {biet: "40%", hieu: "30%", van_dung: "30%"}
+text:
+  title: "MÙA XUÂN NHO NHỎ"
+  author: "Thanh Hải"
+  year: "11 – 1980"
+  source: "Thơ Việt Nam 1945 – 1985"
+  form: "Thơ năm chữ (ngũ ngôn hiện đại)"
+  stanza_count: 6
+  theme: "Mùa xuân thiên nhiên · mùa xuân đất nước · khát vọng dâng hiến"
+  stanzas:
+    - ["Mọc giữa dòng sông xanh", "một bông hoa tím biếc", "Ơi con chim chiền chiện", "Hót chi mà vang trời", "Từng giọt long lanh rơi", "Tôi đưa tay tôi hứng"]
+    - ["Mùa xuân người cầm súng", "Lộc giắt đầy trên lưng", "Mùa xuân người ra đồng", "Lộc trải dài nương mạ", "Tất cả như hối hả", "Tất cả như xôn xao…"]
+    - ["Đất nước bốn ngàn năm", "Vất vả và gian lao", "Đất nước như vì sao", "Cứ đi lên phía trước"]
+    - ["Ta làm con chim hót", "Ta làm một cành hoa", "Ta nhập vào hòa ca", "Một nốt trầm xao xuyến"]
+    - ["Một mùa xuân nho nhỏ", "Lặng lẽ dâng cho đời", "Dù là tuổi hai mươi", "Dù là khi tóc bạc"]
+    - ["Mùa xuân — ta xin hát", "Câu Nam ai, Nam bình", "Nước non ngàn dặm mình", "Nước non ngàn dặm tình", "Nhịp phách tiền đất Huế."]
+
+# Each question owns: the exam text, its tier, the full worked answer, the
+# marking walk-through, the reference poem link, and the traps to avoid.
+# `scripts/expand_exam.py` turns this into content/scenes/*.yaml.
+questions:
+  - qno: 1
+    tier: biet
+    marks: "0,5"
+    question: "Xác định thể thơ của văn bản trên."
+    answer: >
+      Văn bản được viết theo thể thơ năm chữ — còn gọi là ngũ ngôn hiện đại. Toàn bộ sáu khổ
+      đều được cấu tạo từ những dòng thơ năm chữ, không bị ràng buộc bởi niêm luật chặt chẽ
+      của Đường luật như thơ ngũ ngôn cổ điển.
+    steps:
+      - "Đếm số chữ ở dòng đầu: Mọc giữa dòng sông xanh → năm chữ."
+      - "Kiểm tra hai khổ tiếp theo: khổ 2 và khổ 3 cũng năm chữ mỗi dòng."
+      - "Đối chiếu toàn bài: sáu khổ, ba mươi sáu dòng, tất cả đều năm chữ."
+      - "Gọi tên đúng: thơ năm chữ / ngũ ngôn hiện đại. Ghi một trong hai cách đều đủ điểm."
+    traps:
+      - "Thấy sáu dòng mỗi khổ liền gọi là thơ lục bát — lục bát là câu sáu, câu tám."
+      - "Thấy có vần liền gọi là thơ Đường luật — Đường luật là bảy chữ, tám câu, bố cục đề-thực-luận-kết."
+    rubric:
+      "Nêu đúng thể thơ năm chữ: 0,5 điểm. Nêu năm chữ mà không giải thích vẫn đạt điểm tối đa; \
+       nêu sai thể thơ: 0 điểm."
+    link: "Bài 2 — Vẻ đẹp của thơ ca: các bài thơ năm chữ cùng thời (Đồng chí, Đoàn thuyền đánh cá) giúp so sánh nhịp điệu."
+
+  - qno: 2
+    tier: biet
+    marks: "0,5"
+    question: "Chỉ ra nhân vật trữ tình (chủ thể trữ tình) và đối tượng trữ tình trong bài thơ."
+    answer: >
+      Nhân vật trữ tình — tức chủ thể trữ tình — là nhà thơ Thanh Hải, hiện diện trực tiếp qua
+      đại từ “tôi” ở khổ thứ nhất và “ta” ở các khổ sau. Đối tượng trữ tình là mùa xuân: mùa xuân
+      của thiên nhiên xứ Huế, mùa xuân của đất nước bốn ngàn năm, và cuối cùng là khát vọng dâng
+      hiến một mùa xuân nho nhỏ cho cuộc đời.
+    steps:
+      - "Tìm đại từ nhân xưng: “tôi đưa tay tôi hứng”, “ta làm con chim hót”, “mùa xuân ta xin hát”."
+      - "Xác định cái tôi ấy là ai: Thanh Hải, người con xứ Huế, viết bài thơ trên giường bệnh."
+      - "Xác định điều được nói tới: mùa xuân thiên nhiên → đất nước → con người → khát vọng dâng hiến."
+      - "Phân biệt hai khái niệm: chủ thể là NGƯỜI NÓI, đối tượng là ĐIỀU ĐƯỢC NÓI TỚI."
+    traps:
+      - "Nhầm đối tượng trữ tình với nhân vật trữ tình — đây là lỗi mất điểm phổ biến nhất."
+      - "Chỉ ghi “mùa xuân” mà bỏ hai lớp đất nước và khát vọng dâng hiến."
+    rubric:
+      "Chỉ đúng nhân vật trữ tình: 0,25 điểm. Chỉ đúng đối tượng trữ tình: 0,25 điểm. \
+       Thiếu dẫn chứng có thể bị trừ 0,1–0,2 điểm tùy giám khảo."
+    link: "Bài 2 — Vẻ đẹp của thơ ca: so sánh cái tôi trữ tình trong Mùa xuân nho nhỏ với cái tôi trong Đây thôn Vĩ Dạ."
