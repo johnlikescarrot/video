@@ -1,0 +1,51 @@
+name: Tests
+
+on:
+  push:
+    branches: ['arena/**', 'main']
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Install deps
+        run: python -m pip install -q --upgrade pip && python -m pip install -q Pillow pyyaml numpy pytest
+
+      # Both pipelines live in this repo, so the whole suite runs under pytest
+      # (it also collects the unittest-style contract tests in test_pipeline.py).
+      - name: Unit tests
+        run: python -m pytest tests -q
+
+      - name: Validate workflows
+        run: |
+          python - <<'PY'
+          import glob, yaml
+          for f in sorted(glob.glob(".github/workflows/*.yml")):
+              yaml.safe_load(open(f, encoding="utf-8"))
+              print("ok", f)
+          PY
+
+      - name: Check narration length target
+        run: |
+          python - <<'PY'
+          import sys
+          sys.path.insert(0, ".")
+          from scripts.videokit.timeline import build_slides
+          slides = build_slides()
+          chars = sum(len(s.narration) for s in slides)
+          print(f"{len(slides)} slides · {chars:,} characters · "
+                f"~{chars/13.4/60:.1f} min at 13.4 chars/s")
+          assert chars / 13.4 > 90 * 60, "narration is shorter than 90 minutes"
+          PY

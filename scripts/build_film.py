@@ -29,7 +29,7 @@ CHAPTERS = ["c01", "c02", "c03", "c04", "c05", "c06", "c07", "c08", "c09"]
 
 
 def load_exam():
-    spec = importlib.util.spec_from_file_location("exam", ROOT / "content" / "exam.py")
+    spec = importlib.util.spec_from_file_location("exam", ROOT / "content" / "exam_obj.py")
     mod = importlib.util.module_from_spec(spec)
     spec.loader.exec_module(mod)
     return mod

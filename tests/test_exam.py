@@ -12,7 +12,13 @@ sys.path.insert(0, str(ROOT))
 
 
 def load_exam():
-    spec = importlib.util.spec_from_file_location("exam", ROOT / "content" / "exam.py")
+    """Load the object-style corpus used by scripts/render_video.py.
+
+    content/exam.py stays canonical (verbatim 11-question paper for the main
+    film); content/exam_obj.py keeps the dict-of-dicts shape this renderer
+    expects, derived from the same poem.
+    """
+    spec = importlib.util.spec_from_file_location("exam_obj", ROOT / "content" / "exam_obj.py")
     mod = importlib.util.module_from_spec(spec)
     spec.loader.exec_module(mod)
     return mod

@@ -1,13 +1,11 @@
-build/
+# build outputs
+work/
 dist/
-.cache/
-*.tmp
-*.log
+*.mp4
+*.wav
+*.mp3
+*.part
+
 __pycache__/
 *.pyc
-*.mp3
-*.mp4
-*.png
-!assets/**/*.png
-!video/**/*.png
-.venv/
+.DS_Store
