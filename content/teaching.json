@@ -1,0 +1,412 @@
+{
+ "1": {
+  "open": "Câu một là câu mở màn, và cũng là câu dễ lấy điểm nhất trong đề. Đề hỏi hai việc: gọi tên thể thơ, và nêu một căn cứ hình thức.",
+  "approach": [
+   [
+    "Đếm chữ",
+    "Chọn một dòng bất kỳ, đếm số chữ. Bài thơ này có dòng sáu chữ và dòng tám chữ xen kẽ, mỗi khổ hai dòng."
+   ],
+   [
+    "Xem khổ",
+    "Mỗi khổ hai dòng, năm khổ liên tiếp. Đây là dấu hiệu của thơ ngắn hiện đại, không phải lục bát truyền thống."
+   ],
+   [
+    "Nghe vần",
+    "Tiếng cuối dòng tám hiệp vần: ngà, ngày, nhà, sa, ngàn, lòng. Vần chân tạo nhạc điệu êm."
+   ],
+   [
+    "Viết hai câu",
+    "Câu một gọi tên thể thơ, câu hai nêu căn cứ. Không cần dài hơn, vì đây là câu nửa điểm."
+   ]
+  ],
+  "deep": [
+   "**Vì sao phải nêu căn cứ?** Thang chấm của câu nhận biết thường chia thành hai phần: gọi tên đúng, và chứng minh bằng dấu hiệu hình thức. Nếu chỉ ghi “thơ bảy chữ” mà không có căn cứ, em có thể chỉ được nửa số điểm của câu, tức là một phần tư điểm toàn bài, nhưng mất đi sự chắc chắn.",
+   "**Căn cứ nào là an toàn nhất?** Số chữ trong dòng là căn cứ dễ thấy và khó tranh cãi nhất. Sau đó là số dòng trong khổ, cách ngắt nhịp, và vần chân. Em chỉ cần chọn một, nhưng nêu được hai thì câu trả lời càng thuyết phục.",
+   "**Một câu trả lời mẫu đủ điểm:** “Bài thơ được viết theo thể thơ bảy chữ. Căn cứ: mỗi dòng thường bảy chữ, ngắt nhịp bốn ba, và tiếng cuối dòng tám hiệp vần với nhau (ngà – hoa, ngày – mây).” Chỉ hai câu, nhưng đủ cả tên thể thơ và căn cứ.",
+   "**Cách trình bày trên giấy thi.** Hãy viết câu trả lời bắt đầu bằng chữ “Thể thơ”, không cần chép lại đề. Sau khi gọi tên thể thơ, xuống dòng và viết “Căn cứ:” rồi liệt kê ngắn. Cách trình bày này giúp người chấm thấy ngay hai ý mà đề yêu cầu, và giúp em tự kiểm tra xem đã đủ hai phần chưa.",
+   "**Lỗi trình bày thường gặp.** Nhiều bạn viết một đoạn văn dài ba bốn dòng, trong đó tên thể thơ nằm lẫn giữa câu. Người chấm phải đọc hết mới thấy ý, và dễ bỏ sót. Với câu nửa điểm, gọn và rõ ràng luôn tốt hơn dài và rối.",
+   "**Luyện phản xạ.** Hãy mở ba bài thơ bất kỳ trong sách Ngữ văn 10 và gọi tên thể thơ của từng bài trong ba mươi giây. Làm ba lần mỗi ngày trong một tuần, các em sẽ không còn phải suy nghĩ lâu khi gặp câu này trong đề.",
+   "Ghi nhớ nhanh. Thơ bảy chữ: bảy chữ mỗi dòng, ngắt nhịp bốn ba. Thơ sáu chữ: sáu chữ mỗi dòng. Thơ tám chữ: tám chữ mỗi dòng. Lục bát: sáu trên, tám dưới. Tự do: số chữ không đều. Năm dòng này là đủ để gọi tên hầu hết bài thơ trong chương trình.",
+   "Cách tự kiểm tra. Sau khi viết, hãy đọc câu trả lời của mình và hỏi: người chấm có thấy tên thể thơ trong ba giây đầu không? Nếu không, hãy viết lại cho gọn hơn."
+  ],
+  "practice": {
+   "seconds": 90,
+   "title": "Tự gọi tên thể thơ",
+   "hint": "Viết hai câu: tên thể thơ và một căn cứ hình thức. Sau đó đọc lại, gạch chân từ ngữ làm căn cứ.",
+   "narration": "Phòng luyện tập cho câu một. Các em hãy viết hai câu: một câu gọi tên thể thơ, một câu nêu căn cứ hình thức. Đồng hồ đếm ngược chín mươi giây. Khi hết giờ, hãy so với đáp án gợi ý ngay sau đây."
+  }
+ },
+ "2": {
+  "open": "Câu hai kiểm tra một khái niệm nền: nhân vật trữ tình và đối tượng trữ tình. Đây là câu hỏi thuật ngữ, nên câu trả lời cần chính xác, ngắn gọn.",
+  "approach": [
+   [
+    "Tìm người nói",
+    "Những từ “con nghe”, “xin gìn” cho thấy người đang bộc lộ cảm xúc là người con."
+   ],
+   [
+    "Tìm người được nói tới",
+    "Hình ảnh “mẹ hong một nhánh hương hoa”, “bàn tay thơm đất” cho thấy đối tượng là người mẹ."
+   ],
+   [
+    "Mở rộng đối tượng",
+    "Ngoài người mẹ, bài thơ còn hướng tới không gian quê nhà: bậc thềm, ngõ nhỏ, cây trước nhà."
+   ],
+   [
+    "Viết hai vế",
+    "Mỗi vế một câu, mỗi câu kèm một từ ngữ làm căn cứ. Không phân tích thêm."
+   ]
+  ],
+  "deep": [
+   "**Phân biệt nhân vật trữ tình với tác giả.** Tác giả là người sáng tác ngoài đời; nhân vật trữ tình là hình tượng người nói trong bài thơ. Có khi hai người trùng nhau, nhưng khi làm bài, em chỉ được nói về hình tượng trong văn bản, trừ khi đề hỏi về tác giả.",
+   "**Phân biệt nhân vật trữ tình với nhân vật trong thơ.** Người mẹ trong bài thơ là đối tượng được hướng tới, được nhớ, được nâng niu; người con là người đang cảm nhận và bộc lộ. Nếu đảo hai vai, câu trả lời sẽ sai dù vẫn nhắc đúng nhân vật.",
+   "**Mẹo ghi nhớ:** nhân vật trữ tình là chủ thể của động từ cảm xúc, đối tượng trữ tình là bổ ngữ của động từ ấy. Con nghe ai, con thương ai, con xin giữ điều gì cho ai — người ở vị trí “ai” chính là đối tượng trữ tình.",
+   "**Cách ghi nhớ hai thuật ngữ.** Hãy nhớ theo câu hỏi: ai nói, và nói với ai. Người nói là nhân vật trữ tình; người được nói tới là đối tượng trữ tình. Trong bài thơ này, người con đang nói, người mẹ và quê nhà là người được nói tới.",
+   "**Vì sao câu này chỉ nửa điểm mà vẫn đáng học kỹ?** Vì thuật ngữ nhân vật trữ tình sẽ xuất hiện lại trong các câu thông hiểu. Nếu em hiểu sai vai trò của chủ thể và đối tượng, phần phân tích tình cảm phía sau sẽ bị lệch theo. Một khái niệm đúng từ đầu tiết kiệm rất nhiều thời gian về sau.",
+   "**Bài tập nhỏ.** Đọc lại bài thơ và thay chữ “con” bằng “em”. Câu thơ vẫn đúng ngữ pháp, nhưng sắc thái thay đổi: “em” gần gũi hơn, “con” mang tính gia đình rõ hơn. Chú ý những thay đổi nhỏ như thế sẽ giúp em phân tích giọng điệu tốt hơn.",
+   "Vì sao đề hay hỏi câu này? Vì nhân vật trữ tình là chìa khóa để hiểu toàn bài. Biết ai đang nói, em biết giọng điệu, biết góc nhìn, biết vì sao tác giả chọn những hình ảnh ấy. Câu hỏi tưởng nhỏ nhưng mở ra cả bài.",
+   "Cách viết trong hai dòng. Dòng một: “Nhân vật trữ tình là người con, thể hiện qua các từ ngữ con nghe, xin gìn.” Dòng hai: “Đối tượng trữ tình là người mẹ và không gian quê nhà, thể hiện qua hình ảnh bàn tay thơm đất, bậc thềm, ngõ nhỏ.”"
+  ],
+  "practice": {
+   "seconds": 75,
+   "title": "Xác định hai vai trò",
+   "hint": "Viết theo mẫu: “Nhân vật trữ tình là… vì…; đối tượng trữ tình là… vì…”.",
+   "narration": "Phòng luyện tập cho câu hai. Viết theo mẫu: nhân vật trữ tình là ai, vì căn cứ nào; đối tượng trữ tình là ai, vì căn cứ nào. Các em có bảy mươi lăm giây."
+  }
+ },
+ "3": {
+  "open": "Câu ba yêu cầu chỉ ra hai hình ảnh gợi tả thiên nhiên sau cơn mưa. Đây là câu đọc kỹ văn bản, không cần phân tích.",
+  "approach": [
+   [
+    "Khoanh vùng thiên nhiên",
+    "Gạch dưới mọi từ chỉ sự vật tự nhiên: mưa, mầm non, giọt, trời, mây, nắng, cây, phù sa."
+   ],
+   [
+    "Chọn hai hình ảnh rõ nhất",
+    "“Mầm non nghiêng giọt, trời lên sắc ngà” và “Tiếng chim khâu nắng vào cây trước nhà” là hai hình ảnh đậm chất tạo hình."
+   ],
+   [
+    "Chép nguyên văn",
+    "Đặt hình ảnh trong ngoặc kép, chép đúng dấu câu. Người chấm đối chiếu với văn bản, nên sai một chữ cũng dễ mất điểm."
+   ],
+   [
+    "Thêm nửa câu nhận xét",
+    "Mỗi hình ảnh kèm một cụm từ ngắn về vẻ đẹp: tươi mới, trong trẻo, ấm áp."
+   ]
+  ],
+  "deep": [
+   "**Vì sao phải chép nguyên văn?** Câu hỏi đọc hiểu yêu cầu bám sát ngữ liệu. Khi em chép đúng, người chấm thấy ngay em đã đọc văn bản. Khi em kể lại bằng lời của mình, người chấm phải suy đoán, và suy đoán thì không bao giờ được điểm tối đa.",
+   "**Đừng chép cả khổ thơ.** Chép hai dòng cho một hình ảnh sẽ khiến câu trả lời dài gấp đôi mà không thêm ý. Hãy chọn đúng cụm từ chứa hình ảnh, thường chỉ bốn đến tám chữ.",
+   "**Một mẹo nhỏ khi đi thi:** trước khi viết, hãy đánh số các hình ảnh trong đầu và chọn hai hình ảnh khác nhóm nhau, một hình ảnh thị giác và một hình ảnh thính giác. Câu trả lời sẽ phong phú hơn mà vẫn ngắn.",
+   "**Cách chọn hình ảnh cho an toàn.** Nếu đề yêu cầu hai hình ảnh, hãy chọn hai hình ảnh thuộc hai giác quan khác nhau: một hình ảnh nhìn thấy, một hình ảnh nghe thấy. Cách này giúp câu trả lời không bị trùng ý và thể hiện em đọc được nhiều lớp của văn bản.",
+   "**Đừng nhầm hình ảnh với chi tiết.** Chi tiết là một yếu tố cụ thể trong văn bản; hình ảnh là chi tiết đã được ngôn từ làm cho có sức gợi. “Bậc thềm” là chi tiết; “bậc thềm còn đọng phù sa” là hình ảnh, vì nó gợi màu đất, gợi dấu chân, gợi mùa mưa.",
+   "**Mẹo đếm chữ khi chép.** Sau khi chép, hãy đọc lại và đếm xem cụm từ có quá mười hai chữ không. Nếu quá, em đang chép cả câu chứ không chép hình ảnh. Hãy cắt bớt để giữ đúng phần cốt lõi.",
+   "Cách ghi điểm tối đa. Nêu đủ hai hình ảnh, mỗi hình ảnh kèm một cụm từ nhận xét. Không cần phân tích, không cần cảm nhận dài. Câu nửa điểm chỉ cần đúng và đủ.",
+   "Bài tập mở rộng. Hãy tìm thêm ba hình ảnh thiên nhiên khác trong bài và ghi ra giấy nháp. Khi đã có sẵn danh sách, em sẽ chọn được hình ảnh tốt nhất cho câu trả lời."
+  ],
+  "practice": {
+   "seconds": 75,
+   "title": "Chép đúng hai hình ảnh",
+   "hint": "Mỗi hình ảnh một dòng, nguyên văn trong ngoặc kép, kèm một cụm từ nhận xét.",
+   "narration": "Phòng luyện tập cho câu ba. Chép hai hình ảnh thiên nhiên, mỗi hình ảnh một dòng, nhớ đặt trong ngoặc kép và thêm một cụm từ nhận xét ngắn. Các em có bảy mươi lăm giây."
+  }
+ },
+ "4": {
+  "open": "Câu bốn hỏi về một từ ngữ hoặc hình ảnh thể hiện trực tiếp tình cảm của người con. Điểm mấu chốt nằm ở chữ “trực tiếp”.",
+  "approach": [
+   [
+    "Đọc lại các câu có chủ thể “con”",
+    "“Con nghe ngõ nhỏ đầy mây” và “Xin gìn một hạt bình an trong lòng” là hai câu trực tiếp bộc lộ cảm xúc."
+   ],
+   [
+    "Chọn từ ngữ mạnh nhất",
+    "Động từ “gìn” mang nghĩa giữ gìn, nâng niu, trân trọng. Đây là từ ngữ thể hiện tình cảm rõ nhất."
+   ],
+   [
+    "Giải thích ngắn",
+    "Một câu giải thích: “gìn” cho thấy người con chủ động bảo vệ điều quý giá cho mẹ và cho gia đình."
+   ],
+   [
+    "Không suy diễn xa",
+    "Chỉ phân tích từ ngữ đã chọn, không kể thêm câu chuyện ngoài văn bản."
+   ]
+  ],
+  "deep": [
+   "**“Trực tiếp” nghĩa là gì?** Đề phân biệt hai cách thể hiện tình cảm: trực tiếp, khi nhân vật nói ra hoặc làm một hành động bộc lộ cảm xúc; và gián tiếp, khi tình cảm chỉ được gợi qua cảnh vật. Từ “gìn” là hành động nên thuộc nhóm trực tiếp.",
+   "**Vì sao không chọn “mẹ hong một nhánh hương hoa”?** Vì đó là hành động của người mẹ, không phải tình cảm của người con. Đề hỏi tình cảm của ai thì câu trả lời phải lấy từ phía người đó.",
+   "**Cách viết an toàn:** nêu từ ngữ, nói nghĩa của từ, rồi nối nghĩa ấy với tình cảm cụ thể. Ba bước này chỉ cần hai câu, và đủ cho câu nửa điểm.",
+   "**Phân biệt trực tiếp và gián tiếp bằng ví dụ.** “Mẹ hong một nhánh hương hoa” là hình ảnh gián tiếp: tình cảm của mẹ với con chỉ được gợi qua hành động. “Xin gìn một hạt bình an trong lòng” là trực tiếp: người con nói ra mong muốn của mình. Đề hỏi trực tiếp thì câu trả lời phải lấy từ nhóm thứ hai.",
+   "**Vì sao chọn động từ thay vì chọn danh từ?** Danh từ như “hạt bình an” chỉ là vật được giữ; động từ “gìn” mới là hành động thể hiện tình cảm. Khi phân tích tình cảm, động từ và tính từ thường là điểm tựa chắc hơn danh từ.",
+   "**Cách mở rộng câu trả lời mà không lan man.** Sau khi nêu từ ngữ và nghĩa của nó, em có thể thêm một câu nói về hệ quả: nhờ hành động ấy, người con giữ được sự bình yên cho mẹ và cho chính mình. Một câu, không hơn.",
+   "Cách kiểm tra đáp án của mình. Hỏi: từ ngữ em chọn là của ai? Nếu là của người con, đúng hướng. Hỏi tiếp: từ ngữ ấy có phải hành động hoặc lời nói không? Nếu có, đó là biểu hiện trực tiếp.",
+   "Một từ ngữ, nhiều cách lí giải. Cùng một từ “gìn”, có bạn nói về sự trân trọng, có bạn nói về nỗi lo mất điều quý. Cả hai đều đúng, miễn là lí giải bám vào nghĩa của từ và vào mạch cảm xúc của bài."
+  ],
+  "practice": {
+   "seconds": 75,
+   "title": "Chọn và giải thích một từ ngữ",
+   "hint": "Viết hai câu: nêu từ ngữ, giải thích vì sao từ ngữ ấy thể hiện tình cảm của người con.",
+   "narration": "Phòng luyện tập cho câu bốn. Nêu một từ ngữ hoặc hình ảnh, rồi giải thích trong một câu vì sao nó thể hiện trực tiếp tình cảm của người con. Các em có bảy mươi lăm giây."
+  }
+ },
+ "5": {
+  "open": "Câu năm là câu về biện pháp tu từ, dạng câu xuất hiện gần như chắc chắn trong mọi đề đọc hiểu thơ. Câu thơ được chọn là “Tiếng chim khâu nắng vào cây trước nhà”.",
+  "approach": [
+   [
+    "Gọi tên",
+    "“Khâu” là hành động của con người được gán cho tiếng chim — đây là nhân hóa. Đồng thời có ẩn dụ chuyển đổi cảm giác."
+   ],
+   [
+    "Chỉ dấu hiệu",
+    "Dấu hiệu là từ “khâu” đứng sau chủ thể “tiếng chim”, và “nắng” được xem như vật liệu để khâu."
+   ],
+   [
+    "Nói tác dụng",
+    "Một câu: làm cho âm thanh và ánh nắng trở nên hữu hình, gợi không gian làng quê ấm áp, có bàn tay con người."
+   ],
+   [
+    "Kiểm tra lại",
+    "Câu trả lời có đủ tên biện pháp, dấu hiệu, tác dụng chưa? Nếu thiếu tác dụng, hãy viết thêm một câu."
+   ]
+  ],
+  "deep": [
+   "**Vì sao “khâu” không phải so sánh?** So sánh cần từ so sánh như “như”, “tựa”, “là”, hoặc cấu trúc A là B. Ở đây không có từ so sánh, mà có một hành động của người được gán cho vật, nên gọi là nhân hóa.",
+   "**Vì sao có thể gọi thêm ẩn dụ chuyển đổi cảm giác?** Vì tiếng chim là âm thanh, thuộc thính giác, nhưng được miêu tả bằng “khâu”, một hành động của xúc giác và thị giác. Cảm giác này chuyển sang cảm giác khác, tạo nên hình ảnh giàu sức gợi.",
+   "**Cách ghi điểm cao:** nêu nhân hóa là chính, sau đó thêm “có thể thấy thêm ẩn dụ chuyển đổi cảm giác” như một ý mở rộng. Người chấm sẽ thấy em hiểu sâu, mà câu trả lời vẫn gọn và đúng trọng tâm.",
+   "**Bốn biện pháp và dấu hiệu nhận biết.** So sánh: có từ như, tựa, là. Nhân hóa: sự vật nhận hành động hoặc tính cách của người. Ẩn dụ: gọi tên A bằng tên B mà không nói ra. Điệp ngữ: một từ hoặc một cấu trúc lặp lại có chủ đích. Nắm bốn dấu hiệu này là đủ cho hầu hết đề đọc hiểu thơ.",
+   "**Vì sao câu trả lời cần tác dụng?** Đề hỏi “chỉ ra biện pháp tu từ” nhưng người chấm luôn muốn thấy em hiểu biện pháp ấy làm gì. Một câu nói tác dụng ngắn sẽ nâng câu trả lời từ mức đủ lên mức tốt, và chỉ mất thêm mười giây.",
+   "**Bài tập nhận diện nhanh.** Mở một bài thơ, gạch dưới mọi từ chỉ hành động của con người. Những từ nào đứng sau một sự vật không phải con người thì gần như chắc chắn là nhân hóa. Đây là cách nhận diện nhanh nhất khi làm bài thi.",
+   "Cách viết trong ba câu. Câu một gọi tên biện pháp. Câu hai chỉ dấu hiệu bằng cách trích từ ngữ. Câu ba nói tác dụng với hình ảnh và cảm xúc. Ba câu, đủ điểm, không lan man.",
+   "Vì sao nên học thuộc tên biện pháp? Vì khi gọi sai tên, toàn bộ phần phân tích phía sau có thể bị đánh giá là không chính xác. Tên biện pháp là nền móng; hãy học thuộc như học bảng cửu chương."
+  ],
+  "practice": {
+   "seconds": 90,
+   "title": "Phân tích một câu thơ",
+   "hint": "Viết theo bốn bước: gọi tên — chỉ dấu hiệu — tác dụng với hình ảnh — tác dụng với cảm xúc.",
+   "narration": "Phòng luyện tập cho câu năm. Viết một đoạn ngắn theo bốn bước: gọi tên biện pháp, chỉ ra dấu hiệu, nói tác dụng với hình ảnh, và nói tác dụng với cảm xúc. Các em có chín mươi giây."
+  }
+ },
+ "6": {
+  "open": "Câu sáu yêu cầu nhận xét cách gieo vần trong một khổ thơ em chọn. Đây là câu cho phép em chủ động chọn ngữ liệu, nên hãy chọn khổ em thấy rõ vần nhất.",
+  "approach": [
+   [
+    "Chọn khổ",
+    "Khổ thứ nhất có cặp vần “ngà – hoa”; khổ thứ hai có “ngày – mây”; khổ thứ ba có “nhà – sa”."
+   ],
+   [
+    "Gạch tiếng vần",
+    "Gạch chân tiếng cuối của hai dòng, ghi rõ cặp vần ngay trong ngoặc."
+   ],
+   [
+    "Gọi kiểu vần",
+    "Đây là vần chân, gieo ở tiếng cuối dòng; có cặp vần cách, có cặp vần liền tùy khổ."
+   ],
+   [
+    "Nhận xét hiệu quả",
+    "Một câu: vần tạo nhạc điệu êm, gắn kết hai dòng, góp phần thể hiện cảm xúc trầm lắng."
+   ]
+  ],
+  "deep": [
+   "**Vần chân và vần lưng khác nhau thế nào?** Vần chân gieo ở tiếng cuối dòng, tạo sự kết thúc và liên kết giữa các dòng. Vần lưng gieo ở giữa dòng, tạo nhịp bên trong câu thơ. Bài thơ này dùng vần chân là chủ yếu.",
+   "**Vần cách và vần liền khác nhau thế nào?** Vần liền là hai dòng kề nhau hiệp vần; vần cách là hai dòng không kề nhau hiệp vần. Khi nhận xét, em có thể nói bài thơ phối hợp cả hai kiểu, tạo nhạc điệu vừa liền mạch vừa có khoảng lặng.",
+   "**Lưu ý về cách trình bày:** nêu khổ được chọn trước, rồi mới chỉ ra vần. Nếu chỉ nêu vần mà không nói khổ nào, người chấm không đối chiếu được, và câu trả lời sẽ bị coi là thiếu căn cứ.",
+   "**Cách gọi tên vần cho chính xác.** Vần chân gieo ở tiếng cuối dòng; vần lưng gieo ở giữa dòng. Nếu hai dòng kề nhau hiệp vần, đó là vần liền; nếu cách một dòng, đó là vần cách. Nêu đúng thuật ngữ giúp câu trả lời có căn cứ khoa học, không chỉ là cảm nhận.",
+   "**Nhận xét hiệu quả thế nào cho hay?** Đừng chỉ nói “tạo nhạc điệu”. Hãy nói cụ thể: vần êm góp phần làm giọng thơ trầm, chậm, phù hợp với cảm xúc nhớ thương và nâng niu. Một câu nhận xét gắn với nội dung sẽ luôn được đánh giá cao hơn một câu nhận xét chung.",
+   "**Lưu ý khi chọn khổ.** Chọn khổ có cặp vần rõ nhất, thường là khổ có hai tiếng cuối cùng vần với nhau. Đừng chọn khổ có vần quá mờ, vì em sẽ khó chỉ ra dấu hiệu và dễ bị mất điểm.",
+   "Cách viết trong ba câu. Câu một nêu khổ được chọn. Câu hai chỉ ra hai tiếng hiệp vần. Câu ba nhận xét về kiểu vần và hiệu quả. Ba câu, đủ ý, đúng yêu cầu.",
+   "Một mẹo nghe vần. Đọc to hai dòng cuối của khổ. Nếu hai tiếng cuối nghe gần nhau, đó là vần. Tai người Việt nhận ra vần rất nhanh, nên đừng chỉ nhìn, hãy đọc thành tiếng."
+  ],
+  "practice": {
+   "seconds": 90,
+   "title": "Nhận xét một khổ thơ",
+   "hint": "Chọn một khổ, chép hai tiếng hiệp vần, gọi kiểu vần, rồi nhận xét hiệu quả trong một câu.",
+   "narration": "Phòng luyện tập cho câu sáu. Chọn một khổ thơ, chép hai tiếng hiệp vần, gọi tên kiểu vần, và nhận xét hiệu quả trong một câu. Các em có chín mươi giây."
+  }
+ },
+ "7": {
+  "open": "Câu bảy mở đầu nhóm câu thông hiểu. Yêu cầu không còn là chỉ ra, mà là phân tích tác dụng của hình ảnh nhân hóa với hai đối tượng: không gian và cảm xúc.",
+  "approach": [
+   [
+    "Tách hai vế",
+    "Đề nêu rõ hai vế: tác dụng với không gian và tác dụng với cảm xúc. Bài làm phải có đủ cả hai."
+   ],
+   [
+    "Phân tích hình ảnh",
+    "Tiếng chim như bàn tay khâu ánh nắng vào cây; không gian sau mưa hiện lên thành từng mảng nắng được kết lại."
+   ],
+   [
+    "Nói cảm xúc",
+    "Cảnh vật có hồn khiến người đọc cảm thấy bình yên, gần gũi, yêu mến cuộc sống thường ngày."
+   ],
+   [
+    "Khép lại bằng đánh giá",
+    "Một câu khẳng định vẻ đẹp của hình ảnh: táo bạo mà tinh tế, gợi được cả cảnh lẫn tình."
+   ]
+  ],
+  "deep": [
+   "**Vì sao câu này khó hơn câu năm?** Câu năm chỉ yêu cầu gọi tên và chỉ dấu hiệu. Câu bảy yêu cầu đi sâu vào tác dụng, và tác dụng phải được nói thành hai lớp: lớp hình ảnh và lớp cảm xúc. Đây là điểm khác nhau giữa mức nhận biết và mức thông hiểu.",
+   "**Cách viết tránh lan man:** mỗi vế một đoạn ngắn, mỗi đoạn hai đến ba câu. Đoạn thứ nhất nói hình ảnh ấy tái hiện không gian thế nào. Đoạn thứ hai nói hình ảnh ấy đánh thức cảm xúc gì. Câu kết đánh giá ngắn.",
+   "**Một mẫu câu hiệu quả:** “Hình ảnh nhân hóa khiến ánh nắng sau mưa không còn là một khối sáng vô định mà trở thành những đường chỉ được khâu lại, nhờ đó không gian làng quê hiện lên ấm áp và có bàn tay con người. Cách nói ấy cũng cho thấy cái nhìn trìu mến của người con với quê nhà.”",
+   "**Vì sao đề yêu cầu hai vế?** Vì một hình ảnh thơ hay luôn tác động cùng lúc lên cảnh và lòng người. Người ra đề muốn kiểm tra xem em có nhận ra cả hai lớp ấy không. Trả lời đủ hai vế là cách chắc chắn nhất để không mất điểm.",
+   "**Cách tránh lặp ý.** Hãy viết vế thứ nhất về cái được nhìn thấy, vế thứ hai về cái được cảm thấy. Nếu em thấy hai vế giống nhau, nghĩa là em đang nói cùng một điều hai lần. Hãy đổi góc nhìn, từ cảnh vật sang con người.",
+   "**Một lỗi rất phổ biến.** Nhiều bạn phân tích rất hay phần không gian rồi kết thúc bằng câu “làm cho bài thơ hay hơn”. Đó không phải là tác dụng với cảm xúc. Hãy nói rõ cảm xúc nào: bình yên, gần gũi, biết ơn, yêu mến.",
+   "Cách viết trong bốn câu. Câu một nêu hình ảnh và biện pháp. Câu hai nói tác dụng với không gian. Câu ba nói tác dụng với cảm xúc. Câu bốn đánh giá ngắn. Bốn câu này đủ cho câu nửa điểm, và cũng là khung cho câu một điểm.",
+   "Vì sao không nên viết quá dài? Vì câu này chỉ nửa điểm. Viết tám câu cho một câu nửa điểm là mất thời gian của bài viết bốn điểm. Hãy giữ tỉ lệ: câu càng ít điểm, câu trả lời càng gọn."
+  ],
+  "practice": {
+   "seconds": 150,
+   "title": "Viết hai vế tác dụng",
+   "hint": "Đoạn một: tác dụng với không gian. Đoạn hai: tác dụng với cảm xúc. Câu kết: đánh giá ngắn.",
+   "narration": "Phòng luyện tập cho câu bảy. Viết hai đoạn ngắn: đoạn một nói tác dụng của hình ảnh với không gian, đoạn hai nói tác dụng với cảm xúc, rồi thêm một câu đánh giá. Các em có hai phút ba mươi giây."
+  }
+ },
+ "8": {
+  "open": "Câu tám hỏi về hai chi tiết: bàn tay người mẹ và bậc thềm. Đây là câu thông hiểu điển hình, đòi hỏi lí giải ý nghĩa biểu tượng chứ không chỉ kể lại.",
+  "approach": [
+   [
+    "Tách hai chi tiết",
+    "Bàn tay mẹ và bậc thềm là hai biểu tượng khác nhau, cần hai đoạn lí giải riêng."
+   ],
+   [
+    "Tìm nghĩa của bàn tay",
+    "“Bàn tay thơm đất” gợi sự tảo tần, gắn bó với lao động và với đất quê."
+   ],
+   [
+    "Tìm nghĩa của bậc thềm",
+    "“Bậc thềm còn đọng phù sa” gợi mái ấm, sự nối tiếp các thế hệ, dấu chân người đi và người về."
+   ],
+   [
+    "Khái quát",
+    "Một câu kết: bài thơ ngợi ca tình mẫu tử gắn với tình quê, nơi con người được nuôi dưỡng cả thể xác lẫn tâm hồn."
+   ]
+  ],
+  "deep": [
+   "**Vì sao không nên kể lại nội dung?** Kể lại là mô tả chuyện gì xảy ra. Lí giải là nói chi tiết ấy có nghĩa gì. Người chấm cho điểm ở phần nghĩa, không cho điểm ở phần kể. Một câu trả lời chỉ kể sẽ dừng ở mức nhận biết, không đạt mức thông hiểu.",
+   "**Cách mở rộng ý mà không lan man:** với mỗi chi tiết, nêu ba lớp: chi tiết ấy tả cái gì, chi tiết ấy gợi ai, và chi tiết ấy nói điều gì về tình cảm. Ba lớp này đủ cho một đoạn hai đến ba câu.",
+   "**Một điểm cộng nhỏ:** nếu em nối được hai chi tiết với nhau, ví dụ “bàn tay mẹ làm nên bậc thềm, bậc thềm giữ dấu chân con”, câu trả lời sẽ có chiều sâu và thể hiện khả năng khái quát.",
+   "**Cách lí giải một biểu tượng.** Ba câu hỏi: chi tiết ấy tả cái gì, chi tiết ấy gợi ai, chi tiết ấy nói điều gì về tình cảm. Trả lời ba câu hỏi này theo thứ tự là em đã có một đoạn lí giải hoàn chỉnh, không cần viết dài.",
+   "**Vì sao bậc thềm là biểu tượng mạnh?** Bậc thềm là nơi tiếp giáp giữa trong nhà và ngoài ngõ, giữa riêng tư và cộng đồng. Nó là nơi người đi xa bước xuống, cũng là nơi người trở về bước lên. Vì thế, bậc thềm thường mang nghĩa sum họp và chờ đợi.",
+   "**Cách khái quát mà không sáo rỗng.** Đừng viết “bài thơ ca ngợi tình mẫu tử thiêng liêng”. Hãy viết cụ thể: bài thơ cho thấy tình mẹ được nuôi bằng đất, bằng mưa, bằng những việc nhỏ mỗi ngày; và người con giữ gìn tình cảm ấy bằng một hạt bình an.",
+   "Cách viết trong bốn câu. Câu một nói về bàn tay mẹ. Câu hai nói về bậc thềm. Câu ba nối hai chi tiết. Câu bốn khái quát về tình cảm gia đình và quê nhà. Bốn câu, đủ ý, có chiều sâu.",
+   "Một lỗi cần tránh. Đừng biến câu trả lời thành bài phân tích cả bài thơ. Đề chỉ hỏi hai chi tiết, nên chỉ phân tích hai chi tiết. Những hình ảnh khác để dành cho câu chín."
+  ],
+  "practice": {
+   "seconds": 150,
+   "title": "Lí giải hai biểu tượng",
+   "hint": "Mỗi chi tiết một đoạn ngắn, rồi một câu khái quát về tình cảm gia đình và quê nhà.",
+   "narration": "Phòng luyện tập cho câu tám. Viết hai đoạn ngắn lí giải ý nghĩa của bàn tay mẹ và bậc thềm, rồi khái quát thành một câu về tình cảm gia đình và quê nhà. Các em có hai phút ba mươi giây."
+  }
+ },
+ "9": {
+  "open": "Câu chín là câu một điểm đầu tiên trong phần đọc hiểu. Đề yêu cầu cảm hứng chủ đạo, thông điệp, và ít nhất hai dẫn chứng cụ thể.",
+  "approach": [
+   [
+    "Nêu cảm hứng",
+    "Một câu: cảm hứng chủ đạo là tình yêu thương gia đình và sự trân trọng những điều bình dị của quê hương."
+   ],
+   [
+    "Nêu thông điệp",
+    "Một câu: hãy giữ gìn bình an, biết ơn và nâng niu những giá trị nhỏ bé trong đời sống."
+   ],
+   [
+    "Đưa hai dẫn chứng",
+    "Chọn hai chi tiết khác nhau, chép nguyên văn, mỗi dẫn chứng kèm một câu lí giải."
+   ],
+   [
+    "Kiểm tra số ý",
+    "Đếm lại: cảm hứng, thông điệp, dẫn chứng một, dẫn chứng hai. Đủ bốn ý là đủ điểm tối đa."
+   ]
+  ],
+  "deep": [
+   "**Phân biệt cảm hứng và thông điệp.** Cảm hứng là nguồn cảm xúc chi phối bài thơ, thường là tình cảm lớn: yêu thương, biết ơn, nhớ mong. Thông điệp là lời nhắn gửi người đọc, thường được nêu ở câu cuối. Cảm hứng trả lời câu hỏi bài thơ được viết bằng cảm xúc gì; thông điệp trả lời câu hỏi bài thơ muốn ta làm gì.",
+   "**Chọn dẫn chứng thế nào cho khôn ngoan?** Chọn hai dẫn chứng ở hai vị trí khác nhau, một ở giữa bài và một ở cuối bài. Như vậy, người chấm thấy em đã đọc toàn văn bản, không chỉ đọc câu kết.",
+   "**Vì sao phải lí giải dẫn chứng?** Đề ghi “lí giải bằng ít nhất hai chi tiết”, nghĩa là dẫn chứng chỉ là nguyên liệu, phần lí giải mới là câu trả lời. Một dẫn chứng không có lí giải giống như một viên gạch không có vữa.",
+   "**Cách phân biệt chủ đề, cảm hứng, thông điệp.** Chủ đề là câu trả lời cho “bài thơ viết về cái gì”. Cảm hứng là câu trả lời cho “bài thơ được viết bằng cảm xúc gì”. Thông điệp là câu trả lời cho “bài thơ muốn người đọc làm gì, nghĩ gì”. Ba câu hỏi này giúp em không lẫn các khái niệm.",
+   "**Vì sao dẫn chứng phải khác vị trí?** Hai dẫn chứng nằm gần nhau thường cùng một ý. Hai dẫn chứng ở hai vị trí khác nhau chứng minh rằng cảm hứng ấy thấm đượm toàn bài, không chỉ ở một khổ. Đây là cách lập luận thuyết phục người chấm.",
+   "**Cách viết câu lí giải dẫn chứng.** Mẫu: “Chi tiết … cho thấy … bởi vì …”. Ba chỗ trống này buộc em phải nêu dẫn chứng, nêu nhận định và nêu lí do. Chỉ ba thành phần, nhưng đủ cho một câu lí giải chắc chắn.",
+   "Cách viết trong năm câu. Câu một nêu cảm hứng. Câu hai nêu thông điệp. Câu ba dẫn chứng thứ nhất kèm lí giải. Câu bốn dẫn chứng thứ hai kèm lí giải. Câu năm khép lại bằng một đánh giá ngắn về giá trị của bài thơ.",
+   "Vì sao câu này đáng đầu tư thời gian? Vì đây là câu một điểm, và cũng là câu rèn kỹ năng viết đoạn. Kỹ năng này sẽ dùng lại trong bài viết bốn điểm. Đầu tư ở đây là đầu tư hai lần."
+  ],
+  "practice": {
+   "seconds": 180,
+   "title": "Viết trọn câu một điểm",
+   "hint": "Bốn ý: cảm hứng — thông điệp — dẫn chứng 1 kèm lí giải — dẫn chứng 2 kèm lí giải.",
+   "narration": "Phòng luyện tập cho câu chín. Viết đủ bốn ý: cảm hứng chủ đạo, thông điệp, dẫn chứng thứ nhất kèm lí giải, dẫn chứng thứ hai kèm lí giải. Các em có ba phút."
+  }
+ },
+ "10": {
+  "open": "Câu mười là câu vận dụng duy nhất trong phần đọc hiểu. Đề yêu cầu rút ra bài học, liên hệ với trải nghiệm hoặc một tác phẩm đã học, và trình bày trong khoảng năm đến bảy câu.",
+  "approach": [
+   [
+    "Câu 1 · Bài học",
+    "Nêu bài học bằng một câu khẳng định: bình an là điều nhỏ bé mình phải tự tay gìn giữ mỗi ngày."
+   ],
+   [
+    "Câu 2–4 · Lí giải",
+    "Giải thích vì sao bài học ấy có ý nghĩa với em, gắn với đời sống học sinh."
+   ],
+   [
+    "Câu 5–6 · Liên hệ",
+    "Kể một trải nghiệm ngắn hoặc nêu một tác phẩm thơ đã học trong Bài 2, chỉ rõ điểm gần gũi."
+   ],
+   [
+    "Câu 7 · Cam kết",
+    "Khép lại bằng một việc làm cụ thể, nhỏ và khả thi."
+   ]
+  ],
+  "deep": [
+   "**Vì sao giới hạn số câu lại quan trọng?** Đề ghi rõ khoảng năm đến bảy câu, nghĩa là đề kiểm tra cả khả năng tiết chế. Viết mười câu sẽ bị trừ điểm trình bày dù ý hay. Hãy đếm câu sau khi viết, và cắt những câu chỉ để làm dày đoạn văn.",
+   "**Liên hệ với tác phẩm nào?** Chọn một bài thơ trong Bài 2: Vẻ đẹp của thơ ca mà em nhớ nhất. Điều quan trọng không phải bài thơ nổi tiếng hay không, mà là em chỉ ra được điểm gần gũi với bài thơ trong đề: cùng hướng về gia đình, về quê hương, về những điều bình dị.",
+   "**Giọng điệu của câu vận dụng.** Đây là câu duy nhất em được nói “em”, được bộc lộ cảm xúc. Hãy viết như đang kể cho một người bạn nghe, chân thành và cụ thể, tránh những câu khẩu hiệu chung chung.",
+   "**Vì sao câu này dễ mất điểm dù viết hay?** Vì hai lý do: vượt số câu, và thiếu liên hệ. Đề yêu cầu khoảng năm đến bảy câu và yêu cầu liên hệ với trải nghiệm hoặc tác phẩm. Viết hay đến đâu mà thiếu một trong hai yêu cầu ấy cũng bị trừ điểm.",
+   "**Cách viết liên hệ tự nhiên.** Đừng kể một câu chuyện dài. Hãy chọn một khoảnh khắc nhỏ: một buổi chiều, một lời mẹ dặn, một lần ngồi cạnh bà. Khoảnh khắc càng cụ thể, câu văn càng thật, và người chấm càng tin.",
+   "**Cách đếm câu.** Sau khi viết, hãy dùng bút chì đánh số trước mỗi câu. Những câu nối bằng dấu phẩy không tính là câu mới. Nếu vượt bảy câu, hãy gộp hai câu gần nghĩa thành một, thay vì xoá mất một ý.",
+   "Cách viết trong bảy câu. Câu một bài học. Câu hai đến câu bốn lí giải. Câu năm đến câu sáu liên hệ. Câu bảy cam kết. Đúng bảy câu, đúng yêu cầu, không thiếu ý nào.",
+   "Vì sao phải có cam kết ở cuối? Vì cam kết biến bài học thành hành động. Một đoạn văn dừng ở nhận thức sẽ khép lại lưng chừng; một cam kết nhỏ, cụ thể, làm cho đoạn văn có đích đến."
+  ],
+  "practice": {
+   "seconds": 240,
+   "title": "Viết 5–7 câu",
+   "hint": "Đếm câu khi viết. Đủ bốn phần: bài học, lí giải, liên hệ, cam kết. Không vượt quá bảy câu.",
+   "narration": "Phòng luyện tập cho câu mười. Viết từ năm đến bảy câu, đủ bốn phần: bài học, lí giải, liên hệ, cam kết. Hãy đếm câu khi viết. Các em có bốn phút."
+  }
+ },
+ "11": {
+  "open": "Câu mười một là bài viết bốn điểm, chiếm bốn mươi phần trăm toàn bài. Đây là câu quyết định kết quả, và cũng là câu có quy trình rõ ràng nhất.",
+  "approach": [
+   [
+    "Đọc kỹ vấn đề",
+    "Vấn đề là thói quen trì hoãn việc học. Đối tượng là một người bạn cùng lớp. Mục đích là thuyết phục bạn từ bỏ thói quen ấy."
+   ],
+   [
+    "Lập dàn ý bốn luận điểm",
+    "Biểu hiện, nguyên nhân, hệ quả, giải pháp. Bốn luận điểm này là xương sống của bài viết."
+   ],
+   [
+    "Chọn giọng điệu",
+    "Cảm thông, tôn trọng, khích lệ. Tuyệt đối không trách móc, không hô hào, không áp đặt."
+   ],
+   [
+    "Viết và tự chấm",
+    "Viết theo dàn ý, rồi tự chấm theo ba tầng: biết một điểm, hiểu một điểm, vận dụng hai điểm."
+   ]
+  ],
+  "deep": [
+   "**Vì sao kiểu bài này khó hơn nghị luận thông thường?** Nghị luận thông thường chỉ cần lí lẽ đúng. Kiểu bài thuyết phục từ bỏ một thói quen còn cần giọng điệu. Người đọc phải cảm thấy được hiểu, được tôn trọng, thì mới chịu thay đổi. Vì vậy hai điểm vận dụng nằm ở giọng điệu và ở khả năng hóa giải tâm lí e ngại.",
+   "**Cách mở bài hiệu quả.** Đừng mở bằng một câu châm ngôn. Hãy mở bằng một lời nói với bạn: “Cậu thân mến, tớ viết những dòng này không phải để nhắc cậu về một khuyết điểm, mà vì tớ tin cậu có thể học nhẹ nhàng hơn.” Một câu như thế đã đặt đúng giọng điệu cho cả bài.",
+   "**Cách kết bài hiệu quả.** Đừng kết bằng “Vậy chúng ta hãy từ bỏ thói quen xấu”. Hãy kết bằng một việc làm cụ thể: “Vậy thì bắt đầu từ mười phút thôi. Tớ sẽ học cùng cậu, bắt đầu từ tối nay.” Lời mời cụ thể luôn mạnh hơn lời kêu gọi chung.",
+   "**Ba lỗi làm mất điểm nặng nhất.** Một, biến bài viết thành lời trách móc. Hai, nêu giải pháp chung chung như “hãy quyết tâm hơn”. Ba, kể lể trải nghiệm cá nhân mà quên lập luận. Hãy đọc lại bài và tự hỏi: người bạn của em đọc bài này có muốn thay đổi không?",
+   "**Cách dựng luận điểm cho thân bài.** Mỗi luận điểm nên có ba phần: nêu ý, giải thích, và ví dụ gần gũi. Ví dụ: trì hoãn khiến bài tập dồn lại; vì ta luôn nghĩ còn nhiều thời gian; và chuyện thức trắng đêm trước ngày kiểm tra là chuyện quen thuộc của nhiều bạn trong lớp.",
+   "**Cách viết phần giải pháp cho khả thi.** Đừng khuyên “hãy lập kế hoạch khoa học”. Hãy khuyên những việc nhỏ, đo được: mỗi tối mười lăm phút cho bài tập về nhà, đặt điện thoại ở phòng khác, học cùng một người bạn vào giờ cố định. Giải pháp càng nhỏ càng dễ làm, và càng thuyết phục.",
+   "**Cách hóa giải tâm lí e ngại của người nghe.** Người được thuyết phục thường sợ thay đổi sẽ khó. Hãy nói trước nỗi sợ ấy: “Tớ biết cậu sẽ nghĩ rằng bắt đầu thì dễ, duy trì mới khó. Nhưng mình không cần duy trì cả học kì, chỉ cần ba ngày đầu.” Cách này được gọi là dự đoán và hóa giải phản đối, và nó nằm trong thang điểm vận dụng.",
+   "**Cách kiểm tra lại bài trước khi nộp.** Đọc to bài viết một lượt. Chỗ nào em thấy ngượng miệng là chỗ cần sửa câu. Kiểm tra ba phần có đủ không, bốn luận điểm có mặt không, giọng điệu có thân mật không, và chính tả có lỗi nào không.",
+   "Cách phân bổ năm trăm chữ. Mở bài khoảng bảy mươi chữ. Bốn luận điểm thân bài, mỗi luận điểm khoảng chín mươi chữ. Kết bài khoảng bảy mươi chữ. Tổng khoảng năm trăm chữ, vừa đúng yêu cầu.",
+   "Cách viết nhanh trong phòng thi. Dành ba phút lập dàn ý ra giấy nháp, ghi bốn luận điểm và hai dẫn chứng cho mỗi luận điểm. Khi đã có dàn ý, việc viết chỉ là triển khai, và em sẽ không bị bí giữa chừng.",
+   "Dấu hiệu của một bài viết được điểm vận dụng cao. Người đọc thấy được sự hiểu biết về nguyên nhân, thấy được sự cảm thông, thấy được một giải pháp khả thi, và thấy được một giọng văn riêng. Bốn dấu hiệu này quan trọng hơn độ dài."
+  ],
+  "practice": {
+   "seconds": 420,
+   "title": "Viết mở bài và dàn ý",
+   "hint": "Viết mở bài 4–5 câu theo giọng thân mật, rồi ghi bốn luận điểm thân bài, mỗi luận điểm một dòng.",
+   "narration": "Phòng luyện tập cho câu mười một, phần thứ nhất. Viết mở bài khoảng bốn đến năm câu theo giọng thân mật, rồi ghi bốn luận điểm thân bài, mỗi luận điểm một dòng. Các em có bảy phút."
+  }
+ }
+}
