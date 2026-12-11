@@ -8,9 +8,9 @@ on:
         required: false
         default: "0"
       rate:
-        description: "edge-tts rate, ví dụ -12%"
+        description: "edge-tts rate, ví dụ -18%"
         required: false
-        default: "-12%"
+        default: "-18%"
   push:
     branches: [arena/3c0e9e42-video]
     paths:
@@ -54,7 +54,7 @@ jobs:
           IN_PREVIEW: ${{ github.event.inputs.preview }}
           IN_RATE: ${{ github.event.inputs.rate }}
         run: |
-          RATE="${IN_RATE:--12%}"
+          RATE="${IN_RATE:--18%}"
           echo "rate=$RATE" >> "$GITHUB_OUTPUT"
           if [[ -n "$IN_PREVIEW" && "$IN_PREVIEW" != "0" ]]; then
             echo "args=--preview $IN_PREVIEW --min-minutes 0" >> "$GITHUB_OUTPUT"
@@ -69,6 +69,7 @@ jobs:
           python scripts/video/build_video.py \
             ${{ steps.mode.outputs.args }} \
             --rate="${{ steps.mode.outputs.rate }}" \
+            --pad 1.6 \
             --jobs 8 \
             --output dist/de-ngu-van-10-hki-2026-2027.mp4
 
