@@ -35,6 +35,7 @@ class Slide:
     quote_meta: str = ""
     narration: str = ""
     kind: str = "content"
+    pause: float = 0.0          # seconds of deliberate silence (exam simulation)
 
     @property
     def fingerprint(self) -> str:
@@ -95,7 +96,8 @@ def parse_file(path: str) -> Section:
             title = line[3:].strip()
             kind = "content"
             for tag, k in (("!verse", "verse"), ("!cover", "cover"),
-                           ("!divider", "divider"), ("!outro", "outro")):
+                           ("!divider", "divider"), ("!outro", "outro"),
+                           ("!pause", "pause")):
                 if title.startswith(tag):
                     kind, title = k, title[len(tag):].strip()
                     break
@@ -111,6 +113,10 @@ def parse_file(path: str) -> Section:
         if line.startswith("SAY "):
             slide.narration = (slide.narration + " " + line[4:]).strip() if saying else line[4:].strip()
             saying = True
+            continue
+        if line.startswith("PAUSE "):
+            slide.pause = float(line[6:].strip())
+            saying = False
             continue
         if line.startswith("TAG "):
             slide.chips.append(line[4:].strip())
@@ -179,6 +185,8 @@ def validate(sections: list[Section]) -> list[str]:
             if len(sl.narration) < 120:
                 problems.append(f"{sec.file} :: '{sl.title}' — narration too short "
                                 f"({len(sl.narration)} chars); every slide needs >= 120.")
+            if sl.kind == "pause" and sl.pause < 60:
+                problems.append(f"{sec.file} :: '{sl.title}' — pause slide shorter than 60s")
             if len(sl.narration) > 1400:
                 problems.append(f"{sec.file} :: '{sl.title}' — narration very long "
                                 f"({len(sl.narration)} chars); split the slide.")

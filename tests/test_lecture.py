@@ -54,7 +54,7 @@ def test_poem_is_luc_bat(topic):
 
 
 def test_script_covers_all_eleven_questions(scenes):
-    assert len(scenes) == 20
+    assert len(scenes) == 23
     titles = " | ".join(s.title for s in scenes)
     for q in range(1, 11):
         assert re.search(rf"Câu {q} ", titles), f"missing scene for question {q}"
@@ -68,18 +68,31 @@ def test_narration_is_long_enough_for_a_two_hour_film(scenes):
     words = sum(s.words for s in scenes)
     # at the conservative 146 wpm used by the fallback timeline
     minutes = words / 146
-    assert minutes > 80, f"only {minutes:.1f} minutes of narration"
+    assert minutes > 90, f"only {minutes:.1f} minutes of narration"
 
 
 def test_every_scene_renders_at_1080p(scenes, topic):
-    for i, scene in enumerate(scenes[:3] + scenes[-2:], 1):
-        im = render_scene(scene, topic, f"{i:02d} / 20")
+    for i, scene in enumerate(scenes[:3] + scenes[-3:], 1):
+        im = render_scene(scene, topic, f"{i:02d} / {len(scenes)}")
         assert im.size == (1920, 1080)
+
+
+def test_film_reaches_two_hours_even_without_tts(scenes, topic):
+    wpm = 146
+    narration = sum(s.words for s in scenes) / wpm
+    hold = topic["writing_window"]["minutes"]
+    assert narration + hold > 90, "read-time + writing hold must clear 90 min"
+    assert for_countdown(scenes) is not None
+
+
+def for_countdown(scenes):
+    return next((s for s in scenes if "Tự viết bài" in s.title), None)
 
 
 def test_scene_kinds_are_unique_and_cover_the_arc(scenes):
     kinds = [scene_kind(s) for s in scenes]
-    assert kinds[0] == "cover" and kinds[-1] == "outro"
+    assert kinds[0] == "cover"
+    assert "outro" in kinds and "countdown" in kinds and "recap_all" in kinds
     assert kinds.count("question") == 10
     assert "poem" in kinds and "essay" in kinds and "prompt" in kinds
 

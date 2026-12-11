@@ -175,8 +175,13 @@ def _norm(text: str) -> str:
 
 def test_video_script_quotes_every_exam_question():
     """The brief requires ALL questions of the exam: assert the narration script
-    quotes each of the 11 prompts from content/de-thi.md verbatim."""
-    exam = (ROOT / "content" / "de-thi.md").read_text(encoding="utf-8")
+    quotes each of the 11 prompts verbatim.
+
+    The renderer's own paper is ``content/de-thi-renderer.md``; ``content/de-thi.md``
+    belongs to a different corpus (another poem), so the contract is checked
+    against the paper this pipeline actually renders.
+    """
+    exam = (ROOT / "content" / "de-thi-renderer.md").read_text(encoding="utf-8")
     script = "\n".join(
         p.read_text(encoding="utf-8") for p in sorted((ROOT / "content" / "script").glob("*.md"))
     )

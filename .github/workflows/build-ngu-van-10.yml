@@ -99,6 +99,7 @@ jobs:
         run: |
           python -m pipeline.main --forecast --min-minutes "$MIN_MINUTES" \
             --workdir "$VIDEO_OUTPUT_DIR/forecast-work" | tee /tmp/forecast.txt
+          grep "projected" /tmp/forecast.txt | sed 's/^/::notice title=Forecast::/' || true
 
       - name: "Smoke test: 3 slides end to end"
         if: ${{ github.event.inputs.skip_smoke != 'true' }}
@@ -119,6 +120,15 @@ jobs:
           # artifact upload, so a short film still produces a downloadable file
           # and a readable duration instead of a bare red X.
           python -m pipeline.main --min-minutes 0 --target-minutes 105 2>&1 | tee /tmp/build.log
+          OUT="$VIDEO_OUTPUT_DIR/ngu-van-10-cuoi-hki-1.mp4"
+          DUR=$(ffprobe -v error -show_entries format=duration -of \
+                default=noprint_wrappers=1:nokey=1 "$OUT" || echo 0)
+          MB=$(python -c "import os;print(round(os.path.getsize('$OUT')/1e6,1))" || echo 0)
+          python - "$DUR" "$MB" <<'PY' || true
+          import sys
+          d = float(sys.argv[1] or 0)
+          print(f"::notice title=Built film::{d/60:.1f} min ({d:.0f}s), {sys.argv[2]} MB")
+          PY
 
       - name: Upload film artifact
         if: ${{ github.event_name != 'pull_request' }}
