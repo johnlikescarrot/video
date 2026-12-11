@@ -1,0 +1,68 @@
+{
+  "schema": 2,
+  "title": "Đề kiểm tra cuối học kỳ I môn Ngữ văn lớp 10",
+  "subtitle": "Năm học 2026–2027 · Ôn tập và giải đề theo ma trận",
+  "short_title": "Ngữ văn 10 · Cuối HKI 2026–2027",
+  "exam": {
+    "minutes": 90,
+    "points": 10,
+    "format": "Tự luận 100%",
+    "reading_points": 6,
+    "writing_points": 4,
+    "counts": {
+      "nhan_biet": {"questions": 6, "points": 3.0},
+      "thong_hieu": {"questions": 3, "points": 2.0},
+      "van_dung": {"questions": 1, "points": 1.0}
+    }
+  },
+  "poem": {
+    "title": "Bậc thềm sau mưa",
+    "genre": "Lục bát",
+    "stanzas": [
+      ["Mưa vừa khép cửa ngoài hiên,", "Mầm non nghiêng giọt, trời lên sắc ngà."],
+      ["Mẹ hong một nhánh hương hoa,", "Bàn tay thơm đất đi qua tháng ngày."],
+      ["Con nghe ngõ nhỏ đầy mây,", "Tiếng chim khâu nắng vào cây trước nhà."],
+      ["Bậc thềm còn đọng phù sa,", "Dấu chân ai mở lối xa dịu dàng."],
+      ["Mai dù gió cuốn mây ngàn,", "Xin gìn một hạt bình an trong lòng."]
+    ],
+    "note": "Ngữ liệu nguyên tác biên soạn cho đề luyện tập."
+  },
+  "questions": [
+    {"id": 1, "part": "Đọc hiểu", "level": "Nhận biết", "points": 0.5,
+     "text": "Văn bản được viết theo thể thơ nào? Nêu một căn cứ hình thức giúp em xác định thể thơ ấy."},
+    {"id": 2, "part": "Đọc hiểu", "level": "Nhận biết", "points": 0.5,
+     "text": "Xác định nhân vật trữ tình và đối tượng được hướng tới trong bài thơ."},
+    {"id": 3, "part": "Đọc hiểu", "level": "Nhận biết", "points": 0.5,
+     "text": "Chỉ ra hai hình ảnh gợi tả thiên nhiên sau cơn mưa trong văn bản."},
+    {"id": 4, "part": "Đọc hiểu", "level": "Nhận biết", "points": 0.5,
+     "text": "Tìm một từ ngữ hoặc hình ảnh thể hiện trực tiếp sự nâng niu, yêu thương của người con dành cho mẹ."},
+    {"id": 5, "part": "Đọc hiểu", "level": "Nhận biết", "points": 0.5,
+     "text": "Chỉ ra một biện pháp tu từ trong câu thơ “Tiếng chim khâu nắng vào cây trước nhà” và nêu dấu hiệu nhận biết."},
+    {"id": 6, "part": "Đọc hiểu", "level": "Nhận biết", "points": 0.5,
+     "text": "Nhận xét cách gieo vần ở các dòng thơ trong một khổ thơ em chọn."},
+    {"id": 7, "part": "Đọc hiểu", "level": "Thông hiểu", "points": 0.5,
+     "text": "Phân tích tác dụng của hình ảnh nhân hóa “Tiếng chim khâu nắng” trong việc gợi tả không gian và cảm xúc của bài thơ."},
+    {"id": 8, "part": "Đọc hiểu", "level": "Thông hiểu", "points": 0.5,
+     "text": "Những chi tiết về bàn tay người mẹ và bậc thềm gợi cho em hiểu gì về tình cảm gia đình, quê nhà trong bài thơ?"},
+    {"id": 9, "part": "Đọc hiểu", "level": "Thông hiểu", "points": 1.0,
+     "text": "Nêu cảm hứng chủ đạo và thông điệp của bài thơ. Lí giải bằng ít nhất hai chi tiết cụ thể trong văn bản."},
+    {"id": 10, "part": "Đọc hiểu", "level": "Vận dụng", "points": 1.0,
+     "text": "Từ lời nhắn “Xin gìn một hạt bình an trong lòng”, hãy rút ra một bài học có ý nghĩa với em và liên hệ với một trải nghiệm hoặc tác phẩm thơ đã học. Trình bày khoảng 5–7 câu."},
+    {"id": 11, "part": "Viết", "level": "Biết · Hiểu · Vận dụng", "points": 4.0,
+     "text": "Viết bài văn nghị luận (khoảng 500–600 chữ) thuyết phục một người bạn từ bỏ thói quen trì hoãn việc học."}
+  ],
+  "writing_window": {
+    "question": 11,
+    "minutes": 40,
+    "label": "Tự viết bài",
+    "hint": "Đề bài ở khung trái. Đồng hồ đếm ngược 40 phút — hãy viết trước, đối chiếu bài mẫu ở cảnh 17."
+  },
+  "rubric": [
+    {"label": "Mở bài", "points": "0,5", "note": "Dẫn vấn đề, nêu đúng thói quen cần từ bỏ và mục đích thuyết phục."},
+    {"label": "Biểu hiện & nguyên nhân", "points": "0,75", "note": "Tả thực trạng, lí giải vì sao tuổi trẻ trì hoãn — giọng cảm thông."},
+    {"label": "Hệ quả", "points": "0,75", "note": "Bám việc học, tâm lí và thói quen lâu dài; dẫn chứng gần gũi."},
+    {"label": "Giải pháp", "points": "1,0", "note": "Khả thi, cụ thể, có lộ trình; dự đoán và hóa giải e ngại."},
+    {"label": "Giọng điệu & sáng tạo", "points": "0,5", "note": "Tôn trọng, khích lệ, giàu hình ảnh; không hô hào, áp đặt."},
+    {"label": "Kết bài & diễn đạt", "points": "0,5", "note": "Khẳng định, kêu gọi nhẹ nhàng; chuẩn chính tả, mạch lạc."}
+  ]
+}
