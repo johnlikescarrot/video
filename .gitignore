@@ -1,5 +1,4 @@
-<<<<<<< HEAD
-# Generated media and render intermediates — never committed
+# Generated media and render intermediates
 /dist/
 /build/
 /render/
@@ -8,29 +7,18 @@
 /output/
 *.mp4
 *.part
-*.m4a
-*.mp3
-*.wav
-=======
-# Build products — never committed
-build/
-output/
-*.mp4
 *.wav
 *.mp3
 *.m4a
->>>>>>> origin/arena/6558b131-video
 
 # Python
 __pycache__/
 *.py[cod]
 .venv/
-<<<<<<< HEAD
-.venv-*/
 venv/
-*.egg-info/
 .pytest_cache/
 .ruff_cache/
+.mypy_cache/
 
 # TTS voice models (downloaded at build time)
 /models/
@@ -40,14 +28,7 @@ venv/
 *.tmp
 *.log
 
-# OS / editor
-=======
-.pytest_cache/
-.ruff_cache/
-.mypy_cache/
-
 # OS / editors
->>>>>>> origin/arena/6558b131-video
 .DS_Store
 Thumbs.db
 .vscode/
