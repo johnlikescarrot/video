@@ -63,9 +63,27 @@ jobs:
           set +o pipefail
           python scripts/build.py --stage plan | head -5
 
+      - name: Restore narration cache
+        uses: actions/cache/restore@v4
+        with:
+          path: |
+            work/audio
+            work/tts-cache
+          key: narration-${{ github.ref_name }}
+          restore-keys: |
+            narration-
+
       - name: Synthesise Vietnamese narration
-        timeout-minutes: 200
+        timeout-minutes: 120
         run: python scripts/build.py --stage audio
+
+      - name: Save narration cache
+        uses: actions/cache/save@v4
+        with:
+          path: |
+            work/audio
+            work/tts-cache
+          key: narration-${{ github.ref_name }}-${{ github.run_id }}
 
       - name: Render slides
         timeout-minutes: 25
