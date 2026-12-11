@@ -1,0 +1,27 @@
+{
+  "cpu": 4,
+  "python": "3.12.3",
+  "ffmpeg": "ffmpeg version 6.1.1-3ubuntu5 Copyright (c) 2000-2023 the FFmpeg developers",
+  "vi_fonts": "65",
+  "disk": "/dev/root       145G   60G   85G  42% /",
+  "edge_tts_version": "7.4.2",
+  "vi_voices": [
+    "vi-VN-HoaiMyNeural",
+    "vi-VN-NamMinhNeural"
+  ],
+  "edge_vi-VN-HoaiMyNeural": {
+    "ok": false,
+    "error": "FileNotFoundError: [Errno 2] No such file or directory: 'ci/probe-vi-VN-HoaiMyNeural.mp3'"
+  },
+  "edge_vi-VN-NamMinhNeural": {
+    "ok": false,
+    "error": "FileNotFoundError: [Errno 2] No such file or directory: 'ci/probe-vi-VN-NamMinhNeural.mp3'"
+  },
+  "gtts": {
+    "ok": false,
+    "error": "FileNotFoundError: [Errno 2] No such file or directory: 'ci/probe-gtts.mp3'"
+  },
+  "encode_1080p_6fps": {
+    "error": "FileNotFoundError: [Errno 2] No such file or directory: 'ci/probe.png'"
+  }
+}
