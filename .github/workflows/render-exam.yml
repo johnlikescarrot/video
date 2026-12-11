@@ -1,0 +1,68 @@
+name: Build Vietnamese Literature Study Video
+
+on:
+  workflow_dispatch:
+    inputs:
+      preview:
+        description: Render a short MP4 smoke preview instead of the full study video
+        type: boolean
+        default: false
+        required: false
+  push:
+    branches: [main]
+    paths:
+      - "content/**"
+      - "scripts/**"
+      - ".github/workflows/render-exam.yml"
+
+permissions:
+  contents: read
+
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    timeout-minutes: 360
+    steps:
+      - name: Check out source
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install FFmpeg and Vietnamese fonts
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y ffmpeg fonts-noto-core
+
+      - name: Install renderer dependencies
+        run: |
+          python -m pip install --upgrade pip
+          python -m pip install -r scripts/requirements.txt
+
+      - name: Validate source and matrix
+        run: python scripts/validate_content.py
+
+      - name: Run tests
+        run: python -m unittest discover -s tests -v
+
+      - name: Smoke-test MP4 rendering
+        if: inputs.preview != true
+        run: python scripts/build_video.py --scale 0.001 --preview --output-dir /tmp/render-smoke
+
+      - name: Render MP4 and study handouts
+        run: |
+          if [[ "${{ inputs.preview }}" == "true" ]]; then
+            python scripts/build_video.py --scale 0.001 --preview --output-dir dist
+          else
+            python scripts/build_video.py --output-dir dist
+          fi
+
+      - name: Publish measured video artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: ${{ inputs.preview == true && 'ngu-van-10-study-preview' || 'ngu-van-10-study-video' }}
+          path: dist/*
+          if-no-files-found: error
+          retention-days: 90
