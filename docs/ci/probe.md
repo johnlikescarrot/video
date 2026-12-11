@@ -5,10 +5,10 @@
 
 ```json
     {
-     "generated": "2026-12-11T15:13:11Z",
-     "runner": "GitHub Actions 1000020228",
+     "generated": "2026-12-11T15:15:07Z",
+     "runner": "GitHub Actions 1000020230",
      "cpus": 4,
-     "disk_free_gb": 90.9,
+     "disk_free_gb": 94.3,
      "python": "3.12.16",
      "ffmpeg": {
       "ok": false
@@ -16,23 +16,23 @@
      "hosts": {
       "speech.platform.bing.com": {
        "ok": true,
-       "ms": 14
+       "ms": 5
       },
       "api.msedgeservices.com": {
        "ok": true,
-       "ms": 45
+       "ms": 20
       },
       "translate.google.com": {
        "ok": true,
-       "ms": 8
+       "ms": 4
       },
       "pypi.org": {
        "ok": true,
-       "ms": 6
+       "ms": 2
       },
       "github.com": {
        "ok": true,
-       "ms": 4
+       "ms": 3
       }
      },
      "tls": {
@@ -87,7 +87,7 @@
       "https://translate.google.com/": {
        "ok": true,
        "status": 200,
-       "ms": 98,
+       "ms": 69,
        "head": "<!doctype html><html lang=\"en-US\" dir=\"ltr\"><head><base href"
       },
       "https://api.msedgeservices.com/tts/cognitiveservices/voices/list": {
@@ -103,7 +103,17 @@
       ],
       "bytes": 54144,
       "words": 0,
-      "seconds": 0.82
+      "seconds": 0.54
+     },
+     "browser": {
+      "ok": true,
+      "bin": "/usr/bin/chromium-browser",
+      "version": "Chromium 158.0.8127.0"
+     },
+     "fonts": {
+      "count": 23,
+      "dejavu": true,
+      "noto": true
      }
     }
 ```
