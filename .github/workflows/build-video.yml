@@ -1,0 +1,74 @@
+name: Build exam film
+
+on:
+  workflow_dispatch:
+    inputs:
+      crf:
+        description: "x264 CRF (lower = bigger file)"
+        default: "28"
+      workers:
+        description: "parallel segment workers"
+        default: "4"
+  push:
+    branches: [main]
+    paths:
+      - "content/**"
+      - "renderer/**"
+      - "pipeline/**"
+      - "assets/**"
+      - "design-system/**"
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 330
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - name: Install dependencies
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq ffmpeg
+          python -m pip install --upgrade pip
+          pip install -r requirements.txt
+      - name: Synthesize narration
+        run: python -m pipeline.build --out dist/video --crf ${{ inputs.crf || '28' }} --workers ${{ inputs.workers || '4' }}
+      - name: Verify duration and integrity
+        run: |
+          python - <<'PY'
+          import json, subprocess, sys
+          stats = json.load(open("dist/video/stats.json"))
+          print(json.dumps(stats, indent=1, ensure_ascii=False))
+          probe = subprocess.run(["ffprobe","-v","error","-show_entries","format=duration",
+                                  "-of","default=nw=1:nk=1","dist/video/final.mp4"],capture_output=True,text=True)
+          dur = float(probe.stdout.strip())
+          open("dist/video/duration.txt","w").write(f"{dur:.1f}")
+          print("duration", dur, "seconds =", round(dur/60,1), "minutes")
+          if dur < 5400:
+              print("WARNING: film shorter than 90 minutes")
+          PY
+      - name: Upload artifacts
+        uses: actions/upload-artifact@v4
+        with:
+          name: exam-film
+          path: |
+            dist/video/final.mp4
+            dist/video/stats.json
+            dist/video/timeline.json
+          retention-days: 14
+          compression-level: 0
+      - name: Publish release
+        if: github.ref == 'refs/heads/main'
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          TAG="exam-film-$(date +%Y%m%d-%H%M)"
+          gh release create "$TAG" dist/video/final.mp4 dist/video/stats.json \
+            --title "Đề Ngữ văn 10 — exam film ($(cat dist/video/duration.txt | xargs printf '%.0f' )s)" \
+            --notes "Auto-built exam film. See stats.json for chapter timing."
