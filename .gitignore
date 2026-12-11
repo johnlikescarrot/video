@@ -1,0 +1,10 @@
+.cache/
+build/
+dist/
+render/
+out/
+__pycache__/
+*.pyc
+*.tmp
+*.log
+*.part
