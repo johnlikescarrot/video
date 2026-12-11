@@ -1,5 +1,13 @@
-# Rendered videos and temporary render outputs
+# Generated media and render intermediates
 /dist/
+/render-output/
 *.mp4
+
+# Python
 __pycache__/
 *.py[cod]
+.venv/
+venv/
+
+# OS/editor
+.DS_Store
