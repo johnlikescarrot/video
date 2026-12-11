@@ -53,3 +53,14 @@ jobs:
           echo "=== PROBE ==="
           cat build/probe/report.json || echo "(no report)"
           cat build/probe/summary.md || true
+      - name: Publish facts to the branch
+        if: always() && github.ref_type == 'branch'
+        run: |
+          python scripts/publish_facts.py --embed build/probe/report.json \
+            --title "Probe · runner capabilities" --out docs/ci/probe.md || true
+          cat docs/ci/probe.md 2>/dev/null | head -60 || true
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add docs/ci/probe.md
+          git diff --cached --quiet || git commit -m "ci(probe): publish runner facts [skip ci]"
+          git push origin "HEAD:${GITHUB_REF_NAME}" || true
