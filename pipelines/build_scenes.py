@@ -167,21 +167,36 @@ def _question_scene(src: dict, block: dict, idx: int) -> pr.Scene:
 
     b = block.get("beats") or []
     if b:
-        beat = b[block.get("_beat", 0) % len(b)]
-        els.append(pr.Element("rule", width=1370, color=pr.PAPER_EDGE, x=104, y=430,
+        # Lay every beat out at once, staggered on entrance, so a long narration
+        # block is never illustrated by a single badge in a mostly empty frame.
+        n = len(b)
+        cols = 2 if n > 2 else n
+        rows = (n + cols - 1) // cols
+        # the prompt can run to three lines (the 4-mark writing task does), so the
+        # beat grid has to start below wherever the question text actually ends
+        q = src.get("question", "")
+        qlines = max(1, -(-len(q) // 74))
+        top = 236 + qlines * 64 + 34
+        if rows == 1:
+            top = max(top, 452)
+        gutter = 46
+        colw = (1370 - gutter * (cols - 1)) // cols
+        rowh = 126 if rows >= 3 else 150
+        els.append(pr.Element("rule", width=1370, color=pr.PAPER_EDGE, x=104, y=top - 28,
                               start=0.5, dur=0.5, rise=0))
-        els.append(pr.Element("badge", text=beat.get("label", ""), size=17, color=tier_col,
-                              x=104, y=470, start=0.62, dur=0.5))
-        els.append(pr.Element("text", text=beat.get("title", ""), size=44, weight=600,
-                              family="display", color=pr.SILK, x=100, y=520, width=1330,
-                              start=0.72, dur=0.6))
-        els.append(pr.Element("text", text=beat.get("body", ""), size=29, weight=300,
-                              color=pr.SILK_DIM, x=104, y=610, width=1290,
-                              start=0.88, dur=0.6, spacing=11))
-        # keep the page alive: a quiet index of how many beats this question has
-        dots = "".join(("●" if i == block.get("_beat", 0) % len(b) else "○") for i in range(len(b)))
-        els.append(pr.Element("text", text=dots, size=16, weight=400, color=pr.PAPER_EDGE,
-                              x=104, y=400, width=400, start=1.05, dur=0.4))
+        for i, beat in enumerate(b):
+            cx = 104 + (i % cols) * (colw + gutter)
+            cy = top + (i // cols) * (rowh + 24)
+            t0 = 0.62 + i * 0.15
+            els.append(pr.Element("badge", text=beat.get("label", ""), size=15, color=tier_col,
+                                  x=cx, y=cy, start=t0, dur=0.45))
+            els.append(pr.Element("text", text=beat.get("title", ""),
+                                  size=29 if rows >= 3 else 33,
+                                  weight=600, family="display", color=pr.SILK,
+                                  x=cx - 4, y=cy + 38, width=colw, start=t0 + 0.08, dur=0.5))
+            els.append(pr.Element("text", text=beat.get("body", ""), size=21, weight=300,
+                                  color=pr.SILK_DIM, x=cx, y=cy + (86 if rows >= 3 else 94),
+                                  width=colw - 18, start=t0 + 0.16, dur=0.5, spacing=6))
     return pr.Scene(scene_id=f"{src['id']}#{idx}", eyebrow=src.get("eyebrow", ""),
                     tier=tier,
                     footer=src.get("footer", ""), date=src.get("date", ""),
