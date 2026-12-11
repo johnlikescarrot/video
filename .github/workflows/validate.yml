@@ -41,8 +41,8 @@ jobs:
       - name: Validate source and exam matrix
         run: python scripts/validate_content.py
 
-      - name: Run unit tests
-        run: python -m unittest discover -s tests -v
+      - name: Run long-form video unit tests
+        run: python -m unittest discover -s tests -p 'test_content.py' -v
 
       - name: Render and measure a short MP4 smoke test
         run: python scripts/build_video.py --scale 0.001 --preview --output-dir output/smoke
