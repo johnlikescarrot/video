@@ -17,6 +17,16 @@ def _base(meta, progress, kind="content"):
     return img
 
 
+CARD_BG = (16, 27, 44)     # panel colour the cards sit on
+
+
+def tint(alpha, color=(255, 255, 255), base=CARD_BG):
+    """Composite `color` over `base` at `alpha` — the canvas is RGB, so Pillow
+    would otherwise turn a translucent fill into an opaque one."""
+    a = alpha / 255.0
+    return tuple(int(round(base[i] + (color[i] - base[i]) * a)) for i in range(3))
+
+
 def _pill_row(img, items, y, x=120, gap=14):
     cx = x
     for text, color in items:
@@ -54,8 +64,13 @@ def section(meta, beats, progress):
     img = _base(meta, progress, "cover")
     d = ImageDraw.Draw(img)
     big = meta.get("section_no", "I")
-    img = L.big_numeral(img, big, (W - 470, 110), 620, GOLD, 34)
-    img = L.big_numeral(img, big, (W - 470, 110), 620, GOLD, 34)
+    nsize = 620
+    nw = L.numeral_width(big, nsize)
+    # keep the numeral inside the frame even for wide numbers (VIII, XVII)
+    if nw > W * 0.34:
+        nsize = int(nsize * W * 0.34 / nw)
+        nw = L.numeral_width(big, nsize)
+    img = L.big_numeral(img, big, (W - 130 - nw, 150), nsize, (205, 220, 240), 15)
     d = ImageDraw.Draw(img)
     d.rectangle([120, 232, 126, 232 + 96], fill=GOLD)
     d.text((156, 236), meta.get("kicker", "PHẦN").upper(),
@@ -92,7 +107,7 @@ def question(meta, beats, progress):
         tw = font("sans-semibold", 22).getlength(text)
         cx -= tw + 40
         d.rounded_rectangle([cx, 214, cx + tw + 40, 262], radius=24,
-                            fill=(col[0], col[1], col[2]) if col != MUTED else (255, 255, 255, 0),
+                            fill=(col[0], col[1], col[2]) if col != MUTED else tint(0),
                             outline=col, width=2)
         d.text((cx + 20, 224), text, font=font("sans-semibold", 22), fill=(10, 16, 26) if col != MUTED else MUTED)
         cx -= 14
@@ -101,7 +116,7 @@ def question(meta, beats, progress):
         for i in range(total):
             x = X1 - 14 - (total - i) * 26
             r = 5 if i + 1 != active else 8
-            col = GOLD if i + 1 == active else (255, 255, 255, 46)
+            col = GOLD if i + 1 == active else tint(46)
             d.ellipse([x - r, 296 - r, x + r, 296 + r], fill=col)
     q = meta["text"]
     # slide grows in two steps: short question first, full context added
@@ -186,18 +201,28 @@ def columns(meta, beats, progress):
     d = ImageDraw.Draw(img)
     L.kicker_row(img, meta.get("kicker", "So sánh"))
     cols = meta.get("cols", [])
-    cw = (TEXT_W - 70 * (len(cols) - 1)) // max(1, len(cols))
-    size = 46 if len(cols) <= 2 else 36
-    y0 = 200
+    n = max(1, len(cols))
+    cw = (TEXT_W - 70 * (n - 1)) // n
+    top, bottom = 208, H - 170
+    # size the cards to their content, then centre the block vertically
+    for size in (44, 41, 38, 35, 32, 29, 26):
+        bodies = [L.layout_text(c["body"], size, cw - 68) for c in cols]
+        heights = [L.measure_height(b, size, int(size * 1.52)) for b in bodies]
+        card_h = max(heights) + 96 + 40
+        if card_h <= bottom - top:
+            break
+    y0 = top + max(0, (bottom - top - card_h) / 2)
     for i, col in enumerate(cols):
         x = X0 + i * (cw + 70)
-        d.rounded_rectangle([x, y0, x + cw, H - 140], radius=10,
-                            fill=(255, 255, 255, 12) if i == 0 else (255, 255, 255, 8),
-                            outline=(255, 255, 255, 26), width=1)
-        d.text((x + 34, y0 + 32), col["head"], font=font("sans-bold", 32),
+        d.rounded_rectangle([x, y0, x + cw, y0 + card_h], radius=10,
+                            fill=tint(16 if i == 0 else 9),
+                            outline=tint(30), width=1)
+        d.rectangle([x + 1, y0 + 1, x + cw - 1, y0 + 5],
+                    fill=col.get("color", GOLD))
+        d.text((x + 34, y0 + 34), col["head"], font=font("sans-bold", 32),
                fill=col.get("color", GOLD))
-        lines = L.layout_text(col["body"], size, cw - 68)
-        L.draw_layout(d, lines, (x + 34, y0 + 96), size, CREAM_DIM, width=cw - 68)
+        L.draw_layout(d, bodies[i], (x + 34, y0 + 96), size, CREAM_DIM,
+                      width=cw - 68, line_h=int(size * 1.52))
     return img
 
 
@@ -232,7 +257,7 @@ def recitation(meta, beats, progress):
 
 
 def grid(meta, beats, progress):
-    """Keyword / matrix tiles (5-8 cells)."""
+    """Keyword / matrix tiles. Cells grow to fit their text, then centre."""
     img = _base(meta, progress)
     d = ImageDraw.Draw(img)
     L.kicker_row(img, meta.get("kicker", "Tổng hợp"))
@@ -241,20 +266,32 @@ def grid(meta, beats, progress):
     rows = (len(cells) + cols - 1) // cols
     gap = 22
     gw = (TEXT_W - gap * (cols - 1)) / cols
-    gh = (H - 170 - 210 - gap * (rows - 1)) / max(1, rows)
-    lh_size = 60 if rows == 1 else 46 if rows == 2 else 30
-    bs = 32 if rows == 1 else 28 if rows == 2 else 24
-    for i, cell in enumerate(cells):
-        r, c = divmod(i, cols)
-        x = X0 + c * (gw + gap)
-        y = 205 + r * (gh + gap)
-        d.rectangle([x, y, x + gw, y + gh], fill=(11, 16, 26))
-        accent = cell.get("color", GOLD)
-        d.rectangle([x, y, x + 6, y + gh], fill=accent)
-        d.text((x + 26, y + 18), cell.get("label", ""), font=font("sans-bold", bs),
-               fill=accent)
-        L.text_block(d, cell["text"], (x + 26, y + 34 + bs + 12), lh_size, CREAM_DIM,
-                     max_w=gw - 46, base="serif")
+    top, bottom = 200, H - 172
+    for hs, bs in ((52, 34), (46, 31), (40, 28), (35, 25), (30, 22), (26, 20)):
+        sizes = [L.layout_text(c["text"], hs, gw - 52) for c in cells]
+        heights = [L.measure_height(l, hs, int(hs * 1.45)) for l in sizes]
+        per_row = [max(heights[r * cols:(r + 1) * cols] or [0]) for r in range(rows)]
+        gh_needed = [h + bs + 84 for h in per_row]
+        total = sum(gh_needed) + gap * (rows - 1)
+        if total <= bottom - top:
+            break
+    y = top + max(0, (bottom - top - total) / 2)
+    for r in range(rows):
+        gh = gh_needed[r]
+        for c in range(cols):
+            i = r * cols + c
+            if i >= len(cells):
+                break
+            cell = cells[i]
+            x = X0 + c * (gw + gap)
+            accent = cell.get("color", GOLD)
+            d.rectangle([x, y, x + gw, y + gh], fill=(11, 16, 26))
+            d.rectangle([x, y, x + gw, y + 4], fill=accent)
+            d.text((x + 26, y + 22), cell.get("label", ""), font=font("sans-bold", bs),
+                   fill=accent)
+            L.draw_layout(d, sizes[i], (x + 26, y + bs + 50), hs, CREAM_DIM,
+                          width=gw - 46, line_h=int(hs * 1.45))
+        y += gh + gap
     return img
 
 
@@ -363,7 +400,7 @@ def practice(meta, beats, progress):
     cx, cy, r = W - 250, 690, 110
     frac = remain / total
     d.ellipse([cx - r - 4, cy - r - 4, cx + r + 4, cy + r + 4], fill=(12, 20, 33))
-    d.arc([cx - r, cy - r, cx + r, cy + r], start=-90, end=270, fill=(255, 255, 255, 26), width=12)
+    d.arc([cx - r, cy - r, cx + r, cy + r], start=-90, end=270, fill=tint(26), width=12)
     d.arc([cx - r, cy - r, cx + r, cy + r], start=-90,
           end=-90 + int(360 * frac), fill=GOLD, width=12)
     if not meta.get("no_digits"):
