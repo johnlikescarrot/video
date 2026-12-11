@@ -69,7 +69,7 @@ jobs:
           python-version: "3.12"
           cache: pip
       - name: Install test deps
-        run: python -m pip install -q Pillow PyYAML pytest numpy
+        run: python -m pip install -q Pillow PyYAML pytest numpy imageio-ffmpeg
       - name: Contract + coverage tests
         run: |
           set +e
