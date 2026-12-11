@@ -3,6 +3,7 @@ import argparse
 import json
 import shutil
 import sys
+import time
 from pathlib import Path
 from typing import Any
 from . import content, slides
@@ -79,7 +80,9 @@ def render_part(part: int, out_dir: Path, *, smoke: bool = False, mock: bool = F
     concat_lines: list[str] = []
     transcripts: list[str] = []
     print(f"[part {part}] {len(plan['slides'])} slides · {format_hms(plan['duration_seconds'])}", flush=True)
+    started = time.monotonic()
     for i, slide in enumerate(plan["slides"], start=1):
+        slide_started = time.monotonic()
         png = slide_dir / f"{i:03d}-{slide['kind']}.png"
         slides.render_slide(slide, png, background)
         narration_base = audio_dir / f"{i:03d}-narration"
@@ -90,8 +93,13 @@ def render_part(part: int, out_dir: Path, *, smoke: bool = False, mock: bool = F
         _encode_segment(png, mixed, int(slide["duration_seconds"]), segment, ffmpeg)
         concat_lines.append(f"file '{segment.resolve()}'")
         transcripts.append(f"[{format_hms(slide['start_seconds'])}] Câu {slide['question_id']:02d} · {slide['kind']}\n{slide['narration']}\n")
-        if i % 3 == 0 or smoke:
-            print(f"[part {part}] slide {i}/{len(plan['slides'])} · chương {slide['chapter']:02d}", flush=True)
+        elapsed_slide = time.monotonic() - slide_started
+        print(
+            f"[part {part}] slide {i}/{len(plan['slides'])} · chương {slide['chapter']:02d} "
+            f"· {slide['kind']} · {slide['duration_seconds']}s cảnh · "
+            f"render {elapsed_slide:.1f}s · tổng {time.monotonic() - started:.0f}s",
+            flush=True,
+        )
     concat_file = out_dir / "concat.txt"
     concat_file.write_text("\n".join(concat_lines) + "\n", encoding="utf-8")
     part_mp4 = out_dir / f"{part_name}.mp4"

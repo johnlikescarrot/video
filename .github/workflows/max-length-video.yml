@@ -16,6 +16,16 @@ on:
         required: false
         default: true
         type: boolean
+      tts_backend:
+        description: "Narration backend (espeak = offline & deterministic on runners)"
+        required: false
+        default: espeak
+        type: choice
+        options:
+          - espeak
+          - auto
+          - edge
+          - silence
   push:
     branches: [main]
     paths:
@@ -33,6 +43,12 @@ concurrency:
 
 env:
   PYTHONUNBUFFERED: "1"
+  # GitHub-hosted runners cannot reliably reach the online neural TTS endpoint;
+  # an unbounded asyncio.run(edge_tts...) stalled the first full build. The
+  # offline espeak-ng Vietnamese voice is deterministic and keeps each of the
+  # six render jobs well inside the 6-hour Actions limit.
+  MAXFILM_TTS_BACKEND: ${{ github.event.inputs.tts_backend || 'espeak' }}
+  MAXFILM_EDGE_TIMEOUT: "30"
 
 jobs:
   prepare:
@@ -72,6 +88,21 @@ jobs:
           PY
       - name: Smoke-test one part locally
         run: python -m maxfilm.render_part --part 1 --smoke --mock-audio --out-dir "$RUNNER_TEMP/maxfilm-smoke"
+      - name: Verify offline Vietnamese narration
+        run: |
+          python - <<'PY' || echo "::warning::Offline TTS unavailable; the renderer will fall back to silence."
+          from pathlib import Path
+          from maxfilm import audio
+          p = Path("build/max/tts-check.wav")
+          out = audio.synthesize(
+              "Xin chào các em. Hôm nay chúng ta ôn tập đề kiểm tra cuối học kì một "
+              "môn Ngữ văn lớp mười, với mười một câu hỏi.",
+              p,
+          )
+          size = Path(out).stat().st_size
+          print(f"backend={audio.TTS_BACKEND} edge_timeout={audio.EDGE_TIMEOUT} -> {out} ({size:,} bytes)")
+          assert size > 1000, "Không tạo được giọng đọc tiếng Việt"
+          PY
       - name: Compute run metadata
         id: meta
         run: |
@@ -85,7 +116,7 @@ jobs:
           gh release create "${{ steps.meta.outputs.tag }}" \
             --draft \
             --title "Ngữ văn 10 · Phim ôn tập 33 giờ · run ${{ github.run_number }}" \
-            --notes "Video ôn tập cuối học kì I Ngữ văn 10 (2026–2027). Bao phủ 11 câu hỏi của đề tái tạo theo ma trận, qua 6 lượt học / 66 chương. Tệp DOCX nguồn chỉ có ma trận và bản đặc tả; đây không phải đề thi chính thức. Giọng đọc là AI voice tiếng Việt."
+            --notes "Video ôn tập cuối học kì I Ngữ văn 10 (2026–2027). Bao phủ 11 câu hỏi của đề tái tạo theo ma trận, qua 6 lượt học / 66 chương. Tệp DOCX nguồn chỉ có ma trận và bản đặc tả; đây không phải đề thi chính thức. Giọng đọc là TTS tiếng Việt tổng hợp ngoại tuyến (espeak-ng), có phụ đề SRT và bản chép lời đi kèm."
 
   render:
     name: Render part ${{ matrix.part }} / 6

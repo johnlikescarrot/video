@@ -1,7 +1,10 @@
 import json
+import os
+import tempfile
+import time
 import unittest
 from pathlib import Path
-from maxfilm import content, slides
+from maxfilm import audio, content, slides
 
 ROOT = Path(__file__).resolve().parents[1]
 
@@ -49,6 +52,61 @@ class MaxFilmContentTests(unittest.TestCase):
         self.assertEqual(m["question_total"], 11)
         self.assertEqual(m["exam_minutes"], 90)
         self.assertEqual(m["total_points"], 10.0)
+
+
+class MaxFilmAudioTests(unittest.TestCase):
+    def test_mock_audio_is_instant_and_deterministic(self):
+        with tempfile.TemporaryDirectory() as d:
+            out = audio.synthesize("Không cần mạng.", Path(d) / "n.wav", mock=True)
+            self.assertTrue(Path(out).exists())
+            self.assertGreater(Path(out).stat().st_size, 1000)
+
+    def test_online_tts_is_bounded_by_timeout(self):
+        """A stalled speech endpoint must never hold a 6-hour render job."""
+        previous = {
+            "MAXFILM_EDGE_TIMEOUT": os.environ.get("MAXFILM_EDGE_TIMEOUT"),
+            "MAXFILM_TTS_BACKEND": os.environ.get("MAXFILM_TTS_BACKEND"),
+        }
+        os.environ["MAXFILM_EDGE_TIMEOUT"] = "0.01"
+        os.environ["MAXFILM_TTS_BACKEND"] = "auto"
+        try:
+            import importlib
+            importlib.reload(audio)
+            with tempfile.TemporaryDirectory() as d:
+                started = time.monotonic()
+                out = audio.synthesize("Xin chào các em học sinh lớp mười.", Path(d) / "n.wav")
+                self.assertLess(time.monotonic() - started, 15)
+                self.assertTrue(Path(out).exists())
+                self.assertGreater(Path(out).stat().st_size, 1000)
+        finally:
+            for key, value in previous.items():
+                if value is None:
+                    os.environ.pop(key, None)
+                else:
+                    os.environ[key] = value
+            import importlib
+            importlib.reload(audio)
+
+    def test_silence_backend_never_touches_the_network(self):
+        previous = os.environ.get("MAXFILM_TTS_BACKEND")
+        os.environ["MAXFILM_TTS_BACKEND"] = "silence"
+        try:
+            import importlib
+            importlib.reload(audio)
+            self.assertEqual(audio.TTS_BACKEND, "silence")
+            with tempfile.TemporaryDirectory() as d:
+                started = time.monotonic()
+                out = audio.synthesize("Bất kỳ văn bản nào.", Path(d) / "n.wav")
+                self.assertLess(time.monotonic() - started, 10)
+                self.assertTrue(out.endswith(".wav"))
+                self.assertTrue(Path(out).exists())
+        finally:
+            if previous is None:
+                os.environ.pop("MAXFILM_TTS_BACKEND", None)
+            else:
+                os.environ["MAXFILM_TTS_BACKEND"] = previous
+            import importlib
+            importlib.reload(audio)
 
 
 if __name__ == "__main__":
