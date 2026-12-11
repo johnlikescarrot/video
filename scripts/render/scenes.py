@@ -415,8 +415,6 @@ def render_compare(scene: dict, cache: dict) -> Image.Image:
             fnt = face("sans", s(size))
             lines = len(rich_wrap_count(d, item, fnt, cw - s(64), size))
             h += lines * s(size) * 1.55 + s(18)
-        if scene.get("note"):
-            h += s(60)
         measured.append(h)
     content_h = max(measured) if measured else s(200)
     if scene.get("compact"):
@@ -440,9 +438,12 @@ def render_compare(scene: dict, cache: dict) -> Image.Image:
         for item in col.get("items", []):
             by = draw_rich(d, parse_rich(item), (cx + s(32), by), "sans", size,
                            cw - s(64), INK_SOFT, line_h=s(size) * 1.55) + s(18)
-        if scene.get("note"):
-            draw_rich(d, parse_rich(scene["note"]), (cx + s(32), top + box_h - s(58)),
+        if col.get("note"):
+            draw_rich(d, parse_rich(col["note"]), (cx + s(32), top + box_h - s(58)),
                       "sans_italic", 20, cw - s(64), PENCIL, line_h=s(28))
+    if scene.get("note"):
+        draw_rich(d, parse_rich(scene["note"]), (X0, top + box_h + s(26)), "sans_italic",
+                  22, X1 - X0, PENCIL, line_h=s(32))
     if scene.get("foot"):
         d.text((X0, s(938)), scene["foot"], font=face("sans", s(20)), fill=MUTED)
     return canvas
