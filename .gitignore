@@ -1,0 +1,5 @@
+# Rendered videos and temporary render outputs
+/dist/
+*.mp4
+__pycache__/
+*.py[cod]
