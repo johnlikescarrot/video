@@ -95,7 +95,7 @@ python scripts/build_video.py --limit-pages 4 --min-minutes 0 --hold 1 --no-musi
 | Input | Mặc định | Ý nghĩa |
 |---|---|---|
 | `min_minutes` | `95` | sàn thời lượng; nếu thiếu, `stretch_to_minimum` kéo giãn thời gian giữ trang (tối đa ×2) |
-| `crf` | `27` | chất lượng x264; 27 ≈ 1,5–2 MB/phút cho slide tĩnh |
+| `crf` | `32` | chất lượng x264; preset `ultrafast` + CRF 32 là điểm cân bằng đo được cho slide tĩnh 1080p (~0,35 MB/10 giây) |
 | `narration_mode` | `auto` | `offline` để bỏ qua hoàn toàn mạng |
 | `publish_release` | `true` | xuất MP4 thành release asset |
 

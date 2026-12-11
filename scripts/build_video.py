@@ -220,56 +220,51 @@ def silent_audio(seconds: float, path: Path) -> Path:
 
 
 def encode_segment(seg: Segment, out: Path, total_pages: int, tmp: Path, crf: int, preset: str) -> None:
+    """Render the page once, then let ffmpeg hold it for the segment length.
+
+    Rendering per *frame* was the original implementation and it was wasteful:
+    a page is a pure function of its content, so 25 identical renders per
+    second only bought CPU time. One PNG + ``-loop 1`` produces the identical
+    picture and makes a 95-minute film practical in CI.
+    """
+    img = render_page(seg.page, seg.page_no, total_pages)
+    still = tmp / f"p_{seg.page_no:04d}.png"
+    img.save(still, optimize=False, compress_level=1)
+
     frames = max(1, int(round(seg.seconds * FPS)))
     fade_in = min(XFADE, frames // 6)
     fade_out = min(XFADE, frames // 6)
 
-    img_paths = []
-    for i in range(frames):
-        img = render_page(seg.page, seg.page_no, total_pages)
-        p = tmp / f"f_{seg.page_no:04d}_{i:05d}.png"
-        img.save(p)
-        img_paths.append(p)
-
-    list_path = tmp / f"seg_{seg.page_no:04d}.txt"
-    # 0.4% scale drift gives the long static pages a little life without
-    # animating type (design system: motion signals movement, not decoration).
-    # Exact output geometry: scale up by 1%, crop back to 1920x1080 with the
-    # crop window sliding horizontally across the segment.
+    # 0.4% scale drift gives long static pages a little life without animating
+    # type (design system: motion signals movement, not decoration).
     dw, dh = W + 19, H + 10
     drift = (
         f"scale={dw}:{dh}:flags=lanczos,"
         f"crop={W}:{H}:(iw-ow)*t/{max(seg.seconds, 0.1):.3f}:(ih-oh)/2"
     )
-    fade = f"fade=t=in:st=0:d={fade_in / FPS:.2f},fade=t=out:st={max(0, seg.seconds - fade_out / FPS):.2f}:d={fade_out / FPS:.2f}"
-    vf = (
-        f"fps={FPS},{drift},"
-        f"{fade},format=yuv420p"
+    fade = (
+        f"fade=t=in:st=0:d={fade_in / FPS:.2f},"
+        f"fade=t=out:st={max(0, seg.seconds - fade_out / FPS):.2f}:d={fade_out / FPS:.2f}"
     )
-    with open(list_path, "w", encoding="utf-8") as fh:
-        fh.write(f"ffconcat version 1.0\n")
-        for p in img_paths:
-            fh.write(f"file '{p}'\n")
-            fh.write(f"duration {1 / FPS:.6f}\n")
-        fh.write(f"file '{img_paths[-1]}'\n")
+    vf = f"fps={FPS},{drift},{fade},format=yuv420p"
 
     audio_in = seg.audio or silent_audio(seg.seconds, tmp / f"sil_{seg.page_no:04d}.wav")
     cmd = [
         ffmpeg_bin(), "-y", "-hide_banner", "-loglevel", "error",
-        "-f", "concat", "-safe", "0", "-i", str(list_path),
+        "-loop", "1", "-framerate", str(FPS), "-i", str(still),
         "-i", str(audio_in),
+        "-vf", vf, "-t", f"{seg.seconds:.3f}",
+        # pad the narration tail with silence to exactly the segment length
+        "-af", "aresample=48000,apad",
+        "-map", "0:v:0", "-map", "1:a:0",
+        "-c:v", "libx264", "-preset", preset, "-crf", str(crf),
+        "-tune", "stillimage", "-pix_fmt", "yuv420p",
+        "-g", str(FPS * 4), "-keyint_min", str(FPS * 2), "-sc_threshold", "0",
+        "-c:a", "aac", "-b:a", "128k", "-ac", "1",
+        "-movflags", "+faststart", str(out),
     ]
-    cmd += ["-vf", vf, "-r", str(FPS), "-t", f"{seg.seconds:.3f}"]
-    # pad the narration tail with silence to exactly the segment length
-    cmd += ["-af", "aresample=48000,apad", "-c:a", "aac", "-b:a", "128k", "-ac", "1",
-            "-map", "0:v:0", "-map", "1:a:0"]
-    cmd += ["-c:v", "libx264", "-preset", preset, "-crf", str(crf), "-pix_fmt", "yuv420p",
-            "-g", str(FPS * 4), "-keyint_min", str(FPS * 2), "-sc_threshold", "0",
-            "-movflags", "+faststart", str(out)]
     run(cmd)
-    for p in img_paths:
-        p.unlink(missing_ok=True)
-    list_path.unlink(missing_ok=True)
+    still.unlink(missing_ok=True)
 
 
 # --------------------------------------------------------------------------- #
@@ -278,8 +273,10 @@ def encode_segment(seg: Segment, out: Path, total_pages: int, tmp: Path, crf: in
 def main() -> int:
     ap = argparse.ArgumentParser()
     ap.add_argument("--min-minutes", type=float, default=95.0)
-    ap.add_argument("--crf", type=int, default=27)
-    ap.add_argument("--preset", default="veryfast")
+    ap.add_argument("--crf", type=int, default=32)
+    ap.add_argument("--preset", default="ultrafast",
+                    help="x264 preset; ultrafast is the measured best throughput "
+                         "trade-off for 1080p stills (see docs/VIDEO-PIPELINE.md)")
     ap.add_argument("--hold", type=float, default=6.5, help="silent hold seconds per page")
     ap.add_argument("--limit-pages", type=int, default=0, help="debug: render only N pages")
     ap.add_argument("--no-music", action="store_true")
