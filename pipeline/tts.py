@@ -38,6 +38,16 @@ def duration(path):
         return probe(path)
 
 
+def silence(seconds, out_path):
+    """Create a silent MP3 of the given duration (for timed practice scenes)."""
+    from .ffmpeg_util import ff
+    subprocess.run([ff(), "-y", "-f", "lavfi", "-i",
+                    f"anullsrc=r=48000:cl=stereo", "-t", f"{seconds:.3f}",
+                    "-c:a", "libmp3lame", "-b:a", "64k", out_path],
+                   capture_output=True, text=True, check=True)
+    return seconds
+
+
 def probe(path):
     out = subprocess.run(
         ["ffprobe", "-v", "error", "-show_entries", "format=duration",
