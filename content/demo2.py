@@ -1,0 +1,30 @@
+"""Second visual demo: hero / quote / table(steps note) / question with response."""
+from .film.common import (S, closing, compare, explain, hero, question, quote,
+                          steps, table, title)
+
+REEL = [
+    quote("Xin gìn một hạt bình an trong lòng.",
+          "BẬC THỀM SAU MƯA · khổ cuối",
+          "Một lời nhắn chỉ trở thành bài học khi ta biết nó gắn với đời mình thế nào.",
+          kicker="Trích dẫn", progress=0.24, narration="", min_hold=6),
+    hero("Một bài thơ hay **không** nói hết mọi điều — nó để người đọc nói tiếp.",
+         sub="Câu hỏi vận dụng là chỗ em được nói tiếp bằng đời mình.",
+         kicker="Tư duy", progress=0.4, narration="", min_hold=6),
+    S("question", label="CÂU 10", level="Vận dụng", points="1,0 điểm", time="8 phút",
+      text="Từ lời nhắn “Xin gìn một hạt bình an trong lòng”, hãy rút ra một bài học có ý nghĩa với em và liên hệ với một trải nghiệm hoặc tác phẩm thơ đã học. Trình bày khoảng 5–7 câu.",
+      sub="Gợi ý: nêu bài học → lí giải ngắn → kể trải nghiệm/liên hệ → khẳng định lại.",
+      tag="ĐỌC HIỂU · CÂU 10/10", progress=0.5, narration="", min_hold=5, response_label="PHÁC Ý 5–7 CÂU"),
+    steps("Bài viết 4,0 điểm — bốn bước trước khi đặt bút",
+          [{"t": "Xác định vấn đề", "d": "Một thói quen/quan niệm cụ thể của giới trẻ, không chung chung.", "tag": "1,0"},
+           {"t": "Dựng hệ luận điểm", "d": "Biểu hiện → nguyên nhân → hệ quả → giải pháp → lời khích lệ.", "tag": "1,0"},
+           {"t": "Chọn bằng chứng", "d": "Một câu chuyện thật, gần gũi; số liệu vừa phải, không phóng đại.", "tag": "1,0"},
+           {"t": "Viết giọng thuyết phục", "d": "Cảm thông, tôn trọng, không hô hào; kết bằng lời mời gọi nhẹ.", "tag": "1,0"}],
+          note="Bốn tiêu chí chấm: đúng vấn đề · lập luận chặt · dẫn chứng xác thực · giọng điệu thuyết phục.",
+          note_label="Nguyên tắc chấm", progress=0.6, narration="", min_hold=6),
+    table("Hai lỗi thường gặp khi viết mở bài",
+          ["Lỗi", "Dấu hiệu", "Cách sửa"],
+          [["Kể lể", "Dẫn dắt dài 5–7 câu mới vào vấn đề", "Vào thẳng bằng một tình huống 2 câu"],
+           ["Áp đặt", "“Ai cũng biết…”, “Không ai có thể phủ nhận…”", "Đổi sang: “Có một thói quen mà rất nhiều bạn…”"],
+           ["Sáo rỗng", "“Trong xã hội ngày nay…” không kèm chi tiết", "Thay bằng một chi tiết quan sát được"]],
+          colw=[0.16, 0.42, 0.42], kicker="Kinh nghiệm", progress=0.7, narration="", min_hold=6),
+]
