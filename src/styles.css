@@ -553,8 +553,8 @@ h3 {
 
 .poem .poem-line {
   font-family: var(--serif);
-  font-size: 35px;
-  line-height: 1.55;
+  font-size: 33px;
+  line-height: 1.5;
   color: #e9eef7;
   letter-spacing: 0.005em;
 }
