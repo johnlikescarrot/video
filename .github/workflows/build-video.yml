@@ -68,7 +68,7 @@ jobs:
         run: |
           python scripts/video/build_video.py \
             ${{ steps.mode.outputs.args }} \
-            --rate "${{ steps.mode.outputs.rate }}" \
+            --rate="${{ steps.mode.outputs.rate }}" \
             --jobs 8 \
             --output dist/de-ngu-van-10-hki-2026-2027.mp4
 
