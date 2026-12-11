@@ -136,8 +136,28 @@ jobs:
             plan-summary.json
           if-no-files-found: warn
 
+      - name: Write release notes
+        run: |
+          python3 - <<'PY'
+          import json, os
+          m = json.load(open("output/manifest.json"))
+          sha = os.environ["GITHUB_SHA"][:7]
+          notes = f"""Bản dựng tự động từ commit `{sha}`.
+
+          **Thời lượng: {m['minutes']} phút** · 1920×1080 · 25 fps · H.264/AAC
+          **Dung lượng:** {m['bytes']/1e6:.1f} MB
+
+          Toàn bộ 11 câu hỏi của đề kiểm tra cuối học kì I môn Ngữ văn lớp 10 (2026–2027),
+          theo Ma trận và Bản đặc tả: 10 câu Đọc hiểu (trắc nghiệm nhận biết – hiểu – vận dụng)
+          và 1 câu Viết (nghị luận thuyết phục, 4,0 điểm).
+
+          Tải xuống: `final.mp4` bên dưới."""
+          open("output/release_notes.md", "w", encoding="utf-8").write(notes)
+          print(notes)
+          PY
+
       - name: Publish release
-        if: github.event_name == 'workflow_dispatch' && inputs.publish_release != false || github.event_name == 'push'
+        if: github.event_name != 'pull_request'
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
@@ -146,11 +166,5 @@ jobs:
           TAG="hki-2026-2027-${GITHUB_SHA::7}"
           gh release create "$TAG" output/final.mp4 output/manifest.json \
             --title "Ngữ văn 10 · HKI 2026–2027 · ${MINS} phút" \
-            --notes "Bản dựng tự động từ commit \`${GITHUB_SHA::7}\`.
-
-**Thời lượng: ${MINS} phút** · 1920×1080 · 25 fps · H.264/AAC
-
-Toàn bộ 11 câu hỏi của đề kiểm tra cuối học kì I môn Ngữ văn lớp 10 (2026–2027), theo Ma trận và Bản đặc tả.
-
-Tải xuống: \`final.mp4\` bên dưới." \
+            --notes-file output/release_notes.md \
             || gh release upload "$TAG" output/final.mp4 --clobber
