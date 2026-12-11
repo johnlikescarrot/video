@@ -72,7 +72,8 @@ def main() -> None:
         "bytes": size,
         "sha256": digest.hexdigest(),
         "segments": len(plan),
-        "questions": sum(1 for s in plan if s.get("kind") == "question"),
+        "questions": len({s.get("question_id") for s in plan
+                          if s.get("kind") == "question" and s.get("question_id") is not None}),
         "voice": "vi-VN-HoaiMyNeural (edge-tts)",
         "resolution": "1920x1080",
         "fps": 24,

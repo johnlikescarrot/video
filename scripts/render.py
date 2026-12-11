@@ -242,7 +242,9 @@ def build_audio(plan: list[dict], audio_dir: Path, out: Path, sample_rate: int =
         chunks.append(chunk)
 
     lst = work / "concat.txt"
-    lst.write_text("".join(f"file '{c.as_posix()}'\n" for c in chunks), encoding="utf-8")
+    # Absolute paths: the concat demuxer resolves relative entries against the
+    # list file's directory, so a relative CWD path would be double-prefixed.
+    lst.write_text("".join(f"file '{c.resolve().as_posix()}'\n" for c in chunks), encoding="utf-8")
     voice = work / "voice.wav"
     run([ffmpeg(), "-hide_banner", "-loglevel", "error", "-y", "-f", "concat", "-safe", "0",
          "-i", str(lst), "-c", "copy", str(voice)])
@@ -278,8 +280,10 @@ def stage_concat(plan_path: Path, out_dir: Path, output: Path, audio_dir: Path, 
     lst = out_dir / "concat.txt"
     lines = []
     for seg in plan:
-        clip = (seg_dir / ("seg-%04d.mp4" % seg["index"])).as_posix()
-        lines.append(f"file '{clip}'\n")
+        # Absolute paths: relative entries resolve against out_dir (the list's
+        # directory), which would look for dist/dist/segments/…
+        clip = (seg_dir / ("seg-%04d.mp4" % seg["index"])).resolve()
+        lines.append(f"file '{clip.as_posix()}'\n")
     lst.write_text("".join(lines), encoding="utf-8")
     silent = out_dir / "video-silent.mp4"
     run([ffmpeg(), "-hide_banner", "-loglevel", "error", "-y", "-f", "concat", "-safe", "0",
