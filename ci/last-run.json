@@ -1,10 +1,10 @@
 {
  "ref": "arena/aa835c49-video",
- "sha": "bfdb9226cbea22d5db72217d6e8b9c179395dd41",
- "segments": 340,
- "total_sec": 4751.0,
- "total_min": 79.18,
- "speech_min": 79.18,
+ "sha": "7abb799451653c48070e7ae15ee4731be50a8240",
+ "segments": 343,
+ "total_sec": 10284.5,
+ "total_min": 171.41,
+ "speech_min": 171.41,
  "timers_min": 59.25,
- "audio_clips": 340
+ "audio_clips": 343
 }
