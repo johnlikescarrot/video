@@ -20,6 +20,38 @@ import urllib.request
 from pathlib import Path
 
 
+def check_browser() -> dict:
+    """Is a headless Chromium available for HTML-based motion capture?"""
+    for name in ("chromium-browser", "chromium", "google-chrome", "google-chrome-stable"):
+        path = shutil.which(name)
+        if path:
+            try:
+                v = subprocess.run([path, "--version"], capture_output=True, text=True,
+                                   timeout=15).stdout.strip()
+            except Exception:
+                v = ""
+            return {"ok": True, "bin": path, "version": v[:80]}
+    try:
+        import playwright  # noqa: F401
+        return {"ok": True, "bin": "playwright", "version": "python package present"}
+    except Exception:
+        pass
+    return {"ok": False}
+
+
+def check_fonts() -> dict:
+    """Be Vietnam Pro needs a full Vietnamese coverage face; check the usual dirs."""
+    root = Path("/usr/share/fonts")
+    found = []
+    if root.exists():
+        for p in root.rglob("*.ttf"):
+            n = p.name.lower()
+            if "noto" in n or "dejavu" in n:
+                found.append(p.name)
+    return {"count": len(found), "dejavu": any("dejavu" in f.lower() for f in found),
+            "noto": any("noto" in f.lower() for f in found)}
+
+
 def check_ffmpeg() -> dict:
     exe = shutil.which("ffmpeg")
     if not exe:
@@ -121,6 +153,8 @@ def main() -> None:
             "https://translate.google.com/",
             "https://api.msedgeservices.com/tts/cognitiveservices/voices/list")},
         "edge_tts": check_edge_tts(args.voice),
+        "browser": check_browser(),
+        "fonts": check_fonts(),
     }
     try:
         st = os.statvfs("/")
