@@ -15,20 +15,9 @@ on:
         description: "Attach the MP4 to a GitHub Release"
         required: false
         default: "true"
-  push:
-    branches: [main]
-    paths:
-      - "content/**"
-      - "renderer/**"
-      - "design-systems/**"
-      - "assets/**"
-      - ".github/workflows/build-video.yml"
-  pull_request:
-    branches: [main]
-    paths:
-      - "content/**"
-      - "renderer/**"
-      - ".github/workflows/build-video.yml"
+  # This narration pipeline is retained as an optional, manually-run path.
+  # The checked-in script corpus is not the source of the selected 150-minute
+  # silent study video, which is built by render-exam.yml.
 
 # One build at a time: the full render is hours of CPU.
 concurrency:
