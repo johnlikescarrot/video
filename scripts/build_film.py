@@ -145,7 +145,8 @@ def main():
     ap.add_argument("--manifest", default="", help="narration manifest (in: skip TTS, out: write)")
     ap.add_argument("--no-tts", action="store_true",
                     help="plan with estimated durations only (no network)")
-    ap.add_argument("--crf", default="30", help="final encode CRF (default 30)")
+    ap.add_argument("--crf", default="0",
+                    help="re-encode the joined film at this CRF (0 = stream-copy mux)")
     args = ap.parse_args()
 
     only = [x.strip() for x in args.only.split(",") if x.strip()] or None
@@ -192,7 +193,10 @@ def main():
     bed = R.bed_track(total, work)
     mix = R.mix_audio(narr, bed, total, work)
     out = Path(args.out)
-    R.compress(video, mix, out, total, crf=int(args.crf))
+    if int(args.crf) > 0:
+        R.compress(video, mix, out, total, crf=int(args.crf))
+    else:
+        R.mux(video, mix, out, total)
     size = out.stat().st_size / 1e6
     print(f"DONE {out} · {hms(total)} · {size:.1f} MB · {time.time()-t_start:.0f}s")
 
