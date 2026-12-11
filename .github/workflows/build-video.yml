@@ -33,10 +33,11 @@ env:
   PYTHONUNBUFFERED: "1"
 
 jobs:
+  # 1 ─ fast, always runs: blueprint tests + the full film plan
   plan:
     name: Plan the film (fast)
     runs-on: ubuntu-latest
-    timeout-minutes: 30
+    timeout-minutes: 25
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -45,59 +46,135 @@ jobs:
       - name: Install dependencies
         run: |
           sudo apt-get update -qq
-          sudo apt-get install -y -qq ffmpeg fonts-noto-core
+          sudo apt-get install -y -qq ffmpeg
           python -m pip install --quiet --upgrade pip
-          python -m pip install --quiet Pillow numpy edge-tts gTTS
-      - name: Unit tests (exam blueprint)
-        run: python -m unittest discover -s tests -v 2>&1 || python -m pytest -q tests
-      - name: Build the timeline
-        env:
-          FILM_TTS_MODE: ${{ vars.FILM_TTS_MODE || 'pending' }}
+          python -m pip install --quiet Pillow numpy
+      - name: Blueprint tests
+        run: python -m unittest discover -s tests -v
+      - name: Build timeline (estimated durations, no network)
         run: |
-          python scripts/build_film.py --timeline dist/timeline.json --cache .cache/audio --target 130
-          # the plan step must never be the long pole: cap TTS attempts
-          test -s dist/timeline.json
-      - name: Upload timeline
+          python scripts/build_film.py --timeline dist/timeline.json \
+            --no-tts --manifest dist/narration-manifest.json --target 130
+      - name: Upload plan
         uses: actions/upload-artifact@v4
         with:
-          name: film-timeline
+          name: film-plan
           path: |
             dist/timeline.json
-            dist/*.json
-          if-no-files-found: warn
+            dist/narration-manifest.json
+          if-no-files-found: error
           retention-days: 30
       - name: Summary
         run: |
           python - <<'PY' >> "$GITHUB_STEP_SUMMARY"
           import json
           d = json.load(open("dist/timeline.json", encoding="utf-8"))
-          print(f"## Film plan\n")
-          print(f"- Total runtime: **{d['total_hms']}** ({d['total_seconds']/3600:.2f} h)")
+          print("## Film plan\n")
+          print(f"- Runtime: **{d['total_hms']}** ({d['total_seconds']/3600:.2f} h)")
           print(f"- Scenes: **{d['scene_count']}** · narration words: **{d['narration_words']}**")
-          print(f"\n| Chapter | Start |\n|---|---|")
+          print("\n| Chapter | Starts |\n|---|---|")
           for c in d["chapters"]:
-              h, rem = divmod(int(c["start"]), 3600)
-              m, s = divmod(rem, 60)
+              h, r = divmod(int(c["start"]), 3600); m, s = divmod(r, 60)
               print(f"| {c['no']} · {c['title']} | {h}:{m:02d}:{s:02d} |")
           PY
 
-  preview:
-    name: Render a short preview
+  # 2 ─ narration: per-scene TTS with a resilient backend chain
+  narrate:
+    name: Narration (TTS)
     needs: plan
-    if: github.event_name == 'workflow_dispatch' && inputs.mode == 'preview'
     runs-on: ubuntu-latest
-    timeout-minutes: 60
+    timeout-minutes: 90
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - name: Install dependencies
+      - name: Install
         run: |
           sudo apt-get update -qq
-          sudo apt-get install -y -qq ffmpeg fonts-noto-core
+          sudo apt-get install -y -qq ffmpeg
           python -m pip install --quiet Pillow numpy edge-tts gTTS
-      - name: Render
+      - uses: actions/download-artifact@v4
+        with:
+          name: film-plan
+          path: dist
+      - name: Synthesise narration
+        run: |
+          python scripts/build_film.py --timeline dist/timeline.json \
+            --manifest dist/narration-manifest.json \
+            --cache .cache/audio --target 130
+      - name: Upload narration
+        uses: actions/upload-artifact@v4
+        with:
+          name: narration
+          path: |
+            .cache/audio/*.mp3
+            dist/narration-manifest.json
+            dist/timeline.json
+          if-no-files-found: warn
+          retention-days: 14
+
+  # 3 ─ the long render, only when asked for explicitly
+  render:
+    name: Render the full film
+    needs: [plan, narrate]
+    if: github.event_name == 'workflow_dispatch' && inputs.mode == 'full'
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq ffmpeg
+          python -m pip install --quiet Pillow numpy
+      - uses: actions/download-artifact@v4
+        with:
+          name: narration
+          path: .
+      - name: Render frames, segments and mux
+        run: |
+          python scripts/build_film.py --render --manifest dist/narration-manifest.json \
+            --cache .cache/audio --out dist/ngu-van-10-2026-2027.mp4
+      - name: Report duration
+        run: ffprobe -v error -show_entries format=duration,size -of default=nw=1 dist/ngu-van-10-2026-2027.mp4
+      - uses: actions/upload-artifact@v4
+        with:
+          name: ngu-van-10-final-video
+          path: dist/ngu-van-10-2026-2027.mp4
+          if-no-files-found: error
+          retention-days: 30
+      - name: Release asset
+        uses: softprops/action-gh-release@v2
+        with:
+          tag_name: video-${{ github.run_number }}
+          name: "Ngữ văn 10 — Cuối học kì I 2026–2027 (video)"
+          files: dist/ngu-van-10-2026-2027.mp4
+          body: |
+            Bộ video ôn tập dựng tự động từ ma trận đề trong kho.
+            Thời lượng: xem mục "Report duration" trong run log.
+
+  # 4 ─ a quick preview on demand
+  preview:
+    name: Render a short preview
+    needs: plan
+    if: github.event_name == 'workflow_dispatch' && inputs.mode == 'preview'
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq ffmpeg
+          python -m pip install --quiet Pillow numpy edge-tts gTTS
+      - name: Render preview
         run: |
           python scripts/build_film.py --render \
             --preview "${{ inputs.preview_seconds || 180 }}" \

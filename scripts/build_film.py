@@ -67,6 +67,24 @@ def build_film(only: list[str] | None = None) -> Film:
     return film
 
 
+def write_manifest(film: Film, path: Path) -> Path:
+    path.parent.mkdir(parents=True, exist_ok=True)
+    payload = {
+        "scenes": [
+            {
+                "id": s.id,
+                "audio_duration": s.duration(),
+                "narration_words": len(s.narration.split()),
+                "audio": str(s.audio) if s.audio else "",
+            }
+            for s in film.scenes
+        ],
+        "total": film.total(),
+    }
+    path.write_text(json.dumps(payload, ensure_ascii=False, indent=2), encoding="utf-8")
+    return path
+
+
 def hms(sec: float) -> str:
     sec = int(round(sec))
     h, r = divmod(sec, 3600)
@@ -74,7 +92,25 @@ def hms(sec: float) -> str:
     return f"{h}:{m:02d}:{s:02d}"
 
 
-def narrate(film: Film, cache: Path, log=print) -> None:
+def narrate(film: Film, cache: Path, log=print, manifest: Path | None = None) -> None:
+    """Synthesise narration per scene.
+
+    When `manifest` exists it is used as the source of truth for durations (and
+    audio paths when present), so the expensive render job can run without a
+    TTS network round-trip per scene.
+    """
+    if manifest and Path(manifest).exists():
+        data = json.loads(Path(manifest).read_text(encoding="utf-8"))
+        by_id = {s.id: s for s in film.scenes}
+        for item in data.get("scenes", []):
+            scene = by_id.get(item["id"])
+            if not scene:
+                continue
+            scene.audio_duration = float(item["audio_duration"])
+            audio = item.get("audio")
+            scene.audio = Path(audio) if audio and Path(audio).exists() else None
+        log(f"  narration manifest: {manifest} ({len(data.get('scenes', []))} scenes)")
+        return
     from video_engine.narration import Narrator
     cache.mkdir(parents=True, exist_ok=True)
     narrator = Narrator()
@@ -106,6 +142,9 @@ def main():
     ap.add_argument("--cache", default=".cache/audio")
     ap.add_argument("--work", default="/tmp/film-work")
     ap.add_argument("--target", type=float, default=0, help="target runtime in minutes")
+    ap.add_argument("--manifest", default="", help="narration manifest (in: skip TTS, out: write)")
+    ap.add_argument("--no-tts", action="store_true",
+                    help="plan with estimated durations only (no network)")
     args = ap.parse_args()
 
     only = [x.strip() for x in args.only.split(",") if x.strip()] or None
@@ -113,7 +152,14 @@ def main():
     film = build_film(only)
 
     if args.timeline:
-        narrate(film, Path(args.cache))
+        if args.no_tts:
+            for scene in film.scenes:
+                scene.audio_duration = scene.estimated_speech()
+        else:
+            narrate(film, Path(args.cache), manifest=Path(args.manifest) if args.manifest else None)
+        if args.manifest:
+            write_manifest(film, Path(args.manifest))
+            print(f"MANIFEST {args.manifest}")
         Path(args.timeline).parent.mkdir(parents=True, exist_ok=True)
         film.write_timeline(args.timeline)
         words = sum(len(s.narration.split()) for s in film.scenes)
@@ -123,7 +169,9 @@ def main():
             print(f"WARNING: {film.total()/60:.1f} min < target {args.target:.0f} min", file=sys.stderr)
         return
 
-    narrate(film, Path(args.cache))
+    narrate(film, Path(args.cache), manifest=Path(args.manifest) if args.manifest else None)
+    if args.manifest and not args.render:
+        write_manifest(film, Path(args.manifest))
     if not args.render:
         print(f"PLAN {hms(film.total())} · {len(film.scenes)} scenes")
         return

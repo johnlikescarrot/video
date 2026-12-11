@@ -154,23 +154,15 @@ class Narrator:
         if self.mode == "edge":
             if synth_edge(text, out, self.voice, self.rate):
                 return ffprobe_duration(out), "edge"
-            if self.fast_fail:
-                # the probe succeeded; this is a per-utterance failure, so try
-                # the secondary voice once before degrading
-                for v in VOICE_PREFERENCE[1:]:
-                    if synth_edge(text, out, v, self.rate):
-                        self.voice = v
-                        return ffprobe_duration(out), "edge"
-                self.mode = "gtts" if synth_gtts("Xin chào.", Path("/tmp/_g.mp3")) else "ambience"
-            os.environ["FILM_TTS_MODE"] = self.mode
-            else:
-                for v in VOICE_PREFERENCE[1:]:
-                    if synth_edge(text, out, v, self.rate):
-                        self.voice = v
-                        return ffprobe_duration(out), "edge"
-                if synth_edge(text, out, VOICE_PREFERENCE[0], "-18%"):
+            # the probe succeeded, so this is a per-utterance failure: try the
+            # secondary voice once, then a slower rate, before degrading
+            for v in VOICE_PREFERENCE[1:]:
+                if synth_edge(text, out, v, self.rate):
+                    self.voice = v
                     return ffprobe_duration(out), "edge"
-                self.mode = "gtts" if synth_gtts("Xin chào.", Path("/tmp/_g.mp3")) else "ambience"
+            if not self.fast_fail and synth_edge(text, out, VOICE_PREFERENCE[0], "-18%"):
+                return ffprobe_duration(out), "edge"
+            self.mode = "gtts" if synth_gtts("Xin chào.", Path("/tmp/_g.mp3")) else "ambience"
             os.environ["FILM_TTS_MODE"] = self.mode
         if self.mode == "gtts":
             if synth_gtts(text, out):
