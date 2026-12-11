@@ -1,0 +1,88 @@
+/* design/ngu-van-editorial/tokens.css
+ * Canonical tokens for the Ngữ văn Editorial design system.
+ * Derived from OpenDesign bundled "editorial" (Apache-2.0) — warm paper,
+ * serif display — retuned for a 90-minute Vietnamese literature lesson film.
+ * The video renderer (scripts/videogen/palette.py) is generated from these
+ * values so the design system and the renderer cannot drift apart.
+ */
+
+:root {
+  /* Surfaces */
+  --bg: #fbf7f0;
+  --surface: #fffdf8;
+  --surface-warm: #f1e6d6;
+  --surface-deep: #123b2e;
+
+  /* Ink */
+  --fg: #1f1a16;
+  --fg-2: #4b4038;
+  --muted: #7d7168;
+  --meta: #9a5a2f;
+
+  /* Lines */
+  --border: #ded3c5;
+  --border-soft: #eee5da;
+
+  /* Signal */
+  --accent: #9a5a2f;
+  --accent-on: #fffdf8;
+  --forest: #123b2e;
+  --forest-soft: #1d5643;
+  --success: #4f8a4f;
+  --warn: #c9822f;
+  --danger: #b33a3a;
+
+  /* Type */
+  --font-display: "Lora", Georgia, "Times New Roman", serif;
+  --font-body: "Be Vietnam Pro", "Segoe UI", system-ui, sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, Menlo, monospace;
+
+  /* Scale @1920x1080 */
+  --text-caption: 22px;
+  --text-label: 20px;
+  --text-body-small: 28px;
+  --text-body: 34px;
+  --text-deck: 34px;
+  --text-h2: 52px;
+  --text-h1: 76px;
+  --text-display: 128px;
+
+  /* Leading & tracking */
+  --leading-body: 1.55;
+  --leading-tight: 1.05;
+  --leading-quote: 1.62;
+  --tracking-display: -0.02em;
+  --tracking-label: 0.14em;
+
+  /* Space */
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-6: 24px;
+  --space-8: 32px;
+  --space-12: 48px;
+  --space-16: 64px;
+  --space-24: 96px;
+
+  /* Stage geometry */
+  --stage-w: 1920px;
+  --stage-h: 1080px;
+  --margin-top: 96px;
+  --margin-bottom: 120px;
+  --margin-left: 168px;
+  --margin-right: 132px;
+  --spine-w: 18px;
+  --measure: 1180px;
+
+  /* Motion */
+  --motion-fast: 180ms;
+  --motion-base: 280ms;
+  --motion-page: 600ms;
+  --ease-standard: cubic-bezier(0.22, 1, 0.36, 1);
+
+  /* Film */
+  --fps: 25;
+  --frame-w: 1920;
+  --frame-h: 1080;
+}

@@ -50,8 +50,35 @@ def test_narratable_includes_exam_question():
     sections = parse_script(SCRIPT)
     exam = sections[1].scene
     text = narratable_text(exam)
-    assert "Xác định thể thơ" in text
-    assert "Hướng dẫn đọc đề." in text
+    assert "Xác định thể thơ" in text          # the prompt itself is read aloud
+    assert "Hướng dẫn đọc đề." in text          # body narration is read aloud
+    assert "Phân tích" not in text              # kickers are read only on exam/chapter cards
+
+
+def test_narratable_does_not_read_recap_titles():
+    """Recap cards show a title; the body already says everything, so the
+    narrator must not read a heading followed by prose."""
+    scene = Scene(kind="recap", kicker="GHI NHỚ", title="Bốn dòng đủ nửa điểm",
+                  bullets=["Ý một.", "Ý hai."], lines=["Nội dung đọc."])
+    text = narratable_text(scene)
+    assert text.strip() == "Nội dung đọc. Ý một. Ý hai."
+
+
+def test_verse_keeps_line_breaks_and_is_read():
+    script = """SCENE: quote
+[VERSE: Trong làn nắng ửng: khói mơ tan,]
+[VERSE: Đôi mái nhà tranh lấm tấm vàng.]
+[VERSE:]
+[VERSE: Sóng cỏ xanh tươi gợn tới trời]
+"""
+    scene = parse_script(script)[0].scene
+    assert scene.verse == [
+        "Trong làn nắng ửng: khói mơ tan,",
+        "Đôi mái nhà tranh lấm tấm vàng.",
+        "",
+        "Sóng cỏ xanh tươi gợn tới trời",
+    ]
+    assert "khói mơ tan" in narratable_text(scene)
 
 
 def test_wrap_never_splits_vietnamese_words():
@@ -131,3 +158,51 @@ def test_split_chunks_respects_limit():
     chunks = split_chunks(text, limit=500)
     assert all(len(c) <= 800 for c in chunks)
     assert sum(len(c) for c in chunks) >= len(text) - 10
+
+
+# --------------------------------------------------------------- content ----
+import pathlib
+import re as _re
+
+ROOT = pathlib.Path(__file__).resolve().parent.parent
+
+
+def _norm(text: str) -> str:
+    text = text.replace("**", "").replace("*", "").replace("“", '"').replace("”", '"')
+    text = text.replace("–", "-").replace('"', "")
+    return _re.sub(r"\s+", " ", text)
+
+
+def test_video_script_quotes_every_exam_question():
+    """The brief requires ALL questions of the exam: assert the narration script
+    quotes each of the 11 prompts verbatim.
+
+    The renderer's own paper is ``content/de-thi-renderer.md``; ``content/de-thi.md``
+    belongs to a different corpus (another poem), so the contract is checked
+    against the paper this pipeline actually renders.
+    """
+    exam = (ROOT / "content" / "de-thi-renderer.md").read_text(encoding="utf-8")
+    script = "\n".join(
+        p.read_text(encoding="utf-8") for p in sorted((ROOT / "content" / "script").glob("*.md"))
+    )
+    haystack = _norm(script)
+    prompts = _re.findall(r"### Câu (\d+) \([^)]*\)\n(.+)", exam)
+    assert len(prompts) == 11, prompts
+    missing = [(n, body[:50]) for n, body in prompts if _norm(body)[:48] not in haystack]
+    assert not missing, f"exam questions not covered by the video script: {missing}"
+
+
+def test_script_is_long_enough_for_a_90_minute_video():
+    from renderer.build import estimates
+
+    est = estimates(ROOT / "content" / "script")
+    # estimated from characters at the measured speaking rate; require headroom
+    assert est["estimated_video_minutes"] > 95, est
+
+
+def test_no_duplicate_audio_keys():
+    from renderer.build import _slug, load_scripts
+
+    sections = load_scripts(ROOT / "content" / "script")
+    keys = [f"{i:04d}_{_slug(s.name)}" for i, s in enumerate(sections)]
+    assert len(keys) == len(set(keys))

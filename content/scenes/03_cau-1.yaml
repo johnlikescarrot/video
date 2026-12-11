@@ -1,0 +1,73 @@
+id: c03-cau-1
+kind: question
+question_no: 1
+tier: BIẾT
+marks: 0,5 điểm
+eyebrow: PHẦN I · ĐỌC HIỂU · CÂU 1 · BIẾT
+footer: Phần I · Đọc hiểu · Thanh Hải — Mùa Xuân Nho Nhỏ
+date: 01 / 11
+question: Xác định thể thơ của văn bản trên.
+blocks:
+- say: 'Câu 1 hỏi em điều gì, và nó đứng ở đâu trong bài? Đề viết: “Xác định thể thơ của văn bản trên.” Đây là câu hỏi thuộc mức độ Biết, trị giá 0,5 điểm. Ba dòng nháp bây giờ đáng giá hơn ba trang chép
+    lại về sau.'
+  card:
+    kicker: CÂU 1 · 01 · ĐỌC ĐỀ
+    display: Đọc đề
+    lead: Xác định thể thơ của văn bản trên.
+- say: 'Muốn trả lời câu 1 cho đúng, trước hết phải hiểu người ra đề đang chấm cái gì. Câu hỏi mức Biết là câu hỏi của con mắt: nhìn ra, gọi tên, chứng minh trong một câu. Mỗi mức độ có một bài kiểm tra
+    riêng; đoán sai mức độ là mất điểm dù kiến thức vẫn đúng.'
+  card:
+    kicker: CÂU 1 · 02 · BÓC TÁCH
+    display: Giám khảo muốn gì?
+    lead: BIẾT — 0,5 điểm.
+- say: "Đáp án của câu 1 — viết đúng như cách em cần viết trong bài: Văn bản được viết theo thể thơ năm chữ — còn gọi là ngũ ngôn hiện đại. Toàn bộ sáu khổ đều được cấu tạo từ những dòng thơ năm chữ, không\
+    \ bị ràng buộc bởi niêm luật chặt chẽ của Đường luật như thơ ngũ ngôn cổ điển.\n Độ dài này vừa đủ. Viết thêm không được thêm điểm, và còn có nguy cơ làm loãng ý chính."
+  card:
+    kicker: CÂU 1 · 03 · ĐÁP ÁN
+    display: Đáp án chuẩn
+    lead: 'Văn bản được viết theo thể thơ năm chữ — còn gọi là ngũ ngôn hiện đại. Toàn bộ sáu khổ đều được cấu tạo từ những dòng thơ năm chữ, không bị ràng buộc bởi niêm luật chặt chẽ của Đường luật như
+      thơ ngũ '
+- say: 'Cách làm câu 1 theo từng bước, chậm và có thể lặp lại ở mọi đề cùng dạng. Bước 1: Đếm số chữ ở dòng đầu: Mọc giữa dòng sông xanh → năm chữ. Bước 2: Kiểm tra hai khổ tiếp theo: khổ 2 và khổ 3 cũng
+    năm chữ mỗi dòng. Bước 3: Đối chiếu toàn bài: sáu khổ, ba mươi sáu dòng, tất cả đều năm chữ. Bước 4: Gọi tên đúng: thơ năm chữ / ngũ ngôn hiện đại. Ghi một trong hai cách đều đủ điểm. Viết quy trình
+    ra một tờ giấy nhỏ và dán lên bàn học; ba ngày sau em sẽ không cần nhìn nữa.'
+  card:
+    kicker: CÂU 1 · 04 · CÁCH LÀM
+    display: Các bước
+    lead: 'Đếm số chữ ở dòng đầu: Mọc giữa dòng sông xanh → năm chữ.'
+  beats:
+  - label: BƯỚC 1
+    title: Đếm số chữ ở dòng đầu
+    body: 'Đếm số chữ ở dòng đầu: Mọc giữa dòng sông xanh → năm chữ.'
+  - label: BƯỚC 2
+    title: Kiểm tra hai khổ tiếp theo
+    body: 'Kiểm tra hai khổ tiếp theo: khổ 2 và khổ 3 cũng năm chữ mỗi dòng.'
+  - label: BƯỚC 3
+    title: Đối chiếu toàn bài
+    body: 'Đối chiếu toàn bài: sáu khổ, ba mươi sáu dòng, tất cả đều năm chữ.'
+  - label: BƯỚC 4
+    title: Gọi tên đúng
+    body: 'Gọi tên đúng: thơ năm chữ / ngũ ngôn hiện đại. Ghi một trong hai cách đều đủ điểm.'
+- say: 'Hãy ngồi vào ghế giám khảo và chấm câu 1 của chính em. Thang điểm như sau: Nêu đúng thể thơ năm chữ: 0,5 điểm. Nêu năm chữ mà không giải thích vẫn đạt điểm tối đa; nêu sai thể thơ: 0 điểm. Thang
+    điểm là thứ duy nhất biến môn Văn từ cảm tính thành kỹ năng có thể luyện.'
+  card:
+    kicker: CÂU 1 · 05 · CHẤM ĐIỂM
+    display: Thang điểm
+    lead: 'Nêu đúng thể thơ năm chữ: 0,5 điểm. Nêu năm chữ mà không giải thích vẫn đạt điểm tối đa; nêu sai thể thơ: 0 điểm.'
+- say: 'Những chỗ học sinh mất điểm ở câu 1 — hãy nhận diện trước khi tự mắc phải: Lỗi thứ 1: Thấy sáu dòng mỗi khổ liền gọi là thơ lục bát — lục bát là câu sáu, câu tám. Lỗi thứ 2: Thấy có vần liền gọi
+    là thơ Đường luật — Đường luật là bảy chữ, tám câu, bố cục đề-thực-luận-kết. Bản thân người giỏi không phải người không mắc lỗi, mà là người mắc lỗi rất nhanh rồi sửa còn nhanh hơn.'
+  card:
+    kicker: CÂU 1 · 06 · LỖI
+    display: Sổ tay lỗi
+    lead: Thấy sáu dòng mỗi khổ liền gọi là thơ lục bát — lục bát là câu sáu, câu tám.
+- say: 'Nối câu 1 với bài khác trong chương trình: Bài 2 — Vẻ đẹp của thơ ca: các bài thơ năm chữ cùng thời (Đồng chí, Đoàn thuyền đánh cá) giúp so sánh nhịp điệu. Liên hệ không phải trang trí; nó chứng
+    minh em đã hiểu hệ thống, không chỉ hiểu từng bài lẻ.'
+  card:
+    kicker: CÂU 1 · 07 · LIÊN HỆ
+    display: Bài 2 — Vẻ đẹp của thơ ca
+    lead: 'Bài 2 — Vẻ đẹp của thơ ca: các bài thơ năm chữ cùng thời (Đồng chí, Đoàn thuyền đánh cá) giúp so sánh nhịp điệu.'
+- say: 'Tự kiểm tra câu 1 bằng ba câu hỏi, không nhìn tài liệu. Một: trong hai mươi giây, em nói được gì về câu 1 mà không nhìn tài liệu? Hai: câu thơ nào sẽ dùng làm dẫn chứng? Ba: nếu đề đổi cách hỏi,
+    câu 1 sẽ thành câu hỏi nào? Trả lời được cả ba, em đã sẵn sàng cho mọi biến thể của câu 1.'
+  card:
+    kicker: CÂU 1 · 08 · KIỂM TRA
+    display: Ba câu hỏi tự kiểm tra
+    lead: Nói trong hai mươi giây · chọn dẫn chứng · tưởng tượng đề đổi.

@@ -1,91 +1,79 @@
-# Video ôn tập Ngữ văn 10 — cuối học kì I, 2026–2027
+# Video ôn tập Ngữ văn 10 · Cuối học kì I · 2026–2027
 
-Kho này dùng **GitHub Actions** để tạo video chất lượng cao phục vụ ôn tập và
-chữa *Đề kiểm tra cuối học kì I môn Ngữ văn lớp 10 (Năm học 2026–2027)*, bám
-sát **Ma trận & Bản đặc tả** đính kèm (`MA TRẬN CUỐI HKI NGỮ VĂN 10 NĂM 2026-2027.docx`).
+Pipeline tạo **video bài giảng dài hơn 90 phút** cho đề kiểm tra cuối học kì I môn Ngữ văn
+lớp 10, bám sát ma trận trong `MA TRẬN CUỐI HKI NGỮ VĂN 10 NĂM 2026-2027.docx`.
 
-> **Lưu ý về nguồn:** DOCX được cung cấp là **ma trận + bản đặc tả**, không chứa
-> ngữ liệu thơ, câu hỏi nguyên văn hay hướng dẫn chấm. Vì vậy **11 câu hỏi và
-> đáp án trong repo này được biên soạn mới, đúng cấu trúc ma trận** (6 câu Biết
-> 3,0 điểm · 3 câu Hiểu 2,0 điểm · 1 câu Vận dụng 1,0 điểm phần Đọc hiểu; 1 câu
-> Viết 4,0 điểm tích hợp ba mức độ). Đây **không phải đề chính thức** của Sở/
-> trường nào. Chi tiết: [`docs/kiem-chung-nguon-video.md`](docs/kiem-chung-nguon-video.md)
-> và [`docs/research/SOURCE_DOCUMENT_ANALYSIS.md`](docs/research/SOURCE_DOCUMENT_ANALYSIS.md).
+## Video có gì
 
-[![Lint & test](https://github.com/johnlikescarrot/video/actions/workflows/test.yml/badge.svg)](https://github.com/johnlikescarrot/video/actions/workflows/test.yml)
-[![Build final video](https://github.com/johnlikescarrot/video/actions/workflows/build-video.yml/badge.svg)](https://github.com/johnlikescarrot/video/actions/workflows/build-video.yml)
+| Phần | Nội dung |
+|---|---|
+| Chương 1 | Cách học với video dài, ba quy tắc, lộ trình thời gian |
+| Chương 2 | Đọc ma trận – bản đặc tả, hai bảng điểm, phân bổ 90 phút |
+| Chương 3 | Sáu kỹ năng đọc hiểu thơ trữ tình hiện đại |
+| Chương 4 | Ngữ liệu thơ và **toàn bộ 11 câu hỏi** của đề |
+| Chương 5–15 | Mỗi câu: đề bài → 4 bước làm → phân tích sâu → phòng luyện tập có đồng hồ → đáp án – lỗi thường gặp |
+| Chương 16 | Tự rà soát, đối chiếu thang điểm, lời kết |
 
-## Hai dòng video trong repo
+Mọi câu hỏi đều xuất hiện **nguyên văn** trên màn hình và trong lời đọc.
 
-| Dòng | Workflow | Đặc điểm |
-|---|---|---|
-| **Bài giảng chữa đề có thuyết minh (> 90 phút)** | [`.github/workflows/build-video.yml`](.github/workflows/build-video.yml) | TTS tiếng Việt, 10 layout slide, timeline chính xác từng giây, **fail nếu video < 90 phút** |
-| Phòng thi mô phỏng 120 phút (không narration) | [`.github/workflows/render-exam-video.yml`](.github/workflows/render-exam-video.yml) | 5 phút mở đầu + 90 phút làm bài + 20 phút tự rà + 5 phút kết thúc; timer và manifest thời lượng |
-| Bộ dựng cũ 100 phút · 720p/15fps | [`.github/workflows/render-exam.yml`](.github/workflows/render-exam.yml) | Giữ để đối chiếu |
-
-## Dòng chính: bài giảng chữa đề > 90 phút
+## Cấu trúc repo
 
 ```
-content/de-thi.md          đề 11 câu + hướng dẫn chấm (nguồn chân lý nội dung)
-content/script/*.md        kịch bản thuyết minh dạng SCENE blocks
-        │
-        ├── renderer/audio.py     edge-tts (vi-VN) → WAV, có cache theo hash
-        ├── renderer/timeline.py  thời lượng audio → thời gian từng cảnh
-        ├── renderer/slides.py    Pillow → slide 1920×1080 (10 layout)
-        ├── renderer/encode.py    rawvideo → ffmpeg H.264 + AAC
-        └── renderer/build.py     điều phối → build/final_video.mp4
+content/exam.json          đề, ngữ liệu, đáp án, rubric (một nguồn sự thật)
+content/teaching.json      kịch bản giảng cho từng câu (mở bài, 4 bước, phân tích sâu)
+content/chapters/*.md      DSL chương → sinh slide + lời đọc
+scripts/theme.py           palette, font, layout primitives (paper + ink)
+scripts/slides.py          12 layout slide 1920×1080 (Pillow, tất định)
+scripts/plan.py            DSL → dist/deck.json (slide + narration song song)
+scripts/tts.py             edge-tts vi-VN → dist/audio/*.mp3 + manifest
+scripts/render.py          slide → segment MP4 → concat → mix audio → mux
+tests/                     hợp đồng nội dung + render mọi layout
 ```
 
-- **Design system** [`design-systems/ngu-van-10/`](design-systems/ngu-van-10/)
-  theo hợp đồng OpenDesign v1 (`manifest.json`, `DESIGN.md`, `tokens.css`,
-  `USAGE.md`). Renderer parse trực tiếp `tokens.css` — đổi token là đổi video.
-  Ghi chép nghiên cứu: [`docs/OPEN-DESIGN-RESEARCH.md`](docs/OPEN-DESIGN-RESEARCH.md).
-- **Mỗi câu hỏi 5 lớp:** Đề bài → Đáp án/hướng dẫn → Phân tích sâu → Lỗi thường
-  gặp → Mẹo ghi nhớ. Đây là cách vừa dạy học vừa đạt thời lượng > 90 phút một
-  cách có nội dung, không độn.
-- **Giọng đọc:** Edge TTS `vi-VN-HoaiMyNeural`, tốc độ `-6%` (rõ ràng, không
-  kéo dài vô nghĩa). Mỗi đoạn được cache theo hash; build lại chỉ sinh phần đổi.
-- **Video không vào git:** MP4 là artifact + release asset.
-
-### Chạy thử cục bộ
+## Chạy cục bộ
 
 ```bash
-python -m pip install -r requirements-dev.txt
-# ffmpeg: sudo apt-get install ffmpeg   (hoặc pip install imageio-ffmpeg)
-
-python -m renderer estimate                                         # ước lượng thời lượng
-python -m renderer build --mock --limit-seconds 60 --out build-smoke # không cần mạng
-python -m renderer build                                            # build đầy đủ (cần mạng)
-python -m renderer poster --count 12                                # xuất khung hình review
-python -m pytest -q && python -m renderer.check_tokens              # test + audit tương phản
+python3 -m pip install -r requirements.txt
+python3 -m unittest discover -s tests -v
+python3 scripts/plan.py
+python3 scripts/tts.py --jobs 4
+python3 scripts/render.py all --preset medium
 ```
 
-### Chạy trên GitHub Actions
+Trên GitHub Actions, `.github/workflows/build-video.yml` chạy song song: dựng slide → encode
+segment theo shard → ghép và mux, rồi upload artifact và GitHub Release.
 
-**Actions → Build final video (> 90 minutes) → Run workflow.**
+## Đồng bộ nội dung – lời đọc
 
-- `build_seconds = 0` (mặc định): build toàn bộ; workflow **fail nếu < 90 phút**.
-- `build_seconds = 120`: build thử 2 phút.
-- Kết quả: artifact `final-video` (MP4 + poster + `timeline.json` + thống kê) và
-  GitHub Release khi chạy trên `main`.
+Slide thứ N luôn được đọc bởi clip thứ N, nên không thể lệch tiếng và hình. Test
+`tests/test_content.py` chặn mọi thay đổi phá vỡ hợp đồng này hoặc làm lệch ma trận
+(6 câu Biết = 3,0 · 3 câu Hiểu = 2,0 · 1 câu Vận dụng = 1,0 · Viết = 4,0).
 
-## Cấu trúc
+## Ghi chú học thuật
 
-| Đường dẫn | Vai trò |
-|---|---|
-| `content/de-thi.md` | Đề 11 câu + đáp án + hướng dẫn chấm |
-| `content/script/` | Kịch bản thuyết minh cho dòng bài giảng |
-| `content/exam_vi.json` | Nội dung có cấu trúc cho dòng phòng thi mô phỏng |
-| `renderer/` | Pipeline bài giảng (Python, không phụ thuộc dịch vụ trả phí) |
-| `scripts/` | Pipeline phòng thi mô phỏng (bộ dựng cũ + bộ 120 phút) |
-| `design-systems/ngu-van-10/` | Design system theo chuẩn OpenDesign |
-| `assets/fonts/` | Be Vietnam Pro, Lora, Playfair Display (OFL) |
-| `docs/`, `data/`, `tools/` | Nghiên cứu, kiểm chứng nguồn, inventory OpenDesign |
-| `tests/` | Unit test cả hai dòng pipeline |
+Tài liệu nguồn là **ma trận và bản đặc tả**, không kèm đề chính thức. Đề và ngữ liệu thơ
+trong video là bản biên soạn mới, tuân thủ đúng các con số của ma trận. Ngữ liệu thơ là văn
+bản hư cấu phục vụ luyện tập. Xem `docs/open-design-research.md` để biết các nguyên tắc
+thiết kế lấy từ OpenDesign.
 
-## Giấy phép & ghi công
+---
 
-- Mã nguồn dùng cho mục đích giáo dục.
-- Phông chữ: SIL Open Font License (`assets/fonts/OFL-*.txt`).
-- Bài thơ *Mùa xuân chín* (Hàn Mặc Tử, 1938) thuộc phạm vi công cộng.
-- Đáp án là tài liệu tham khảo, không phải đáp án chính thức.
+## Pipeline song song: `video/` + `build-lecture-video.yml`
+
+Bổ sung bởi nhánh `arena/e4e4834f-video`: một pipeline dựng video bài giảng **thứ hai**
+(tên file workflow riêng để không xung đột pipeline trên), phủ **đủ 13/13 câu hỏi**
+(10 câu Đọc hiểu + 3 câu Viết theo kí hiệu 1\*) của ma trận, ước lượng **~92–112 phút**.
+
+- Kịch bản block-based: `video/content/seg1…seg6.txt` (~14.500 từ lời giảng tiếng Việt)
+- Renderer PIL/ffmpeg theo nguyên tắc HyperFrames của open-design: `video/README.md`
+- Tài liệu: `docs/ngu-van-10/` (đề minh hoạ, ma trận) · `docs/research-open-design.md`
+- Chạy: `.github/workflows/build-lecture-video.yml` → 6 segment song song → assemble
+  (gate > 90 phút) → GitHub Release `video-hki-ngu-van-10-2026`
+
+## Pipeline videoExam dài — workflow `Build Ngữ văn 10 HKI exam video (long)`
+
+Bên cạnh các pipeline ở trên, repo còn một bộ dựng riêng (nhánh `arena/92d0d5d6-video`) tạo **video bài giảng toàn bộ 11 câu hỏi** của đề kiểm tra cuối HKI với thời lượng **sàn 5 giờ** (khẳng định ≥ 90 phút ở cả local lẫn CI):
+
+- **Nội dung**: `content/part1_intro.json` · `content/part2_reading.json` · `content/part3_writing.json` — ma trận + bản đặc tả từ DOCX, Câu 1–10 Đọc hiểu (đề bài → hướng dẫn → đáp án mẫu → lưu ý mỗi câu), Câu 11 Viết kèm dàn ý và bài văn mẫu, bảng tổng kết 11 câu.
+- **Pipeline**: `scripts/build_deck.py` → 71 slide specs → `scripts/render_exam_slides.py` (PNG 1920×1080, Be Vietnam Pro) → `scripts/tts_exam_slides.py` (edge-tts `vi-VN-NamMinhNeural` → espeak-ng → silence) → `scripts/build_exam_video.py` (sàn `MIN_TOTAL_SECONDS`, encode 5 fps CRF 21, concat, assert ≥ 5400 s).
+- **Dựng trên Actions**: `gh workflow run build-ngu-van-10-hki-video.yml --ref main -f min_total_seconds=18000`, artifact `de-kiem-tra-cuoi-hki-ngu-van-10-2026-2027` (MP4 + `stats.json`, giữ 30 ngày).

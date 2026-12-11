@@ -1,36 +1,13 @@
-# Generated media and render intermediates
-/dist/
-/build/
-/render/
-/render-output/
-/out/
-/output/
-*.mp4
-*.part
-*.wav
-*.mp3
-*.m4a
-
-# Python
-__pycache__/
-*.py[cod]
-.venv/
-venv/
-.pytest_cache/
-.ruff_cache/
-.mypy_cache/
-
-# Local research cache and scratch
+build/
+dist/
 .cache/
 *.tmp
 *.log
-
-# OS / editors
-.DS_Store
-Thumbs.db
-.vscode/
-.idea/
-
-# Lecture film: keep font fixtures, ignore render scratch
-/build/work/
-/build/tts-cache/
+__pycache__/
+*.pyc
+*.mp3
+*.mp4
+*.png
+!assets/**/*.png
+!video/**/*.png
+.venv/

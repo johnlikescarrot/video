@@ -94,6 +94,50 @@ say: |
   Cuối cùng, vài lời về cách học. Hãy xem trọn bộ video để nắm hệ thống, nhưng đừng ngồi liền một mạch quá lâu; hãy ngắt nghỉ sau mỗi phần lớn để ghi chú.
   Với những câu hỏi em còn yếu, tua lại và làm lại theo lời giải. Thậm chí, hãy che phần đáp án trên màn hình, tự trả lời trước khi nghe chữa, đó là cách học chủ động hiệu quả nhất. Và đừng quên ghi lại dàn ý cùng ví dụ mẫu vào vở ôn tập của em.
 
+=== bullets
+title: Ba cạm bẫy tâm lý cần tránh
+label: KẺ THÙ VÔ HÌNH
+bullet: Nôn nóng đọc đề vội, viết ngay, dễ lạc hướng yêu cầu
+bullet: Học tủ một vài bài thơ, cầu may đề quen — đề lạ là mất phương hướng
+bullet: Viết lan man để "lấy điểm lượng" — giám khảo chấm điểm chất
+say: |
+  Trước khi vào chi tiết, hãy điểm qua ba cạm bẫy tâm lý khiến nhiều bạn giỏi vẫn mất điểm oan. Cạm bẫy thứ nhất là nôn nóng: vừa nhận đề đã vội viết, đọc đề qua loa, cuối cùng trả lời trúng vấn đề nhưng lệch yêu cầu của câu hỏi.
+  Cạm bẫy thứ hai là học tủ, chỉ ôn vài bài thơ quen thuộc rồi cầu may. Hãy nhớ, ngữ liệu đề thi có thể là bất kỳ bài thơ trữ tình hiện đại nào, nhưng phương pháp thì luôn bất biến. Nắm phương pháp, em sẵn sàng cho mọi đề bài.
+  Cạm bẫy thứ ba là viết lan man, tưởng rằng viết nhiều sẽ được nhiều điểm. Không đâu, giám khảo chấm theo ý, theo chất lượng tư duy, không theo số trang giấy. Viết đúng, viết đủ, viết hay, mới là chiến lược thông minh.
+
+=== tip
+title: Khi đề cho một bài thơ em chưa từng đọc
+label: BÌNH TĨNH LÀ SỨC MẠNH
+text: Bài thơ lạ không đáng sợ — vì bảy trục kiến thức áp dụng cho mọi bài thơ. Đọc hai lượt, gạch chân vần, nhịp, hình ảnh, rồi trả lời theo từng câu một.
+say: |
+  Và một kịch bản rất thường gặp: đề thi cho một bài thơ mà em chưa từng đọc bao giờ. Hãy hít một hơi thật sâu và nhớ điều này, bài thơ lạ không đáng sợ, vì bảy trục kiến thức mà chúng ta sẽ học áp dụng cho mọi bài thơ trữ tình hiện đại.
+  Cách xử lí rất đơn giản. Đọc lượt đầu để cảm, đọc lượt hai để cầm bút gạch chân vần, nhịp, từ ngữ, hình ảnh. Sau đó trả lời tuần tự từng câu hỏi, vì các câu được sắp xếp từ dễ đến khó, làm đến đâu chắc đến đó. Bình tĩnh là sức mạnh, và phương pháp là chiếc phao cứu sinh.
+
+=== bullets
+title: Làm nóng: Đúng hay Sai?
+label: 5 PHÁT BIỂU KIỂM TRA TƯ DUY
+bullet: 1. "Thể thơ là chiếc áo của cảm xúc" — nhà thơ chọn thể để cảm xúc ngân vang nhất. (Đúng/Sai?)
+bullet: 2. Câu Biết chỉ cần trả lời chung chung, không cần ví dụ từ bài thơ. (Đúng/Sai?)
+bullet: 3. Nhân vật trữ tình luôn luôn trùng khớp hoàn toàn với tác giả ngoài đời. (Đúng/Sai?)
+bullet: 4. Ma trận điểm chuẩn hóa 40% Biết – 30% Hiểu – 30% Vận dụng. (Đúng/Sai?)
+bullet: 5. Phần Viết chiếm 4,0 điểm, trong đó 2,0 điểm tập trung ở mức Vận dụng. (Đúng/Sai?)
+say: |
+  Trước khi tạm nghỉ, hãy làm nóng tư duy bằng năm phát biểu Đúng hay Sai. Câu đầu tiên: thể thơ là chiếc áo của cảm xúc, nhà thơ chọn thể thơ để cảm xúc được ngân vang trọn vẹn nhất. Đúng hay sai.
+  Câu thứ hai: câu hỏi mức Biết chỉ cần trả lời chung chung, không cần ví dụ từ bài thơ. Câu thứ ba: nhân vật trữ tình luôn luôn trùng khớp hoàn toàn với tác giả ngoài đời. Câu thứ tư: ma trận điểm chuẩn hóa bốn mươi phần trăm Biết, ba mươi phần trăm Hiểu, ba mươi phần trăm Vận dụng. Và câu thứ năm: phần Viết chiếm bốn điểm, trong đó hai điểm tập trung ở mức Vận dụng. Hãy tự trả lời trong đầu trước khi nghe tôi chữa ngay sau đây.
+
+=== answer
+title: Chữa 5 phát biểu Đúng/Sai
+label: ĐÁP ÁN & GIẢI THÍCH NGẮN
+line: 1. ĐÚNG — thể thơ phục vụ cảm xúc, hình thức đi sau nội dung.
+line: 2. SAI — mọi câu trả lời đều cần ví dụ cụ thể trích từ bài thơ.
+line: 3. SAI — nhân vật trữ tình là chủ thể trong bài thơ, có thể là nhà thơ nhập vai, không nhất thiết trùng hoàn toàn.
+line: 4. ĐÚNG — đúng chuẩn tỉ lệ ma trận của đề thi năm học 2026 – 2027.
+line: 5. ĐÚNG — câu 13 (Vận dụng) chiếm 2,0 điểm, câu nặng nhất phần Viết.
+say: |
+  Đáp án và giải thích ngắn gọn. Câu một, ĐÚNG: thể thơ phục vụ cảm xúc, hình thức luôn đi sau nội dung, đây là nguyên tắc cơ bản của thơ trữ tình hiện đại.
+  Câu hai, SAI: mọi câu trả lời, kể cả mức Biết, đều cần ví dụ cụ thể trích từ bài thơ, thiếu ví dụ là thiếu sức nặng. Câu ba, SAI: nhân vật trữ tình là chủ thể cất lên tiếng nói trong bài thơ, có thể là nhà thơ nhập vai, nhưng không nhất thiết trùng khớp hoàn toàn với tác giả ngoài đời.
+  Câu bốn, ĐÚNG: đúng chuẩn tỉ lệ bốn mươi ba mươi ba mươi của ma trận đề thi năm học hai nghìn hai mươi sáu đến hai nghìn hai mươi bảy. Câu năm, ĐÚNG: câu mười ba mức Vận dụng chiếm hai điểm, là câu hỏi nặng nhất của phần Viết. Năm câu, năm lát cắt kiến thức, em được mấy câu đúng?
+
 === section
 title: Sẵn sàng chưa nào?
 subtitle: Tiếp theo: nền tảng thơ trữ tình hiện đại và sáu câu hỏi mức Biết

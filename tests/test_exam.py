@@ -1,31 +1,94 @@
-import json
+"""Blueprint tests: the exam must match the DOCX matrix, and the film must be long enough."""
+from __future__ import annotations
+
+import importlib.util
+import sys
 import unittest
 from pathlib import Path
 
-DATA=json.loads(Path("content/exam.json").read_text(encoding="utf-8"))
+ROOT = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(ROOT / "scripts"))
+sys.path.insert(0, str(ROOT))
+
+
+def load_exam():
+    spec = importlib.util.spec_from_file_location("exam", ROOT / "content" / "exam.py")
+    mod = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(mod)
+    return mod
+
+
+EXAM = load_exam()
+
 
 class ExamBlueprintTests(unittest.TestCase):
-    def test_blueprint_counts_and_scores(self):
-        qs=DATA["reading_questions"]
-        self.assertEqual(len(qs),10)
-        self.assertEqual(sum(q["points"] for q in qs),6)
-        self.assertEqual(sum(q["points"] for q in qs if q["level"]=="Nhận biết"),3)
-        self.assertEqual(sum(q["points"] for q in qs if q["level"]=="Thông hiểu"),2)
-        self.assertEqual(sum(q["points"] for q in qs if q["level"]=="Vận dụng"),1)
-        self.assertEqual([q["points"] for q in qs if q["level"]=="Thông hiểu"],[.5,.5,1])
+    def test_reading_question_counts_and_scores(self):
+        qs = EXAM.QUESTIONS
+        self.assertEqual(len(qs), 10)
+        self.assertEqual([q["no"] for q in qs], list(range(1, 11)))
+        self.assertAlmostEqual(sum(q["points"] for q in qs), 6.0)
+        nb = [q for q in qs if q["level"] == "NB"]
+        th = [q for q in qs if q["level"] == "TH"]
+        vd = [q for q in qs if q["level"] == "VD"]
+        self.assertEqual(len(nb), 6)
+        self.assertEqual(len(th), 3)
+        self.assertEqual(len(vd), 1)
+        self.assertAlmostEqual(sum(q["points"] for q in nb), 3.0)
+        self.assertAlmostEqual(sum(q["points"] for q in th), 2.0)
+        self.assertEqual([q["points"] for q in th], [0.5, 0.5, 1.0])
+        self.assertAlmostEqual(sum(q["points"] for q in vd), 1.0)
 
-    def test_integrated_writing_and_runtime(self):
-        self.assertEqual(DATA["writing"]["points"],4)
-        self.assertEqual(DATA["exam_minutes"],90)
-        total=(DATA["opening_minutes"]+8+sum(q["minutes"] for q in DATA["reading_questions"])+DATA["writing"]["minutes"]+DATA["closing_minutes"])*60
-        self.assertEqual(total,100*60)
-        exam=(8+sum(q["minutes"] for q in DATA["reading_questions"])+DATA["writing"]["minutes"])*60
-        self.assertEqual(exam,90*60)
+    def test_writing_question(self):
+        w = EXAM.WRITING
+        self.assertEqual(w["no"], 11)
+        self.assertAlmostEqual(w["points"], 4.0)
+        self.assertIn("thuyết phục", w["prompt"])
+        self.assertIn("từ bỏ", w["prompt"])
 
-    def test_every_question_has_readable_prompt_and_unique_number(self):
-        qs=DATA["reading_questions"]
-        self.assertEqual([q["id"] for q in qs],list(range(1,11)))
-        self.assertTrue(all(q["text"].strip() and q["minutes"]>0 for q in qs))
-        self.assertGreaterEqual(len(DATA["poem"]["stanzas"]),4)
+    def test_exam_sitting_is_ninety_minutes(self):
+        self.assertEqual(EXAM.EXAM_MINUTES, 90)
+        self.assertEqual(EXAM.SITTING_MINUTES, 90)
+        self.assertEqual(sum(m for _, m, _ in EXAM.SITTING_PLAN), 90)
+        self.assertEqual(EXAM.SITTING_PLAN[0][1], 8)  # reading time
+        kinds = [k for _, _, k in EXAM.SITTING_PLAN]
+        self.assertEqual(kinds.count("question"), 11)   # all 11 questions appear
 
-if __name__=="__main__": unittest.main()
+    def test_every_question_has_prompt_and_guidance(self):
+        for q in EXAM.QUESTIONS:
+            self.assertTrue(q["prompt"].strip())
+            self.assertTrue(q["note"].strip())
+            self.assertGreater(q["minutes"], 0)
+        self.assertGreaterEqual(len(EXAM.POEM["stanzas"]), 4)
+
+
+class FilmTests(unittest.TestCase):
+    @classmethod
+    def setUpClass(cls):
+        import build_film
+        cls.film = build_film.build_film()
+
+    def test_film_exceeds_ninety_minutes(self):
+        self.assertGreater(self.film.total(), 90 * 60)
+
+    def test_all_eleven_questions_appear_in_the_film(self):
+        ids = {s.id for s in self.film.scenes}
+        for n in range(1, 11):
+            self.assertTrue(any(i.endswith(f"q{n}") or i.endswith(f"q{n}-paper")
+                                for i in ids),
+                            f"missing question {n}")
+        self.assertTrue(any(i.endswith("q11") or i.endswith("writing") for i in ids))
+
+    def test_nine_chapters_present(self):
+        chapters = {s.chapter for s in self.film.scenes if s.chapter}
+        self.assertEqual(chapters, {f"{i:02d}" for i in range(1, 10)})
+
+    def test_every_scene_renders(self):
+        from video_engine import render as R
+        from video_engine.compose import compose_base
+        for s in self.film.scenes[:6] + self.film.scenes[-4:]:
+            img = compose_base(s, R.build_env(self.film, s, 0))
+            self.assertEqual(img.size, (1920, 1080))
+
+
+if __name__ == "__main__":
+    unittest.main()

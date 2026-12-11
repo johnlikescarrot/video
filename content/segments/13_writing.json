@@ -1,0 +1,95 @@
+{
+  "segments": [
+    {
+      "id": "q11-req",
+      "kind": "question",
+      "question_id": "q11",
+      "kicker": "CÂU 11 · VIẾT · 4,0 ĐIỂM (1*)",
+      "title": "Nghị luận thuyết phục từ bỏ thói quen / quan niệm",
+      "points_label": "4,0 điểm · Biết 1,0 + Hiểu 1,0 + Vận dụng 2,0",
+      "bullets": [
+        "Đề bài: Viết bài văn nghị luận thuyết phục người khác từ bỏ một thói quen hay một quan niệm",
+        "Đối tượng thuyết phục: người trẻ, bạn bè, người đọc",
+        "Thời gian gợi ý: 45–50 phút cho 600–700 chữ",
+        "Chấm tích hợp 3 mức qua tiêu chí Hướng dẫn chấm"
+      ],
+      "narration": "Và đây, câu số mười một, bài viết lớn nhất của đề thi: bốn điểm, chiếm bốn mươi phần trăm toàn bộ bài thi. Đề bài chính thức: viết bài văn nghị luận thuyết phục người khác từ bỏ một thói quen hay một quan niệm. Đây là bài nghị luận xã hội theo lối thuyết phục, khác với lối bàn luận thông thường ở chỗ: mục tiêu của bài viết là thay đổi nhận thức và hành động của người đọc, đưa người ta từ chỗ đang giữ thói quen, tin vào quan niệm, đến chỗ muốn từ bỏ nó. Bài viết được chấm tích hợp ba mức: mức Biết một điểm, mức Hiểu một điểm, mức Vận dụng hai điểm. Thời gian gợi ý cho câu này là bốn mươi lăm đến năm mươi phút, khoảng sáu đến bảy trăm chữ, vì phần đọc hiểu mười câu còn lại chỉ nên chiếm bốn mươi phút. Trong các phút tiếp theo, chúng ta sẽ bóc từng lớp điểm một, từ điểm dễ đến điểm khó.",
+      "min_seconds": 56
+    },
+    {
+      "id": "q11-biet",
+      "kind": "content",
+      "question_id": "q11",
+      "kicker": "CÂU 11 · MỨC BIẾT — 1,0 ĐIỂM",
+      "title": "Đúng vấn đề · Đúng mục đích · Đúng cấu trúc",
+      "bullets": [
+        "Xác định đúng vấn đề nghị luận liên quan đến tuổi trẻ",
+        "Xác định mục đích (thuyết phục từ bỏ) và đối tượng hướng tới",
+        "Cấu trúc 3 phần: Mở bài – Thân bài – Kết bài",
+        "Kiểu bài: thuyết phục người khác từ bỏ thói quen/quan niệm"
+      ],
+      "narration": "Lớp điểm đầu tiên, mức Biết, một điểm, gồm ba tiêu chí. Tiêu chí thứ nhất: xác định đúng vấn đề nghị luận. Vấn đề phải liên quan đến tuổi trẻ, cụ thể là một thói quen hoặc một quan niệm cần từ bỏ hoặc điều chỉnh trong đời sống giới trẻ hiện nay. Ví dụ thói quen: thức khuya chơi điện tử, nghiện mạng xã hội, sống ảo, thói quen đổ lỗi, thói quen ngại khó. Ví dụ quan niệm: quan niệm bằng cấp là tất cả, quan niệm thất bại là đáng xấu hổ, quan niệm mình không có tài. Tiêu chí thứ hai: xác định rõ mục đích nghị luận, tức là thuyết phục người đọc, người trẻ từ bỏ thói quen hay quan niệm chưa phù hợp, và xác định đối tượng hướng tới, ví dụ học sinh cuối cấp, người trẻ đang dùng mạng xã hội. Tiêu chí thứ ba: đảm bảo cấu trúc ba phần của bài văn nghị luận xã hội, mở bài, thân bài, kết bài, và triển khai đúng kiểu bài thuyết phục. Chỉ cần mở bài của em nêu đúng vấn đề, đúng đối tượng, và bài đi đúng ba phần, em đã có trọn vẹn một điểm Biết. Đây là điểm dễ nhất trong bài viết, đừng để mất vì lơ là.",
+      "min_seconds": 68
+    },
+    {
+      "id": "q11-hieu",
+      "kind": "content",
+      "question_id": "q11",
+      "kicker": "CÂU 11 · MỨC HIỂU — 1,0 ĐIỂM",
+      "title": "Luận điểm mạch lạc + lí lẽ, bằng chứng",
+      "bullets": [
+        "3 luận điểm: biểu hiện → lí do cần từ bỏ → cách từ bỏ",
+        "Lí lẽ sắc bén + bằng chứng thực tiễn, xác thực, gần gũi tuổi trẻ",
+        "Mạch lạc: liên kết câu – đoạn; chuẩn chính tả, dùng từ, ngữ pháp",
+        "Mỗi luận điểm: nêu – phân tích – dẫn chứng – kết luận nhỏ"
+      ],
+      "narration": "Lớp điểm thứ hai, mức Hiểu, một điểm, gồm ba nhóm tiêu chí. Nhóm đầu tiên: triển khai vấn đề nghị luận thành hệ thống luận điểm rõ ràng, mạch lạc, logic. Ba luận điểm kinh điển cho kiểu bài này: luận điểm một, trình bày biểu hiện của thói quen hoặc quan niệm đó trong đời sống; luận điểm hai, phân tích lí do vì sao phải từ bỏ, tức là tác hại và cái được nếu bỏ; luận điểm ba, đề xuất cách từ bỏ cụ thể, khả thi. Nhóm tiêu chí thứ hai: kết hợp chặt chẽ giữa lí lẽ sắc bén và bằng chứng thực tiễn tiêu biểu, xác thực, gần gũi với đời sống tuổi trẻ. Bằng chứng có thể là số liệu, câu chuyện thực, hình ảnh quen thuộc như bạn em, lớp em, nhưng phải xác thực, không bịa. Nhóm tiêu chí thứ ba: tính mạch lạc, liên kết giữa các câu và các đoạn, cùng trình độ diễn đạt đúng chuẩn chính tả, dùng từ, ngữ pháp tiếng Việt. Một mẹo nhỏ giúp mạch lạc tức thì: mở mỗi đoạn bằng một câu chủ đề, và khép mỗi đoạn bằng một câu nối sang đoạn sau.",
+      "min_seconds": 68
+    },
+    {
+      "id": "q11-vandung",
+      "kind": "content",
+      "question_id": "q11",
+      "kicker": "CÂU 11 · MỨC VẬN DỤNG — 2,0 ĐIỂM",
+      "title": "Giọng điệu · Bằng chứng tích cực · Cá tính",
+      "bullets": [
+        "Giọng điệu: cảm thông, tôn trọng; tránh hô hào, áp đặt",
+        "Hóa giải tâm lí e ngại: dự đoán phản đối, đưa lời an ủi, lời khích lệ",
+        "Vận dụng biểu cảm, miêu tả, tự sự + biện pháp tu từ tăng truyền cảm",
+        "Suy nghĩ độc lập, góc nhìn sáng tạo, cá tính người viết"
+      ],
+      "narration": "Và giờ là lớp điểm nặng nhất của bài viết, mức Vận dụng, hai điểm, chiếm một nửa điểm số của câu này. Ba nhóm tiêu chí. Nhóm thứ nhất, giọng điệu thuyết phục phù hợp: các em phải thể hiện sự cảm thông và hiểu biết về nguyên nhân dẫn đến thói quen, quan niệm đó, thể hiện thái độ tôn trọng đối tượng thuyết phục, tuyệt đối tránh hô hào chung chung như các em phải thay đổi ngay, hay áp đặt như cách duy nhất đúng là đây. Nhóm thứ hai, bằng chứng tích cực mang tính khích lệ, động viên; đồng thời dự đoán và hóa giải được tâm lí e ngại của người nghe, tức là em phải hình dung người đọc sẽ phản đối thế nào, lo lắng gì, và trả lời trước những lo lắng đó một cách nhẹ nhàng. Nhóm thứ ba, vận dụng linh hoạt các yếu tố biểu cảm, miêu tả, tự sự và các biện pháp tu từ để tăng sức hấp dẫn, truyền cảm hứng, đồng thời thể hiện được suy nghĩ độc lập, góc nhìn sáng tạo và cá tính của người viết. Nói ngắn gọn: hai điểm này đến từ ba thứ: một trái tim biết cảm thông, một cái đầu biết sáng tạo, và một giọng văn có chất riêng.",
+      "min_seconds": 70
+    },
+    {
+      "id": "q11-outline",
+      "kind": "content",
+      "question_id": "q11",
+      "kicker": "CÂU 11 · DÀN Ý MẪU",
+      "title": "Khung bài 700 chữ chiếm trọn 4 điểm",
+      "bullets": [
+        "Mở bài (~80 chữ): nêu vấn đề + mục đích + đối tượng thuyết phục",
+        "Thân 1 (~150): biểu hiện của thói quen/quan niệm trong giới trẻ",
+        "Thân 2 (~200): lí do phải từ bỏ (tác hại) + bằng chứng thực tiễn",
+        "Thân 3 (~180): cách từ bỏ khả thi + hóa giải tâm lí e ngại",
+        "Kết bài (~70): lời khích lệ, kêu gọi hành động, để lại ấn tượng"
+      ],
+      "narration": "Để cụ thể hóa, đây là khung dàn ý mẫu cho bài viết bảy trăm chữ, có thể giúp các em giành gần trọn bốn điểm. Mở bài khoảng tám mươi chữ: nêu thẳng vấn đề, nói rõ em đang muốn thuyết phục ai, và vì sao chủ đề này quan trọng với tuổi trẻ. Thân bài ý thứ nhất, khoảng một trăm năm mươi chữ: trình bày biểu hiện của thói quen hoặc quan niệm đó, vẽ ra bức tranh quen thuộc để người đọc gật đầu: đúng, tôi cũng vậy. Thân bài ý thứ hai, khoảng hai trăm chữ: phân tích lí do phải từ bỏ, nêu tác hại cụ thể, kèm bằng chứng thực tiễn và lí lẽ sắc bén, đây là chỗ đẻ ra điểm Hiểu. Thân bài ý thứ ba, khoảng một trăm tám mươi chữ: đề xuất cách từ bỏ khả thi, từng bước một, đồng thời dự đoán và hóa giải tâm lí e ngại, đây là chỗ đẻ ra điểm Vận dụng. Kết bài khoảng bảy mươi chữ: một lời khích lệ chân thành, một lời kêu gọi hành động, và một câu để lại ấn tượng, có thể là một hình ảnh đọng lại. Với khung này, các em chỉ cần bơm vào chất liệu cá nhân là có bài riêng.",
+      "min_seconds": 74
+    },
+    {
+      "id": "q11-hold",
+      "kind": "hold",
+      "question_id": "q11",
+      "kicker": "LUYỆN TẬP · CÂU 11",
+      "title": "Chọn đề tài và viết mở bài",
+      "bullets": [
+        "Chọn 1 thói quen hoặc 1 quan niệm cần từ bỏ",
+        "Viết mở bài ~80 chữ: vấn đề + mục đích + đối tượng",
+        "Tạm dừng 90 giây"
+      ],
+      "narration": "Luyện tập câu số mười một: tạm dừng video chín mươi giây. Hãy chọn cho mình một thói quen hoặc một quan niệm mà bạn thực sự muốn thuyết phục người khác từ bỏ, rồi viết một mở bài khoảng tám mươi chữ, nêu đúng vấn đề, đúng mục đích và đúng đối tượng thuyết phục. Mở bài tốt là mở bài đã có điểm Biết. Bấm tiếp tục khi đã viết xong.",
+      "min_seconds": 96
+    }
+  ]
+}

@@ -1,0 +1,74 @@
+id: c04-cau-2
+kind: question
+question_no: 2
+tier: BIẾT
+marks: 0,5 điểm
+eyebrow: PHẦN I · ĐỌC HIỂU · CÂU 2 · BIẾT
+footer: Phần I · Đọc hiểu · Thanh Hải — Mùa Xuân Nho Nhỏ
+date: 02 / 11
+question: Chỉ ra nhân vật trữ tình (chủ thể trữ tình) và đối tượng trữ tình trong bài thơ.
+blocks:
+- say: 'Chúng ta bắt đầu câu 2 bằng chính lời đề: “Chỉ ra nhân vật trữ tình (chủ thể trữ tình) và đối tượng trữ tình trong bài thơ.” Đây là câu hỏi thuộc mức độ Biết, trị giá 0,5 điểm. Em có mười lăm giây.
+    Đồng hồ chạy — viết đi, đừng chờ.'
+  card:
+    kicker: CÂU 2 · 01 · ĐỌC ĐỀ
+    display: Đọc đề
+    lead: Chỉ ra nhân vật trữ tình (chủ thể trữ tình) và đối tượng trữ tình trong bài thơ.
+- say: Mỗi câu hỏi trong đề này sinh ra từ một dòng trong Bản đặc tả, và dòng ấy nói rõ cần chấm điều gì. Ở mức Biết, giám khảo chỉ cần một thuật ngữ đúng và một dẫn chứng ngắn gọn — không cần hơn. Một
+    câu trả lời tốt luôn trả lời đúng câu được hỏi — không phải câu mình thích trả lời.
+  card:
+    kicker: CÂU 2 · 02 · BÓC TÁCH
+    display: Giám khảo muốn gì?
+    lead: BIẾT — 0,5 điểm.
+- say: "Đây là câu trả lời chuẩn, gọn, vừa đủ 0,5 điểm: Nhân vật trữ tình — tức chủ thể trữ tình — là nhà thơ Thanh Hải, hiện diện trực tiếp qua đại từ “tôi” ở khổ thứ nhất và “ta” ở các khổ sau. Đối tượng\
+    \ trữ tình là mùa xuân: mùa xuân của thiên nhiên xứ Huế, mùa xuân của đất nước bốn ngàn năm, và cuối cùng là khát vọng dâng hiến một mùa xuân nho nhỏ cho cuộc đời.\n Hãy học thuộc cấu trúc, không học\
+    \ thuộc câu chữ — cấu trúc thì dùng lại được, câu chữ thì không."
+  card:
+    kicker: CÂU 2 · 03 · ĐÁP ÁN
+    display: Đáp án chuẩn
+    lead: 'Nhân vật trữ tình — tức chủ thể trữ tình — là nhà thơ Thanh Hải, hiện diện trực tiếp qua đại từ “tôi” ở khổ thứ nhất và “ta” ở các khổ sau. Đối tượng trữ tình là mùa xuân: mùa xuân của thiên
+      nhiên xứ '
+- say: 'Đây là quy trình em có thể làm nháp trước khi viết câu trả lời cuối cùng. Bước 1: Tìm đại từ nhân xưng: “tôi đưa tay tôi hứng”, “ta làm con chim hót”, “mùa xuân ta xin hát”. Bước 2: Xác định cái
+    tôi ấy là ai: Thanh Hải, người con xứ Huế, viết bài thơ trên giường bệnh. Bước 3: Xác định điều được nói tới: mùa xuân thiên nhiên → đất nước → con người → khát vọng dâng hiến. Bước 4: Phân biệt hai
+    khái niệm: chủ thể là NGƯỜI NÓI, đối tượng là ĐIỀU ĐƯỢC NÓI TỚI. Đừng bỏ bước nào vì thấy dễ — chính bước dễ nhất là bước hay bị bỏ và hay làm mất điểm.'
+  card:
+    kicker: CÂU 2 · 04 · CÁCH LÀM
+    display: Các bước
+    lead: 'Tìm đại từ nhân xưng: “tôi đưa tay tôi hứng”, “ta làm con chim hót”, “mùa xuân ta xin hát”.'
+  beats:
+  - label: BƯỚC 1
+    title: Tìm đại từ nhân xưng
+    body: 'Tìm đại từ nhân xưng: “tôi đưa tay tôi hứng”, “ta làm con chim hót”, “mùa xuân ta xin hát”.'
+  - label: BƯỚC 2
+    title: Xác định cái tôi ấy là ai
+    body: 'Xác định cái tôi ấy là ai: Thanh Hải, người con xứ Huế, viết bài thơ trên giường bệnh.'
+  - label: BƯỚC 3
+    title: Xác định điều được nói tới
+    body: 'Xác định điều được nói tới: mùa xuân thiên nhiên → đất nước → con người → khát vọng dâng hiến.'
+  - label: BƯỚC 4
+    title: Phân biệt hai khái niệm
+    body: 'Phân biệt hai khái niệm: chủ thể là NGƯỜI NÓI, đối tượng là ĐIỀU ĐƯỢC NÓI TỚI.'
+- say: 'Đổi vai. Giám khảo của câu 2 đọc bài em với đúng thang điểm này: Chỉ đúng nhân vật trữ tình: 0,25 điểm. Chỉ đúng đối tượng trữ tình: 0,25 điểm. Thiếu dẫn chứng có thể bị trừ 0,1–0,2 điểm tùy giám
+    khảo. Biết thang điểm rồi, mỗi câu em viết đều có đích đến rõ ràng.'
+  card:
+    kicker: CÂU 2 · 05 · CHẤM ĐIỂM
+    display: Thang điểm
+    lead: 'Chỉ đúng nhân vật trữ tình: 0,25 điểm. Chỉ đúng đối tượng trữ tình: 0,25 điểm. Thiếu dẫn chứng có thể bị trừ 0,1–0,2 điểm tùy giám khảo.'
+- say: 'Các lỗi thường gặp ở câu 2, kèm cách tránh: Lỗi thứ 1: Nhầm đối tượng trữ tình với nhân vật trữ tình — đây là lỗi mất điểm phổ biến nhất. Lỗi thứ 2: Chỉ ghi “mùa xuân” mà bỏ hai lớp đất nước và
+    khát vọng dâng hiến. Sửa những lỗi này một lần trên giấy sẽ tiết kiệm cho em một lần mất điểm trong phòng thi.'
+  card:
+    kicker: CÂU 2 · 06 · LỖI
+    display: Sổ tay lỗi
+    lead: Nhầm đối tượng trữ tình với nhân vật trữ tình — đây là lỗi mất điểm phổ biến nhất.
+- say: 'Câu 2 không đứng một mình. Nó nối với bài thơ khác như thế này: Bài 2 — Vẻ đẹp của thơ ca: so sánh cái tôi trữ tình trong Mùa xuân nho nhỏ với cái tôi trong Đây thôn Vĩ Dạ. Khi em nhìn thấy sợi
+    dây giữa các bài, em không còn học thuộc lòng nữa — em đang đọc văn học.'
+  card:
+    kicker: CÂU 2 · 07 · LIÊN HỆ
+    display: Bài 2 — Vẻ đẹp của thơ ca
+    lead: 'Bài 2 — Vẻ đẹp của thơ ca: so sánh cái tôi trữ tình trong Mùa xuân nho nhỏ với cái tôi trong Đây thôn Vĩ Dạ.'
+- say: 'Đây là ba câu hỏi kiểm tra sau khi học xong câu 2; hãy trả lời to lên. Một: nêu kết luận của câu 2 trong một câu duy nhất. Hai: chỉ ra dẫn chứng trong văn bản. Ba: chỉ ra một chỗ dễ mất điểm mà
+    em vừa học. Nếu vướng câu nào, hãy quay lại đúng phần tương ứng — ôn tập nên đi theo lỗ hổng, không đi theo trang.'
+  card:
+    kicker: CÂU 2 · 08 · KIỂM TRA
+    display: Ba câu hỏi tự kiểm tra
+    lead: Nói trong hai mươi giây · chọn dẫn chứng · tưởng tượng đề đổi.

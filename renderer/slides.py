@@ -56,6 +56,7 @@ class Scene:
     lines: list[str] = field(default_factory=list)
     bullets: list[str] = field(default_factory=list)
     note: str = ""
+    verse: list[str] = field(default_factory=list)  # poem lines, keep line breaks
     images: list[tuple[int, int, str]] = field(default_factory=list)
 
     # timings (filled by the builder)
@@ -72,6 +73,7 @@ class Section:
     name: str
     chapter: str
     scene: Scene
+    chapter_label: str = ""     # short human label for the footer
 
 
 # ------------------------------------------------------------------ parse ----
@@ -95,6 +97,7 @@ def parse_script(text: str, fallback_chapter: str = "") -> list[Section]:
     """
     sections: list[Section] = []
     chapter = fallback_chapter
+    chapter_label = ""
     current: list[str] = []
     blocks: list[list[str]] = []
     for raw_line in text.splitlines():
@@ -114,7 +117,10 @@ def parse_script(text: str, fallback_chapter: str = "") -> list[Section]:
         if scene.kind == "chapter" and scene.title:
             chapter = scene.title
         name = (scene.title or scene.kicker or scene.kind)[:80]
-        sections.append(Section(name=name, chapter=chapter or fallback_chapter, scene=scene))
+        label = scene.kicker if scene.kind == "chapter" and scene.kicker else chapter_label
+        sections.append(
+            Section(name=name, chapter=chapter or fallback_chapter, scene=scene, chapter_label=label)
+        )
     return sections
 
 
@@ -139,19 +145,20 @@ def _parse_block(lines: list[str], fallback_chapter: str) -> Scene | None:
             continue
         m = _META.match(s)
         if m:
-            key, val = m.group(1), _clean(m.group(2))
+            key, val = m.group(1), m.group(2).strip()
             if key == "KICKER":
-                scene.kicker = val
+                scene.kicker = _clean(val)
             elif key == "TITLE":
-                scene.title = val
+                scene.title = _clean(val)
             elif key == "SUB":
-                scene.sub = val
+                scene.sub = _clean(val)
             elif key == "NOTE":
-                scene.note = val
+                scene.note = _clean(val)
+            elif key == "VERSE":
+                scene.verse.append(_clean(val))
             elif key in {"IMG", "IMAGES"}:
-                scene.images = _parse_images(val)
-            else:
-                text_lines.append(s)
+                scene.images = _parse_images(_clean(val))
+            # any other [UPPER: ...] marker is slide-only: shown, never narrated
             continue
         if s.startswith("#"):
             s = s.lstrip("#").strip()
@@ -201,33 +208,22 @@ def narratable_text(scene: Scene) -> str:
     the body already explains them.
     """
     parts: list[str] = []
-    if scene.kind == "chapter":
+    if scene.kind in {"chapter", "title", "outro"}:
+        # title cards are read aloud: the viewer is looking at them
         if scene.title:
             parts.append(scene.title)
         if scene.sub:
             parts.append(scene.sub)
-    elif scene.kind == "title":
-        if scene.title:
-            parts.append(scene.title)
-        if scene.sub:
-            parts.append(scene.sub)
-    elif scene.kind in {"exam", "recap"}:
-        if scene.kicker and scene.kind == "exam":
+    elif scene.kind == "exam":
+        # the exact prompt must be heard
+        if scene.kicker:
             parts.append(scene.kicker.replace("·", ","))
         if scene.title:
             parts.append(scene.title)
         if scene.sub:
             parts.append(scene.sub)
-    elif scene.kind == "quote":
-        parts.extend(scene.lines)
-        if scene.sub:
-            parts.append(scene.sub)
-    elif scene.kind == "outro":
-        if scene.title:
-            parts.append(scene.title)
-        if scene.sub:
-            parts.append(scene.sub)
 
+    parts.extend(scene.verse)
     parts.extend(line for line in scene.lines if line)
     parts.extend(scene.bullets)
     if scene.note:
@@ -361,9 +357,17 @@ def _title_card(c: Canvas, s: Scene) -> None:
 
 def _quote(c: Canvas, s: Scene) -> None:
     _brand(c)
-    _kicker(c, s.kicker or s.title, 196)
-    top = 300
-    c.rule(MARGIN, top, MARGIN, BOTTOM - 90, T.accent, 7)
+    _kicker(c, s.kicker or s.title, 158)
+    if s.title:
+        f_t = tu.fit_font_size(s.title, "display", CONTENT_W - 200, 90, start=54, minimum=34, weight=800, line_height=1.1)
+        c.text((MARGIN, 196), s.title, family="display", size=f_t.size, weight=800, fill=T.fg)
+        top = 196 + int(f_t.size * 1.2) + 34
+    else:
+        top = 300
+    c.rule(MARGIN, top, MARGIN, BOTTOM - 20, T.accent, 7)
+    if s.verse:
+        _verse_layout(c, s, top, serif_size_start=58, minimum=26)
+        return
     text = " ".join(s.lines) if s.lines else s.title
     f = tu.fit_font_size(text, "serif", CONTENT_W - 200, BOTTOM - top - 160, start=72, minimum=34, weight=400, line_height=1.46)
     lines = tu.wrap(text, f, CONTENT_W - 200)
@@ -584,25 +588,43 @@ def _recap(c: Canvas, s: Scene) -> None:
     c.d.rectangle([0, 0, 26, H], fill=T.accent)
     _brand(c)
     _kicker(c, s.kicker or "TỔNG KẾT", 150)
-    c.text((MARGIN, 190), s.title or "Tổng kết", family="display", size=62, weight=800, fill=T.fg)
-    y = 300
-    items = list(s.bullets) + list(s.lines)
-    size = 38
+    title_f = tu.fit_font_size(s.title or "Tổng kết", "display", CONTENT_W - 60, 110, start=62, minimum=36, weight=800)
+    c.text((MARGIN, 190), s.title or "Tổng kết", family="display", size=title_f.size, weight=800, fill=T.fg)
+    y = 190 + int(title_f.size * 1.15) + 24
+    c.rule(MARGIN, y, W - MARGIN, y, T.border, 2)
+    y += 26
+
+    items = list(s.bullets) or list(s.lines)
+    has_prose = bool(s.bullets and s.lines)
+    prose_h = 0
+    if has_prose:
+        prose_h = 132
+    avail = BOTTOM - y - prose_h - 20
+    size = 40
     while size > 22:
         f = tu.font("body", size, 400)
-        if tu.bullets_fit(items, f, CONTENT_W - 100, BOTTOM - y - 30, 1.36, 16):
+        if tu.bullets_fit(items, f, CONTENT_W - 110, avail, 1.36, 16):
             break
         size -= 2
     f = tu.font("body", size, 400)
     for item in items:
         c.d.ellipse([MARGIN + 4, y + 8, MARGIN + 30, y + 34], fill=T.success)
         c.text((MARGIN + 17, y + 21), "v", family="body", size=20, weight=700, fill=T.accent_on, anchor="mm")
-        for line in tu.wrap(item, f, CONTENT_W - 100):
+        for line in tu.wrap(item, f, CONTENT_W - 110):
             c.text((MARGIN + 54, y), line, family="body", size=size, fill=T.fg)
             y += int(size * 1.36)
         y += 16
-        if y > BOTTOM - 20:
-            break
+    if has_prose:
+        prose = " ".join(line for line in s.lines if line)
+        pf = tu.fit_font_size(prose, "serif", CONTENT_W - 120, prose_h - 34, start=32, minimum=22, weight=400, line_height=1.32)
+        lines = tu.wrap(prose, pf, CONTENT_W - 120)[:3]
+        ph = int(len(lines) * pf.size * 1.32 + 40)
+        py = BOTTOM - ph - 8
+        c.panel((MARGIN, py, W - MARGIN, py + ph), T.highlight, radius=16)
+        ty = py + 20
+        for line in lines:
+            c.text((MARGIN + 56, ty), line, family="serif", size=pf.size, fill=T.fg)
+            ty += int(pf.size * 1.32)
 
 
 def _outro(c: Canvas, s: Scene) -> None:
@@ -690,3 +712,31 @@ def render_crossfade(a: Image.Image, b: Image.Image, t: float) -> Image.Image:
     if t >= 1:
         return b
     return Image.blend(a, b, t)
+
+
+def _verse_layout(c: Canvas, s: Scene, top: float, *, serif_size_start: int, minimum: int) -> None:
+    """Draw a poem keeping its line breaks, shrinking until *all* lines fit."""
+    bottom_limit = BOTTOM - (54 if s.sub else 10)
+    avail = bottom_limit - top
+    size = serif_size_start
+    while True:
+        f = tu.font("serif", size)
+        total = 0.0
+        lh = 1.36 if len(s.verse) > 14 else 1.44
+        for line in s.verse:
+            total += (len(tu.wrap(line, f, CONTENT_W - 200)) if line else 0.34) * size * lh
+        if total <= avail or size <= minimum:
+            break
+        size -= 1
+    f = tu.font("serif", size)
+    lh = 1.36 if len(s.verse) > 14 else 1.44
+    y = top
+    for line in s.verse:
+        if not line:
+            y += int(size * (0.5 if len(s.verse) > 14 else 0.62))
+            continue
+        for wrapped in tu.wrap(line, f, CONTENT_W - 200):
+            c.text((MARGIN + 66, y), wrapped, family="serif", size=size, fill=T.fg)
+            y += int(size * lh)
+    if s.sub:
+        c.text((MARGIN + 66, BOTTOM - 44), s.sub, family="body", size=28, weight=600, fill=T.accent)
