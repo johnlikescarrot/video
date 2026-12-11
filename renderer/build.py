@@ -25,6 +25,7 @@ from . import timeline as tl
 from .audio import Voice, synth_all, MasterTrack, wav_duration, Voice as _V
 from .encode import encode
 from .slides import Scene, narratable_text, parse_script
+from . import subtitles
 
 ROOT = Path(__file__).resolve().parent.parent
 CONTENT = ROOT / "content"
@@ -186,6 +187,10 @@ def run_build(
             "video": str(video_path),
         }
     )
+    subtitles.write_srt(timeline, out_dir / "final_video.srt")
+    subtitles.write_vtt(timeline, out_dir / "final_video.vtt")
+    subtitles.write_chapters(timeline, out_dir / "chapters.txt")
+    stats["subtitle_cues"] = len(timeline.spans)
     (out_dir / "build-stats.json").write_text(json.dumps(stats, indent=1), encoding="utf-8")
     print("[build] done: " + json.dumps(stats, indent=1), flush=True)
     return stats
