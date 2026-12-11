@@ -68,3 +68,30 @@ Video vì thế luôn hoàn chỉnh: nếu giọng đọc không khả dụng, p
 - `.venv/bin/python -m unittest discover -s tests -v` → **47 test OK**.
 - Smoke 6 phần với backend `espeak` mô phỏng (không `--mock-audio`) → `dist/espeak-smoke.mp4` = `00:01:00`, 749.338 bytes, kèm SRT/transcript/manifest.
 - Benchmark một cảnh 1.200 giây: trộn audio 11,2s, mã hoá 1.200 khung 27,7s (~43 fps) → một phần 5h30m (~19.800 khung) dự kiến ~10–15 phút/job, nằm xa dưới ngưỡng 6 giờ.
+
+### Bản dựng hoàn chỉnh đầu tiên (run 48827208860 · #3) — thành công
+
+Run `48827208860` là lần đầu tiên toàn bộ đường ống 33 giờ chạy xong trên GitHub Actions, sau khi hợp nhất PR #63:
+
+| Chỉ số | Giá trị |
+| --- | --- |
+| Kết quả | **success** · 52m 24s (16:38 → 17:30 UTC, 2026-12-11) |
+| `prepare` | ✓ 1m 12s — gồm kiểm tra cấu trúc, smoke 10s và **Verify offline Vietnamese narration** |
+| Sáu job render | ✓ 9m 40s – 12m 13s mỗi phần (chạy 2–4 job song song vì runner bận) |
+| Sáu `part-*.mp4` | 130.682.102 – 133.115.152 bytes (≈131 MB/phần, ≈788,6 MB tổng) |
+| `assemble` | ✓ 2m 7s — ghép `-c copy`, `ffprobe` khớp 118.800s trong sai số 2s |
+| **MP4 cuối** | `final.mp4` · **789.046.671 bytes** (752,5 MiB) — dưới ngưỡng 2 GiB |
+| **SHA-256** | `e174b7df3e56dfab15eaf666aaadb474509d0b934b27c4168ac53ad855b2e505` |
+| Phụ đề | `final.srt` 78.262 bytes (13.094 + 12.920 + … cộng dồn theo từng phần) |
+| Bản chép lời | `final.transcript.txt` 143.808 bytes |
+| Release | [`video-max-3`](https://github.com/johnlikescarrot/video/releases/tag/video-max-3) — **đã publish** (không còn draft) |
+
+Thời lượng: `ffprobe` chỉ chấp nhận sai số 2 giây so với 118.800s, và cổng `>90 phút` bắt buộc vượt 5.400s — nên bản dựng này đạt **33:00:00 (118.800 giây)**, vượt yêu cầu >90 phút hơn 22 lần. Toàn bộ 66 chương (6 lượt × 11 câu) đều có mặt; mỗi phần 33 slide.
+
+Vì runner không tải được asset trong môi trường phát triển, các con số trên được lấy trực tiếp từ metadata release và `ffprobe` trên runner. Chạy lại cục bộ bằng `gh release download video-max-3 --pattern 'final.*'` để kiểm tra SHA-256:
+
+```bash
+gh release download video-max-3 --pattern 'final.mp4'
+shasum -a 256 final.mp4
+# e174b7df3e56dfab15eaf666aaadb474509d0b934b27c4168ac53ad855b2e505
+```
