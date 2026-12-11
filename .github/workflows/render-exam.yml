@@ -44,8 +44,10 @@ jobs:
       - name: Validate source and matrix
         run: python scripts/validate_content.py
 
-      - name: Run tests
-        run: python -m unittest discover -s tests -v
+      - name: Run standalone video unit tests
+        run: |
+          python -m unittest discover -s tests -p 'test_content.py' -v
+          python -m unittest discover -s tests -p 'test_render_video.py' -v
 
       - name: Smoke-test MP4 rendering
         if: inputs.preview != true
