@@ -1,0 +1,80 @@
+# SEG 6 — TỔNG KẾT · CHECKLIST 13 CÂU · TÂM THẾ PHÒNG THI
+
+=== section
+title: Chặng cuối · Gói ghém hành trang
+subtitle: Tổng ôn 13 câu hỏi · Bảng điểm · Tâm thế phòng thi
+label: TỔNG KẾT
+say: |
+  Xin chào các em ở chặng cuối của hành trình. Chúng ta đã cùng nhau đi qua trọn vẹn mười ba câu hỏi, mười câu Đọc hiểu và ba câu Viết, khám phá từng ngóc ngách của ma trận đề thi.
+  Phần cuối này không có kiến thức mới, mà là lúc ta gói ghém hành trang: ôn lại toàn bộ checklist, nhìn lại bảng điểm, và quan trọng nhất, chuẩn bị một tâm thế thật vững vàng cho ngày thi.
+
+=== checklist
+title: Checklist 13 câu hỏi — nhìn một lần, nhớ trọn đời
+label: TOÀN BỘ ĐỀ THI
+item: Câu 1–2 · Biết: thể thơ · bố cục
+item: Câu 3–4 · Biết: từ ngữ, hình ảnh · vần, nhịp, đối, tu từ
+item: Câu 5–6 · Biết: nhân vật & đối tượng trữ tình · tình cảm, giọng điệu
+item: Câu 7–8 · Hiểu: giá trị thẩm mĩ · lí giải cảm xúc
+item: Câu 9 · Hiểu: cảm hứng, chủ đề, tư tưởng, thông điệp
+item: Câu 10 · Vận dụng: bài học · liên hệ Bài 2 · rung động cá nhân
+item: Câu 11 · Viết: vấn đề, mục đích, đối tượng, cấu trúc 3 phần
+item: Câu 12 · Viết: luận điểm, lí lẽ & bằng chứng, mạch lạc
+item: Câu 13 · Viết: giọng điệu, hóa giải e ngại, tu từ, cá tính
+say: |
+  Hãy nhìn toàn bộ đề thi trong một màn hình duy nhất. Câu một và câu hai, mức Biết: thể thơ và bố cục. Câu ba và câu bốn: từ ngữ hình ảnh, vần nhịp đối và tu từ. Câu năm, câu sáu: nhân vật với đối tượng trữ tình, tình cảm với giọng điệu.
+  Câu bảy, câu tám, mức Hiểu: giá trị thẩm mĩ và lí giải cảm xúc. Câu chín: cảm hứng, chủ đề, tư tưởng, thông điệp. Câu mười, mức Vận dụng: bài học, liên hệ bài hai, rung động cá nhân. Và ba câu Viết: câu mười một nền móng, câu mười hai hệ thống luận điểm, câu mười ba trái tim thuyết phục. Mười ba câu, mười ba cột mốc, em đã thuộc hết chưa?
+
+=== table
+title: Bảng ma trận điểm — nhìn là thấy điểm rơi
+label: 40% · 30% · 30%
+row: | Mức | Biết | Hiểu | Vận dụng | Tổng
+row: | Đọc hiểu | 6 câu · 3,0đ | 3 câu · 2,0đ | 1 câu · 1,0đ | 6,0đ
+row: | Viết | 1* · 1,0đ | 1* · 1,0đ | 1* · 2,0đ | 4,0đ
+row: | Tổng | 4,0đ · 40% | 3,0đ · 30% | 3,0đ · 30% | 10,0đ
+say: |
+  Nhìn lại bảng ma trận điểm lần cuối. Bốn điểm mức Biết, phân nửa trong số đó nằm ở phần Đọc hiểu với sáu câu ngắn. Ba điểm mức Hiểu, hai điểm từ Đọc hiểu, một điểm từ Viết. Và ba điểm Vận dụng, trong đó hai điểm tập trung ở câu mười ba.
+  Bài học rút ra rất rõ: muốn điểm cao, không được yếu câu nào, nhưng hãy đầu tư xứng đáng cho câu chín, câu mười và câu mười ba, ba câu hỏi có giá trị điểm lớn nhất và cũng là nơi thể hiện rõ nhất năng lực của em.
+
+=== bullets
+title: Bảy trục kiến thức — cuốn cẩm nang bỏ túi
+label: ÔN LẠI TRONG 30 GIÂY
+bullet: Hình thức: thể thơ · bố cục · từ ngữ hình ảnh · vần nhịp đối tu từ
+bullet: Hồn cốt: nhân vật trữ tình · biểu hiện cảm xúc · giọng điệu
+bullet: Đọc hiểu: luôn trích dẫn chứng từ văn bản
+bullet: Viết: luôn có ví dụ đời thường + giọng điệu cảm thông
+say: |
+  Bảy trục kiến thức, cuốn cẩm nang bỏ túi của em. Bốn trục hình thức: thể thơ, bố cục, từ ngữ hình ảnh, vần nhịp đối và tu từ. Ba trục hồn cốt: nhân vật trữ tình, biểu hiện cảm xúc, giọng điệu.
+  Và hai nguyên tắc kim cương: khi làm Đọc hiểu, luôn trích dẫn chứng từ văn bản; khi làm Viết, luôn có ví dụ đời thường kết hợp giọng điệu cảm thông. Hai nguyên tắc ấy, nếu nhớ được, sẽ nâng điểm bài làm của em ở mọi câu hỏi.
+
+=== steps
+title: Tâm thế phòng thi — bảy điều cần nhớ
+label: TRƯỚC GIỜ VÀO PHÒNG
+step: Ngủ đủ giấc đêm trước — trí não minh mẫn hơn mọi mẹo vặt
+step: Mang đủ dụng cụ: bút, gọt, tẩy, thẻ dự phòng
+step: Đọc kĩ đề hai lượt trước khi viết chữ đầu tiên
+step: Làm câu dễ trước, khó sau — đừng đóng khung theo thứ tự
+step: Theo dõi đồng hồ theo mốc, không theo từng phút
+step: Giữ chữ viết sạch, trình bày thoáng — điểm hình thức là điểm thật
+step: Kiểm tra lại 5 phút cuối: thiếu ý, sai chính tả, sót câu
+say: |
+  Và cuối cùng, tâm thế phòng thi với bảy điều cần nhớ. Một, ngủ đủ giấc đêm trước, vì trí não minh mẫn hơn mọi mẹo vặt. Hai, mang đủ dụng cụ và thẻ dự phòng. Ba, đọc kĩ đề hai lượt trước khi viết chữ đầu tiên.
+  Bốn, làm câu dễ trước, câu khó sau, đừng để bản thân đóng khung theo thứ tự đề bài. Năm, theo dõi đồng hồ theo các mốc lớn thay vì soi từng phút. Sáu, giữ chữ viết sạch và trình bày thoáng, điểm hình thức là điểm có thật. Bảy, dành năm phút cuối để kiểm tra: còn thiếu ý nào, còn lỗi chính tả nào, còn sót câu nào không.
+
+=== bullets
+title: Lời hứa của sự chuẩn bị
+label: TÂM LÝ TÍCH CỰC
+bullet: Em không cần thông minh xuất chúng — em cần chuẩn bị kĩ càng
+bullet: Mỗi phút ôn tập hôm nay là một liều tự tin cho ngày thi
+bullet: Bài làm hay nhất là bài làm thành thật nhất với suy nghĩ của em
+bullet: Thơ dạy ta rung động — hãy mang sự rung động ấy vào bài làm
+say: |
+  Trước khi khép lại, tôi muốn gửi gắm em vài lời. Em không cần phải thông minh xuất chúng để làm bài thi này tốt; em chỉ cần chuẩn bị kĩ càng, và em đã làm điều đó khi ngồi xem đến tận những phút cuối cùng của video.
+  Mỗi phút ôn tập hôm nay là một liều tự tin cho ngày thi. Bài làm hay nhất không phải bài viết hoa mỹ nhất, mà là bài viết thành thật nhất với suy nghĩ của em. Và hãy nhớ, môn Văn dạy ta rung động trước cái đẹp, hãy mang chính sự rung động ấy vào từng trang viết.
+
+=== outro
+title: Chúc các em thi tốt!
+subtitle: Ngữ văn 10 · Cuối HK I · 2026 – 2027 · 13/13 câu hỏi
+label: LỜI KẾT
+say: |
+  Hành trình của chúng ta đã khép lại tại đây. Từ ma trận đề thi đến từng câu hỏi, từ bảy trục kiến thức đến nghệ thuật thuyết phục, từ chiến lược làm bài đến tâm thế phòng thi, tất cả đã nằm trọn trong hành trang của em.
+  Cảm ơn các em đã tin tưởng và đồng hành. Chúc các em bước vào phòng thi với trái tim bình tĩnh, tâm hồn rung động và một bài làm thật sự của riêng mình. Hẹn gặp lại các em trong những bài giảng tiếp theo. Thân ái và quyết thắng!
