@@ -28,8 +28,9 @@ permissions:
   contents: write
 
 concurrency:
+  # never cancel a long render: other branches land on main while a video builds
   group: build-video-${{ github.ref }}
-  cancel-in-progress: true
+  cancel-in-progress: false
 
 env:
   PYTHONUNBUFFERED: "1"
