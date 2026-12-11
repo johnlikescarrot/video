@@ -138,6 +138,25 @@ say: |
   Câu hai, SAI: mọi câu trả lời, kể cả mức Biết, đều cần ví dụ cụ thể trích từ bài thơ, thiếu ví dụ là thiếu sức nặng. Câu ba, SAI: nhân vật trữ tình là chủ thể cất lên tiếng nói trong bài thơ, có thể là nhà thơ nhập vai, nhưng không nhất thiết trùng khớp hoàn toàn với tác giả ngoài đời.
   Câu bốn, ĐÚNG: đúng chuẩn tỉ lệ bốn mươi ba mươi ba mươi của ma trận đề thi năm học hai nghìn hai mươi sáu đến hai nghìn hai mươi bảy. Câu năm, ĐÚNG: câu mười ba mức Vận dụng chiếm hai điểm, là câu hỏi nặng nhất của phần Viết. Năm câu, năm lát cắt kiến thức, em được mấy câu đúng?
 
+=== bullets
+title: Chiến lược cá nhân hoá theo thế mạnh
+label: AI CŨNG CÓ LỐI ĐI RIÊNG
+bullet: Văn hay: đầu tư câu 9, 10 và câu 13 — nơi bộc lộ cá tính
+bullet: Chắc tay: siết câu Biết về điểm tối đa, giữ câu Hiểu tròn trịa
+bullet: Yếu ngữ pháp: dành 3 phút cuối soát chính tả — điểm hình thức là điểm thật
+bullet: Chậm viết: tập dàn ý trước ở nhà, vào phòng chỉ việc triển khai
+say: |
+  Mỗi học sinh có một thế mạnh riêng, và bài thi cũng nên có một chiến lược riêng. Nếu em viết văn hay, hãy đầu tư mạnh vào câu chín, câu mười và câu mười ba, những câu hỏi nơi cá tính của em được bộc lộ trọn vẹn và điểm Vận dụng tập trung nhiều nhất.
+  Nếu em là người chắc tay, cẩn thận, hãy siết sáu câu Biết về điểm tối đa và giữ ba câu Hiểu tròn trịa, đó là con đường an toàn đến bảy tám điểm. Nếu em còn yếu ngữ pháp chính tả, hãy dành ba phút cuối để soát lỗi, đừng để điểm hình thức rơi oan. Còn nếu em viết chậm, hãy tập dàn ý thật kỹ ở nhà, vào phòng thi chỉ việc triển khai, tốc độ sẽ tăng lên trông thấy.
+
+=== tip
+title: Học Văn bằng trải nghiệm sống
+label: ĐIỂM CAO BẮT ĐẦU TỪ TRÁI TIM
+text: Mỗi ngày, hãy dừng lại 2 phút trước một vẻ đẹp nhỏ — vạt nắng, tiếng mưa, nụ cười — và mô tả nó trong đầu bằng 3 câu. Bài tập ấy nuôi dưỡng cả cảm thụ lẫn ngòi bút.
+say: |
+  Cuối cùng, một bí quyết không nằm trong sách giáo khoa nào: hãy học Văn bằng trải nghiệm sống. Mỗi ngày, hãy dừng lại hai phút trước một vẻ đẹp nhỏ bé quanh em, một vạt nắng trên sân trường, tiếng mưa trên mái hiên, nụ cười của người bạn thân, và thử mô tả nó trong đầu bằng đúng ba câu văn.
+  Bài tập tưởng như giản dị ấy nuôi dưỡng đồng thời hai năng lực: năng lực cảm thụ cái đẹp, để em đọc thơ sâu hơn, và năng lực ngòi bút, để em viết thuyết phục hơn. Văn chương, suy cho cùng, là cách con người sống trọn vẹn hơn với từng khoảnh khắc đời thường.
+
 === section
 title: Sẵn sàng chưa nào?
 subtitle: Tiếp theo: nền tảng thơ trữ tình hiện đại và sáu câu hỏi mức Biết

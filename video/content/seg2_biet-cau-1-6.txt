@@ -321,6 +321,39 @@ say: |
   Một bài tập tư duy rất hay để phân biệt bốn mức độ: hãy trả lời cùng một câu hỏi về chi tiết đôi mắt mẹ ở ba tầng khác nhau. Ở mức Biết, em chỉ cần nêu được sự việc: bài thơ có hình ảnh đôi mắt mẹ.
   Ở mức Hiểu, em lí giải được: đôi mắt mẹ buồn gợi nỗi lo lắng của người mẹ dành cho đứa con xa nhà. Ở mức Vận dụng, em mang bài thơ vào đời sống: từ đôi mắt mẹ, em hiểu mình cần trân trọng tình thân, và nên gọi về nhà nhiều hơn. Cùng một chi tiết, ba tầng trả lời, và mức độ cao hơn luôn đi xa hơn một bước: từ nhận biết, đến lí giải, đến ứng dụng. Hiểu điều này, em sẽ không bao giờ viết lan man sang mức điểm khác.
 
+=== answer
+title: Mở rộng phân tích: vần và nhạc điệu qua khổ thơ
+label: NGHE BẰNG MẮT
+line: Vần lưng: "lên" – "non" cùng phụ âm đầu l/n mở, âm thanh êm, không gian mở.
+line: Vần xuyên: "vĩ" cuối dòng 1 gợi âm mở đầu dòng 3 "vườn" — mạch liên tưởng.
+line: Nhịp 2/2/3 ở dòng 2 ("Nhìn nắng / hàng cau / nắng mới lên") — bước chân khoan thai.
+line: Điệp cấu trúc: hai câu hỏi mở đầu các khổ tạo nhịp trách yêu, tha thiết.
+say: |
+  Hãy mở rộng phần vần và nhạc điệu, một phần mà nhiều em bỏ qua nhưng lại là linh hồn của thơ. Vần lưng giữa từ lên và từ non, cùng nhóm phụ âm mở l và n, cho âm thanh êm tai và gợi một không gian mở mênh mang.
+  Còn vần xuyên giữa chữ vĩ cuối dòng thứ nhất và âm mở của chữ vườn ở dòng thứ ba, như một mạch ngầm nối các dòng thơ lại với nhau. Về nhịp, dòng thứ hai đi theo nhịp hai hai ba, nhìn nắng hàng cau nắng mới lên, khoan thai như bước chân dạo vườn. Và đặc biệt, thủ pháp điệp cấu trúc, hai câu hỏi mở đầu các khổ, tạo nên nhịp trách yêu tha thiết, day dứt suốt cả bài. Nghe thơ bằng mắt, đó là cách em phân tích nhạc điệu.
+
+=== bullets
+title: Lỗi chính tả & thuật ngữ hay gặp khi phân tích thơ
+label: TRÁNH MẤT ĐIỂM VÌ CHỮ NGHĨA
+bullet: "ẩn dụ" không phải "ẩn dụ dụ"; "nhân hoá" hay "nhân hóa" — chọn một cách viết nhất quán
+bullet: "vần bằng", "vần trắc" — không viết "vần bằng", "vần trắc"
+bullet: "nhịp bằng", "nhịp trắc" — phân biệt với vần: vần là âm cuối, nhịp là cách ngắt
+bullet: Tên tác giả, tên bài thơ: viết hoa chuẩn, đặt trong ngoặc kép
+say: |
+  Một chút cẩn thận với chữ nghĩa sẽ giúp bài làm chỉn chu hơn hẳn. Thứ nhất, các thuật ngữ tu từ như ẩn dụ, nhân hóa, hoán dụ, so sánh, hãy viết nhất quán một kiểu trong suốt bài, tránh khi có dấu khi không.
+  Thứ hai, phân biệt cho rõ vần và nhịp: vần là sự lặp lại âm ở cuối dòng hay trong dòng, gồm vần bằng và vần trắc; nhịp là cách ngắt lời thành các nhịp bằng, nhịp trắc. Hai khái niệm này hay bị trộn lẫn. Thứ ba, tên tác giả và tên bài thơ phải viết hoa chuẩn xác, tên bài đặt trong ngoặc kép. Chi tiết nhỏ, ấn tượng lớn.
+
+=== checklist
+title: Trước khi rời sáu câu Biết
+label: BẢO ĐẢM 3,0 ĐIỂM
+item: Mỗi câu trả lời có ít nhất một ví dụ trích từ bài thơ
+item: Đủ 6 câu, không sót, không trộn câu nọ sang câu kia
+item: Thuật ngữ chính xác, chính tả sạch sẽ
+item: Thời gian cho 6 câu không quá 15 phút
+say: |
+  Một checklist ngắn cuối cùng trước khi rời sáu câu Biết. Mỗi câu trả lời có ít nhất một ví dụ trích trực tiếp từ bài thơ. Đủ cả sáu câu, không sót câu nào, không trộn nội dung câu nọ sang câu kia.
+  Thuật ngữ chính xác, chính tả sạch sẽ. Và tổng thời gian cho sáu câu không quá mười lăm phút, để dành sức cho những câu hỏi điểm cao phía sau. Đủ bốn điều kiện, ba điểm Biết chắc chắn trong túi.
+
 === section
 title: Chuyển sang mức Hiểu
 subtitle: Câu 7 – Câu 8 – Câu 9 · Hai điểm đang chờ

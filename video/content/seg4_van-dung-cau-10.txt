@@ -182,6 +182,17 @@ say: |
   Ở phần liên hệ, có bốn cái bẫy hay khiến em mất điểm oan. Bẫy thứ nhất, quên tên tác giả hoặc viết sai tên tác phẩm, lỗi nhỏ nhưng để lại ấn tượng xấu. Hãy ghi nhớ chính xác vài cặp tác giả tác phẩm quen thuộc.
   Bẫy thứ hai, liên hệ quá xa, chọn một bài thơ không có điểm chung rõ ràng, khiến phần so sánh gượng ép. Bẫy thứ ba, chỉ kể nội dung bài kia mà quên so sánh, trong khi đề yêu cầu so sánh điểm gần gũi. Bẫy thứ tư, so sánh dài dòng lấn sang phần c. Chỉ cần hai câu cho phần b là đủ: một câu nêu điểm chung, một câu nêu điểm riêng. Ngắn gọn mà sắc sảo.
 
+=== bullets
+title: Đạo đức khi trích dẫn & liên hệ
+label: TRUNG THỰC LÀ NỀN TẢNG
+bullet: Chỉ trích đúng văn bản, không bịa câu thơ, không sửa lời thơ
+bullet: Nêu rõ nguồn khi dùng số liệu, dẫn chứng từ khảo sát, báo chí
+bullet: Liên hệ tên tác giả, tác phẩm phải chính xác — sai tên là mất uy tín
+bullet: Quan điểm cá nhân phải là của em — chân thành, không hùa theo
+say: |
+  Trước khi rời phần Đọc hiểu, hãy nói về một điều thầm lặng nhưng quan trọng: đạo đức khi trích dẫn. Chỉ trích đúng văn bản, tuyệt đối không bịa câu thơ, không sửa lời thơ cho hợp ý mình. Một câu thơ bịa có thể lọt qua mắt giám khảo dễ dãi, nhưng nó sẽ ăn mòn chính sự trung thực của em.
+  Khi dùng số liệu hay dẫn chứng từ khảo sát, báo chí, hãy nêu rõ nguồn nếu nhớ. Khi liên hệ, tên tác giả và tác phẩm phải chính xác, vì sai tên là mất uy tín ngay lập tức. Và quan điểm cá nhân phải thật sự là của em, chân thành, không hùa theo đám đông. Bài thi Văn, trước hết, là bài thi về nhân cách của người viết.
+
 === checklist
 title: Hoàn tất phần Đọc hiểu — kiểm kê điểm
 label: 6,0 ĐIỂM ĐÃ ĐƯỢC PHỦ KÍN

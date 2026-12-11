@@ -17,7 +17,7 @@ import wave
 CHARS_PER_SEC = 12.9  # vi narration at rate -10%, rough estimate for tone/plan
 
 VOICE = os.environ.get("VN_VOICE", "vi-VN-NamMinhNeural")
-RATE = os.environ.get("VN_RATE", "-12%")
+RATE = os.environ.get("VN_RATE", "-15%")
 
 
 def estimate_seconds(text):

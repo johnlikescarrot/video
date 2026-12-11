@@ -318,6 +318,27 @@ say: |
   Phong cách tự sự, giàu hình ảnh: đêm qua tôi mơ thấy một tờ giấy điểm số bay đầy trời, mỗi con số là một gánh nặng đè lên vai người bạn nhỏ của tôi. Phong cách lý luận, sắc bén: người ta vẫn nói điểm số quyết định tương lai, nhưng nếu một con số có thể quyết định cả đời người, thì lẽ nào chúng ta đang sống vì những con số. Và phong cách hỏi đáp, gần gũi: điểm số có quan trọng không, có; nhưng điểm số có phải tất cả không, câu trả lời là không, và đó là điều chúng ta cần nói với nhau hôm nay.
   Ba phong cách, ba sắc thái, cùng phục vụ một mục đích thuyết phục. Hãy chọn phong cách hợp với cá tính của em nhất, và luyện nó đến khi nhuần nhuyễn.
 
+=== answer
+title: Về tiêu đề bài văn & vài nét chấm phá
+label: ĐIỂM NHẤN CUỐI CÙNG
+line: Tiêu đề nên gợi vấn đề, không nói thẳng: "Chiếc nam châm trong túi bạn" hay "30 phút không màn hình".
+line: Một câu văn đắt ở đoạn mở hoặc đoạn kết có thể nâng cả bài viết.
+line: Chữ viết sạch, lề thoáng, đoạn ngắn — tôn trọng người chấm bài.
+say: |
+  Vài nét chấm phá cuối cùng để bài viết hoàn hảo hơn. Về tiêu đề: hãy chọn một tiêu đề gợi vấn đề thay vì nói thẳng, ví dụ chiếc nam châm trong túi bạn, hoặc ba mươi phút không màn hình. Một tiêu đề hay khiến giám khảo muốn đọc tiếp ngay từ dòng đầu.
+  Hãy dành sự chăm chút đặc biệt cho một câu văn đắt ở đoạn mở hoặc đoạn kết, vì đó là hai nơi người đọc nhớ lâu nhất. Và đừng quên hình thức: chữ viết sạch, lề thoáng, các đoạn ngắn gọn. Tôn trọng người chấm bài cũng là một cách ghi điểm thầm lặng.
+
+=== bullets
+title: Luyện giọng văn mỗi ngày 10 phút
+label: NGÒI BÚT LÀ KỸ NĂNG
+bullet: Viết nhật ký ngắn: 5 câu về một điều em thấy hôm nay
+bullet: Đọc to bài viết của em — chỗ nào vấp là chỗ đó cần sửa
+bullet: Học một câu văn hay mỗi ngày, ghi vào sổ tay
+bullet: Sau 2 tuần, em sẽ bất ngờ về ngòi bút của chính mình
+say: |
+  Và cuối cùng, một lời khuyên cho hành trình dài: hãy luyện giọng văn mỗi ngày chỉ mười phút. Viết nhật ký ngắn, năm câu về một điều em quan sát được trong ngày. Đọc to bài viết của chính em, chỗ nào vấp váp là chỗ đó cần sửa.
+  Mỗi ngày, hãy học thuộc một câu văn hay và ghi vào sổ tay. Sau khoảng hai tuần, em sẽ bất ngờ với ngòi bút của chính mình. Kỹ năng viết không phải bẩm sinh, nó là kết quả của sự luyện tập đều đặn, và em đã bắt đầu rồi đấy.
+
 === section
 title: Còn một chặng cuối
 subtitle: Tổng ôn, bảng điểm và tâm thế phòng thi

@@ -218,6 +218,27 @@ say: |
   Chữa nhanh bốn câu. Câu một, SAI: nêu tên biện pháp tu từ mới chỉ là bước nhận biết; mức Hiểu đòi hỏi em phải phân tích sức biểu đạt và giá trị thẩm mĩ của yếu tố ấy.
   Câu hai, ĐÚNG: đó chính là bản chất của thao tác lí giải trong thơ, đi từ hình ảnh đến tâm trạng. Câu ba, SAI: câu chín yêu cầu đủ bốn tầng cảm hứng, chủ đề, tư tưởng và thông điệp, thiếu tầng nào là mất điểm tầng ấy. Câu bốn, ĐÚNG: phân tích không có dẫn chứng là lập luận chạy không, không đủ sức nặng thuyết phục. Bốn câu này gói gọn tinh thần của mức Hiểu: sâu sắc, có dẫn chứng, có lập luận.
 
+=== bullets
+title: Chiều sâu thẩm mĩ: đọc thơ bằng cả năm giác quan
+label: NÂNG TẦM PHÂN TÍCH
+bullet: Thị giác: màu sắc, ánh sáng, đường nét — "xanh non", "nắng mới lên"
+bullet: Thính giác: âm thanh ẩn trong lời — "bướm vàng đập cánh", tiếng chuông, tiếng gọi
+bullet: Xúc giác: cảm giác chạm được vào — "mướt quá" như làn nước mát
+bullet: Liên tưởng: mỗi giác quan mở ra một tầng so sánh, ẩn dụ mới
+say: |
+  Chúng ta đã nhắc đến năm giác quan, giờ hãy đi sâu hơn một chút, vì đây là kỹ năng nâng tầm phân tích từ khá lên giỏi. Thị giác là giác quan cơ bản nhất của thơ: màu xanh non, ánh nắng mới lên, đường nét của hàng cau.
+  Nhưng thơ hay luôn gợi được thính giác, dù không viết ra âm thanh: tiếng đập cánh khẽ khàng của bướm vàng, tiếng chuông chùa trong bài luyện tập, tiếng người gọi nhau qua bờ sông. Xúc giác khiến ta chạm được vào vẻ đẹp: chữ mướt quá khiến ta như cảm nhận được làn nước mát của khu vườn. Và mỗi giác quan ấy mở ra một tầng liên tưởng mới, một lớp so sánh hay ẩn dụ mà em có thể khai thác trong bài viết của mình.
+
+=== steps
+title: Ba phút vàng cho mỗi câu Hiểu
+label: QUY TRINH TỐI ƯU
+step: 30 giây: chọn luận điểm, gạch chân từ khóa của câu hỏi
+step: 60 giây: chốt 1–2 dẫn chứng đắt nhất
+step: 90 giây: viết — luận điểm, dẫn chứng, phân tích, nhận xét
+say: |
+  Với ba câu Hiểu, mỗi câu chỉ nên chiếm khoảng ba phút, tương đương sáu chín phút cho cả ba câu. Hãy chia ba phút ấy thành ba bước.
+  Ba mươi giây đầu để chọn luận điểm và gạch chân từ khóa của câu hỏi. Sáu mươi giây tiếp theo để chốt một đến hai dẫn chứng đắt nhất, đừng ôm đồm. Chín mươi giây cuối để viết trọn vẹn bốn bước: luận điểm, dẫn chứng, phân tích, nhận xét. Ba phút gọn gàng, một câu trả lời tròn trịa. Luyện quy trình này vài lần ở nhà, em sẽ làm được trong phòng thi như một bản năng.
+
 === section
 title: Câu 10 · Cánh cửa Vận dụng
 subtitle: Một điểm, ba yêu cầu, một cơ hội tỏa sáng
