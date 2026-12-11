@@ -19,6 +19,7 @@ on:
 permissions:
   contents: read
   issues: write
+  pull-requests: write
 
 concurrency:
   group: build-video-${{ github.ref }}
@@ -88,6 +89,17 @@ jobs:
                 body: '### Build failure\n```\n' + fs.readFileSync('build/build.log', 'utf8').slice(0, 50000) + '\n```'
               });
             }
+
+      - name: Upload build logs
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: build-logs
+          path: |
+            build/
+            dist/
+          if-no-files-found: ignore
+          retention-days: 7
 
       - name: Upload video package
         uses: actions/upload-artifact@v4
