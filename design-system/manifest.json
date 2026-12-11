@@ -1,0 +1,15 @@
+{
+  "schemaVersion": "od-design-system-project/v1",
+  "id": "nguvan10-exam",
+  "name": "Ngữ văn 10 · Exam Film",
+  "category": "Education",
+  "description": "A film-ready editorial system for Vietnamese literature exam walkthroughs: ink-navy grounds, gold rules, serif recitation type.",
+  "source": {
+    "type": "bundled",
+    "origin": "johnlikescarrot/video — built from the OpenDesign design-system package contract"
+  },
+  "files": {
+    "design": "DESIGN.md",
+    "tokens": "tokens.css"
+  }
+}
