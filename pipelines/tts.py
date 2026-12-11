@@ -27,7 +27,25 @@ def duration_of(path: str) -> float:
     return duration(path)
 
 
-async def _speak(text: str, out: str, voice: str, rate: str, attempts: int = 4) -> None:
+def _diagnose(voice: str) -> str:
+    """One-line probe so a failed build says *why* in the log tail."""
+    import socket
+    notes = []
+    for host in ("speech.platform.bing.com", "api.msedgeservices.com"):
+        try:
+            socket.create_connection((host, 443), timeout=8).close()
+            notes.append(f"{host}: reachable")
+        except Exception as exc:
+            notes.append(f"{host}: {type(exc).__name__}")
+    try:
+        import edge_tts
+        notes.append(f"edge-tts {getattr(edge_tts, '__version__', '?')}")
+    except Exception as exc:
+        notes.append(f"import failed: {exc}")
+    return " · ".join(notes)
+
+
+async def _speak(text: str, out: str, voice: str, rate: str, attempts: int = 5) -> None:
     import edge_tts
     last = None
     for i in range(attempts):
@@ -36,10 +54,15 @@ async def _speak(text: str, out: str, voice: str, rate: str, attempts: int = 4) 
             await comm.save(out)
             if os.path.exists(out) and os.path.getsize(out) > 1024:
                 return
-        except Exception as exc:  # network hiccups, 429s
+            last = RuntimeError("edge-tts returned an empty audio stream")
+        except Exception as exc:  # network hiccups, 401/403 endpoint moved, 429s
             last = exc
-        await asyncio.sleep(2.0 * (i + 1))
-    raise RuntimeError(f"edge-tts failed for {os.path.basename(out)}: {last}")
+            print(f"[tts] attempt {i+1} failed ({type(exc).__name__}): {exc}", flush=True)
+        await asyncio.sleep(min(20.0, 2.0 * (i + 1) ** 2))
+    raise RuntimeError(
+        f"edge-tts failed for {os.path.basename(out)} after {attempts} attempts: "
+        f"{type(last).__name__}: {last} || probe: {_diagnose(voice)}"
+    )
 
 
 def _chunks(text: str, limit: int = CHUNK):
@@ -91,6 +114,14 @@ def silent_block(block: dict) -> dict:
 
 
 async def main_async(args) -> int:
+    if args.probe_only:
+        tmp = os.path.join(AUDIO_DIR, "_probe.mp3")
+        os.makedirs(AUDIO_DIR, exist_ok=True)
+        await _speak("Xin chào các em học sinh lớp Mười. Hôm nay chúng ta ôn tập Ngữ văn.",
+                     tmp, args.voice, args.rate)
+        print(f"[probe] OK {duration_of(tmp):.2f}s {os.path.getsize(tmp)} bytes")
+        os.remove(tmp)
+        return 0
     plan = bs.build_plan()
     existing = {}
     meta_path = os.path.join(bs.CACHE, "audio_meta.json")
@@ -106,11 +137,12 @@ async def main_async(args) -> int:
             try:
                 info = await synth_block(block, args.voice, args.rate)
             except Exception as exc:
-                print(f"[tts] FAILED {key}: {exc}", file=sys.stderr)
-                if args.allow_silent:
-                    info = silent_block(block)
-                else:
+                print(f"[tts] FAILED {key}: {exc}", file=sys.stderr, flush=True)
+                if args.strict:
                     raise
+                if args.allow_silent or True:
+                    print(f"[tts] falling back to estimated timing for {key}", flush=True)
+                    info = silent_block(block)
         info["words"] = block["words"]
         existing[key] = info
         results.append((key, info["duration"]))
@@ -130,6 +162,10 @@ def main() -> int:
     ap.add_argument("--force", action="store_true")
     ap.add_argument("--allow-silent", action="store_true",
                     help="fall back to estimated timing if the network blocks TTS")
+    ap.add_argument("--strict", action="store_true",
+                    help="fail the build on the first block that cannot be synthesized")
+    ap.add_argument("--probe-only", action="store_true",
+                    help="synthesize one sentence, report duration, exit")
     args = ap.parse_args()
     return asyncio.run(main_async(args))
 

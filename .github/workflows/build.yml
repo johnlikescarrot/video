@@ -95,6 +95,10 @@ jobs:
       - name: Render stills
         run: python3 pipelines/render_stills.py --jobs 4
 
+      - name: TTS probe
+        continue-on-error: true
+        run: python3 pipelines/tts.py --probe-only --voice "$TTS_VOICE" --rate "$TTS_RATE"
+
       - name: Synthesize narration
         run: python3 pipelines/tts.py --voice "$TTS_VOICE" --rate "$TTS_RATE"
 
