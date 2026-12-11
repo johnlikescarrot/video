@@ -1,0 +1,55 @@
+name: probe A2
+on:
+  push:
+    branches: [main, "arena/**"]
+  workflow_dispatch:
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 330
+    steps:
+    - uses: actions/checkout@v4
+    - uses: actions/setup-python@v5
+      with:
+        python-version: '3.12'
+        cache: pip
+        cache-dependency-path: video/pipeline/requirements.txt
+    - name: Install ffmpeg + Vietnamese-capable fonts
+      run: 'sudo apt-get update -qq
+
+        sudo apt-get install -y -qq ffmpeg fonts-noto-core fonts-noto-extra fonts-dejavu-core
+        espeak-ng
+
+        ffmpeg -version | head -1
+
+        fc-list | grep -iE "noto (sans|serif)" | head -4
+
+        '
+    - name: Install Python dependencies
+      run: 'python -m pip install --upgrade pip
+
+        pip install -r video/pipeline/requirements.txt
+
+        '
+    - name: Validate script and report coverage
+      working-directory: video
+      run: 'python -m pipeline.main --check | tee /tmp/content-check.txt
+
+        '
+    - name: 'Preview check: render all 91 frames'
+      working-directory: video
+      run: 'python -m pipeline.main --slides-only --workdir "$VIDEO_OUTPUT_DIR/preview-work"
+
+        '
+    - name: 'Preview check: measure narration speed and project duration'
+      if: ${{ github.event.inputs.skip_smoke != 'true' }}
+      working-directory: video
+      env:
+        MIN_MINUTES: ${{ github.event.inputs.min_minutes || '90' }}
+      run: "python -m pipeline.main --forecast --min-minutes \"$MIN_MINUTES\" \\\n\
+        \  --workdir \"$VIDEO_OUTPUT_DIR/forecast-work\" | tee /tmp/forecast.txt\n"
+    - name: 'Smoke test: 3 slides end to end'
+      if: ${{ github.event.inputs.skip_smoke != 'true' }}
+      working-directory: video
+      run: "python -m pipeline.main --limit 3 --min-minutes 0 \\\n  --out \"$VIDEO_OUTPUT_DIR/smoke.mp4\"\
+        \ \\\n  --workdir \"$VIDEO_OUTPUT_DIR/smoke-work\" | tee /tmp/smoke.txt\n"

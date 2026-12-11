@@ -1,0 +1,109 @@
+name: probe A3
+on:
+  push:
+    branches: [main, "arena/**"]
+  workflow_dispatch:
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 330
+    steps:
+    - uses: actions/checkout@v4
+    - uses: actions/setup-python@v5
+      with:
+        python-version: '3.12'
+        cache: pip
+        cache-dependency-path: video/pipeline/requirements.txt
+    - name: Install ffmpeg + Vietnamese-capable fonts
+      run: 'sudo apt-get update -qq
+
+        sudo apt-get install -y -qq ffmpeg fonts-noto-core fonts-noto-extra fonts-dejavu-core
+        espeak-ng
+
+        ffmpeg -version | head -1
+
+        fc-list | grep -iE "noto (sans|serif)" | head -4
+
+        '
+    - name: Install Python dependencies
+      run: 'python -m pip install --upgrade pip
+
+        pip install -r video/pipeline/requirements.txt
+
+        '
+    - name: Validate script and report coverage
+      working-directory: video
+      run: 'python -m pipeline.main --check | tee /tmp/content-check.txt
+
+        '
+    - name: Build the film
+      if: ${{ github.event_name != 'pull_request' }}
+      working-directory: video
+      env:
+        MIN_MINUTES: ${{ github.event.inputs.min_minutes || '90' }}
+      run: 'set -o pipefail
+
+        python -m pipeline.main --min-minutes "$MIN_MINUTES" 2>&1 | tee /tmp/build.log
+
+        '
+    - name: Verify duration and coverage
+      if: ${{ github.event_name != 'pull_request' }}
+      working-directory: video
+      run: "python - <<'PY'\nimport json, os, subprocess, sys\n\nout = os.path.join(os.environ[\"\
+        VIDEO_OUTPUT_DIR\"], \"ngu-van-10-cuoi-hki-1.mp4\")\ndur = float(subprocess.check_output([\n\
+        \    \"ffprobe\", \"-v\", \"error\", \"-show_entries\", \"format=duration\"\
+        ,\n    \"-of\", \"default=noprint_wrappers=1:nokey=1\", out]).strip())\nsummary\
+        \ = json.load(open(os.path.join(os.environ[\"VIDEO_OUTPUT_DIR\"], \"build-summary.json\"\
+        )))\nmb = os.path.getsize(out) / 1e6\nprint(f\"duration: {dur/60:.2f} min\
+        \ ({dur:.0f} s)\")\nprint(f\"size: {mb:.1f} MB, slides: {summary['slides']},\
+        \ chapters: {len(summary['chapters'])}\")\nassert dur > 90 * 60, f\"video\
+        \ is only {dur/60:.1f} min — the brief requires > 90 min\"\nprint(\"OK: longer\
+        \ than 90 minutes\")\nwith open(os.environ[\"GITHUB_STEP_SUMMARY\"], \"a\"\
+        ) as fh:\n    fh.write(\"## Ngữ văn 10 — lecture film\\n\\n\")\n    fh.write(f\"\
+        - duration: **{dur/60:.1f} minutes** ({dur:.0f} s)\\n\")\n    fh.write(f\"\
+        - size: {mb:.1f} MB · slides: {summary['slides']} · chapters: {len(summary['chapters'])}\\\
+        n\")\n    fh.write(f\"- narration provider: `{summary['provider']}`\\n\\n\"\
+        )\n    fh.write(\"| chapter | start |\\n|---|---|\\n\")\n    for ch in summary[\"\
+        chapters\"]:\n        s = int(ch[\"start\"]); fh.write(f\"| {ch['title']}\
+        \ | {s//60:02d}:{s%60:02d} |\\n\")\nPY\n"
+    - name: Upload film artifact
+      if: ${{ github.event_name != 'pull_request' }}
+      uses: actions/upload-artifact@v4
+      with:
+        name: ngu-van-10-lecture-film
+        path: 'video/output/ngu-van-10-cuoi-hki-1.mp4
+
+          video/output/build-summary.json
+
+          video/output/work/chapters.txt
+
+          video/output/work/manifest.json
+
+          '
+        retention-days: 30
+        if-no-files-found: error
+    - name: Publish release asset
+      if: ${{ github.event_name != 'pull_request' && github.event.inputs.publish_release
+        != 'false' }}
+      uses: softprops/action-gh-release@v2
+      with:
+        tag_name: ngu-van-10-cuoi-hki-1-${{ github.run_number }}
+        name: Ngữ văn 10 — Giải đề cuối học kì I (2026–2027)
+        body: 'Video ôn tập và giải chi tiết **Đề kiểm tra cuối học kì I môn Ngữ văn
+          lớp 10
+
+          (năm học 2026–2027)** — toàn bộ 11 câu hỏi, hơn 90 phút.
+
+
+          - Phần I — Đọc hiểu (6,0 điểm): 10 câu, đủ ba mức biết – hiểu – vận dụng
+
+          - Phần II — Viết (4,0 điểm): nghị luận thuyết phục từ bỏ thói quen trì hoãn
+
+          - Kèm ma trận, bản đặc tả, đáp án mẫu, bài văn mẫu và hướng dẫn chấm
+
+
+          Nguồn: `video/content/` · Quy trình: `.github/workflows/build-lecture-video.yml`
+
+          '
+        files: video/output/ngu-van-10-cuoi-hki-1.mp4
+        fail_on_unmatched_files: true
