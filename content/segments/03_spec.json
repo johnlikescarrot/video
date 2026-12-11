@@ -1,0 +1,96 @@
+{
+  "segments": [
+    {
+      "id": "spec-section",
+      "kind": "section",
+      "kicker": "PHẦN 2",
+      "title": "Bản đặc tả đề kiểm tra",
+      "bullets": [
+        "Mục II của tài liệu chính thức",
+        "Yêu cầu chi tiết theo từng mức độ nhận thức"
+      ],
+      "narration": "Phần hai: Bản đặc tả đề kiểm tra. Nếu ma trận đề cho chúng ta biết bao nhiêu câu và bao nhiêu điểm, thì bản đặc tả cho biết chính xác các em phải làm được gì để có điểm. Bản đặc tả liệt kê từng tiêu chí, từng hành động nhận thức mà người ra đề mong đợi. Đây chính là cái mà các em sẽ dùng để tự chấm bài mình. Hãy lắng nghe kỹ, bởi vì mỗi câu nói sau đây đều là một tiêu chí chấm điểm.",
+      "min_seconds": 26
+    },
+    {
+      "id": "spec-s1-biet",
+      "kind": "content",
+      "kicker": "ĐỌC HIỂU · MỨC BIẾT",
+      "title": "4 yêu cầu nhận biết (6 câu × 0,5đ)",
+      "bullets": [
+        "Nhận biết thể thơ, bố cục của bài thơ trữ tình hiện đại",
+        "Nhận biết từ ngữ, hình ảnh tiêu biểu; cách gieo vần, ngắt nhịp; đối và biện pháp tu từ",
+        "Xác định nhân vật trữ tình (chủ thể) và đối tượng trữ tình",
+        "Nhận biết biểu hiện trực tiếp của tình cảm, cảm xúc, giọng điệu"
+      ],
+      "narration": "Đầu tiên, bản đặc tả ở mức Biết cho kỹ năng đọc hiểu. Bốn yêu cầu, tương ứng sáu câu hỏi, mỗi câu nửa điểm. Yêu cầu thứ nhất: nhận biết được thể thơ và bố cục của bài thơ trữ tình hiện đại. Các em phải gọi đúng tên thể thơ, ví dụ lục bát, thơ bốn câu, thơ năm chữ, thơ bảy chữ, và chỉ ra được bố cục, tức là bài thơ được chia thành mấy phần, phần nào mở, phần nào kết. Yêu cầu thứ hai, một yêu cầu lớn nhưng tách thành nhiều câu: nhận biết từ ngữ tiêu biểu, hình ảnh tiêu biểu, cách gieo vần, cách ngắt nhịp, và các biện pháp tu từ được sử dụng trong bài thơ. Yêu cầu thứ ba: xác định nhân vật trữ tình, còn gọi là chủ thể trữ tình, và đối tượng trữ tình, tức là người hoặc vật mà thi nhân hướng tình cảm tới. Yêu cầu thứ tư: nhận biết những biểu hiện trực tiếp của tình cảm, cảm xúc và giọng điệu của nhân vật trữ tình. Lưu ý từ trực tiếp: các em chỉ cần chỉ ra những chỗ bộc lộ tình cảm rõ ràng nhất, không cần suy luận sâu.",
+      "min_seconds": 58
+    },
+    {
+      "id": "spec-s1-hieu",
+      "kind": "content",
+      "kicker": "ĐỌC HIỂU · MỨC HIỂU",
+      "title": "3 yêu cầu phân tích, lí giải (2,0 điểm)",
+      "bullets": [
+        "Phân tích, đánh giá giá trị thẩm mĩ và tác dụng biểu đạt của yếu tố nghệ thuật",
+        "Lí giải tình cảm, cảm xúc, tâm trạng qua ngôn từ, hình ảnh thơ",
+        "Nêu cảm hứng chủ đạo, chủ đề, tư tưởng, thông điệp của tác giả"
+      ],
+      "narration": "Tiếp theo, mức Hiểu cho phần đọc hiểu, với ba câu hỏi. Câu thứ nhất, nửa điểm: phân tích và đánh giá giá trị thẩm mĩ, tác dụng biểu đạt của một số yếu tố nghệ thuật đặc sắc trong thơ, cụ thể là từ ngữ, hình ảnh, vần, nhịp, đối và các biện pháp tu từ. Phân tích ở đây có nghĩa là chỉ ra cụ thể tác giả dùng từ nào, hình ảnh nào, rồi giải thích chúng đẹp ở đâu, truyền tải được điều gì. Câu thứ hai, nửa điểm: lí giải được tình cảm, cảm xúc, tâm trạng của nhân vật trữ tình thể hiện qua ngôn từ và hình ảnh thơ. Lí giải khác với nhận biết: nhận biết là chỉ ra, lí giải là giải thích tại sao lại như vậy. Câu thứ ba, một điểm, là câu đắt nhất ở mức Hiểu: nêu được cảm hứng chủ đạo, chủ đề, tư tưởng và thông điệp mà tác giả muốn gửi gắm qua bài thơ. Một điểm cho bốn khái niệm: cảm hứng, chủ đề, tư tưởng, thông điệp. Các em cần phân biệt rõ bốn khái niệm này trong lúc ôn tập.",
+      "min_seconds": 56
+    },
+    {
+      "id": "spec-s1-van-dung",
+      "kind": "content",
+      "kicker": "ĐỌC HIỂU · MỨC VẬN DỤNG",
+      "title": "1 câu vận dụng (1,0 điểm)",
+      "bullets": [
+        "Rút bài học về cách nghĩ, cách ứng xử, thông điệp cho bản thân",
+        "Liên hệ, so sánh với tác phẩm đã học ở Bài 2: Vẻ đẹp của thơ ca",
+        "Bày tỏ rung động, quan điểm cá nhân trước vẻ đẹp thiên nhiên, con người, cuộc sống"
+      ],
+      "narration": "Cuối cùng cho phần đọc hiểu, mức Vận dụng với đúng một câu, một điểm, nhưng lại là câu khiến nhiều bạn học sinh bối rối nhất. Ba yêu cầu được đan xen trong một câu: một, rút ra được bài học về cách nghĩ, cách ứng xử, hoặc thông điệp có ý nghĩa đối với bản thân từ nội dung bài thơ; hai, liên hệ và so sánh được điểm gần gũi, về nội dung hoặc về cách biểu đạt cảm xúc, giữa bài thơ trong đề với một tác phẩm thơ đã học, cụ thể là bài thơ trong Bài hai: Vẻ đẹp của thơ ca; ba, bày tỏ được sự rung động và quan điểm cá nhân trước vẻ đẹp của thiên nhiên, con người, cuộc sống được gợi ra từ tác phẩm. Hãy để ý ba động từ then chốt: rút bài học, liên hệ, bày tỏ. Một câu vận dụng điểm mười nhưng chứa ba động từ, nên các em cần chia câu trả lời thành ba ý rõ ràng để không bỏ sót ý nào.",
+      "min_seconds": 54
+    },
+    {
+      "id": "spec-s2",
+      "kind": "content",
+      "kicker": "VIẾT · BẢN ĐẶC TẢ",
+      "title": "Bài viết tích hợp 3 mức (4,0 điểm)",
+      "bullets": [
+        "Biết (1,0đ): xác định vấn đề, mục đích, đối tượng; cấu trúc 3 phần",
+        "Hiểu (1,0đ): hệ thống luận điểm + lí lẽ, bằng chứng thực tiễn, mạch lạc",
+        "Vận dụng (2,0đ): giọng điệu, bằng chứng tích cực, biến thể tu từ, cá tính"
+      ],
+      "narration": "Sang đến bản đặc tả của kỹ năng viết. Câu viết bốn điểm được chấm theo ba nhóm tiêu chí. Nhóm mức Biết, một điểm: xác định đúng vấn đề nghị luận liên quan đến tuổi trẻ, tức là một thói quen hoặc một quan niệm cần từ bỏ hoặc điều chỉnh trong đời sống giới trẻ hiện nay; xác định rõ mục đích nghị luận, là thuyết phục người đọc, thuyết phục người trẻ từ bỏ thói quen hay quan niệm chưa phù hợp, và xác định đối tượng hướng tới; đồng thời đảm bảo cấu trúc ba phần của bài văn nghị luận xã hội: mở bài, thân bài, kết bài. Nhóm mức Hiểu, một điểm: triển khai vấn đề thành hệ thống luận điểm rõ ràng, mạch lạc, logic, với ba bước quen thuộc: trình bày biểu hiện, phân tích lí do cần từ bỏ, đề xuất cách từ bỏ; kết hợp chặt chẽ lí lẽ sắc bén và bằng chứng thực tiễn tiêu biểu, xác thực, gần gũi với đời sống tuổi trẻ; và bảo đảm tính mạch lạc, liên kết giữa các câu, các đoạn, cùng trình độ chính tả, dùng từ, ngữ pháp chuẩn. Nhóm mức Vận dụng, hai điểm, nặng nhất bài viết: lựa chọn giọng điệu thuyết phục phù hợp, thể hiện sự cảm thông và hiểu biết về nguyên nhân dẫn đến thói quen, quan niệm, thể hiện thái độ tôn trọng đối tượng, tránh hô hào chung chung hay áp đặt; nêu những bằng chứng tích cực mang tính khích lệ, động viên, dự đoán và hóa giải được tâm lí e ngại của người nghe; và vận dụng linh hoạt các yếu tố biểu cảm, miêu tả, tự sự cùng biện pháp tu từ để tăng sức hấp dẫn, truyền cảm hứng, thể hiện suy nghĩ độc lập, góc nhìn sáng tạo và cá tính của người viết.",
+      "min_seconds": 74
+    },
+    {
+      "id": "spec-note",
+      "kind": "content",
+      "kicker": "GHI CHÚ QUAN TRỌNG",
+      "title": "Ý nghĩa kí hiệu 1* ở câu viết",
+      "bullets": [
+        "1* = 1 câu tích hợp cả 3 mức độ nhận thức",
+        "Biết 1,0đ + Hiểu 1,0đ + Vận dụng 2,0đ = 4,0đ",
+        "Chấm theo tiêu chí Hướng dẫn chấm",
+        "Mục tiêu chuẩn hóa: 40% Biết — 30% Hiểu — 30% Vận dụng"
+      ],
+      "narration": "Giờ đến ghi chú đặc biệt của tài liệu, giúp các em tránh hiểu lầm tai hại. Kí hiệu một sao ở phần viết cho biết: đây là một câu hỏi tự luận tích hợp cả ba mức độ nhận thức. Cụ thể, mức Biết được một điểm, mức Hiểu được một điểm, và mức Vận dụng được hai điểm. Bài viết được chấm theo các tiêu chí cụ thể trong hướng dẫn chấm, nhằm đảm bảo đúng tỉ lệ chuẩn hóa đánh giá năng lực: bốn mươi phần trăm Biết, ba mươi phần trăm Hiểu, ba mươi phần trăm Vận dụng. Ý thực tiễn của ghi chú này: khi làm bài viết, các em đừng chỉ lo phần lập luận hay phần lập luận sáng tạo. Hãy dành khoảng một phần tư thời gian để chắc chắn mình đã đủ ý mở bài, đủ cấu trúc ba phần, đủ các luận điểm rõ ràng, vì đó chính là điểm mức Biết và mức Hiểu, cộng lại tới hai điểm, ngang bằng với điểm phần vận dụng trừ đi...",
+      "min_seconds": 50
+    },
+    {
+      "id": "spec-hold",
+      "kind": "hold",
+      "kicker": "TỔNG KẾT PHẦN 2",
+      "title": "Ba mức độ, bốn chữ hành động",
+      "bullets": [
+        "Biết → nhận biết, xác định",
+        "Hiểu → phân tích, lí giải, nêu",
+        "Vận dụng → rút bài học, liên hệ, bày tỏ"
+      ],
+      "narration": "Tạm dừng một chút để chốt lại bản đặc tả. Mức Biết đòi hỏi các em nhận biết và xác định. Mức Hiểu đòi hỏi phân tích, lí giải và nêu. Mức Vận dụng đòi hỏi rút bài học, liên hệ và bày tỏ. Ba bộ động từ này chính là chìa khóa đọc đề. Khi thấy câu hỏi chứa các động từ đó, các em biết ngay mình đang ở mức nào và cần trả lời sâu đến đâu. Sau ba mươi giây, chúng ta sẽ bước vào phần hấp dẫn nhất: toàn bộ mười một câu hỏi của đề thi.",
+      "min_seconds": 42
+    }
+  ]
+}

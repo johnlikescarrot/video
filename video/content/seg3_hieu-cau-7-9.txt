@@ -1,0 +1,227 @@
+# SEG 3 — CÂU 7 → CÂU 9 (MỨC HIỂU) — PHÂN TÍCH · LÍ GIẢI · CHỦ ĐỀ
+
+=== section
+title: Mức Hiểu · Đọc thơ bằng tư duy
+subtitle: Câu 7 – Câu 8 – Câu 9 · 2,0 điểm
+label: PHẦN I · ĐỌC HIỂU · MỨC HIỂU
+say: |
+  Chào mừng các em đến với mức Hiểu, nơi hai điểm đang chờ được giành lấy bằng chính năng lực phân tích của em. Ba câu hỏi, ba kiểu tư duy: phân tích giá trị thẩm mĩ, lí giải cảm xúc, và khái quát chủ đề thông điệp.
+  Trước khi vào từng câu, hãy ghi nhớ một nguyên tắc xuyên suốt của mức này: mọi nhận định đều phải có dẫn chứng từ văn bản. Nói mà không trích thơ, chấm bài sẽ không có điểm.
+
+=== bullets
+title: Công thức chung của mức Hiểu
+label: PHƯƠNG PHÁP LUẬN
+bullet: Luận điểm: nhận định rõ ràng, đúng trọng tâm
+bullet: Dẫn chứng: trích từ ngữ, hình ảnh cụ thể từ bài thơ
+bullet: Phân tích: chỉ ra sức biểu đạt của dẫn chứng
+bullet: Nhận xét: tổng kết giá trị nghệ thuật hoặc nội dung
+say: |
+  Công thức bốn bước này, em có thể áp dụng cho cả ba câu hỏi mức Hiểu. Bắt đầu bằng một luận điểm rõ ràng, giống như câu chủ đề của đoạn văn. Sau đó trích dẫn chứng cụ thể từ bài thơ.
+  Bước thứ ba là phân tích: chỉ ra vì sao dẫn chứng ấy lại hay, lại đắt. Và bước cuối cùng, một câu nhận xét khép lại, đóng đinh giá trị nghệ thuật hay nội dung mà em vừa chứng minh. Luận điểm, dẫn chứng, phân tích, nhận xét. Bốn bước, bốn chân trụ của một câu trả lời đạt điểm cao.
+
+=== question
+title: Giá trị thẩm mĩ, tác dụng biểu đạt
+label: CÂU 7 · MỨC HIỂU · 0,5 ĐIỂM
+qid: CÂU 7
+text: Phân tích, đánh giá giá trị thẩm mĩ, tác dụng biểu đạt của một yếu tố nghệ thuật tiêu biểu (từ ngữ hoặc hình ảnh) mà em cảm nhận sâu sắc nhất trong bài thơ.
+say: |
+  Câu hỏi thứ bảy, phẩy năm điểm: phân tích và đánh giá giá trị thẩm mĩ, tác dụng biểu đạt của một yếu tố nghệ thuật tiêu biểu mà em cảm nhận sâu sắc nhất.
+  Hãy chú ý cụm từ một yếu tố. Em không cần ôm đồm cả bài thơ; hãy chọn đúng một từ ngữ hoặc một hình ảnh đắt nhất, và đào thật sâu. Chọn đúng yếu tố, phân tích tới nơi tới chốn, hay hơn nhiều so với liệt kê sơ lược năm bảy yếu tố.
+
+=== answer
+title: Phương pháp làm bài — Câu 7
+label: BỐN BƯỚC CHỌN VÀ ĐÀO SÂU
+line: Chọn: một hình ảnh hoặc từ ngữ đắt nhất (ví dụ "bướm vàng đập cánh").
+line: Mô tả: hình ảnh ấy hiện lên trong mắt em thế nào.
+line: Phân tích: sức biểu đạt, giá trị thẩm mĩ (sống động, gợi cảm, độc đáo).
+line: Đánh giá: đóng góp của nó vào vẻ đẹp và cảm xúc chung của bài thơ.
+say: |
+  Cụ thể hóa bốn bước với hình ảnh bướm vàng đập cánh trong đoạn thơ minh hoạ. Bước một, chọn hình ảnh. Bước hai, mô tả: một cánh bướm vàng rung lên giữa khu vườn xanh non sau cơn nắng mới, chi tiết nhỏ mà như điểm xuyết cho cả bức tranh.
+  Bước ba, phân tích giá trị thẩm mĩ: chữ đập cánh khiến hình ảnh động hẳn lên, thị giác và thính giác hòa vào nhau, vườn quê bỗng sống động, căng tràn nhựa sống. Bước bốn, đánh giá: nhờ chi tiết ấy, vẻ đẹp thôn Vĩ không còn là tĩnh vật mà trở thành một sinh thể đang thì thầm, và nỗi nhớ của nhà thơ nhờ đó thêm da diết. Chọn một, đào sâu bốn bước, trọn vẹn nửa điểm.
+
+=== question
+title: Tình cảm, cảm xúc, tâm trạng nhân vật trữ tình
+label: CÂU 8 · MỨC HIỂU · 0,5 ĐIỂM
+qid: CÂU 8
+text: Lí giải tình cảm, cảm xúc, tâm trạng của nhân vật trữ tình được thể hiện qua ngôn từ, hình ảnh thơ.
+say: |
+  Câu hỏi thứ tám: lí giải tình cảm, cảm xúc, tâm trạng của nhân vật trữ tình qua ngôn từ và hình ảnh. Nếu câu sáu chỉ hỏi biểu hiện trực tiếp, thì câu tám đòi hỏi em đi xa hơn: lí giải được tại sao.
+  Từ khóa là lí giải. Em phải chỉ ra mối quan hệ nhân quả giữa hình ảnh thơ và trạng thái lòng người. Hình ảnh nào phản chiếu tâm trạng nào, và vì sao.
+
+=== answer
+title: Phương pháp làm bài — Câu 8
+label: TỪ HÌNH ẢNH ĐẾN TÂM TRẠNG
+line: Gọi tên cảm xúc, tâm trạng: nhớ nhung, tha thiết, xao xuyến, nuối tiếc...
+line: Trích hình ảnh, ngôn từ biểu lộ cảm xúc ấy.
+line: Lí giải: vì sao hình ảnh ấy lại mang cảm xúc đó (gợi liên tưởng, kí ức, đối lập...).
+line: Tổng hợp: chân dung tinh thần của nhân vật trữ tình.
+say: |
+  Với đoạn thơ minh hoạ, ta có thể làm như sau. Gọi tên cảm xúc: nỗi nhớ nhung tha thiết pha lẫn niềm xao xuyến, nuối tiếc.
+  Trích dẫn chứng: câu hỏi sao anh không về chơi thôn Vĩ, hình ảnh nắng hàng cau nắng mới lên, vườn xanh non, cánh bướm vàng. Lí giải: phong cảnh tinh khôi hiện ra trong kí ức đẹp đến thế, chứng tỏ người đi xa đã khắc ghi từng chi tiết, và chính sự đẹp đẽ ấy làm nỗi nhớ thêm nặng lòng; câu hỏi trách yêu kia là tiếng lòng không kìm được. Tổng hợp lại: ta thấy một nhân vật trữ tình đa sầu đa cảm, thủy chung, mang trong mình nỗi nhớ da diết với một miền quê và một người thương.
+
+=== question
+title: Cảm hứng, chủ đề, tư tưởng & thông điệp
+label: CÂU 9 · MỨC HIỂU · 1,0 ĐIỂM
+qid: CÂU 9
+text: Nêu cảm hứng chủ đạo, chủ đề, tư tưởng và thông điệp mà tác giả muốn gửi gắm qua bài thơ.
+say: |
+  Câu hỏi thứ chín, tròn một điểm, câu hỏi nặng nhất của mức Hiểu: nêu cảm hứng chủ đạo, chủ đề, tư tưởng và thông điệp. Bốn khái niệm trong một câu hỏi, tương ứng bốn ý cần trả lời.
+  Với một điểm, giám khảo sẽ chờ đợi một câu trả lời đầy đặn, có cấu trúc. Em hãy chia thành bốn gạch đầu dòng, mỗi dòng một khái niệm, kèm một câu chứng minh ngắn.
+
+=== bullets
+title: Phân biệt bốn khái niệm
+label: ĐỪNG NHẦM LẪN
+bullet: Cảm hứng chủ đạo: mạch cảm xúc xuyên suốt (nhớ quê, thiết tha...)
+bullet: Chủ đề: vấn đề trung tâm bài thơ hướng tới
+bullet: Tư tưởng: chiều sâu nhận thức, triết lí ẩn sau cảm xúc
+bullet: Thông điệp: điều tác giả muốn gửi gắm tới người đọc
+say: |
+  Phân biệt cho rõ nhé. Cảm hứng chủ đạo là mạch cảm xúc xuyên suốt cả bài, như mạch nhớ quê, mạch thiết tha với vẻ đẹp đời thường. Chủ đề là vấn đề trung tâm mà bài thơ hướng tới, chẳng hạn vẻ đẹp của làng quê Việt và nỗi nhớ da diết của con người xa xứ.
+  Tư tưởng là chiều sâu nhận thức ẩn sau cảm xúc, ví dụ triết lí về vẻ đẹp thanh khiết của thiên nhiên hay tình người. Còn thông điệp là điều tác giả muốn gửi gắm trực tiếp tới người đọc: hãy trân trọng và giữ gìn những vẻ đẹp bình dị quanh ta. Cảm hứng, chủ đề, tư tưởng, thông điệp, bốn tầng, bốn lớp, đủ đầy một điểm.
+
+=== answer
+title: Gợi ý đáp án — Câu 9
+label: ĐẠP ÁN MẪU · TỐI ĐA 1,0 ĐIỂM
+line: Cảm hứng chủ đạo: hoài niệm, nhớ nhung, thiết tha trước vẻ đẹp thôn Vĩ.
+line: Chủ đề: vẻ đẹp tinh khôi của làng quê xứ Huế và nỗi nhớ da diết của con người xa quê.
+line: Tư tưởng: vẻ đẹp thiên nhiên gắn với tình người, nuôi dưỡng tâm hồn con người.
+line: Thông điệp: hãy biết rung động, trân trọng vẻ đẹp bình dị và lưu giữ kí ức đẹp trong đời.
+say: |
+  Ghép lại thành câu trả lời hoàn chỉnh cho câu chín. Cảm hứng chủ đạo là hoài niệm và nhớ nhung, mạch thiết tha chảy suốt từ dòng thơ đầu đến dòng thơ cuối. Chủ đề là vẻ đẹp tinh khôi của làng quê xứ Huế, hiện lên qua nắng cau, vườn xanh, cánh bướm, và nỗi nhớ da diết của con người xa xứ.
+  Tư tưởng của bài thơ là vẻ đẹp thiên nhiên quê hương luôn gắn bó với tình người, có sức nuôi dưỡng và thanh lọc tâm hồn con người. Thông điệp cuối cùng mà nhà thơ gửi gắm: hãy biết rung động trước vẻ đẹp bình dị quanh mình, trân trọng và lưu giữ những kí ức đẹp, vì chúng là hành trang tinh thần vô giá. Trả lời đủ bốn tầng như vậy, một điểm là trọn vẹn.
+
+=== tip
+title: Bí quyết câu 9 — trả lời theo sơ đồ bốn tầng
+label: MẸO LÀM BÀI
+text: Cảm hứng → Chủ đề → Tư tưởng → Thông điệp. Mỗi tầng một câu, có dẫn chứng, không trộn lẫn. Viết đủ bốn tầng là đủ điểm tối đa.
+say: |
+  Một mẹo nhỏ dành riêng cho câu chín: hãy trình bày theo sơ đồ bốn tầng, cảm hứng, chủ đề, tư tưởng, thông điệp, mỗi tầng đúng một câu hoàn chỉnh, có dẫn chứng, không trộn lẫn vào nhau.
+  Khi giám khảo đọc bài làm của em và thấy bốn tầng hiện ra rõ ràng, việc chấm điểm trở nên dễ dàng, và em thì chắc chắn có điểm. Trình bày khoa học cũng là một kĩ năng được điểm.
+
+=== steps
+title: Chiến lược 30 phút cho phần Đọc hiểu
+label: TỐI ƯU THỜI GIAN
+step: 5 phút: đọc thơ hai lượt, gạch chân từ ngữ, hình ảnh, vần, nhịp
+step: 5 phút: nháp nhanh bảy trục kiến thức ra mép giấy
+step: 12 phút: làm 6 câu Biết, mỗi câu 2 phút, trả lời gọn, đủ ý
+step: 6 phút: làm 3 câu Hiểu theo công thức bốn bước
+step: 2 phút: rà lại câu 10 và trình bày
+say: |
+  Trước khi sang câu mười, hãy để dành một phút cho chiến lược phân bổ ba mươi phút của phần Đọc hiểu. Năm phút đầu, đọc thơ hai lượt, một lượt thả lỏng để cảm, một lượt cầm bút để gạch chân từ ngữ, hình ảnh, vần và nhịp.
+  Năm phút tiếp, nháp nhanh bảy trục kiến thức ra mép giấy, coi như dàn ý tổng. Mười hai phút cho sáu câu Biết, mỗi câu khoảng hai phút, trả lời gọn gàng đủ ý. Sáu phút cho ba câu Hiểu, áp dụng công thức luận điểm, dẫn chứng, phân tích, nhận xét. Và hai phút cuối để rà soát câu mười cùng phần trình bày.
+
+=== answer
+title: Bài làm mẫu hoàn chỉnh — Câu 7
+label: MÔ HÌNH ĐOẠN VĂN ĐẠT ĐIỂM TỐI ĐA
+line: Yếu tố chọn: hình ảnh "bướm vàng đập cánh".
+line: Mô tả: giữa vườn xanh non mướt mát sau nắng mới, một cánh bướm vàng rung lên — chi tiết nhỏ mà làm sống cả bức tranh.
+line: Phân tích: động từ "đập" khiến hình ảnh động hẳn; màu vàng điểm trên nền xanh tạo tương phản màu sắc tinh tế; thị giác và thính giác hòa quyện.
+line: Đánh giá: nhờ chi tiết ấy, vẻ đẹp thôn Vĩ từ tĩnh vật trở thành sinh thể; nỗi nhớ nhà thơ thêm da diết, thiết tha.
+say: |
+  Đây là một bài làm mẫu hoàn chỉnh cho câu bảy, được trình bày đúng theo bốn bước mà ta đã học. Em có thể học thuộc cấu trúc, rồi tự thay nội dung cho phù hợp với bài thơ của mình.
+  Yếu tố tôi chọn là hình ảnh bướm vàng đập cánh. Mô tả: giữa khu vườn xanh non mướt mát sau nắng mới, một cánh bướm vàng rung lên, chi tiết nhỏ bé mà làm sống động cả bức tranh. Phân tích: động từ đập khiến hình ảnh động hẳn, màu vàng tươi điểm trên nền xanh tạo nên tương phản màu sắc tinh tế, thị giác và thính giác như hòa quyện vào nhau. Đánh giá: nhờ chi tiết ấy, vẻ đẹp thôn Vĩ từ một tĩnh vật trở thành một sinh thể đang thì thầm, và nỗi nhớ của nhà thơ vì thế thêm da diết, thiết tha. Bốn bước khép kín, một hình ảnh được đào sâu, đó là bí quyết của câu trả lời xuất sắc.
+
+=== answer
+title: Bài làm mẫu hoàn chỉnh — Câu 8
+label: LÍ GIẢI TỪ HÌNH ẢNH ĐẾN TÂM TRẠNG
+line: Cảm xúc, tâm trạng: nhớ nhung tha thiết, xao xuyến, pha chút hờn dỗi nhẹ nhàng.
+line: Dẫn chứng: câu hỏi "Sao anh không về chơi thôn Vĩ"; hình ảnh "nắng mới lên", "vườn xanh non", "bướm vàng".
+line: Lí giải: phong cảnh hiện lên quá đỗi tinh khôi trong kí ức → người đi xa đã khắc ghi từng chi tiết → chính vẻ đẹp ấy làm nỗi nhớ nặng lòng; câu hỏi trách yêu là tiếng lòng không kìm nén được.
+line: Tổng hợp: nhân vật trữ tình đa cảm, thủy chung, mang nỗi nhớ da diết với quê nhà và người thương.
+say: |
+  Tương tự, đây là bài làm mẫu cho câu tám, câu hỏi lí giải tình cảm và tâm trạng. Bốn dòng, bốn bước, em thấy không, cấu trúc lặp lại nhưng nội dung thì mỗi câu một khác.
+  Dòng đầu gọi tên cảm xúc: nhớ nhung tha thiết, xao xuyến, pha chút hờn dỗi nhẹ nhàng. Dòng hai trích dẫn chứng: câu hỏi sao anh không về chơi thôn Vĩ, cùng ba hình ảnh nắng mới lên, vườn xanh non, bướm vàng. Dòng ba là phần lí giải, phần quan trọng nhất: phong cảnh hiện lên tinh khôi đến thế trong kí ức, chứng tỏ người đi xa đã khắc ghi từng chi tiết nhỏ; chính vẻ đẹp ấy làm nỗi nhớ thêm nặng lòng, và câu hỏi trách yêu kia chính là tiếng lòng không thể kìm nén. Dòng cuối tổng hợp: một nhân vật trữ tình đa cảm, thủy chung, mang nỗi nhớ da diết với quê nhà và người thương. Em hãy thuộc cấu trúc này, nó là chiếc chìa khóa vạn năng cho mọi câu hỏi lí giải.
+
+=== answer
+title: Bài làm mẫu hoàn chỉnh — Câu 9
+label: ĐẦY ĐỦ BỐN TẦNG — CẢM HỨNG, CHỦ ĐỀ, TƯ TƯỞNG, THÔNG ĐIỆP
+line: Cảm hứng chủ đạo: hoài niệm, nhớ nhung, thiết tha trước vẻ đẹp thôn Vĩ.
+line: Chủ đề: vẻ đẹp tinh khôi làng quê xứ Huế và nỗi nhớ da diết của con người xa xứ.
+line: Tư tưởng: vẻ đẹp thiên nhiên gắn với tình người, nuôi dưỡng và thanh lọc tâm hồn.
+line: Thông điệp: hãy rung động, trân trọng vẻ đẹp bình dị và lưu giữ kí ức đẹp trong đời.
+say: |
+  Và bài làm mẫu cho câu chín, câu hỏi một điểm với bốn tầng khái niệm. Mỗi tầng một câu hoàn chỉnh, có dẫn chứng, không trộn lẫn.
+  Cảm hứng chủ đạo là hoài niệm, nhớ nhung, mạch thiết tha chảy suốt bài thơ. Chủ đề là vẻ đẹp tinh khôi của làng quê xứ Huế hiện lên qua nắng cau, vườn xanh, cánh bướm, cùng nỗi nhớ da diết của con người xa xứ. Tư tưởng của bài thơ là vẻ đẹp thiên nhiên quê hương luôn gắn bó với tình người, có sức nuôi dưỡng và thanh lọc tâm hồn con người giữa cuộc sống xô bồ. Và thông điệp cuối cùng: hãy biết rung động trước vẻ đẹp bình dị quanh mình, trân trọng và lưu giữ những kí ức đẹp, vì chúng là hành trang tinh thần vô giá. Bốn tầng, bốn câu, một điểm trọn vẹn.
+
+=== bullets
+title: Lỗi thường gặp ở mức Hiểu
+label: ĐỪNG ĐỂ MẤT ĐIỂM VÌ CHI TIẾT NHỎ
+bullet: Có nhận định nhưng không có dẫn chứng — lập luận "chạy không"
+bullet: Trích thơ nhưng không phân tích sức biểu đạt
+bullet: Trộn lẫn các khái niệm: chủ đề với tư tưởng, cảm xúc với giọng điệu
+bullet: Lời bình chung chung, thiếu góc nhìn cá nhân
+say: |
+  Mức Hiểu hay mất điểm vì những chi tiết nhỏ nhưng chí mạng. Lỗi thứ nhất: có nhận định nhưng không trích dẫn chứng, lập luận như chạy không, không đủ sức nặng.
+  Lỗi thứ hai: trích thơ xong để đấy, không phân tích vì sao dẫn chứng ấy hay. Lỗi thứ ba: trộn lẫn khái niệm, chủ đề với tư tưởng, cảm xúc với giọng điệu, khiến câu trả lời thiếu sắc thái. Lỗi thứ tư: lời bình chung chung, thiếu góc nhìn cá nhân. Bốn lỗi này, em hoàn toàn tránh được bằng cách viết theo bốn bước và tự soát trước khi sang câu tiếp theo.
+
+=== tip
+title: Phân tích bằng năm giác quan
+label: MẸO MỞ RỘNG GÓC NHÌN
+text: Nhìn hình ảnh qua thị giác, thính giác, xúc giác, khứu giác, thậm chí vị giác — mỗi giác quan mở ra một tầng ý nghĩa mới cho bài phân tích.
+say: |
+  Một mẹo nhỏ giúp bài phân tích của em phong phú hơn hẳn: hãy nhìn hình ảnh thơ qua lăng kính năm giác quan. Hình ảnh bướm vàng đập cánh không chỉ là thị giác, nó còn gợi cả tiếng động khẽ khàng của cánh bướm, tức thính giác; gợi cái mượt mà của làn gió vườn, tức xúc giác.
+  Mỗi giác quan mở ra một tầng ý nghĩa mới, khiến bài viết của em sâu và đa chiều. Tất nhiên, không cần dùng hết năm giác quan cho mọi hình ảnh, hãy chọn hai giác quan hợp lí nhất. Sự tinh tế trong lựa chọn chính là đẳng cấp của người viết.
+
+=== steps
+title: Thang điểm tự chấm câu Hiểu
+label: TỰ ĐÁNH GIÁ TRƯỚC KHI NỘP
+step: Có luận điểm rõ ràng, đúng trọng tâm câu hỏi? (+30%)
+step: Có dẫn chứng cụ thể trích từ bài thơ? (+30%)
+step: Có phân tích sức biểu đạt của dẫn chứng? (+25%)
+step: Có nhận xét tổng kết, giọng văn cá nhân? (+15%)
+say: |
+  Để tự tin hơn trước khi nộp bài, hãy tự chấm câu Hiểu của mình theo thang bốn bậc này. Ba mươi phần trăm cho luận điểm rõ ràng, đúng trọng tâm. Ba mươi phần trăm cho dẫn chứng cụ thể trích trực tiếp từ bài thơ.
+  Hai mươi lăm phần trăm cho phần phân tích sức biểu đạt, và mười lăm phần trăm cuối cho nhận xét tổng kết cùng giọng văn cá nhân. Nếu bài làm của em đạt từ tám mươi phần trăm trở lên theo thang này, hãy yên tâm chuyển sang câu tiếp theo. Tự chấm là cách tốt nhất để soát bài trong phòng thi.
+
+=== answer
+title: Luyện tập: lí giải cảm xúc qua bài thơ luyện tập
+label: THÊM MỘT LẦN NỮA CHO THÀNH THẠO
+line: Cảm xúc: thương mẹ, nhớ nhà, man mác nỗi buồn xa xứ.
+line: Dẫn chứng: "Mẹ ngồi khâu áo dưới hiên nhà cũ", "đôi mắt mẹ buồn như chiều tháng Mười", "người chưa về".
+line: Lí giải: hình ảnh người mẹ khâu áo dưới hiên là biểu tượng của sự đợi chờ; so sánh "chiều tháng Mười" nhấn nỗi buồn thẳm sâu; "con đò cập bến mà người chưa về" là đối lập đắt giá giữa có về và chưa về.
+line: Tổng hợp: tâm trạng hoài niệm, bất lực nhẹ nhàng, và khát vọng sum họp.
+say: |
+  Hãy luyện thêm một lần nữa với bài thơ luyện tập Chiều trên sông, áp dụng công thức bốn bước cho câu hỏi lí giải cảm xúc. Cảm xúc được nêu: thương mẹ, nhớ nhà, man mác nỗi buồn xa xứ.
+  Dẫn chứng: hình ảnh mẹ ngồi khâu áo dưới hiên nhà cũ, đôi mắt mẹ buồn như chiều tháng Mười, và câu con đò cập bến mà người chưa về. Lí giải: hình ảnh người mẹ khâu áo dưới hiên là biểu tượng của sự đợi chờ bền bỉ; so sánh với chiều tháng Mười nhấn vào nỗi buồn thẳm sâu, man mác của mùa hanh khô; và đặc biệt, cặp đối lập đắt giá giữa con đò đã cập bến và người vẫn chưa về làm bật lên sự khắc khoải. Tổng hợp: một tâm trạng hoài niệm, pha chút bất lực nhẹ nhàng, nhưng cốt lõi là khát vọng sum họp. Càng luyện nhiều, em càng viết nhanh và sâu.
+
+=== steps
+title: Năm câu hỏi tự luyện mức Hiểu
+label: TỰ LÀM TRƯỚC — RỒI MỚI ĐỌC ĐÁP ÁN
+step: Yếu tố nghệ thuật nào trong bài thơ chạm vào em nhất? Vì sao?
+step: Ba từ ngữ nào giàu sức gợi nhất? Sức gợi nằm ở đâu?
+step: Cảm xúc của nhân vật trữ tình thay đổi thế nào qua các khổ?
+step: Câu hỏi tu từ trong bài thơ có tác dụng gì với cảm xúc?
+step: Nếu thêm một khổ thơ nữa, em sẽ viết gì để mạch cảm xúc trọn vẹn?
+say: |
+  Đây là năm câu hỏi tự luyện cho mức Hiểu, em hãy tự trả lời trên giấy trước khi nghe đáp án ở những phần đã học. Câu hỏi thứ nhất: yếu tố nghệ thuật nào trong bài thơ chạm vào em nhất, và vì sao.
+  Thứ hai: ba từ ngữ nào giàu sức gợi nhất, sức gợi ấy nằm ở đâu. Thứ ba: cảm xúc của nhân vật trữ tình thay đổi thế nào qua các khổ thơ. Thứ tư: câu hỏi tu từ trong bài thơ có tác dụng gì với dòng cảm xúc. Và câu hỏi thứ năm rất sáng tạo: nếu thêm một khổ thơ nữa, em sẽ viết gì để mạch cảm xúc trở nên trọn vẹn. Câu hỏi cuối cùng chính là mức Vận dụng trong hình hài một bài tập nhỏ, hãy thử sức!
+
+=== bullets
+title: Đúng/Sai — chuyên sâu mức Hiểu
+label: RÈN SẮC BÉN TƯ DUY
+bullet: 1. Phân tích yếu tố nghệ thuật chỉ cần nêu tên biện pháp tu từ là đủ. (Đúng/Sai?)
+bullet: 2. Lí giải cảm xúc phải chỉ ra mối liên hệ giữa hình ảnh thơ và trạng thái lòng người. (Đúng/Sai?)
+bullet: 3. Câu hỏi về chủ đề, tư tưởng chỉ cần trả lời một ý chính là được trọn điểm. (Đúng/Sai?)
+bullet: 4. Dẫn chứng trong bài phân tích phải được trích trực tiếp từ văn bản. (Đúng/Sai?)
+say: |
+  Bốn phát biểu Đúng hay Sai cho chuyên sâu mức Hiểu. Câu một: phân tích yếu tố nghệ thuật chỉ cần nêu tên biện pháp tu từ là đủ. Câu hai: lí giải cảm xúc phải chỉ ra mối liên hệ giữa hình ảnh thơ và trạng trạng thái lòng người.
+  Câu ba: câu hỏi về chủ đề và tư tưởng chỉ cần trả lời một ý chính là được trọn điểm. Câu bốn: dẫn chứng trong bài phân tích phải được trích trực tiếp từ văn bản. Suy nghĩ thật kĩ bốn câu này, đáp án nằm ngay bên dưới.
+
+=== answer
+title: Chữa Đúng/Sai mức Hiểu
+label: ĐÁP ÁN & LÝ DO
+line: 1. SAI — phải phân tích sức biểu đạt, giá trị thẩm mĩ, không chỉ nêu tên.
+line: 2. ĐÚNG — đó là bản chất của thao tác lí giải trong thơ.
+line: 3. SAI — câu 9 yêu cầu đủ bốn tầng: cảm hứng, chủ đề, tư tưởng, thông điệp.
+line: 4. ĐÚNG — phân tích không có dẫn chứng là lập luận "chạy không".
+say: |
+  Chữa nhanh bốn câu. Câu một, SAI: nêu tên biện pháp tu từ mới chỉ là bước nhận biết; mức Hiểu đòi hỏi em phải phân tích sức biểu đạt và giá trị thẩm mĩ của yếu tố ấy.
+  Câu hai, ĐÚNG: đó chính là bản chất của thao tác lí giải trong thơ, đi từ hình ảnh đến tâm trạng. Câu ba, SAI: câu chín yêu cầu đủ bốn tầng cảm hứng, chủ đề, tư tưởng và thông điệp, thiếu tầng nào là mất điểm tầng ấy. Câu bốn, ĐÚNG: phân tích không có dẫn chứng là lập luận chạy không, không đủ sức nặng thuyết phục. Bốn câu này gói gọn tinh thần của mức Hiểu: sâu sắc, có dẫn chứng, có lập luận.
+
+=== section
+title: Câu 10 · Cánh cửa Vận dụng
+subtitle: Một điểm, ba yêu cầu, một cơ hội tỏa sáng
+label: CHUYỂN PHẦN
+say: |
+  Chúng ta đã chinh phục xong chín câu hỏi. Chỉ còn một câu hỏi nữa của phần Đọc hiểu, nhưng đây lại là câu hỏi có tính phân loại cao nhất: câu mười, mức Vận dụng, với ba yêu cầu trong một.
+  Ở phần tiếp theo, chúng ta sẽ mổ xẻ từng yêu cầu, xây dựng câu trả lời hoàn chỉnh, và học cách liên hệ với các tác phẩm trong bài hai, Vẻ đẹp của thơ ca. Hẹn gặp lại các em ngay sau đây!

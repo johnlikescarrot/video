@@ -1,0 +1,41 @@
+{
+  "sections": [
+    {
+      "id": "trai-duyet",
+      "label": "Tự rà soát",
+      "slides": [
+        {
+          "id": "timed-checklist",
+          "kind": "bullets",
+          "duration": 300,
+          "title": "Trước khi nộp bài",
+          "lead": "Dành 5 phút cuối để kiểm tra nhanh, không làm thay đổi lớn nội dung.",
+          "bullets": [
+            "**Phần I:** đã trả lời đủ 6 câu? Mỗi câu có trích dẫn hoặc dẫn chứng ngắn?",
+            "**Mức độ câu hỏi:** câu “Biết” trả lời trực tiếp; câu “Hiểu” có lí giải; câu “Vận dụng” có liên hệ và cảm nhận cá nhân.",
+            "**Ngôn ngữ:** đã soát chính tả, dấu câu, lỗi câu chạy; tránh viết quá dài gây loãng ý.",
+            "**Phần II:** đủ mở bài – thân bài – kết bài? Luận điểm có mạch lạc? Có dẫn chứng cụ thể?",
+            "**Giọng điệu:** câu văn có thể hiện sự cảm thông, tôn trọng người được thuyết phục không?"
+          ],
+          "callout": {
+            "label": "Nhắc nhở",
+            "text": "Một bài văn ngắn nhưng rõ luận điểm, mạch lạc và tự nhiên thường hiệu quả hơn một bài dài nhưng lan man."
+          }
+        },
+        {
+          "id": "timed-closing",
+          "kind": "closing",
+          "duration": 60,
+          "kicker": "HẾT GIỜ LÀM BÀI",
+          "title": "Cảm ơn các em đã theo dõi.",
+          "subtitle": "Đây là đề luyện tập biên soạn theo ma trận đề thi. Hãy đối chiếu với hướng dẫn của giáo viên và tiếp tục rèn luyện từng kỹ năng.",
+          "chips": [
+            "Phần I · 3,0 điểm",
+            "Phần II · 4,0 điểm",
+            "Tổng · 10,0 điểm"
+          ]
+        }
+      ]
+    }
+  ]
+}

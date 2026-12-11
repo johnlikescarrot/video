@@ -1,0 +1,80 @@
+id: c11-cau-9
+kind: question
+question_no: 9
+tier: HIỂU
+marks: 1,0 điểm
+eyebrow: PHẦN I · ĐỌC HIỂU · CÂU 9 · HIỂU
+footer: Phần I · Đọc hiểu · Thanh Hải — Mùa Xuân Nho Nhỏ
+date: 09 / 11
+question: Nêu cảm hứng chủ đạo, chủ đề và thông điệp mà tác giả gửi gắm qua bài thơ.
+blocks:
+- say: 'Đọc to câu 9 một lần nữa: “Nêu cảm hứng chủ đạo, chủ đề và thông điệp mà tác giả gửi gắm qua bài thơ.” Đây là câu thuộc mức độ Hiểu, đáng giá 1,0 điểm. Đây là câu hỏi thuộc mức độ Hiểu, trị giá
+    1,0 điểm. Trước khi nghe gợi ý, hãy gấp tài liệu và viết câu trả lời của em ra giấy — chỉ ba dòng thôi.'
+  card:
+    kicker: CÂU 9 · 01 · ĐỌC ĐỀ
+    display: Đọc đề
+    lead: Nêu cảm hứng chủ đạo, chủ đề và thông điệp mà tác giả gửi gắm qua bài thơ.
+- say: Câu 9 không hỏi để kiểm tra trí nhớ; nó hỏi để kiểm tra một năng lực cụ thể. Mức Hiểu hỏi vì sao; câu trả lời phải có chữ vì, và sau chữ vì phải là một lí lẽ kiểm chứng được. Độ dài câu trả lời nên
+    bằng đúng độ sâu của mức độ nhận thức mà đề hỏi.
+  card:
+    kicker: CÂU 9 · 02 · BÓC TÁCH
+    display: Giám khảo muốn gì?
+    lead: HIỂU — 1,0 điểm.
+- say: 'Nếu em chỉ có ba dòng cho câu 9, hãy viết thế này: Cảm hứng chủ đạo của bài thơ là cảm hứng về mùa xuân và khát vọng dâng hiến — niềm yêu cuộc sống mãnh liệt của một con người đang cận kề cái chết.
+    Chủ đề của bài thơ là vẻ đẹp của mùa xuân thiên nhiên, mùa xuân đất nước và lẽ sống dâng hiến của con người. Thông điệp tác giả gửi gắm là: mỗi người chỉ là một phần nhỏ trong bản hoà ca của cuộc đời,
+    nhưng chính những phần nhỏ ấy làm nên mùa xuân lớn; hãy sống và cống hiến chân thành, lặng lẽ, bền bỉ cho đến cuối đời. Mỗi câu trong đáp án đều gánh một việc: mở ra, chứng minh, khép lại — không câu
+    nào trang trí.'
+  card:
+    kicker: CÂU 9 · 03 · ĐÁP ÁN
+    display: Đáp án chuẩn
+    lead: Cảm hứng chủ đạo của bài thơ là cảm hứng về mùa xuân và khát vọng dâng hiến — niềm yêu cuộc sống mãnh liệt của một con người đang cận kề cái chết. Chủ đề của bài thơ là vẻ đẹp của mùa xuân thiên
+      nhiên
+- say: 'Ba hoặc bốn bước dưới đây không phải để viết, mà để nghĩ — em chỉ chép kết quả bước cuối. Bước 1: Phân biệt ba khái niệm: cảm hứng là nguồn cảm xúc xuyên suốt; chủ đề là vấn đề bài thơ nói tới;
+    thông điệp là điều tác giả muốn nhắn gửi. Bước 2: Xác định cảm hứng: mùa xuân + khát vọng dâng hiến, nâng lên thành niềm yêu sống. Bước 3: Xác định chủ đề: ba tầng mùa xuân và lẽ sống của con người.
+    Bước 4: Rút thông điệp bằng một câu cầu khiến: hãy sống và cống hiến. Bước 5: Trình bày thành ba đoạn ngắn, mỗi đoạn một khái niệm — đúng cấu trúc giám khảo mong đợi. Mỗi bước luyện một cơ khác nhau:
+    bước đầu luyện đọc, bước cuối luyện viết, các bước giữa luyện lập luận.'
+  card:
+    kicker: CÂU 9 · 04 · CÁCH LÀM
+    display: Các bước
+    lead: 'Phân biệt ba khái niệm: cảm hứng là nguồn cảm xúc xuyên suốt; chủ đề là vấn đề bài thơ nói tới; thông điệp là điều tác giả muốn nhắn gửi.'
+  beats:
+  - label: BƯỚC 1
+    title: Phân biệt ba khái niệm
+    body: 'Phân biệt ba khái niệm: cảm hứng là nguồn cảm xúc xuyên suốt; chủ đề là vấn đề bài thơ nói tới; thông điệp là điều tác giả muốn nhắn gửi.'
+  - label: BƯỚC 2
+    title: Xác định cảm hứng
+    body: 'Xác định cảm hứng: mùa xuân + khát vọng dâng hiến, nâng lên thành niềm yêu sống.'
+  - label: BƯỚC 3
+    title: Xác định chủ đề
+    body: 'Xác định chủ đề: ba tầng mùa xuân và lẽ sống của con người.'
+  - label: BƯỚC 4
+    title: Rút thông điệp bằng một câu cầu khiến
+    body: 'Rút thông điệp bằng một câu cầu khiến: hãy sống và cống hiến.'
+  - label: BƯỚC 5
+    title: Trình bày thành ba đoạn ngắn, mỗi đoạn một khái niệm — đúng cấu trúc g
+    body: Trình bày thành ba đoạn ngắn, mỗi đoạn một khái niệm — đúng cấu trúc giám khảo mong đợi.
+- say: 'Đổi vai. Giám khảo của câu 9 đọc bài em với đúng thang điểm này: Nêu đúng cảm hứng chủ đạo: 0,25 điểm. Nêu đúng chủ đề: 0,25 điểm. Nêu đúng thông điệp: 0,5 điểm. Thiếu một trong ba: mất phần điểm
+    tương ứng. Biết thang điểm rồi, mỗi câu em viết đều có đích đến rõ ràng.'
+  card:
+    kicker: CÂU 9 · 05 · CHẤM ĐIỂM
+    display: Thang điểm
+    lead: 'Nêu đúng cảm hứng chủ đạo: 0,25 điểm. Nêu đúng chủ đề: 0,25 điểm. Nêu đúng thông điệp: 0,5 điểm. Thiếu một trong ba: mất phần điểm tương ứng.'
+- say: 'Kinh nghiệm chấm bài cho thấy câu 9 hay hỏng ở đúng mấy chỗ này: Lỗi thứ 1: Đồng nhất ba khái niệm thành một — đây là lỗi khiến học sinh mất nửa điểm dù viết rất dài. Lỗi thứ 2: Nêu chủ đề chung
+    chung “ca ngợi mùa xuân” mà bỏ tầng đất nước và tầng dâng hiến. Lỗi thứ 3: Đưa thông điệp của một bài thơ khác vào (ví dụ Đồng chí) vì không phân biệt được thông điệp với liên hệ. Ghi lại ba lỗi này
+    vào sổ tay lỗi; trước hôm thi, đọc sổ tay là đủ.'
+  card:
+    kicker: CÂU 9 · 06 · LỖI
+    display: Sổ tay lỗi
+    lead: Đồng nhất ba khái niệm thành một — đây là lỗi khiến học sinh mất nửa điểm dù viết rất dài.
+- say: 'Một sợi dây nối câu 9 với Bài 2 — Vẻ đẹp của thơ ca: Bài 2 — Vẻ đẹp của thơ ca: cách xác định cảm hứng – chủ đề – thông điệp áp dụng được cho mọi bài thơ trong chương trình. Sợi dây này chính là
+    thứ khiến bài văn của em có chiều sâu thay vì chỉ đúng ý.'
+  card:
+    kicker: CÂU 9 · 07 · LIÊN HỆ
+    display: Bài 2 — Vẻ đẹp của thơ ca
+    lead: 'Bài 2 — Vẻ đẹp của thơ ca: cách xác định cảm hứng – chủ đề – thông điệp áp dụng được cho mọi bài thơ trong chương trình.'
+- say: 'Gấp sách lại. Ba câu hỏi cho câu 9: Một: nêu lại đáp án câu 9 trong mười lăm giây. Hai: nêu lại thang điểm của câu 9. Ba: nêu lại lỗi chính của câu 9. Đây cũng là ba bậc tư duy của đề: biết, hiểu,
+    vận dụng — đi lên trên cùng một trục.'
+  card:
+    kicker: CÂU 9 · 08 · KIỂM TRA
+    display: Ba câu hỏi tự kiểm tra
+    lead: Nói trong hai mươi giây · chọn dẫn chứng · tưởng tượng đề đổi.

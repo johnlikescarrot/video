@@ -1,0 +1,190 @@
+name: Build Ngữ văn 10 lecture film
+
+# Produces the >90 minute lecture film — full exam walkthrough for
+# "Đề kiểm tra cuối học kì I môn Ngữ văn lớp 10 (2026–2027)" — from the
+# authored script in video/content/script.
+
+on:
+  workflow_dispatch:
+    inputs:
+      min_minutes:
+        description: "Hard duration floor (minutes). Build fails below it."
+        default: "90"
+        required: false
+      skip_smoke:
+        description: "Skip the 3-slide TTS smoke test"
+        default: "false"
+        required: false
+      publish_release:
+        description: "Publish the MP4 as a GitHub Release asset"
+        default: "true"
+        required: false
+  push:
+    branches: [main, "arena/b1d9f791-video"]
+    paths:
+      - "video/pipeline/**"
+      - "video/content/script/**"
+      - ".github/workflows/build-ngu-van-10.yml"
+  pull_request:
+    branches: [main]
+    paths:
+      - "video/pipeline/**"
+      - "video/content/script/**"
+      - ".github/workflows/build-ngu-van-10.yml"
+
+# Only supersede *preview* runs. A full build on main must survive the next
+# push (several parallel agents share this repository), otherwise the film is
+# cancelled mid-render and no artifact is ever produced.
+concurrency:
+  group: lecture-video-${{ github.ref }}-${{ github.event_name }}
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
+
+permissions:
+  contents: write
+
+env:
+  PYTHONUNBUFFERED: "1"
+  VIDEO_OUTPUT_DIR: ${{ github.workspace }}/video/output
+
+jobs:
+  build:
+    name: Render film (1080p + Vietnamese narration)
+    runs-on: ubuntu-latest
+    timeout-minutes: 330          # hard cap of the platform is 360
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+          cache-dependency-path: video/pipeline/requirements.txt
+
+      - name: Install ffmpeg + Vietnamese-capable fonts
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq ffmpeg fonts-noto-core fonts-noto-extra fonts-dejavu-core espeak-ng
+          ffmpeg -version | head -1
+          fc-list | grep -iE "noto (sans|serif)" | head -4
+
+      - name: Install Python dependencies
+        run: |
+          python -m pip install --upgrade pip
+          pip install -r video/pipeline/requirements.txt
+
+      - name: Restore narration cache
+        uses: actions/cache@v4
+        with:
+          path: |
+            video/output/work/audio
+            video/output/work/audio_index.json
+          key: narration-${{ hashFiles('video/content/script/*.md') }}
+          restore-keys: narration-
+
+      - name: Validate script and report coverage
+        working-directory: video
+        run: |
+          python -m pipeline.main --check | tee /tmp/content-check.txt
+
+      - name: "Preview check: render every frame"
+        working-directory: video
+        run: |
+          python -m pipeline.main --slides-only --workdir "$VIDEO_OUTPUT_DIR/preview-work"
+
+      - name: "Preview check: measure narration speed and project duration"
+        if: ${{ github.event.inputs.skip_smoke != 'true' }}
+        working-directory: video
+        env:
+          MIN_MINUTES: ${{ github.event.inputs.min_minutes || '90' }}
+        run: |
+          python -m pipeline.main --forecast --min-minutes "$MIN_MINUTES" \
+            --workdir "$VIDEO_OUTPUT_DIR/forecast-work" | tee /tmp/forecast.txt
+          grep "projected" /tmp/forecast.txt | sed 's/^/::notice title=Forecast::/' || true
+
+      - name: "Smoke test: 3 slides end to end"
+        if: ${{ github.event.inputs.skip_smoke != 'true' }}
+        working-directory: video
+        run: |
+          python -m pipeline.main --limit 3 --min-minutes 0 \
+            --out "$VIDEO_OUTPUT_DIR/smoke.mp4" \
+            --workdir "$VIDEO_OUTPUT_DIR/smoke-work" | tee /tmp/smoke.txt
+
+      - name: Build the film
+        if: ${{ github.event_name != 'pull_request' }}
+        working-directory: video
+        env:
+          MIN_MINUTES: ${{ github.event.inputs.min_minutes || '90' }}
+        run: |
+          set -o pipefail
+          # --min-minutes 0: the hard gate lives in its own step *after* the
+          # artifact upload, so a short film still produces a downloadable file
+          # and a readable duration instead of a bare red X.
+          python -m pipeline.main --min-minutes 0 --target-minutes 105 2>&1 | tee /tmp/build.log
+          OUT="$VIDEO_OUTPUT_DIR/ngu-van-10-cuoi-hki-1.mp4"
+          DUR=$(ffprobe -v error -show_entries format=duration -of \
+                default=noprint_wrappers=1:nokey=1 "$OUT" || echo 0)
+          MB=$(python -c "import os;print(round(os.path.getsize('$OUT')/1e6,1))" || echo 0)
+          python - "$DUR" "$MB" <<'PY' || true
+          import sys
+          d = float(sys.argv[1] or 0)
+          print(f"::notice title=Built film::{d/60:.1f} min ({d:.0f}s), {sys.argv[2]} MB")
+          PY
+
+      - name: Upload film artifact
+        if: ${{ github.event_name != 'pull_request' }}
+        uses: actions/upload-artifact@v4
+        with:
+          name: ngu-van-10-lecture-film
+          path: |
+            video/output/ngu-van-10-cuoi-hki-1.mp4
+            video/output/build-summary.json
+            video/output/work/chapters.txt
+            video/output/work/manifest.json
+          retention-days: 30
+          if-no-files-found: error
+
+      - name: Verify duration and coverage
+        if: ${{ github.event_name != 'pull_request' }}
+        working-directory: video
+        run: |
+          python - <<'PY'
+          import json, os, subprocess, sys
+
+          out = os.path.join(os.environ["VIDEO_OUTPUT_DIR"], "ngu-van-10-cuoi-hki-1.mp4")
+          dur = float(subprocess.check_output([
+              "ffprobe", "-v", "error", "-show_entries", "format=duration",
+              "-of", "default=noprint_wrappers=1:nokey=1", out]).strip())
+          summary = json.load(open(os.path.join(os.environ["VIDEO_OUTPUT_DIR"], "build-summary.json")))
+          open("/tmp/duration.txt", "w").write(f"{dur:.0f}")
+          mb = os.path.getsize(out) / 1e6
+          print(f"duration: {dur/60:.2f} min ({dur:.0f} s)")
+          print(f"size: {mb:.1f} MB, slides: {summary['slides']}, chapters: {len(summary['chapters'])}")
+          assert dur > 90 * 60, f"video is only {dur/60:.1f} min — the brief requires > 90 min"
+          print("OK: longer than 90 minutes")
+          with open(os.environ["GITHUB_STEP_SUMMARY"], "a") as fh:
+              fh.write("## Ngữ văn 10 — lecture film\n\n")
+              fh.write(f"- duration: **{dur/60:.1f} minutes** ({dur:.0f} s)\n")
+              fh.write(f"- size: {mb:.1f} MB · slides: {summary['slides']} · chapters: {len(summary['chapters'])}\n")
+              fh.write(f"- narration provider: `{summary['provider']}`\n\n")
+              fh.write("| chapter | start |\n|---|---|\n")
+              for ch in summary["chapters"]:
+                  s = int(ch["start"]); fh.write(f"| {ch['title']} | {s//60:02d}:{s%60:02d} |\n")
+          PY
+
+      - name: Publish release asset
+        if: ${{ github.event_name != 'pull_request' && github.event.inputs.publish_release != 'false' }}
+        uses: softprops/action-gh-release@v2
+        with:
+          tag_name: ngu-van-10-cuoi-hki-1-${{ github.run_number }}
+          name: "Ngữ văn 10 — Giải đề cuối học kì I (2026–2027)"
+          body: |
+            Video ôn tập và giải chi tiết **Đề kiểm tra cuối học kì I môn Ngữ văn lớp 10
+            (năm học 2026–2027)** — toàn bộ 11 câu hỏi, hơn 90 phút.
+
+            - Phần I — Đọc hiểu (6,0 điểm): 10 câu, đủ ba mức biết – hiểu – vận dụng
+            - Phần II — Viết (4,0 điểm): nghị luận thuyết phục từ bỏ thói quen trì hoãn
+            - Kèm ma trận, bản đặc tả, đáp án mẫu, bài văn mẫu và hướng dẫn chấm
+
+            Nguồn: `video/content/` · Quy trình: `.github/workflows/build-lecture-video.yml`
+          files: video/output/ngu-van-10-cuoi-hki-1.mp4
+          fail_on_unmatched_files: true

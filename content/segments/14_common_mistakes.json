@@ -1,0 +1,113 @@
+{
+  "segments": [
+    {
+      "id": "mistakes-section",
+      "kind": "section",
+      "kicker": "PHẦN 3 · MỞ RỘNG",
+      "title": "Lỗi sai thường gặp & cách tránh",
+      "bullets": [
+        "Phân tích điểm trừ theo từng nhóm câu",
+        "Tránh được lỗi = giữ được điểm",
+        "Đọc kỹ trước khi viết"
+      ],
+      "narration": "Mở rộng cho phần câu hỏi: lỗi sai thường gặp. Mỗi năm, các bài thi đều lặp lại những cái bẫy giống nhau. Việc của các em không phải là giỏi hơn bạn khác, mà là tránh được những lỗi mà người khác vấp phải. Hãy lắng nghe phần này như một tấm bản đồ nguy hiểm, đánh dấu những chỗ nhiều học sinh đã ngã.",
+      "min_seconds": 28
+    },
+    {
+      "id": "mistakes-biet",
+      "kind": "content",
+      "kicker": "LỖI Ở MỨC BIẾT",
+      "title": "6 câu Biết — dễ mà vẫn mất điểm",
+      "bullets": [
+        "Gọi sai thuật ngữ: “nhân vật chính” thay cho chủ thể trữ tình",
+        "Trích dẫn sai chỗ, mượn từ của bài khác",
+        "Liệt kê biện pháp nhưng không dẫn chứng",
+        "Nhầm vần bằng – vần trắc do không đọc thành tiếng"
+      ],
+      "narration": "Đầu tiên, lỗi ở mức Biết, nhóm câu tưởng dễ nhưng vẫn bị trừ điểm. Lỗi thứ nhất, gọi sai thuật ngữ: thay vì nói chủ thể trữ tình, các em viết nhân vật chính, hay người kể chuyện. Người chấm tìm đúng thuật ngữ của sách giáo khoa, nên các em hãy dùng đúng từ mà đề yêu cầu. Lỗi thứ hai, trích dẫn sai chỗ hoặc mượn từ của bài thơ khác: ví dụ bài thơ mùa xuân mà các em trích hình ảnh cánh chim mùa thu, điểm chắc chắn bị trừ. Lỗi thứ ba, liệt kê biện pháp tu từ mà không kèm dẫn chứng, khi đó người chấm không xác minh được nên không dám cho điểm. Lỗi thứ nhầm vần bằng vần trắc: đây là lỗi âm thanh, các em chỉ nhận ra khi đọc thành tiếng, nên khi ôn tập hãy luôn đọc thầm bài thơ. Bốn lỗi này đều tránh được bằng một thói quen duy nhất: kiểm tra lại bài làm với đúng thuật ngữ, đúng dẫn chứng, đúng vị trí.",
+      "min_seconds": 62
+    },
+    {
+      "id": "mistakes-hieu",
+      "kind": "content",
+      "kicker": "LỖI Ở MỨC HIỂU",
+      "title": "3 câu Hiểu — thiếu 1 ý là mất 0,5đ",
+      "bullets": [
+        "Câu 7: chỉ trích dẫn mà không đánh giá tác dụng",
+        "Câu 8: nêu cảm xúc mà không lí giải (trùng câu 6)",
+        "Câu 9: viết 2 ý thay vì 4 ý (cảm hứng, chủ đề, tư tưởng, thông điệp)",
+        "Phân biệt cảm hứng vs chủ đề vs tư tưởng vs thông điệp"
+      ],
+      "narration": "Tiếp theo, lỗi ở mức Hiểu, nơi mà mỗi ý thiếu đều tương ứng một khoản điểm mất. Câu bảy: nhiều bạn trích dẫn rất trúng nhưng dừng lại ở đó, không đánh giá được tác dụng biểu đạt, vậy là mất phần then chốt của câu phân tích. Câu tám: nhiều bạn chỉ nêu cảm xúc rồi thôi, tức là lặp lại câu sáu, mà không lí giải tại sao, đây là lỗi trùng phạm vi, người chấm sẽ không cộng điểm phần lí giải. Câu chín: lỗi phổ biến nhất là viết thiếu ý. Bốn ý: cảm hứng, chủ đề, tư tưởng, thông điệp; nhiều bạn chỉ nêu hai ý đầu vì thấy hai ý sau khó, và mất điểm oan. Hãy nhớ một mẹo phân biệt: cảm hứng là sắc thái cảm xúc, chủ đề là vấn đề được nói, tư tưởng là quan điểm sống, thông điệp là lời nhắn gửi. Còn một lỗi chung ở mức Hiểu: viết dài mà không cấu trúc, một đoạn dài không câu chủ đề, người chấm đọc mà không thấy ý ở đâu. Luôn mở đoạn bằng câu chủ đề.",
+      "min_seconds": 70
+    },
+    {
+      "id": "mistakes-vandung",
+      "kind": "content",
+      "kicker": "LỖI Ở CÂU VẬN DỤNG",
+      "title": "Câu 10 — bỏ sót nhiệm vụ",
+      "bullets": [
+        "Viết bài học chung chung: “sống tốt đẹp hơn” → không điểm",
+        "Liên hệ mà không nêu tên tác phẩm cụ thể",
+        "Quên bày tỏ rung động cá nhân vì mải lo phần lí luận",
+        "Ba nhiệm vụ = ba đoạn, đánh số rõ ràng"
+      ],
+      "narration": "Lỗi ở câu vận dụng đọc hiểu, câu số mười. Lỗi thứ nhất, bài học chung chung: sống tích cực hơn, trở thành người tốt, những câu như vậy không có điểm, vì yêu cầu là bài học có ý nghĩa đối với bản thân em, phải cụ thể và cá nhân hóa. Lỗi thứ hai, liên hệ mà không nêu được tên tác phẩm, người chấm không biết em liên hệ với cái gì nên bỏ qua luôn ý này. Lỗi thứ ba, quên bày tỏ rung động cá nhân vì mải lo viết phần lí giải; đây là lỗi thiếu ý mà các em không hề hay biết. Cách phòng tránh đơn giản nhất: sau khi viết xong câu số mười, hãy kiểm tra ba đầu việc bằng cách gạch chân ba cụm từ: bài học, tên tác phẩm liên hệ, rung động của em. Ba cụm từ phải xuất hiện trên giấy. Tốt nhất, hãy đánh số ba đoạn ngay từ đầu, một, hai, ba, để cả người chấm lẫn các em đều thấy rõ đủ ý.",
+      "min_seconds": 64
+    },
+    {
+      "id": "mistakes-writing1",
+      "kind": "content",
+      "kicker": "LỖI Ở BÀI VIẾT · PHẦN 1",
+      "title": "Mở bài & luồng lập luận",
+      "bullets": [
+        "Mở bài dài dòng, nêu vấn đề mơ hồ → mất điểm Biết ngay",
+        "Thiếu đối tượng thuyết phục: viết cho “ai đó” chung chung",
+        "Luận điểm trùng nhau: biểu hiện và tác hại viết thành 1 ý",
+        "Không có câu nối → bài rời rạc"
+      ],
+      "narration": "Lỗi ở bài viết, phần một: mở bài và luồng lập luận. Mở bài dài dòng là lỗi kinh điển: kể lể ba bốn câu rồi mới nói đề tài, trong khi người chấm cần thấy ngay vấn đề nghị luận, mục đích và đối tượng thuyết phục trong vài câu đầu. Nếu mở bài mơ hồ, điểm mức Biết đã lung lay. Lỗi thứ hai, thiếu đối tượng thuyết phục: các em viết thuyết phục chung chung mà không xác định đang nói với ai, với học sinh, với người trẻ nghiện mạng xã hội, hay với những người đang giữ quan niệm bằng cấp là tất cả; xác định đối tượng rõ ràng thì giọng văn tự nhiên mà thuyết phục hơn. Lỗi thứ ba, các luận điểm chồng chéo lên nhau: trình bày biểu hiện và phân tích tác hại bị viết thành một ý, khiến bài mất đi sự phân tầng mà người chấm đang tìm. Lỗi thứ tư, không có câu nối giữa các đoạn, bài giống như ba bài viết ngắn ghép lại. Hãy nhớ: ba luận điểm, ba đoạn, mỗi đoạn một câu chủ đề, mỗi cuối đoạn một câu nối.",
+      "min_seconds": 70
+    },
+    {
+      "id": "mistakes-writing2",
+      "kind": "content",
+      "kicker": "LỖI Ở BÀI VIẾT · PHẦN 2",
+      "title": "Giọng điệu & điểm vận dụng",
+      "bullets": [
+        "Hô hào, áp đặt: “các em nhất định phải…” → trừ điểm Vận dụng",
+        "Bằng chứng bịa, số liệu không xác thực",
+        "Thiếu cá tính: bài nào cũng một kiểu mở đoạn",
+        "Sai chính tả: từ tiếng Việt có dấu bị mất dấu"
+      ],
+      "narration": "Lỗi ở bài viết, phần hai, liên quan trực tiếp đến hai điểm vận dụng. Lỗi thứ nhất, hô hào và áp đặt: các em viết các câu kiểu như các em nhất định phải thay đổi ngay, cách duy nhất là bỏ thói quen này; giọng điệu này trái ngược hoàn toàn với yêu cầu cảm thông và tôn trọng, và là lỗi bị trừ điểm rõ ràng nhất ở mức Vận dụng. Lỗi thứ hai, bằng chứng bịa: đưa ra một con số thống kê không có thật, một câu chuyện không rõ nguồn; bằng chứng thiếu xác thực thì lí lẽ có sắc bén đến đâu cũng sụp đổ. Lỗi thứ ba, thiếu cá tính: mở đoạn nào cũng bằng vấn đề này rất đáng báo động, khiến bài viết của em giống hàng trăm bài khác; hãy trộn vào đó một quan sát cá nhân, một chi tiết đời thường mà chỉ em mới có. Lỗi thứ tư, chính tả: mất dấu, dùng sai dấu, gõ nhanh nên các từ như thực hiện, học sinh, bài thi bị sai; đây là lỗi miễn phí vì hoàn toàn kiểm soát được trong năm phút cuối.",
+      "min_seconds": 68
+    },
+    {
+      "id": "mistakes-time",
+      "kind": "content",
+      "kicker": "LỖI QUẢN LÝ THỜI GIAN",
+      "title": "Ba cái bẫy thời gian",
+      "bullets": [
+        "Câu 1 viết quá 10 phút (0,5 điểm mà chiếm 1/6 thời gian)",
+        "Mải viết bài viết quên kiểm tra đủ 11 câu",
+        "Không để 5 phút cuối soát bài → mất điểm chính tả"
+      ],
+      "narration": "Cuối cùng, ba cái bẫy thời gian. Cái bẫy thứ nhất: viết câu một quá lâu. Một câu nửa điểm mà chiếm mười phút, trong khi bài viết bốn điểm chỉ được bốn mươi phút, đó là sự bất cân xứng nghiêm trọng về mặt chiến lược. Câu mức Biết chỉ nên mất hai đến ba phút mỗi câu. Cái bẫy thứ hai: mải mê với bài viết đến mức quên kiểm tra xem mình đã trả lời đủ mười một câu chưa; có bạn viết hay đến mức thiếu mất một câu Hiểu điểm mười, rất đáng tiếc. Cái bẫy thứ ba: không để lại năm phút cuối, nên chính tả và đánh số câu không được soát. Hãy treo ba cái bẫy này ở mặt trong bìa bài thi như một lời nhắc: hai đến ba phút mỗi câu Biết, kiểm tra đủ mười một câu, giữ nguyên năm phút cuối cho việc soát bài.",
+      "min_seconds": 56
+    },
+    {
+      "id": "mistakes-hold",
+      "kind": "hold",
+      "kicker": "TỰ KIỂM TRA",
+      "title": "Mình đã tránh được lỗi nào?",
+      "bullets": [
+        "Đánh dấu 3 lỗi mình thường mắc nhất",
+        "Viết cách khắc phục tương ứng",
+        "Tạm dừng 45 giây"
+      ],
+      "narration": "Tạm dừng để tự kiểm tra: hãy đánh dấu ba lỗi trong danh sách mà bản thân mình thường mắc nhất, và viết ra cách khắc phục tương ứng cho từng lỗi. Ba lỗi được nhận diện hôm nay sẽ giúp các em giữ lại được những điểm mà các anh chị khóa trước đã từng mất mà rất tiếc. Bấm tiếp tục khi đã ghi xong.",
+      "min_seconds": 50
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+/* Ngữ văn 10 · Exam Film — semantic tokens (mirror of renderer/tokens.py) */
+:root {
+  --color-ink-0: #090f1a;
+  --color-ink-1: #101b2c;
+  --color-ink-2: #18263a;
+  --color-cream: #f5efe2;
+  --color-cream-dim: #d6dde7;
+  --color-muted: #96a6ba;
+  --color-gold: #c9a227;
+  --color-gold-soft: #e2be6e;
+  --color-sage: #7fb069;
+  --color-amber: #d9a441;
+  --color-terra: #c9705a;
+  --color-blue: #7ea6d6;
+
+  --font-display: "Noto Serif JPX", "Noto Serif", serif;
+  --font-body: "Noto Serif", serif;
+  --font-ui: "Be Vietnam Pro", sans-serif;
+
+  --type-display-xl: 102px;
+  --type-display-l: 84px;
+  --type-question: 58px;
+  --type-body: 34px;
+  --type-caption: 22px;
+
+  --space-gutter: 120px;
+  --line-hairline: 1px;
+  --radius-chip: 24px;
+  --motion-fade: 420ms;
+  --fps: 24;
+  --frame: 1920x1080;
+}
