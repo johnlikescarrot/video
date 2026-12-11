@@ -2,6 +2,7 @@
 import json
 import re
 import sys
+import tempfile
 import unittest
 from pathlib import Path
 
@@ -106,6 +107,31 @@ class SlideRenderTests(unittest.TestCase):
                 out = P(tmp) / f"{seg['layout']}.png"
                 render(seg, deck, out)
                 self.assertTrue(out.exists() and out.stat().st_size > 20000)
+
+
+class ConcatListTests(unittest.TestCase):
+    def test_concat_entries_resolve_from_list_directory(self):
+        """ffmpeg resolves concat entries against the list file's directory.
+
+        Regression: CWD-relative entries made the mux job fail with
+        'Impossible to open dist/dist/segments/seg-0000.mp4'. Entries must be
+        absolute so they resolve no matter where the list lives.
+        """
+        from render import write_concat_list
+
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            (root / "dist" / "segments").mkdir(parents=True)
+            clip = root / "dist" / "segments" / "seg-0000.mp4"
+            clip.write_bytes(b"x")
+            lst = root / "dist" / "concat.txt"
+            # simulate the CI layout: CWD is the repo root, list sits in dist/
+            write_concat_list(lst, [Path("dist/segments/seg-0000.mp4")])
+            entry = lst.read_text(encoding="utf-8").strip()
+            self.assertTrue(entry.startswith("file '"), entry)
+            path = entry[len("file '"):-1]
+            self.assertTrue(Path(path).is_absolute(), path)
+            self.assertTrue(Path(path).exists(), path)
 
 
 if __name__ == "__main__":
