@@ -11,7 +11,7 @@
 *.mp3
 *.m4a
 
-# Python
+# Python and local environments
 __pycache__/
 *.py[cod]
 .venv/

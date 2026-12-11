@@ -1,198 +1,252 @@
 {
-  "id": "ngu-van-10-hki-2026-2027",
-  "code": "Đề số 01 · Mã đề 10-VAN-HKI-01",
-  "title": "Đề kiểm tra cuối học kỳ I",
-  "subject": "Ngữ văn",
-  "grade": "Lớp 10",
-  "school_year": "Năm học 2026 – 2027",
-  "duration_minutes": 90,
-  "format": "Tự luận 100%",
-  "sections": [
-    {"name": "PHẦN I", "title": "ĐỌC HIỂU", "points": 6.0, "questions": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]},
-    {"name": "PHẦN II", "title": "VIẾT", "points": 4.0, "questions": [11]}
-  ],
+  "schema_version": 1,
+  "title": "Đề luyện tập mô phỏng cuối học kì I — Ngữ văn 10",
+  "school_year": "2026–2027",
+  "exam_minutes": 90,
+  "total_points": 10,
+  "source_note": "Tài liệu DOCX được cung cấp là ma trận và bản đặc tả, không có ngữ liệu đọc hiểu, nguyên văn câu hỏi hay hướng dẫn chấm chi tiết của một đề chính thức. Vì vậy, nội dung dưới đây là đề luyện tập mô phỏng do dự án biên soạn theo đúng cấu trúc, yêu cầu năng lực và điểm số trong ma trận; đây không phải đề chính thức.",
   "matrix": {
-    "source": "MA TRẬN CUỐI HKI NGỮ VĂN 10 NĂM 2026-2027.docx",
-    "rows": [
-      {"skill": "Đọc hiểu", "content": "Văn bản thơ trữ tình hiện đại", "bieu_biet": [6, 3.0], "thong_hieu": [3, 2.0], "van_dung": [1, 1.0], "total": 6.0, "percent": "60%"},
-      {"skill": "Viết", "content": "Thuyết phục người khác từ bỏ một thói quen hay một quan niệm", "bieu_biet": [1, 1.0], "thong_hieu": [1, 1.0], "van_dung": [1, 2.0], "total": 4.0, "percent": "40%"}
-    ],
-    "totals": {"bieu_biet": "40% · 4,0 điểm", "thong_hieu": "30% · 3,0 điểm", "van_dung": "30% · 3,0 điểm"}
+    "reading_questions": 10,
+    "writing_questions": 1,
+    "reading_points": 6,
+    "writing_points": 4,
+    "recognition_questions": 6,
+    "recognition_points": 3,
+    "comprehension_questions": 3,
+    "comprehension_points": 2,
+    "application_questions": 1,
+    "application_points": 1,
+    "cognitive_percentages": {
+      "Biết": 40,
+      "Hiểu": 30,
+      "Vận dụng": 30
+    },
+    "writing_integration_points": {
+      "Biết": 1,
+      "Hiểu": 1,
+      "Vận dụng": 2
+    }
+  },
+  "video_schedule_seconds": {
+    "opening": 345,
+    "timed_exam": 5400,
+    "guided_review": 3000,
+    "closing": 300
   },
   "poem": {
-    "title": "BẬC THỀM SAU MƯA",
-    "byline": "Ngữ liệu thơ biên soạn riêng cho đề luyện tập này",
-    "note": "Năm khổ, mỗi khổ hai dòng; dòng sáu chữ và dòng tám chữ xen kẽ, vần chân ở dòng tám.",
+    "title": "Mầm xanh bên bến",
+    "author": "Văn bản tự biên soạn cho đề luyện tập mô phỏng",
     "stanzas": [
-      ["Mưa vừa khép cửa ngoài hiên,", "Mầm non nghiêng giọt, trời lên sắc ngà."],
-      ["Mẹ hong một nhánh hương hoa,", "Bàn tay thơm đất đi qua tháng ngày."],
-      ["Con nghe ngõ nhỏ đầy mây,", "Tiếng chim khâu nắng vào cây trước nhà."],
-      ["Bậc thềm còn đọng phù sa,", "Dấu chân ai mở lối xa dịu dàng."],
-      ["Mai dù gió cuốn mây ngàn,", "Xin gìn một hạt bình an trong lòng."]
+      [
+        "Con sông mở mắt sau màn sương,",
+        "chở một vạt bình minh qua bến nhỏ.",
+        "Mẹ đặt rổ rau bên thềm cửa,",
+        "mùi đất mới theo gió vào nhà."
+      ],
+      [
+        "Bờ tre nghiêng vai đón chim về,",
+        "tiếng guốc cha gõ nhịp trên lối nhỏ.",
+        "Tôi lớn lên từ những điều bình dị:",
+        "một bàn tay giữ cửa,",
+        "một lời hỏi thăm sau cơn mưa."
+      ],
+      [
+        "Ngày đi xa, con đường vẫn ở lại",
+        "trong vệt nắng nằm nghiêng trên trang vở.",
+        "Tôi mang theo một mầm xanh bé nhỏ,",
+        "để giữa phố đông",
+        "vẫn nhớ cúi xuống nâng điều mong manh."
+      ]
     ]
   },
-  "questions": [
+  "reading_questions": [
     {
-      "id": 1,
-      "level": "Nhận biết",
+      "number": 1,
       "points": 0.5,
-      "prompt": "Văn bản trên được viết theo thể thơ nào? Nêu một căn cứ hình thức giúp em xác định thể thơ ấy.",
-      "recap": ["Gọi tên thể thơ", "Nêu một căn cứ hình thức"],
-      "answer_guide": "Mở đầu bằng câu trả lời trực tiếp: bài thơ được viết theo thể thơ bảy chữ, các dòng sáu chữ và tám chữ xen kẽ trong từng khổ hai dòng. Sau đó nêu căn cứ hình thức cụ thể: số chữ trong dòng, số dòng trong khổ, cách ngắt nhịp bốn ba hoặc ba bốn, và tiếng hiệp vần ở cuối dòng tám. Nên tránh câu trả lời chỉ ghi “thơ hiện đại” mà không kèm dấu hiệu hình thức, vì đề yêu cầu hai việc: gọi tên và chứng minh.",
-      "pitfalls": [
-        "Nhầm sang thể lục bát hoặc thơ tự do vì thấy các dòng dài ngắn khác nhau.",
-        "Nêu tên thể thơ nhưng không có căn cứ hình thức kèm theo."
-      ]
+      "level": "Biết",
+      "prompt": "Xác định thể thơ và nêu bố cục (mạch triển khai cảm xúc) của văn bản.",
+      "answer_title": "Thể thơ và mạch triển khai",
+      "answer_cues": [
+        "Thơ tự do: số tiếng trong dòng không đồng đều, không bị ràng buộc bởi một khuôn vần cố định.",
+        "Có thể chia theo ba khổ: cảnh bến quê; những chăm sóc bình dị nuôi dưỡng tuổi thơ; lúc đi xa vẫn mang theo ký ức và lòng trắc ẩn."
+      ],
+      "common_pitfall": "Chỉ nêu tên thể thơ mà không đưa dấu hiệu hoặc chia bố cục theo cảm xúc một cách máy móc."
     },
     {
-      "id": 2,
-      "level": "Nhận biết",
+      "number": 2,
       "points": 0.5,
-      "prompt": "Xác định nhân vật trữ tình và đối tượng trữ tình được hướng tới trong bài thơ.",
-      "recap": ["Nhân vật trữ tình", "Đối tượng trữ tình"],
-      "answer_guide": "Trả lời theo cấu trúc hai vế: nhân vật trữ tình là người con, người đang quan sát, lắng nghe và bày tỏ cảm xúc; đối tượng trữ tình là người mẹ cùng không gian quê nhà với bậc thềm, ngõ nhỏ, cây trước nhà. Có thể chỉ ra từ ngữ làm căn cứ như “con nghe”, “mẹ hong”, “xin gìn”. Đây là câu nửa điểm nên trình bày ngắn, đúng thuật ngữ, không cần phân tích dài dòng.",
-      "pitfalls": [
-        "Lẫn nhân vật trữ tình với tác giả ngoài đời.",
-        "Chỉ nêu người mẹ mà bỏ sót chủ thể “con” đang bộc lộ cảm xúc."
-      ]
+      "level": "Biết",
+      "prompt": "Chỉ ra hai từ ngữ hoặc hình ảnh tiêu biểu trong văn bản và nêu ngắn gọn chúng gợi ra điều gì.",
+      "answer_title": "Từ ngữ và hình ảnh",
+      "answer_cues": [
+        "Có thể chọn: “con sông mở mắt”, “vạt bình minh”, “mùi đất mới”, “tiếng guốc cha”, “mầm xanh bé nhỏ”.",
+        "Các hình ảnh gợi không gian làng quê gần gũi, giàu cảm giác và những ký ức được người nói nâng niu."
+      ],
+      "common_pitfall": "Liệt kê hình ảnh nhưng không gắn chúng với cảm giác hoặc không gian cụ thể."
     },
     {
-      "id": 3,
-      "level": "Nhận biết",
+      "number": 3,
       "points": 0.5,
-      "prompt": "Chỉ ra hai hình ảnh gợi tả thiên nhiên sau cơn mưa trong văn bản.",
-      "recap": ["Hai hình ảnh thiên nhiên", "Chép đúng nguyên văn"],
-      "answer_guide": "Chọn hai hình ảnh tiêu biểu và chép đúng nguyên văn trong ngoặc kép, chẳng hạn “mầm non nghiêng giọt, trời lên sắc ngà” và “tiếng chim khâu nắng vào cây trước nhà”. Mỗi hình ảnh nên kèm một cụm từ ngắn chỉ vẻ đẹp được gợi ra: tươi mới, trong trẻo, ấm áp. Không cần phân tích, nhưng tránh chép cả khổ thơ vì sẽ làm loãng câu trả lời và dễ mất điểm trình bày.",
-      "pitfalls": [
-        "Kể lại nội dung bằng lời kể thay vì trích hình ảnh.",
-        "Chọn hình ảnh không thuộc thiên nhiên như “bàn tay thơm đất”."
-      ]
+      "level": "Biết",
+      "prompt": "Nhận xét cách gieo vần (nếu có) và nhịp điệu của hai dòng thơ em lựa chọn.",
+      "answer_title": "Vần và nhịp",
+      "answer_cues": [
+        "Bài thơ không theo một sơ đồ vần chân đều đặn; nhạc điệu chủ yếu hình thành từ nhịp câu linh hoạt và những tiếng vang nhẹ trong lời thơ.",
+        "Có thể nêu cách ngắt nhịp ở một dòng cụ thể; các dòng ngắn như “một bàn tay giữ cửa” tạo khoảng dừng lắng, thân mật."
+      ],
+      "common_pitfall": "Gán cho bài thơ một luật vần cố định không có căn cứ trong văn bản."
     },
     {
-      "id": 4,
-      "level": "Nhận biết",
+      "number": 4,
       "points": 0.5,
-      "prompt": "Tìm một từ ngữ hoặc hình ảnh thể hiện trực tiếp sự nâng niu, yêu thương của người con dành cho mẹ.",
-      "recap": ["Một từ ngữ hoặc hình ảnh", "Chỉ rõ từ ngữ then chốt"],
-      "answer_guide": "Nêu đúng một từ ngữ hoặc hình ảnh, sau đó giải thích ngắn vì sao nó thể hiện trực tiếp tình cảm. Ví dụ: “Xin gìn một hạt bình an trong lòng” – động từ “gìn” cho thấy ý thức giữ gìn, trân trọng; “hạt bình an” là điều nhỏ bé nhưng thiêng liêng mà người con muốn giữ cho mẹ và cho gia đình. Có thể chấp nhận “con nghe ngõ nhỏ đầy mây” nếu lí giải được sự lắng nghe, nâng niu.",
-      "pitfalls": [
-        "Chỉ chép câu thơ mà không chỉ ra từ ngữ then chốt.",
-        "Chọn hình ảnh tả cảnh rồi suy diễn quá xa tình cảm của người con."
-      ]
+      "level": "Biết",
+      "prompt": "Xác định nhân vật trữ tình và đối tượng được hướng tới trong lời thơ.",
+      "answer_title": "Chủ thể và đối tượng trữ tình",
+      "answer_cues": [
+        "Chủ thể trữ tình là cái tôi được bộc lộ trực tiếp qua “Tôi lớn lên”, “Tôi mang theo”.",
+        "Đối tượng trữ tình là quê nhà, gia đình, cảnh vật và những kỷ niệm chăm sóc bình dị gắn với nơi ấy."
+      ],
+      "common_pitfall": "Đồng nhất người nói trong bài thơ với tác giả ngoài đời khi văn bản không cung cấp căn cứ."
     },
     {
-      "id": 5,
-      "level": "Nhận biết",
+      "number": 5,
       "points": 0.5,
-      "prompt": "Chỉ ra một biện pháp tu từ trong câu thơ “Tiếng chim khâu nắng vào cây trước nhà” và nêu dấu hiệu nhận biết.",
-      "recap": ["Gọi tên biện pháp tu từ", "Nêu dấu hiệu nhận biết"],
-      "answer_guide": "Gọi tên biện pháp trước: nhân hóa, có thể kèm ẩn dụ chuyển đổi cảm giác. Dấu hiệu: “tiếng chim” được gán hành động của con người là “khâu”; “nắng” được hình dung như sợi chỉ, tấm vải để khâu vào cây. Nếu gọi tên nhân hóa thì phải chỉ được từ ngữ nhân hóa; nếu gọi ẩn dụ chuyển đổi cảm giác thì cần nói rõ âm thanh được cảm nhận bằng hành động của xúc giác: khâu, may, vá.",
-      "pitfalls": [
-        "Gọi tên biện pháp nhưng không chỉ ra dấu hiệu cụ thể trong câu.",
-        "Nhầm “khâu” là so sánh vì thiếu từ so sánh như “như”."
-      ]
+      "level": "Biết",
+      "prompt": "Tìm dấu hiệu biểu lộ trực tiếp cảm xúc của nhân vật trữ tình và nhận xét giọng điệu chung.",
+      "answer_title": "Cảm xúc và giọng điệu",
+      "answer_cues": [
+        "Cụm từ “vẫn nhớ”, “mang theo” bộc lộ trực tiếp sự gắn bó, lưu luyến.",
+        "Giọng thơ thủ thỉ, trìu mến, biết ơn và lắng đọng; cuối bài có sắc thái hy vọng."
+      ],
+      "common_pitfall": "Chỉ gọi tên cảm xúc mà không chỉ ra từ ngữ làm căn cứ."
     },
     {
-      "id": 6,
-      "level": "Nhận biết",
+      "number": 6,
       "points": 0.5,
-      "prompt": "Nhận xét cách gieo vần ở các dòng thơ trong một khổ thơ em chọn.",
-      "recap": ["Chọn một khổ thơ", "Chỉ ra tiếng hiệp vần", "Nhận xét ngắn"],
-      "answer_guide": "Nêu khổ thơ được chọn, gạch chân tiếng hiệp vần ở cuối dòng như ngà – hoa, ngày – mây, nhà – sa, dàng – ngàn, lòng – lòng. Nhận xét ngắn về kiểu vần: vần chân, có cặp vần cách và cặp vần liền; hiệu quả là tạo nhạc điệu êm, gắn kết các dòng thơ và góp phần thể hiện cảm xúc trầm lắng của bài thơ. Câu trả lời đủ hai phần: chỉ ra và nhận xét.",
-      "pitfalls": [
-        "Nhận xét chung chung “bài thơ có vần” mà không chỉ ra tiếng vần.",
-        "Lấy vần ở hai khổ khác nhau rồi coi là vần trong cùng một khổ."
-      ]
+      "level": "Biết",
+      "prompt": "Chỉ ra hai biện pháp tu từ trong bài thơ và dẫn chứng cho mỗi biện pháp.",
+      "answer_title": "Biện pháp tu từ",
+      "answer_cues": [
+        "Nhân hoá: “Con sông mở mắt”, “Bờ tre nghiêng vai”.",
+        "Ẩn dụ: “một mầm xanh bé nhỏ” gợi những điều tốt lành, lòng nhân ái và hy vọng được nuôi dưỡng."
+      ],
+      "common_pitfall": "Gọi tên biện pháp tu từ nhưng dẫn chứng không đúng hoặc không nằm trong văn bản."
     },
     {
-      "id": 7,
-      "level": "Thông hiểu",
+      "number": 7,
       "points": 0.5,
-      "prompt": "Phân tích tác dụng của hình ảnh nhân hóa “Tiếng chim khâu nắng” trong việc gợi tả không gian và cảm xúc của bài thơ.",
-      "recap": ["Tác dụng với không gian", "Tác dụng với cảm xúc"],
-      "answer_guide": "Phân tích theo hai lớp. Thứ nhất, cái được miêu tả: tiếng chim và nắng được liên tưởng như người thợ khâu đang may vá không gian, khiến ánh nắng sau mưa hiện lên thành từng mảng, không gian làng quê tươi sáng và ấm áp. Thứ hai, hiệu quả cảm xúc: cảnh vật có hồn, gần gũi, gợi cảm giác bình yên và tình yêu mến cuộc sống thường ngày. Đề yêu cầu cả không gian lẫn cảm xúc nên cần đủ hai vế, tránh chỉ nói câu thơ hay hơn.",
-      "pitfalls": [
-        "Chỉ nói “làm câu thơ hay hơn” mà không chỉ ra tác dụng cụ thể.",
-        "Phân tích chỉ một vế và bỏ vế còn lại."
-      ]
+      "level": "Hiểu",
+      "prompt": "Phân tích giá trị gợi hình, gợi cảm của hình ảnh “một mầm xanh bé nhỏ” trong bài thơ.",
+      "answer_title": "Hình ảnh “mầm xanh bé nhỏ”",
+      "answer_cues": [
+        "Hình ảnh vừa gợi một mầm cây non vừa ẩn dụ cho điều tử tế, hy vọng và ký ức đẹp mà nhân vật trữ tình mang theo.",
+        "Từ “bé nhỏ” làm nổi bật vẻ khiêm nhường; động tác “nâng điều mong manh” biến thông điệp chăm sóc thành một hình ảnh cụ thể, giàu sức gợi."
+      ],
+      "common_pitfall": "Chỉ diễn giải nghĩa đen của mầm cây mà bỏ qua nghĩa biểu tượng được tạo bởi mạch thơ."
     },
     {
-      "id": 8,
-      "level": "Thông hiểu",
+      "number": 8,
       "points": 0.5,
-      "prompt": "Những chi tiết về bàn tay người mẹ và bậc thềm gợi cho em hiểu gì về tình cảm gia đình, quê nhà trong bài thơ?",
-      "recap": ["Chi tiết bàn tay mẹ", "Chi tiết bậc thềm", "Khái quát tình cảm"],
-      "answer_guide": "Tách hai nhóm chi tiết rồi lí giải. Bàn tay thơm đất gợi người mẹ tảo tần, gắn bó với đất đai, lao động và chăm sóc. Bậc thềm còn đọng phù sa, dấu chân ai mở lối xa gợi sự nối tiếp giữa các thế hệ, quê nhà như điểm tựa. Từ đó khái quát: bài thơ ngợi ca tình mẫu tử gắn với tình quê, nơi con người được nuôi dưỡng cả thể xác lẫn tâm hồn. Tránh kể lể nội dung mà không lí giải ý nghĩa biểu tượng.",
-      "pitfalls": [
-        "Kể lại nội dung thay vì lí giải ý nghĩa biểu tượng.",
-        "Cho rằng bậc thềm chỉ là chi tiết tả cảnh, không mang nghĩa biểu tượng."
-      ]
+      "level": "Hiểu",
+      "prompt": "Từ hai câu “Ngày đi xa, con đường vẫn ở lại / trong vệt nắng nằm nghiêng trên trang vở”, hãy lí giải tâm trạng của nhân vật trữ tình.",
+      "answer_title": "Tâm trạng khi đi xa",
+      "answer_cues": [
+        "Nhân vật đã rời quê về mặt không gian nhưng ký ức về con đường, gia đình và tuổi thơ vẫn hiện diện trong tâm trí.",
+        "Vệt nắng trên trang vở nối hiện tại với quá khứ; cảm xúc là nhớ thương, biết ơn và bình yên hơn là bi lụy."
+      ],
+      "common_pitfall": "Kết luận nhân vật chỉ buồn hoặc chỉ nhớ mà không giải thích hình ảnh làm căn cứ."
     },
     {
-      "id": 9,
-      "level": "Thông hiểu",
+      "number": 9,
       "points": 1.0,
-      "prompt": "Nêu cảm hứng chủ đạo và thông điệp của bài thơ. Lí giải bằng ít nhất hai chi tiết cụ thể trong văn bản.",
-      "recap": ["Cảm hứng chủ đạo", "Thông điệp", "Ít nhất hai dẫn chứng"],
-      "answer_guide": "Trả lời thành hai phần rõ ràng: cảm hứng chủ đạo là tình yêu thương gia đình và sự trân trọng những điều bình dị của quê hương; thông điệp là hãy giữ gìn bình an, biết ơn và nâng niu những giá trị nhỏ bé trong đời sống. Sau đó đưa ít nhất hai dẫn chứng nguyên văn, chẳng hạn hình ảnh bàn tay mẹ, bậc thềm và lời nhắn “Xin gìn một hạt bình an trong lòng”, rồi lí giải mỗi dẫn chứng làm sáng tỏ nhận định. Với câu một điểm, cần đủ ý và có lí giải, tránh liệt kê dẫn chứng.",
-      "pitfalls": [
-        "Nêu cảm hứng và thông điệp chung chung mà không có dẫn chứng.",
-        "Chỉ phân tích một hình ảnh, thiếu yêu cầu ít nhất hai chi tiết."
-      ]
+      "level": "Hiểu",
+      "prompt": "Nêu cảm hứng chủ đạo, chủ đề, tư tưởng và một thông điệp mà em nhận được từ bài thơ.",
+      "answer_title": "Cảm hứng, chủ đề và thông điệp",
+      "answer_cues": [
+        "Cảm hứng chủ đạo: tình yêu, nỗi nhớ và lòng biết ơn với gia đình, quê nhà; được nâng đỡ bởi niềm tin vào điều tử tế.",
+        "Chủ đề, tư tưởng: những chăm sóc nhỏ bé trong đời thường góp phần nuôi dưỡng con người; ký ức về cội nguồn có thể theo ta trên đường đời.",
+        "Thông điệp có thể viết bằng lời riêng: hãy biết trân trọng người và nơi đã nâng đỡ mình, rồi đem sự tử tế ấy trao tiếp cho người khác."
+      ],
+      "common_pitfall": "Lặp lại nội dung bài thơ mà không khái quát thành chủ đề hoặc thông điệp."
     },
     {
-      "id": 10,
+      "number": 10,
+      "points": 1.0,
       "level": "Vận dụng",
-      "points": 1.0,
-      "prompt": "Từ lời nhắn “Xin gìn một hạt bình an trong lòng”, hãy rút ra một bài học có ý nghĩa với em và liên hệ với một trải nghiệm hoặc một tác phẩm thơ đã học (trong Bài 2: Vẻ đẹp của thơ ca). Trình bày khoảng 5–7 câu.",
-      "recap": ["Bài học rút ra", "Liên hệ trải nghiệm hoặc tác phẩm", "Khoảng 5–7 câu"],
-      "answer_guide": "Cấu trúc gợi ý: câu một nêu bài học; câu hai đến câu bốn lí giải vì sao bài học ấy có ý nghĩa với em; câu năm đến câu sáu liên hệ một trải nghiệm hoặc một tác phẩm thơ đã học; câu bảy khép lại bằng một cam kết nhỏ. Giữ đúng giới hạn năm đến bảy câu, dùng ngôi thứ nhất để thể hiện sự chân thành, tránh viết lan sang dạng đoạn văn nghị luận dài. Khi liên hệ tác phẩm, cần nêu điểm gần gũi với bài thơ trong đề: cùng hướng về tình cảm gia đình, quê hương và những điều bình dị.",
-      "pitfalls": [
-        "Viết lan sang dạng đoạn văn nghị luận dài, vượt giới hạn câu.",
-        "Liên hệ tác phẩm nhưng không nêu điểm gần gũi với bài thơ trong đề."
+      "prompt": "Rút ra một bài học về cách nghĩ hoặc ứng xử có ý nghĩa với bản thân. Liên hệ, so sánh một điểm gần gũi về nội dung hoặc cách biểu đạt cảm xúc với một bài thơ em đã học trong Bài 2: “Vẻ đẹp của thơ ca”.",
+      "answer_title": "Liên hệ và vận dụng",
+      "answer_cues": [
+        "Nêu một bài học cụ thể, chẳng hạn chủ động quan tâm, biết ơn và đáp lại những chăm sóc nhỏ trong gia đình, cộng đồng.",
+        "Chọn đúng một tác phẩm em thực sự đã học trong Bài 2; dẫn một hình ảnh, chi tiết hoặc nét nhịp điệu cụ thể.",
+        "Chỉ ra một điểm gần gũi và một điểm khác biệt nếu phù hợp; kết thúc bằng suy nghĩ cá nhân. Không có một đáp án so sánh duy nhất."
       ],
-      "samples": [
-        "Mẫu mở đoạn: “Câu thơ cuối khiến tôi hiểu rằng bình an không phải điều gì xa xôi, mà là hạt nhỏ mình phải tự tay gìn giữ mỗi ngày.”",
-        "Mẫu liên hệ: “Tôi nhớ những buổi chiều cùng bà nhặt rau sau mưa – cũng là một hạt bình an như thế.”",
-        "Mẫu kết đoạn: “Từ hôm nay, tôi sẽ bắt đầu bằng việc nhỏ: đặt điện thoại xuống, nghe mẹ kể một câu chuyện cũ.”"
-      ]
-    },
-    {
-      "id": 11,
-      "level": "Biết · Hiểu · Vận dụng",
-      "points": 4.0,
-      "prompt": "Viết bài văn nghị luận (khoảng 500–600 chữ) thuyết phục một người bạn ở lớp từ bỏ thói quen trì hoãn việc học.",
-      "recap": ["Đúng vấn đề và kiểu bài", "Đủ ba phần", "Biểu hiện – nguyên nhân – hệ quả – giải pháp", "Giọng điệu cảm thông, tôn trọng"],
-      "answer_guide": "Bài viết cần xác định đúng vấn đề gắn với tuổi trẻ: thói quen trì hoãn việc học cần từ bỏ. Phần mở bài nêu vấn đề và lí do người viết muốn cùng bạn thay đổi, khẳng định thái độ tôn trọng, không phán xét. Phần thân bài triển khai bốn luận điểm: biểu hiện của trì hoãn, nguyên nhân, hệ quả và giải pháp khả thi. Phần kết bài khẳng định niềm tin vào sự thay đổi và mời bạn bắt đầu từ một việc nhỏ. Suốt bài viết giữ giọng điệu cảm thông, dùng bằng chứng gần gũi và khích lệ, có thể xen yếu tố biểu cảm và tự sự để tăng sức thuyết phục.",
-      "outline": [
-        ["Mở bài", "Nêu thói quen trì hoãn việc học và lí do người viết muốn cùng bạn thay đổi; khẳng định thái độ tôn trọng, không phán xét."],
-        ["Thân bài 1 · Biểu hiện", "Để bài tập đến sát hạn, mở điện thoại trước khi mở vở, hứa “ngày mai sẽ làm”, học đối phó, thức khuya bù bài."],
-        ["Thân bài 2 · Nguyên nhân", "Sợ thất bại, cầu toàn, thiếu kế hoạch, bị mạng xã hội hút, áp lực thành tích và tâm lí “còn nhiều thời gian”."],
-        ["Thân bài 3 · Hệ quả", "Kiến thức hổng, điểm giảm, lo âu tăng, mất tự tin, ảnh hưởng sức khỏe và các mối quan hệ."],
-        ["Thân bài 4 · Giải pháp", "Chia nhỏ mục tiêu, học theo phiên hai mươi lăm phút, đặt hạn chế giả, học cùng bạn, dự phòng thời gian, tự thưởng sau khi xong việc."],
-        ["Kết bài", "Khẳng định lại niềm tin vào sự thay đổi của bạn; mời bạn bắt đầu từ một việc nhỏ ngay hôm nay."]
-      ],
-      "samples": [
-        "Mẫu mở bài: “Cậu thân mến, tớ viết những dòng này không phải để nhắc cậu về một khuyết điểm, mà vì tớ tin cậu có thể học nhẹ nhàng hơn.”",
-        "Mẫu câu chuyển ý: “Tớ hiểu vì sao cậu trì hoãn: bài khó quá, và sợ sai khiến ta chọn cách chưa bắt đầu.”",
-        "Mẫu kết bài: “Vậy thì bắt đầu từ mười phút thôi. Tớ sẽ học cùng cậu, bắt đầu từ tối nay.”"
-      ],
-      "pitfalls": [
-        "Biến bài viết thành lời trách móc, hô hào chung chung, thiếu giải pháp.",
-        "Sa vào kể chuyện cá nhân mà quên lập luận thuyết phục.",
-        "Không xác định rõ mục đích và đối tượng thuyết phục."
-      ],
-      "rubric": [
-        ["Biết · 1,0 điểm", "Xác định đúng vấn đề, đúng kiểu bài thuyết phục, đủ ba phần, mở bài và kết bài đúng chức năng."],
-        ["Hiểu · 1,0 điểm", "Luận điểm mạch lạc; phân tích được nguyên nhân, hệ quả và giải pháp; lí lẽ gắn với bằng chứng."],
-        ["Vận dụng · 2,0 điểm", "Giọng điệu cảm thông, tôn trọng; bằng chứng khích lệ; dự đoán và hóa giải e ngại; có yếu tố biểu cảm, cá tính; diễn đạt trong sáng."]
-      ]
+      "common_pitfall": "Ghi tên tác phẩm không học hoặc so sánh chung chung, không có chi tiết đối chiếu."
     }
   ],
-  "reflection": [
-    ["Tự rà soát phần Đọc hiểu", "Đã bám sát ngữ liệu chưa? Đã phân biệt câu hỏi nhận biết – gọi tên, chỉ ra – với câu hỏi lí giải – vì sao, tác dụng? Dẫn chứng có ngắn và chính xác?"],
-    ["Tự rà soát bài Viết", "Đủ ba phần? Luận điểm có mạch lạc? Có nguyên nhân, hệ quả, giải pháp? Giọng điệu có thấu hiểu, không áp đặt? Đã soát chính tả và câu văn?"],
-    ["Đối chiếu thang điểm", "Đọc hiểu 6,0 điểm: 3,0 nhận biết, 2,0 thông hiểu, 1,0 vận dụng. Viết 4,0 điểm: 1,0 biết, 1,0 hiểu, 2,0 vận dụng. Tự chấm thử và ghi lại điểm cần cải thiện."],
-    ["Một lời nhắn trước khi kết thúc", "Đây là đề luyện tập biên soạn theo ma trận, không phải đề thi chính thức. Hãy đối chiếu với hướng dẫn của giáo viên; mỗi lần viết lại là một cơ hội tìm tiếng nói riêng."]
-  ]
+  "writing_question": {
+    "number": 11,
+    "points": 4.0,
+    "level": "Tích hợp Biết – Hiểu – Vận dụng",
+    "prompt": "Viết một bài văn nghị luận thuyết phục người khác từ bỏ một thói quen hay một quan niệm chưa phù hợp trong đời sống của người trẻ hiện nay. Bài viết cần nêu rõ thói quen hoặc quan niệm được bàn luận; phân tích biểu hiện và lí do nên từ bỏ hoặc điều chỉnh; đề xuất cách thay đổi khả thi; kết hợp lí lẽ với bằng chứng thực tiễn; thể hiện sự cảm thông, tôn trọng và khích lệ đối tượng thuyết phục.",
+    "example_topic": "Ví dụ luyện tập do nhóm biên soạn chọn, không phải đề gốc: thói quen thức khuya để lướt điện thoại.",
+    "answer_title": "Dàn ý mẫu: thuyết phục mà không áp đặt",
+    "answer_cues": [
+      "Mở bài: gọi tên vấn đề, xác định người mình muốn thuyết phục và mở lời bằng sự thấu hiểu.",
+      "Thân bài: mô tả biểu hiện; giải thích nguyên nhân; phân tích hệ quả bằng lí lẽ và một tình huống hoặc bằng chứng gần gũi, có thể kiểm chứng.",
+      "Đề xuất thay đổi nhỏ, cụ thể và khả thi; dự đoán sự ngại ngần của người nghe rồi trả lời bằng giọng tôn trọng, không phán xét.",
+      "Kết bài: nhắc lại lợi ích của thay đổi và đưa ra lời mời bắt đầu từ một bước nhỏ.",
+      "Trọng số trong ma trận: Biết 1,0 điểm; Hiểu 1,0 điểm; Vận dụng 2,0 điểm. Đây là tỉ trọng mức độ nhận thức, không thay thế hướng dẫn chấm chi tiết."
+    ],
+    "common_pitfall": "Dùng giọng ra lệnh, khái quát hoá người trẻ hoặc đưa số liệu không có nguồn kiểm chứng."
+  },
+  "exam_phases": [
+    {
+      "name": "Đọc đề và gạch chân yêu cầu",
+      "minutes": 5,
+      "focus": "Đọc văn bản và câu hỏi; đánh dấu động từ yêu cầu, số điểm và giới hạn từng phần."
+    },
+    {
+      "name": "Đọc hiểu — câu 1 đến câu 10",
+      "minutes": 30,
+      "focus": "Trả lời ngắn, có dẫn chứng; ưu tiên hoàn thành đủ câu trước khi mở rộng diễn giải."
+    },
+    {
+      "name": "Lập dàn ý câu 11",
+      "minutes": 8,
+      "focus": "Chọn đối tượng, vấn đề, luận điểm, bằng chứng và giải pháp trước khi viết."
+    },
+    {
+      "name": "Viết bài nghị luận",
+      "minutes": 40,
+      "focus": "Triển khai đủ mở bài, thân bài, kết bài; dùng giọng điệu cảm thông, tôn trọng."
+    },
+    {
+      "name": "Rà soát bài làm",
+      "minutes": 7,
+      "focus": "Kiểm tra câu bỏ trống, dẫn chứng, liên kết ý, chính tả và thời gian."
+    }
+  ],
+  "writing_workshop": [
+    {
+      "title": "Bước 1 — Chọn vấn đề và người nghe",
+      "body": "Viết thành một câu: mình đang muốn ai thay đổi điều gì? Chọn một thói quen hoặc quan niệm cụ thể, không đánh đồng cả một thế hệ."
+    },
+    {
+      "title": "Bước 2 — Tìm nguyên nhân trước khi phê bình",
+      "body": "Tự hỏi thói quen ấy đem lại lợi ích ngắn hạn nào và vì sao người bạn vẫn giữ nó. Sự cảm thông giúp lập luận thuyết phục hơn, không làm vấn đề nhẹ đi."
+    },
+    {
+      "title": "Bước 3 — Ghép lí lẽ với bằng chứng",
+      "body": "Mỗi luận điểm cần một lí do rõ và một ví dụ gần gũi, xác thực. Nếu không kiểm chứng được một con số, hãy bỏ con số đó và dùng tình huống có thật."
+    },
+    {
+      "title": "Bước 4 — Đề xuất thay đổi đủ nhỏ để bắt đầu",
+      "body": "Thay mệnh lệnh bằng một bước làm được ngay: đặt giới hạn, đổi môi trường, tìm hoạt động thay thế hoặc nhờ một người đồng hành."
+    },
+    {
+      "title": "Bước 5 — Kết thúc bằng lời mời",
+      "body": "Khẳng định lợi ích, công nhận nỗ lực và mời người nghe thử một thay đổi trong thời gian phù hợp; không dùng lời đe doạ hay xấu hổ hoá."
+    }
+  ],
+  "study_note": "Video dài 150 phút 45 giây; thời gian làm bài mô phỏng vẫn đúng 90 phút như trong ma trận. Phần còn lại là giới thiệu, khoảng tự làm thử, hướng dẫn tự học và chữa bài sau khi hết giờ."
 }

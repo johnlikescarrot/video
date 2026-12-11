@@ -15,20 +15,9 @@ on:
         description: "Attach the MP4 to a GitHub Release"
         required: false
         default: "true"
-  push:
-    branches: [main]
-    paths:
-      - "content/**"
-      - "renderer/**"
-      - "design-systems/**"
-      - "assets/**"
-      - ".github/workflows/build-video.yml"
-  pull_request:
-    branches: [main]
-    paths:
-      - "content/**"
-      - "renderer/**"
-      - ".github/workflows/build-video.yml"
+  # This narration pipeline is retained as an optional, manually-run path.
+  # The checked-in script corpus is not the source of the selected 150-minute
+  # silent study video, which is built by render-exam.yml.
 
 # One build at a time: the full render is hours of CPU.
 concurrency:
@@ -126,6 +115,9 @@ jobs:
           name: final-video
           path: |
             build/final_video.mp4
+            build/final_video.srt
+            build/final_video.vtt
+            build/chapters.txt
             build/posters
             build/build-stats.json
             build/timeline.json
@@ -146,5 +138,8 @@ jobs:
             - Toàn bộ **11 câu hỏi** theo Ma trận & Bản đặc tả: 10 câu Đọc hiểu + 1 câu Viết.
             - Ngữ liệu: *Mùa xuân chín* — Hàn Mặc Tử (Bài 2, Vẻ đẹp của thơ ca).
             - Thời lượng thực tế: xem `build/DURATION.txt` trong artifact `final-video`.
-          files: build/final_video.mp4
+          files: |
+            build/final_video.mp4
+            build/final_video.srt
+            build/chapters.txt
           fail_on_unmatched_files: true
