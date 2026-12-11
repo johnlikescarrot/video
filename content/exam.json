@@ -1,0 +1,394 @@
+{
+  "meta": {
+    "title": "Đề kiểm tra cuối học kỳ I môn Ngữ văn lớp 10",
+    "school_year": "2026–2027",
+    "subject": "Ngữ văn",
+    "grade": "10",
+    "duration_minutes": 90,
+    "format": "Tự luận 100%",
+    "total_points": 10,
+    "total_questions": 11,
+    "source_file": "MA TRẬN CUỐI HKI NGỮ VĂN 10 NĂM 2026-2027.docx",
+    "source_sections": [
+      "I. Ma trận đề kiểm tra",
+      "II. Bản đặc tả đề kiểm tra"
+    ]
+  },
+  "matrix": {
+    "caption": "I. MA TRẬN ĐỀ KIỂM TRA",
+    "columns": ["TT", "Kĩ năng", "Nội dung / Đơn vị kiến thức", "Biết", "Hiểu", "Vận dụng", "Tổng điểm"],
+    "rows": [
+      ["1", "Đọc hiểu", "Văn bản thơ trữ tình hiện đại", "6 câu\n(3,0 điểm)", "3 câu\n(2,0 điểm)\n(0,5+0,5+1,0)", "1 câu\n(1,0 điểm)", "6,0 điểm\n(60%)"],
+      ["2", "Viết", "Thuyết phục người khác từ bỏ một thói quen hay một quan niệm", "1*\n(1,0 điểm)", "1*\n(1,0 điểm)", "1*\n(2,0 điểm)", "4,0 điểm\n(40%)"],
+      ["", "Tổng tỉ lệ %", "", "40%\n(4,0 điểm)", "30%\n(3,0 điểm)", "30%\n(3,0 điểm)", "100%\n(10,0 điểm)"]
+    ],
+    "note": "Kí hiệu (1*) ở phần Viết cho biết câu hỏi tự luận tích hợp cả 3 mức độ nhận thức (Biết: 1,0 điểm; Hiểu: 1,0 điểm; Vận dụng: 2,0 điểm), được chấm theo các tiêu chí cụ thể trong Hướng dẫn chấm để đảm bảo đúng tỉ lệ chuẩn hóa đánh giá năng lực 40% Biết – 30% Hiểu – 30% Vận dụng."
+  },
+  "competencies": {
+    "caption": "II. BẢN ĐẶC TẢ ĐỀ KIỂM TRA",
+    "doc_hieu": {
+      "skill": "Đọc hiểu",
+      "object": "Văn bản thơ trữ tình hiện đại",
+      "biet": [
+        "Nhận biết được thể thơ, bố cục của bài thơ trữ tình hiện đại.",
+        "Nhận biết được từ ngữ, hình ảnh tiêu biểu, cách gieo vần, ngắt nhịp, đối và các biện pháp tu từ được sử dụng trong bài thơ.",
+        "Xác định được nhân vật trữ tình (chủ thể trữ tình) và đối tượng trữ tình trong bài thơ.",
+        "Nhận biết được những biểu hiện trực tiếp của tình cảm, cảm xúc, giọng điệu của nhân vật trữ tình."
+      ],
+      "hieu": [
+        "Phân tích và đánh giá được giá trị thẩm mĩ, tác dụng biểu đạt của một số yếu tố nghệ thuật đặc sắc trong thơ như: từ ngữ, hình ảnh, vần, nhịp, đối, các biện pháp tu từ.",
+        "Lí giải được tình cảm, cảm xúc, tâm trạng của nhân vật trữ tình thể hiện qua ngôn từ, hình ảnh thơ.",
+        "Nêu được cảm hứng chủ đạo, chủ đề, tư tưởng và thông điệp mà tác giả muốn gửi gắm qua bài thơ."
+      ],
+      "van_dung": [
+        "Rút ra được bài học về cách nghĩ, cách ứng xử hoặc thông điệp có ý nghĩa đối với bản thân từ nội dung bài thơ.",
+        "Liên hệ, so sánh được điểm gần gũi về nội dung hoặc cách biểu đạt cảm xúc giữa bài thơ trong đề với một tác phẩm thơ đã học (trong Bài 2: Vẻ đẹp của thơ ca).",
+        "Bày tỏ được sự rung động, quan điểm cá nhân trước vẻ đẹp của thiên nhiên, con người, cuộc sống được gợi ra từ tác phẩm."
+      ],
+      "counts": { "biet": "6 câu (3,0đ)", "hieu": "3 câu (2,0đ)", "van_dung": "1 câu (1,0đ)" }
+    },
+    "viet": {
+      "skill": "Viết",
+      "object": "Viết bài văn nghị luận thuyết phục người khác từ bỏ một thói quen hay một quan niệm",
+      "biet": [
+        "Xác định đúng vấn đề nghị luận liên quan đến tuổi trẻ (một thói quen hoặc một quan niệm cần từ bỏ/điều chỉnh trong đời sống giới trẻ hiện nay).",
+        "Xác định rõ mục đích nghị luận (thuyết phục người đọc/người trẻ từ bỏ thói quen hay quan niệm chưa phù hợp) và đối tượng hướng tới.",
+        "Đảm bảo cấu trúc 3 phần (Mở bài, Thân bài, Kết bài) của bài văn nghị luận xã hội; triển khai đúng kiểu bài thuyết phục người khác từ bỏ một thói quen hay một quan niệm."
+      ],
+      "hieu": [
+        "Triển khai vấn đề nghị luận thành hệ thống luận điểm rõ ràng, mạch lạc, logic (trình bày biểu hiện; phân tích lí do cần từ bỏ; đề xuất cách từ bỏ).",
+        "Kết hợp chặt chẽ giữa lí lẽ sắc bén và bằng chứng thực tiễn tiêu biểu, xác thực, gần gũi với đời sống tuổi trẻ để làm sáng tỏ từng luận điểm.",
+        "Đảm bảo tính mạch lạc, liên kết giữa các câu và các đoạn văn; diễn đạt đúng chuẩn chính tả, dùng từ, ngữ pháp tiếng Việt."
+      ],
+      "van_dung": [
+        "Lựa chọn giọng điệu thuyết phục phù hợp: thể hiện sự cảm thông, hiểu biết về nguyên nhân dẫn đến thói quen, quan niệm; thể hiện thái độ tôn trọng đối tượng thuyết phục, tránh hô hào chung chung hay áp đặt.",
+        "Nêu được những bằng chứng tích cực mang tính khích lệ, động viên; dự đoán và hóa giải được tâm lí e ngại của người nghe.",
+        "Vận dụng linh hoạt các yếu tố biểu cảm, miêu tả hoặc tự sự và các biện pháp tu từ để tăng sức hấp dẫn, truyền cảm hứng; thể hiện được suy nghĩ độc lập, góc nhìn sáng tạo, cá tính của người viết."
+      ],
+      "counts": { "biet": "1* (1,0đ)", "hieu": "1* (1,0đ)", "van_dung": "1* (2,0đ)" }
+    }
+  },
+  "questions": [
+    {
+      "id": 1,
+      "section": "Phần I – Đọc hiểu",
+      "skill": "Đọc hiểu",
+      "level": "Biết",
+      "points": 0.5,
+      "text": [
+        "Xác định thể thơ của bài thơ trữ tình hiện đại trong đề kiểm tra và mô tả bố cục của bài thơ."
+      ],
+      "approach": [
+        "Bước 1: Xem số chữ của mỗi câu thơ và số câu tạo thành một khổ (tương ứng: 5 chữ – ngũ ngôn, 6 chữ – lục bát, 7 chữ – thất ngôn, 8 chữ – bát tự).",
+        "Bước 2: Xem cách ghép cặp câu và quy luật gieo vần để nhận diện thể thơ (ví dụ: lục bát gieo vần xen kẽ 6–8, thơ năm chữ gieo vần song bằng hoặc song trắc…).",
+        "Bước 3: Đọc toàn bài, chia bài thơ thành các đoạn theo chuyển biến tình cảm và ghi ý chính của từng đoạn.",
+        "Bước 4: Viết câu trả lời theo công thức: Thể thơ là … ; bố cục gồm N đoạn: đoạn 1 nói về …, đoạn 2 nói về …"
+      ],
+      "answer": [
+        "Câu trả lời mẫu: Bài thơ được viết theo thể lục bát – thể thơ dân tộc với cặp câu 6 chữ và 8 chữ xen kẽ, gieo vần trắc – bằng linh hoạt, tạo nhịp điệu uyển chuyển, mềm mại phù hợp với tâm tình trữ tình.",
+        "Về bố cục, bài thơ thường chia thành 3–4 đoạn theo mạch cảm xúc: đoạn mở đầu giới thiệu hoàn cảnh, khung cảnh gợi tình; đoạn giữa bộc lộ và chuyển biến tâm trạng của nhân vật trữ tình; đoạn cuối kết đọng, ngợi ca hoặc chiêm nghiệm, khép lại bằng dư âm đọng lại.",
+        "Mỗi đoạn cần nêu được một ý chính cụ thể gắn với hình ảnh trung tâm của đoạn đó để người chấm thấy rõ em đã nắm được kết cấu bài thơ."
+      ],
+      "notes": [
+        "Đây là câu mức Biết (0,5 điểm): chấm theo thông tin chính xác, không yêu cầu phân tích sâu.",
+        "Lỗi thường gặp: nhận nhầm thể thơ khi chỉ dựa vào cảm tính; bỏ sót đoạn cuối; mô tả bố cục chung chung không gắn với nội dung."
+      ]
+    },
+    {
+      "id": 2,
+      "section": "Phần I – Đọc hiểu",
+      "skill": "Đọc hiểu",
+      "level": "Biết",
+      "points": 0.5,
+      "text": [
+        "Chỉ ra các từ ngữ và hình ảnh tiêu biểu được sử dụng trong bài thơ và nêu ngắn gọn giá trị biểu đạt của chúng."
+      ],
+      "approach": [
+        "Bước 1: Đọc lại toàn bài, gạch chân những từ ngữ có sức gợi cảm mạnh và mọi hình ảnh xuất hiện trong thơ.",
+        "Bước 2: Chọn 5–7 từ ngữ, hình ảnh tiêu biểu nhất, ưu tiên hình ảnh lặp lại hoặc mở đầu, kết thúc bài thơ.",
+        "Bước 3: Với mỗi hình ảnh, ghi kèm một cụm từ chỉ cảm xúc hoặc trạng thái tinh thần mà nó gợi nên.",
+        "Bước 4: Trình bày theo bảng: Hình ảnh/từ ngữ – Vị trí – Giá trị biểu đạt (cảm xúc, tâm trạng)."
+      ],
+      "answer": [
+        "Câu trả lời mẫu: Hình ảnh tiêu biểu của bài thơ là những hình ảnh thiên nhiên quen thuộc như mây, sóng, chiều, ánh trăng, tiếng chuông – chúng được dùng để làm phông cảnh và soi chiếu nội tâm nhân vật trữ tình.",
+        "Từ ngữ biểu cảm giàu sức gợi (như “nhớ”, “thương”, “mong”, “lặng”) trực tiếp bộc lộ nỗi nhớ thương, nỗi cô đơn hoặc niềm hạnh phúc của người nói thơ.",
+        "Giá trị biểu đạt: hệ thống hình ảnh và từ ngữ này vừa tạo không gian trữ tình vừa giúp người đọc cảm nhận trực tiếp tâm trạng của nhân vật thơ mà không cần nói thẳng."
+      ],
+      "notes": [
+        "Câu mức Biết (0,5 điểm): chỉ cần chỉ đúng hình ảnh/từ ngữ và nêu đúng tác dụng cơ bản.",
+        "Lỗi thường gặp: sao chép cả câu thơ mà không chọn hình ảnh tiêu biểu; nêu giá trị biểu đạt bằng cảm nhận riêng chưa gắn với từ ngữ trong thơ."
+      ]
+    },
+    {
+      "id": 3,
+      "section": "Phần I – Đọc hiểu",
+      "skill": "Đọc hiểu",
+      "level": "Biết",
+      "points": 0.5,
+      "text": [
+        "Chỉ ra cách gieo vần, cách ngắt nhịp và nghệ thuật đối được sử dụng trong bài thơ."
+      ],
+      "approach": [
+        "Bước 1: Với gieo vần – đánh dấu các từ cuối câu, xác định vần chân hay vần kẹp, ghi rõ cặp câu gieo vần (6–8 trong lục bát, 1–2–4 trong thơ bảy chữ…).",
+        "Bước 2: Với ngắt nhịp – đọc thành tiếng, đánh dấu các chỗ nghỉ, chỉ ra nhịp 2/2, 2/3, 3/4… và vị trí ngắt nhịp đặc biệt ở cuối câu.",
+        "Bước 3: Với đối – tìm các cặp từ/câu trái nghĩa hoặc tương phản (trai – gái, đông – hè, vui – buồn, hiện tại – quá khứ) và ghi vị trí.",
+        "Bước 4: Viết câu trả lời ngắn gọn, mỗi ý một câu, kèm ví dụ cụ thể từ bài thơ."
+      ],
+      "answer": [
+        "Câu trả lời mẫu: Về gieo vần, bài thơ gieo vần xen kẽ kiểu lục bát (câu 1 gieo vần với câu 2, câu 2 tiếp vần với câu 3…), có xen kẽ vần bằng tạo âm hưởng êm dịu và vần trắc tạo điểm nhấn cảm xúc.",
+        "Về ngắt nhịp, các câu thơ chủ yếu ngắt nhịp sau chữ thứ 4 ( nhịp 2/2 hoặc 2/3 ), tạo giọng điệu chậm rãi, suy tư; những câu hỏi tu từ được ngắt nhịp dồn dập để bộc lộ cảm xúc mạnh.",
+        "Về đối, bài thơ sử dụng nghệ thuật đối giữa các từ ngữ trái nghĩa (như “đi – về”, “xưa – nay”, “trong – ngoài”) để làm nổi bật sự chuyển biến tâm trạng và chiều sâu tình cảm của nhân vật trữ tình."
+      ],
+      "notes": [
+        "Câu mức Biết (0,5 điểm): chỉ cần chỉ đúng thao tác gieo vần, ngắt nhịp, đối và dẫn được ví dụ.",
+        "Lỗi thường gặp: trộn lẫn vần chân và vần kẹp; chỉ nêu tên biện pháp mà không có ví dụ; phân tích thay vì chỉ ra ở mức nhận biết."
+      ]
+    },
+    {
+      "id": 4,
+      "section": "Phần I – Đọc hiểu",
+      "skill": "Đọc hiểu",
+      "level": "Biết",
+      "points": 0.5,
+      "text": [
+        "Nhận diện các biện pháp tu từ nổi bật được sử dụng trong bài thơ và nêu tác dụng của chúng."
+      ],
+      "approach": [
+        "Bước 1: Rà toàn bài, tìm các dấu hiệu tu từ: so sánh (như, tựa, như là), ẩn dụ (chỉ thẳng bằng danh từ trừu tượng hoặc dùng hình ảnh thay), nhân hóa (động từ chỉ con người gắn với sự vật), hoán vị, điệp ngữ, lặp từ…",
+        "Bước 2: Chọn 3–4 biện pháp tiêu biểu nhất, ghi rõ vị trí (câu/đoạn) và ví dụ.",
+        "Bước 3: Với mỗi biện pháp, nêu tác dụng: làm hình ảnh sinh động, bộc lộ cảm xúc trực tiếp, tạo nhạc điệu, nhấn mạnh ý…",
+        "Bước 4: Trình bày theo mẫu: Biệt pháp X được dùng ở câu … với ví dụ … ; tác dụng: …"
+      ],
+      "answer": [
+        "Câu trả lời mẫu: Biện pháp ẩn dụ xuất hiện ở hình ảnh “ngọn gió thì thầm gọi tên em” – gió được nhân hóa như một người bạn, qua đó gợi nỗi nhớ da diết của nhân vật trữ tình.",
+        "Biện pháp so sánh (“mắt em như sao sớm”) giúp hình ảnh trở nên sinh động, trong sáng, làm nổi bật vẻ đẹp đối tượng trữ tình.",
+        "Biện pháp điệp ngữ được lặp lại ở đầu các câu thơ, tạo nhịp điệu lặp lại như tiếng vang, nhấn mạnh nỗi lòng dai dẳng của người nói thơ.",
+        "Tác dụng chung: hệ thống biện pháp tu từ làm cho ngôn ngữ thơ giàu hình ảnh, nhạc điệu và sức truyền cảm, đồng thời bộc lộ tình cảm một cách tinh tế."
+      ],
+      "notes": [
+        "Câu mức Biết (0,5 điểm): nhận diện đúng biện pháp + ví dụ + tác dụng ở mức nêu được.",
+        "Lỗi thường gặp: nhận nhầm ẩn dụ và nhân hóa; nêu tác dụng chung chung không gắn với hình ảnh cụ thể."
+      ]
+    },
+    {
+      "id": 5,
+      "section": "Phần I – Đọc hiểu",
+      "skill": "Đọc hiểu",
+      "level": "Biết",
+      "points": 0.5,
+      "text": [
+        "Xác định nhân vật trữ tình (chủ thể trữ tình) và đối tượng trữ tình trong bài thơ."
+      ],
+      "approach": [
+        "Bước 1: Tìm người nói trong thơ – ai là người phát ra lời thơ (tôi, em, chúng ta, hoặc một hình ảnh được xem như người nói).",
+        "Bước 2: Tìm người/thứ được hướng tình cảm tới (người được nhớ, được ngợi ca, được trò chuyện).",
+        "Bước 3: Kiểm tra bằng đại từ xưng hô và các từ chỉ tình cảm (nhớ, thương, mong, yêu) để xác định chắc chắn ai – làm gì – với ai.",
+        "Bước 4: Viết câu trả lời: Nhân vật trữ tình là … ; đối tượng trữ tình là … ; em xác định thông qua … (dấu hiệu)."
+      ],
+      "answer": [
+        "Câu trả lời mẫu: Nhân vật trữ tình (chủ thể trữ tình) là người phát ngôn trong bài thơ – có thể là “tôi”, “em” hay “chúng ta”, người trực tiếp bộc lộ cảm xúc qua lời thơ.",
+        "Đối tượng trữ tình là người hoặc hiện tượng được nhân vật trữ tình hướng tình cảm tới: có thể là một người thân, người yêu, một kỉ niệm, hoặc chính thiên nhiên – cuộc sống được nhìn qua con mắt trữ tình.",
+        "Dấu hiệu nhận biết: đại từ xưng hô, động từ chỉ cảm xúc và vị trí của các hình ảnh được ngợi ca trong bài thơ."
+      ],
+      "notes": [
+        "Câu mức Biết (0,5 điểm): xác định đúng hai thành phần kèm lý lẽ nhận biết.",
+        "Lỗi thường gặp: nhầm đối tượng trữ tình với hình ảnh trang trí; bỏ qua trường hợp nhân vật trữ tình ẩn danh."
+      ]
+    },
+    {
+      "id": 6,
+      "section": "Phần I – Đọc hiểu",
+      "skill": "Đọc hiểu",
+      "level": "Biết",
+      "points": 0.5,
+      "text": [
+        "Chỉ ra những biểu hiện trực tiếp của tình cảm, cảm xúc và giọng điệu của nhân vật trữ tình trong bài thơ."
+      ],
+      "approach": [
+        "Bước 1: Tìm các từ ngữ chỉ cảm xúc xuất hiện trực tiếp (nhớ, thương, vui, buồn, mong, tiếc nuối, hạnh phúc…).",
+        "Bước 2: Tìm các câu hỏi, câu cảm thán, câu khẳng định – đây là nơi giọng điệu bộc lộ rõ nhất.",
+        "Bước 3: Xác định giọng điệu chung: nghẹn ngào, da diết, vui tươi, trào phúng, triết lí, tự hào… và chỉ ra đoạn thơ thể hiện rõ nhất.",
+        "Bước 4: Trình bày: Biểu hiện cảm xúc: … (câu/diễn đạt); Giọng điệu: … ; xuất hiện ở …"
+      ],
+      "answer": [
+        "Câu trả lời mẫu: Cảm xúc được bộc lộ trực tiếp qua các từ ngữ cảm biểu “nhớ lắm”, “thương nhiều”, “muốn được” và qua các câu cảm thán reo vang ở đoạn kết, cho thấy nhân vật trữ tình đang trải qua nỗi nhớ da diết chuyển dần sang niềm hạnh phúc, tin tưởng.",
+        "Giọng điệu của bài thơ thay đổi theo mạch cảm xúc: mở đầu trầm buồn, lặng lẽ; giữa bài thổ lộ, thiết tha; kết bài sáng lên, tin tưởng và tự hào.",
+        "Những câu hỏi tu từ (“Biết đến bao giờ?”) kéo theo giọng điệu ngập ngừng, băn khoăn, làm rõ hơn nỗi lòng của người nói thơ."
+      ],
+      "notes": [
+        "Câu mức Biết (0,5 điểm): chỉ cần chỉ đúng biểu hiện và gọi đúng tên giọng điệu.",
+        "Lỗi thường gặp: cảm nhận cá nhân không dẫn lại câu thơ; gọi tên giọng điệu không đúng giai đoạn."
+      ]
+    },
+    {
+      "id": 7,
+      "section": "Phần I – Đọc hiểu",
+      "skill": "Đọc hiểu",
+      "level": "Hiểu",
+      "points": 0.5,
+      "text": [
+        "Phân tích và đánh giá giá trị thẩm mĩ, tác dụng biểu đạt của một số yếu tố nghệ thuật đặc sắc trong thơ: từ ngữ, hình ảnh, vần, nhịp, đối và các biện pháp tu từ."
+      ],
+      "approach": [
+        "Bước 1: Chọn 2–3 yếu tố nghệ thuật tiêu biểu nhất trong bài (không liệt kê hết – câu Hiểu đòi hỏi chọn lọc và đào sâu).",
+        "Bước 2: Với mỗi yếu tố – dẫn ví dụ cụ thể từ bài thơ (trích ngắn gọn).",
+        "Bước 3: Phân tích vì sao ví dụ đó hay: từ ngữ gợi gì, hình ảnh chứa cảm xúc gì, vần nhịp tạo âm hưởng gì, tu từ làm hình ảnh thế nào.",
+        "Bước 4: Đánh giá: kết nối tác dụng biểu đạt với cảm xúc chung của bài thơ, nêu cảm nhận thẩm mĩ tổng hợp."
+      ],
+      "answer": [
+        "Câu trả lời mẫu: Về từ ngữ, bài thơ dùng những từ giàu sức gợi (“lặng”, “dài”, “thoáng”) – các thanh bằng tạo âm hưởng êm ái, kéo dài cảm xúc, giúp nỗi lòng nhân vật trữ tình hiện lên mềm mại mà sâu lắng.",
+        "Về hình ảnh, hình ảnh “ngọn đèn khuya” được nhân hóa như người bạn thầm thức – vừa tả cảnh vừa tả tâm trạng, cho thấy nỗi nhớ không ngủ của nhân vật trữ tình, đồng thời làm cảnh vật mang tình người.",
+        "Về vần và nhịp, việc gieo vần bằng xen kẽ với những khoảng nghỉ sau chữ thứ 4 tạo nhịp điệu chậm rãi, suy tư, hợp với giọng trầm ngâm của nỗi nhớ; đôi chỗ ngắt nhịp dồn dập làm bùng lên cảm xúc.",
+        "Tổng thể, hệ thống yếu tố nghệ thuật ấy hòa quyện, tạo nên vẻ đẹp thẩm mĩ: hình ảnh trong sáng, nhạc điệu uyển chuyển, cảm xúc chân thật – ngôn ngữ thơ vừa giàu hình ảnh vừa có sức truyền cảm sâu sắc."
+      ],
+      "notes": [
+        "Câu mức Hiểu (0,5 điểm): phải có TRÍCH DẪN + PHÂN TÍCH + ĐÁNH GIÁ, không được chỉ liệt kê.",
+        "Lỗi thường gặp: trích dẫn dài nhưng không phân tích; đánh giá cảm tính (“hay lắm”) không dựa trên yếu tố nghệ thuật."
+      ]
+    },
+    {
+      "id": 8,
+      "section": "Phần I – Đọc hiểu",
+      "skill": "Đọc hiểu",
+      "level": "Hiểu",
+      "points": 0.5,
+      "text": [
+        "Lí giải tình cảm, cảm xúc, tâm trạng của nhân vật trữ tình thể hiện qua ngôn từ và hình ảnh thơ."
+      ],
+      "approach": [
+        "Bước 1: Xác định giai đoạn cảm xúc: bài thơ có những chuyển biến cảm xúc nào (ví dụ: nhớ – chờ – tin yêu; hoặc bâng khuâng – xao xuyến – thổn thức).",
+        "Bước 2: Mỗi giai đoạn, dẫn 1–2 hình ảnh/ngôn từ tiêu biểu và giải thích vì sao chúng bộc lộ được giai đoạn đó.",
+        "Bước 3: Liên kết các giai đoạn thành một chuỗi cảm xúc hợp lí, chỉ rõ yếu tố tạo sự chuyển tiếp (hình ảnh chuyển, từ ngữ chuyển).",
+        "Bước 4: Khổng kết: khẳng định tâm trạng chung và ý nghĩa nhân văn của cảm xúc ấy."
+      ],
+      "answer": [
+        "Câu trả lời mẫu: Mở đầu bài thơ, ngôn từ trầm buồn cùng hình ảnh “cánh đồng vắng” cho thấy tâm trạng bâng khuâng, trống vắng của nhân vật trữ tình khi thiếu vắng người thân, kỉ niệm.",
+        "Sang đoạn hai, hình ảnh “ngọn đèn khuya leo lét” và các câu hỏi tu từ liên tiếp bộc lộ nỗi nhớ day dứt, khắc khoải – nhân vật vừa mong đợi vừa sợ thời gian dài mãi.",
+        "Ở đoạn kết, từ ngữ sáng lên (“rạng rỡ”, “xanh”) cùng hình ảnh “mặt trời mọc” chuyển tâm trạng sang tin yêu, hy vọng: nỗi nhớ đã trở thành niềm tin vào ngày gặp lại.",
+        "Như vậy, cảm xúc trong bài thơ có quá trình biến chuyển rõ nét từ buồn vơ vẩn đến da diết rồi kết đọng ở niềm tin – một hành trình tâm lí chân thực và giàu sức thuyết phục."
+      ],
+      "notes": [
+        "Câu mức Hiểu (0,5 điểm): cần nêu được CHUYỂN BIẾN cảm xúc kèm lí giải bằng ngôn từ/hình ảnh.",
+        "Lỗi thường gặp: chỉ nêu một cảm xúc duy nhất; không dẫn chứng; lí giải tách rời cảm xúc khỏi hình ảnh."
+      ]
+    },
+    {
+      "id": 9,
+      "section": "Phần I – Đọc hiểu",
+      "skill": "Đọc hiểu",
+      "level": "Hiểu",
+      "points": 1.0,
+      "text": [
+        "Nêu cảm hứng chủ đạo, chủ đề, tư tưởng và thông điệp mà tác giả muốn gửi gắm qua bài thơ."
+      ],
+      "approach": [
+        "Bước 1: Cảm hứng chủ đạo – xác định dòng cảm xúc chi phối toàn bài (tình người, tình đời, niềm tin yêu cuộc sống, nỗi nhớ quê hương…).",
+        "Bước 2: Chủ đề – tóm tắt trong một câu: bài thơ nói về gì (đối tượng + tình cảm).",
+        "Bước 3: Tư tưởng – ý nghĩa nhân văn, quan điểm sống mà bài thơ thể hiện (tình yêu vĩnh cửu, sự trân trọng kỉ niệm, niềm tin vào tương lai…).",
+        "Bước 4: Thông điệp – điều tác giả muốn nói với người đọc, thường trả lời câu hỏi: “Bài thơ nhắn nhủ điều gì?”; viết thành câu hoàn chỉnh, gắn với hình ảnh cuối bài."
+      ],
+      "answer": [
+        "Câu trả lời mẫu: Cảm hứng chủ đạo của bài thơ là cảm hứng trữ tình – tình cảm thiêng liêng giữa con người với con người, được viết dưới ánh sáng của niềm tin yêu cuộc sống.",
+        "Chủ đề: bài thơ ca ngợi và nâng niu một tình cảm đẹp (tình yêu, tình bạn, tình quê hương…), đồng thời phản chiếu tâm trạng đầy xúc động của nhân vật trữ tình trước vẻ đẹp ấy.",
+        "Tư tưởng: tác giả muốn khẳng định giá trị của tình cảm chân thành, của kỉ niệm và của khát vọng hướng tới những điều tốt đẹp – đó là những gì làm nên vẻ đẹp tâm hồn con người.",
+        "Thông điệp: hãy trân trọng những gì mình đang có, hãy giữ gìn tình cảm trong sáng và luôn hướng về phía trước với niềm tin, bởi cuộc sống luôn có ánh bình minh chờ đợi."
+      ],
+      "notes": [
+        "Đây là câu mức Hiểu đáng giá 1,0 điểm (cao nhất nhóm Hiểu): phải nêu ĐỦ bốn thành phần, mỗi thành phần một ý rõ ràng.",
+        "Lỗi thường gặp: nhầm chủ đề với tóm tắt cốt truyện; thông điệp viết chung chung, không gắn với bài thơ; thiếu liên hệ với hình ảnh cuối bài."
+      ]
+    },
+    {
+      "id": 10,
+      "section": "Phần I – Đọc hiểu",
+      "skill": "Đọc hiểu",
+      "level": "Vận dụng",
+      "points": 1.0,
+      "text": [
+        "a) Rút ra bài học về cách nghĩ, cách ứng xử hoặc thông điệp có ý nghĩa đối với bản thân từ nội dung bài thơ.",
+        "b) Liên hệ, so sánh được điểm gần gũi về nội dung hoặc cách biểu đạt cảm xúc giữa bài thơ trong đề với một tác phẩm thơ đã học trong Bài 2: Vẻ đẹp của thơ ca.",
+        "c) Bày tỏ được sự rung động và quan điểm cá nhân trước vẻ đẹp của thiên nhiên, con người, cuộc sống được gợi ra từ tác phẩm."
+      ],
+      "approach": [
+        "Bước 1 (a – bài học): từ cảm xúc chính của bài thơ, rút ra một bài học cụ thể cho bản thân, viết theo mẫu “Em rút ra bài học: … nên …”. Tránh bài học sáo rỗng.",
+        "Bước 2 (b – liên hệ): chọn một bài thơ đã học trong Bài 2: Vẻ đẹp của thơ ca, nêu điểm GẦN GŨI (nội dung hoặc cách biểu đạt) và điểm KHÁC BIỆT; dùng cấu trúc “Cả hai bài đều … ; nhưng …”.",
+        "Bước 3 (c – rung động cá nhân): viết 3–5 câu thể hiện cảm nhận riêng, gắn với trải nghiệm thực của mình, có dẫn lại hình ảnh đẹp nhất của bài thơ.",
+        "Bước 4: Sắp xếp thành đoạn văn liền mạch: bài học – liên hệ – cảm nhận cá nhân, mỗi ý một câu chủ đạo."
+      ],
+      "answer": [
+        "Câu trả lời mẫu (a): Từ bài thơ, em rút ra bài học hãy biết trân trọng những tình cảm và khoảnh khắc đẹp đang có, vì thời gian trôi đi không trở lại; trong cuộc sống, hãy luôn mở lòng với người thân và bạn bè thay vì chờ đợi.",
+        "Câu trả lời mẫu (b): Cả bài thơ trong đề và bài “Mây và sóng” (Bài 2: Vẻ đẹp của thơ ca) đều khai thác thế giới tâm hồn trong sáng của tuổi trẻ qua hình ảnh thiên nhiên gần gũi; nếu bài thơ trong đề trầm ngâm, da diết thì “Mây và sóng” hồn nhiên, tinh nghịch – cả hai đều thể hiện khát vọng tự do và niềm tin vào tình bạn đẹp.",
+        "Câu trả lời mẫu (c): Em rung động trước vẻ đẹp của buổi chiều được vẽ bằng vài nét chấm pha rất đỗi đời thường; với em, thiên nhiên đẹp không phải vì hùng vĩ mà vì nó chan chứa tình người – mỗi lần đọc bài thơ, em lại muốn chạy ra gọi tên những người thân yêu.",
+        "Cách trình bày: viết thành một đoạn 6–8 câu, mỗi ý một câu chủ đạo, có liên kết bằng từ nối (hơn nữa, ngoài ra, đối với em)."
+      ],
+      "notes": [
+        "Câu mức Vận dụng, 1,0 điểm: chấm theo ba ý a – b – c, mỗi ý có dẫn chứng và cảm nhận riêng.",
+        "Lỗi thường gặp: bài học sáo mòn (“phải sống tốt hơn”); liên hệ chỉ nêu tên bài thơ mà không chỉ ra điểm gần gũi; cảm nhận cá nhân sao chép mẫu."
+      ]
+    },
+    {
+      "id": 11,
+      "section": "Phần II – Viết",
+      "skill": "Viết",
+      "level": "Tích hợp (Biết 1,0 + Hiểu 1,0 + Vận dụng 2,0)",
+      "points": 4.0,
+      "text": [
+        "Viết bài văn nghị luận thuyết phục người khác từ bỏ một thói quen hay một quan niệm chưa phù hợp với đời sống tuổi trẻ hiện nay.",
+        "Yêu cầu: xác định đúng vấn đề và đối tượng thuyết phục; bảo đảm cấu trúc ba phần; có hệ thống luận điểm rõ ràng (trình bày biểu hiện – phân tích lí do cần từ bỏ – đề xuất cách từ bỏ); lí lẽ đi kèm bằng chứng thực tiễn; giọng điệu cảm thông, tôn trọng; phối hợp các yếu tố biểu cảm, miêu tả, tự sự và biện pháp tu từ."
+      ],
+      "approach": [
+        "Bước 1: Chọn vấn đề sát với tuổi trẻ (ví dụ: nghiện mạng xã hội, lười đọc sách, sống ảo, tâm lí so sánh, quan niệm “học chỉ để thi”…), xác định đối tượng thuyết phục (bạn cùng trang lứa).",
+        "Bước 2: Lập dàn ý ba phần: Mở bài (nêu vấn đề + mục đích thuyết phục); Thân bài (Luận điểm 1: biểu hiện; Luận điểm 2: lí do, hậu quả cần từ bỏ; Luận điểm 3: cách thức từ bỏ); Kết bài (kêu gọi hành động + khẳng định giá trị).",
+        "Bước 3: Viết mỗi luận điểm theo công thức: ý – lí lẽ – bằng chứng thực tiễn – liên hệ bản thân; dùng từ nối để bảo đảm mạch lạc.",
+        "Bước 4: Giọng điệu: luôn thể hiện sự thông cảm, tôn trọng; dự đoán và hóa giải tâm lí e ngại của người nghe; tránh hô hào, áp đặt.",
+        "Bước 5: Rà soát chính tả, dùng từ, ngữ pháp; kiểm tra thời gian (khoảng 50–55 phút cho bài văn 4 điểm)."
+      ],
+      "outline": [
+        "MỞ BÀI: Nêu hiện tượng/thói quen (vd: lướt mạng xã hội quá mức) → nêu quan điểm: cần từ bỏ/điều chỉnh → mục đích: thuyết phục bạn bè cùng điều chỉnh.",
+        "THÂN BÀI – Luận điểm 1 (Biểu hiện): Thói quen thể hiện ở đâu (lướt điện thoại ngay khi thức dậy, so sánh cuộc sống qua ảnh…), ai cũng dễ nhận ra.",
+        "THÂN BÀI – Luận điểm 2 (Lí do cần từ bỏ): Gây hại cho sức khỏe, học tập, mối quan hệ, lãng phí thời gian tuổi trẻ – dẫn chứng thực tiễn (số liệu, câu chuyện gần gũi).",
+        "THÂN BÀI – Luận điểm 3 (Cách từ bỏ): Đặt mục tiêu nhỏ, thay thế bằng hoạt động tích cực (đọc sách, thể thao, gặp gỡ bạn bè), tìm người đồng hành, tự thưởng khi tiến bộ.",
+        "KẾT BÀI: Khẳng định tuổi trẻ có quyền thử nghiệm nhưng cần biết điều chỉnh; kêu gọi hành động nhẹ nhàng, tin tưởng vào khả năng của người nghe."
+      ],
+      "sample_essay": [
+        "MỞ BÀI: Trên những chuyến xe buýt, trong giờ ra chơi, ta bắt gặp hàng chục ánh mắt dán vào màn hình điện thoại – một thói quen tưởng chừng vô hại đang dần lấy đi của tuổi trẻ những giờ phút ý nghĩa. Em viết bài văn này để cùng các bạn nhìn lại và quyết định từ bỏ thói quen lướt mạng xã hội vô độ.",
+        "THÂN BÀI 1 – Biểu hiện: Thói quen ấy hiện diện ở khắp nơi: thức dậy là kiểm tra tin nhắn, ăn cơm cũng lướt, ngồi học được mười phút lại mở tab giải trí. Nhiều bạn dành ba, bốn giờ mỗi ngày cho những cuộn tin vô tận, đến nỗi “thời gian trôi đi mà không hay”.",
+        "THÂN BÀI 2 – Vì sao cần từ bỏ: Trước hết, nó ngốn thời gian vàng của tuổi trẻ – thời gian đáng lẽ dành cho đọc sách, vận động, trò chuyện với gia đình. Tiếp đó, việc so sánh cuộc sống hoàn hảo trên mạng tạo ra áp lực, khiến nhiều bạn lo âu, mất ngủ. Cuối cùng, thói quen này làm giảm khả năng tập trung, ảnh hưởng trực tiếp đến kết quả học tập.",
+        "THÂN BÀI 3 – Cách từ bỏ: Ta không cần bỏ ngay lập tức mà hãy bắt đầu bằng những bước nhỏ: đặt điện thoại ngoài phòng ngủ, quy định “30 phút không màn hình” sau giờ học, thay thế bằng một quyển sách hay buổi chạy bộ cùng bạn bè. Khi thấy mình tiến bộ, hãy tự thưởng để duy trì động lực. Hãy nhớ: chúng ta hoàn toàn có khả năng làm chủ công nghệ thay vì để công nghệ làm chủ mình.",
+        "KẾT BÀI: Tuổi trẻ có quyền trải nghiệm, nhưng càng sớm biết từ bỏ những gì không phù hợp, ta càng có nhiều cơ hội cho những điều xứng đáng. Hãy cùng nhau gác điện thoại xuống, để những ngày tháng tuổi trẻ được sống thật và rực rỡ."
+      ],
+      "grading": [
+        "Mức Biết (1,0 điểm): xác định đúng vấn đề, đúng mục đích và đối tượng thuyết phục; bài văn có đủ ba phần.",
+        "Mức Hiểu (1,0 điểm): hệ thống luận điểm rõ ràng, đúng yêu cầu (biểu hiện – lí do – cách từ bỏ); lí lẽ và bằng chứng xác thực, mạch lạc, chính xác về từ ngữ, ngữ pháp.",
+        "Mức Vận dụng (2,0 điểm): giọng điệu thuyết phục phù hợp (cảm thông, tôn trọng, tránh áp đặt); bằng chứng tích cực, biết hóa giải tâm lí e ngại; phối hợp linh hoạt biểu cảm – miêu tả – tự sự, biện pháp tu từ; có suy nghĩ độc lập và cá tính riêng."
+      ],
+      "mistakes": [
+        "Chọn vấn đề quá rộng (“bệnh vô cảm”) nên không đủ thời gian đào sâu.",
+        "Thân bài chỉ hô hào, thiếu bằng chứng thực tiễn và thiếu cách làm cụ thể.",
+        "Giọng điệu cứng rắn, chê trách người đọc thay vì thông cảm và thuyết phục.",
+        "Bỏ sót mở bài/kết bài, hoặc viết lan man, quá thời gian quy định."
+      ],
+      "notes": [
+        "Đây là câu hỏi lớn nhất của đề: 4,0 điểm (40% bài thi), tích hợp cả ba mức độ nhận thức.",
+        "Chiến lược thời gian: khoảng 10 phút lên dàn ý + 40–45 phút viết + 5 phút rà soát."
+      ]
+    }
+  ],
+  "question_index": {
+    "title": "TỔNG HỢP TẤT CẢ CÂU HỎI CỦA ĐỀ",
+    "rows": [
+      ["Câu 1", "Đọc hiểu", "Biết", "0,5đ", "Thể thơ & bố cục"],
+      ["Câu 2", "Đọc hiểu", "Biết", "0,5đ", "Từ ngữ, hình ảnh tiêu biểu"],
+      ["Câu 3", "Đọc hiểu", "Biết", "0,5đ", "Gieo vần, ngắt nhịp, đối"],
+      ["Câu 4", "Đọc hiểu", "Biết", "0,5đ", "Biện pháp tu từ"],
+      ["Câu 5", "Đọc hiểu", "Biết", "0,5đ", "Nhân vật & đối tượng trữ tình"],
+      ["Câu 6", "Đọc hiểu", "Biết", "0,5đ", "Cảm xúc, giọng điệu trực tiếp"],
+      ["Câu 7", "Đọc hiểu", "Hiểu", "0,5đ", "Giá trị thẩm mĩ yếu tố nghệ thuật"],
+      ["Câu 8", "Đọc hiểu", "Hiểu", "0,5đ", "Lí giải tình cảm qua ngôn từ"],
+      ["Câu 9", "Đọc hiểu", "Hiểu", "1,0đ", "Cảm hứng, chủ đề, tư tưởng, thông điệp"],
+      ["Câu 10", "Đọc hiểu", "Vận dụng", "1,0đ", "Bài học – liên hệ – rung động cá nhân"],
+      ["Câu 11", "Viết", "Tích hợp", "4,0đ", "Bài văn thuyết phục từ bỏ thói quen/quan niệm"]
+    ],
+    "summary": "Tổng cộng 11 câu hỏi: 10 câu Đọc hiểu (6,0 điểm) + 1 câu Viết (4,0 điểm) = 10,0 điểm; thời gian làm bài 90 phút."
+  }
+}
