@@ -4,19 +4,29 @@
 /render/
 /render-output/
 /out/
+/output/
 *.mp4
 *.part
+*.wav
+*.mp3
+*.m4a
 
 # Python
 __pycache__/
 *.py[cod]
 .venv/
 venv/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
 
 # Local research cache and scratch
 .cache/
 *.tmp
 *.log
 
-# OS/editor
+# OS / editors
 .DS_Store
+Thumbs.db
+.vscode/
+.idea/

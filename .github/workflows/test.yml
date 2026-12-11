@@ -1,0 +1,70 @@
+name: Lint & test
+
+on:
+  push:
+    branches: ["arena/**", main]
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: test-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - name: Install deps
+        run: |
+          python -m pip install --upgrade pip
+          pip install -r requirements-dev.txt
+
+      - name: Compile check
+        run: python -m compileall -q renderer tests
+
+      - name: Script validation (every SCENE block renders)
+        run: python -m renderer.merge_scripts
+
+      - name: Pre-flight duration estimate
+        run: python -m renderer estimate | tee estimate.json
+
+      - name: Contrast audit (design tokens)
+        run: python -m renderer.check_tokens
+
+      - name: Unit tests
+        run: python -m pytest -q
+
+      - name: Dry render (mock audio) — never blocks the PR
+        continue-on-error: true
+        env:
+          TTS_MODE: mock
+        run: |
+          python -m renderer build --mock --limit-seconds 24 --out build-smoke --skip-grid 2>&1 | tail -30
+
+      - name: Export poster frames
+        run: python -m renderer poster --count 6 --out build-smoke/posters || true
+
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: smoke-render
+          path: |
+            build-smoke/final_video.mp4
+            build-smoke/build-stats.json
+            build-smoke/timeline.json
+            build-smoke/posters
+            estimate.json
+          retention-days: 14
+          if-no-files-found: ignore
