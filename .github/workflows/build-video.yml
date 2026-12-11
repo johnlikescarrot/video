@@ -72,6 +72,19 @@ jobs:
           fi
           python src/build.py "${args[@]}" 2>&1 | tee build/build.log
 
+      - name: Report build failure
+        if: failure()
+        uses: actions/github-script@v7
+        with:
+          script: |
+            const fs = require('fs');
+            if (fs.existsSync('build/build.log')) {
+              await github.rest.issues.createComment({
+                owner: context.repo.owner, repo: context.repo.repo, issue_number: 5,
+                body: '### Build failure\n```\n' + fs.readFileSync('build/build.log', 'utf8').slice(0, 50000) + '\n```'
+              });
+            }
+
       - name: Upload video package
         uses: actions/upload-artifact@v4
         with:
