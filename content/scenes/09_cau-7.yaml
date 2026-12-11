@@ -1,0 +1,80 @@
+id: c09-cau-7
+kind: question
+question_no: 7
+tier: HIỂU
+marks: 0,5 điểm
+eyebrow: PHẦN I · ĐỌC HIỂU · CÂU 7 · HIỂU
+footer: Phần I · Đọc hiểu · Thanh Hải — Mùa Xuân Nho Nhỏ
+date: 07 / 11
+question: Phân tích giá trị thẩm mĩ của hình ảnh “giọt long lanh rơi” và động từ “hứng” trong khổ thơ thứ nhất.
+blocks:
+- say: 'Câu 7 hỏi em điều gì, và nó đứng ở đâu trong bài? Đề viết: “Phân tích giá trị thẩm mĩ của hình ảnh “giọt long lanh rơi” và động từ “hứng” trong khổ thơ thứ nhất.” Đây là câu hỏi thuộc mức độ Hiểu,
+    trị giá 0,5 điểm. Đừng đọc tiếp nếu em chưa viết ít nhất một câu. Thói quen ấy sẽ theo em vào phòng thi.'
+  card:
+    kicker: CÂU 7 · 01 · ĐỌC ĐỀ
+    display: Đọc đề
+    lead: Phân tích giá trị thẩm mĩ của hình ảnh “giọt long lanh rơi” và động từ “hứng” trong khổ thơ thứ nhất.
+- say: 'Muốn trả lời câu 7 cho đúng, trước hết phải hiểu người ra đề đang chấm cái gì. Câu hỏi mức Hiểu là câu hỏi của cái đầu: phân tích, lí giải, nối nguyên nhân với kết quả. Người ra đề đặt câu hỏi để
+    lấy bằng chứng cho một năng lực; em hãy cung cấp đúng bằng chứng ấy.'
+  card:
+    kicker: CÂU 7 · 02 · BÓC TÁCH
+    display: Giám khảo muốn gì?
+    lead: HIỂU — 0,5 điểm.
+- say: 'Đáp án của câu 7 — viết đúng như cách em cần viết trong bài: Hình ảnh “giọt long lanh rơi” là một ẩn dụ chuyển đổi cảm giác đặc sắc: giọt ấy có thể là giọt sương buổi sớm, giọt nắng xuân, hay chính
+    giọt âm thanh của tiếng chim chiền chiện vừa rơi xuống từ trời cao. Cách nói ấy hữu hình hoá cái vô hình — biến âm thanh thành một vật thể có thể nhìn thấy, chạm được. Động từ “hứng” nâng cảm xúc lên
+    một tầng mới: thi nhân không chỉ nghe, không chỉ ngắm mà đưa tay đón lấy, như đón lấy sự sống. Hành động “hứng” biến người đọc thành người đồng cảm — ai cũng từng muốn nâng niu một khoảnh khắc đẹp rồi
+    thấy nó trôi qua khỏi tầm tay. Khi đã quen, em sẽ thấy câu trả lời ngắn khó viết hơn câu trả lời dài — vì phải chọn.'
+  card:
+    kicker: CÂU 7 · 03 · ĐÁP ÁN
+    display: Đáp án chuẩn
+    lead: 'Hình ảnh “giọt long lanh rơi” là một ẩn dụ chuyển đổi cảm giác đặc sắc: giọt ấy có thể là giọt sương buổi sớm, giọt nắng xuân, hay chính giọt âm thanh của tiếng chim chiền chiện vừa rơi xuống
+      từ trời '
+- say: 'Cách làm câu 7 theo từng bước, chậm và có thể lặp lại ở mọi đề cùng dạng. Bước 1: Xác định đối tượng của “giọt long lanh”: là sương, là nắng, hay là âm thanh? Nêu khả năng và chọn cách hiểu giàu
+    sức gợi nhất. Bước 2: Gọi tên biện pháp: ẩn dụ chuyển đổi cảm giác (từ thính giác sang thị giác và xúc giác). Bước 3: Phân tích động từ “hứng”: hành động cụ thể hoá thái độ nâng niu, trân trọng. Bước
+    4: Nối hai ý: hình ảnh làm cảm xúc thành hình, động từ làm cảm xúc thành hành động. Bước 5: Kết bằng một câu khái quát về vẻ đẹp tâm hồn thi nhân. Đây là cách người ta chuyển một kỹ năng thành phản
+    xạ: lặp lại đúng thứ tự, không lặp lại sai.'
+  card:
+    kicker: CÂU 7 · 04 · CÁCH LÀM
+    display: Các bước
+    lead: 'Xác định đối tượng của “giọt long lanh”: là sương, là nắng, hay là âm thanh? Nêu khả năng và chọn cách hiểu giàu sức gợi nhất.'
+  beats:
+  - label: BƯỚC 1
+    title: Xác định đối tượng của “giọt long lanh”
+    body: 'Xác định đối tượng của “giọt long lanh”: là sương, là nắng, hay là âm thanh? Nêu khả năng và chọn cách hiểu giàu sức gợi nhất.'
+  - label: BƯỚC 2
+    title: Gọi tên biện pháp
+    body: 'Gọi tên biện pháp: ẩn dụ chuyển đổi cảm giác (từ thính giác sang thị giác và xúc giác).'
+  - label: BƯỚC 3
+    title: Phân tích động từ “hứng”
+    body: 'Phân tích động từ “hứng”: hành động cụ thể hoá thái độ nâng niu, trân trọng.'
+  - label: BƯỚC 4
+    title: Nối hai ý
+    body: 'Nối hai ý: hình ảnh làm cảm xúc thành hình, động từ làm cảm xúc thành hành động.'
+  - label: BƯỚC 5
+    title: Kết bằng một câu khái quát về vẻ đẹp tâm hồn thi nhân.
+    body: Kết bằng một câu khái quát về vẻ đẹp tâm hồn thi nhân.
+- say: 'Câu 7 được chấm theo thang điểm này, không theo cảm tính: Phân tích được giá trị của hình ảnh “giọt long lanh” (ẩn dụ chuyển đổi cảm giác): 0,25 điểm. Phân tích được động từ “hứng” (nâng niu, đón
+    nhận sự sống): 0,25 điểm. Giám khảo không thích bài dài; giám khảo thích bài khớp thang điểm.'
+  card:
+    kicker: CÂU 7 · 05 · CHẤM ĐIỂM
+    display: Thang điểm
+    lead: 'Phân tích được giá trị của hình ảnh “giọt long lanh” (ẩn dụ chuyển đổi cảm giác): 0,25 điểm. Phân tích được động từ “hứng” (nâng niu, đón nhận sự sống): 0,25 điểm.'
+- say: 'Những chỗ học sinh mất điểm ở câu 7 — hãy nhận diện trước khi tự mắc phải: Lỗi thứ 1: Chỉ nói “đẹp” mà không gọi tên biện pháp — mất phần lớn điểm của câu Hiểu. Lỗi thứ 2: Bỏ qua động từ “hứng”,
+    chỉ phân tích “giọt long lanh” — đề hỏi cả hai. Lỗi thứ 3: Sa vào kể lại nội dung khổ thơ thay vì phân tích giá trị thẩm mĩ. Bản thân người giỏi không phải người không mắc lỗi, mà là người mắc lỗi rất
+    nhanh rồi sửa còn nhanh hơn.'
+  card:
+    kicker: CÂU 7 · 06 · LỖI
+    display: Sổ tay lỗi
+    lead: Chỉ nói “đẹp” mà không gọi tên biện pháp — mất phần lớn điểm của câu Hiểu.
+- say: 'Nối câu 7 với bài khác trong chương trình: Bài 2 — Vẻ đẹp của thơ ca: thủ pháp chuyển đổi cảm giác cũng xuất hiện trong Đây thôn Vĩ Dạ (“Vườn ai mướt quá xanh như ngọc”) — so sánh cách hai nhà thơ
+    hữu hình hoá cái vô hình. Liên hệ không phải trang trí; nó chứng minh em đã hiểu hệ thống, không chỉ hiểu từng bài lẻ.'
+  card:
+    kicker: CÂU 7 · 07 · LIÊN HỆ
+    display: Bài 2 — Vẻ đẹp của thơ ca
+    lead: 'Bài 2 — Vẻ đẹp của thơ ca: thủ pháp chuyển đổi cảm giác cũng xuất hiện trong Đây thôn Vĩ Dạ (“Vườn ai mướt quá xanh như ngọc”) — so sánh cách hai nhà thơ hữu hình hoá cái vô hình.'
+- say: 'Tự kiểm tra câu 7 bằng ba câu hỏi, không nhìn tài liệu. Một: câu 7 kiểm tra năng lực gì? Hai: năng lực ấy còn xuất hiện ở câu nào trong đề? Ba: nêu một bài thơ khác dùng cùng kỹ năng. Trả lời được
+    cả ba, em đã sẵn sàng cho mọi biến thể của câu 7.'
+  card:
+    kicker: CÂU 7 · 08 · KIỂM TRA
+    display: Ba câu hỏi tự kiểm tra
+    lead: Nói trong hai mươi giây · chọn dẫn chứng · tưởng tượng đề đổi.

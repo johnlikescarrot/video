@@ -1,0 +1,1137 @@
+# Ôn sâu — mười quỹ đạo quanh mỗi câu hỏi.
+#
+# expand_deep.py assembles one 10-segment lesson per question. Write the
+# narration (say), the slide card (card.display / card.lead) and, where a
+# visual rail helps, up to four beats.
+questions:
+  1:
+    orbit:
+      o1:
+        say: >-
+          Vì sao câu hỏi về thể thơ lại tồn tại trong mọi đề Ngữ văn? Bởi vì thể thơ không phải
+          một chi tiết trang trí của văn bản; nó là cách một bài thơ thở. Một bài thơ lục bát
+          đọc lên ta nghe nhịp ru, một bài thơ năm chữ đọc lên ta nghe nhịp bước, một bài thơ
+          tự do đọc lên ta nghe nhịp nói. Khi giám khảo hỏi em xác định thể thơ, họ đang hỏi:
+          em có nghe được hơi thở của bài thơ này chưa? Em có biết phân biệt sự khác nhau giữa
+          các kiểu nhịp điệu chưa? Câu hỏi nửa điểm này là cánh cửa đầu tiên. Đi qua đúng cánh
+          cửa ấy, em bước vào bài thơ bằng một tư thế đúng. Đi qua sai, em đọc một bài thơ
+          như đọc một bản tin, và mất đi phần lớn khả năng cảm nhận. Hơn nữa, trong bản đặc tả,
+          đây là câu hỏi thuộc mức độ Biết, và mức độ Biết chiếm bốn mươi phần trăm tổng điểm.
+          Nghĩa là, sáu câu nhận biết này — trong đó có câu hỏi về thể thơ — mang lại bốn điểm.
+          Đó là mức điểm cao nhất, dễ lấy nhất, và cũng dễ mất nhất. Một học sinh trung bình
+          có thể viết bài văn nghị luận bốn điểm rất khá, nhưng vẫn mất ba điểm vì phần nhận
+          biết làm ẩu. Đó là lý do câu hỏi nửa điểm ấy xứng đáng được luyện tập nghiêm túc
+          như bất kỳ câu hỏi nào trong bài.
+        card:
+          display: "Thể thơ là hơi thở của văn bản"
+          lead: "Nửa điểm — nhưng là cánh cửa đầu tiên để đọc đúng một bài thơ."
+        beats:
+          - label: "01"
+            title: "Thể thơ quyết định nhịp"
+            body: "Lục bát nghe ru, năm chữ nghe bước, tự do nghe nói."
+          - label: "02"
+            title: "Nhận biết = 40% điểm"
+            body: "Sáu câu nhỏ, bốn điểm — mức điểm cao nhất và dễ mất nhất."
+
+      o2:
+        say: >-
+          Kiến thức nền trước khi trả lời. Các em cần phân biệt bốn loại thể thơ thường gặp
+          trong chương trình Ngữ văn Mười. Một là thơ năm chữ, hay ngũ ngôn hiện đại: mỗi dòng
+          năm tiếng, số dòng không cố định, gieo vần có thể liền hoặc cách. Hai là thơ bảy chữ,
+          hay thất ngôn: mỗi dòng bảy tiếng, thường gặp ở thơ Đường luật và thơ mới. Ba là
+          thơ lục bát: cặp câu sáu tiếng và tám tiếng, gieo vần theo lối vần chân, chữ cuối câu
+          sáu hiệp vần với chữ thứ sáu của câu tám. Bốn là thơ tự do: số tiếng mỗi dòng không
+          bằng nhau, nhịp điệu được tạo ra bằng ngắt dòng và khoảng trắng. Ngoài bốn loại này
+          còn có thơ bốn chữ, thơ tám chữ, thơ thất ngôn bát cú, thơ Đường luật. Cách phân biệt
+          nhanh nhất là đếm số chữ của dòng thứ nhất, rồi kiểm tra lại dòng thứ hai và dòng thứ
+          ba. Nếu cả ba dòng cùng số chữ, thể thơ gần như đã được xác định. Nếu số chữ thay đổi,
+          đó là thơ tự do. Các em lưu ý một trường hợp đánh lừa rất phổ biến: thơ song thất lục
+          bát, gồm hai dòng bảy chữ rồi một cặp lục bát. Thể thơ này có cả bảy chữ và sáu tám
+          chữ, nên nếu chỉ đếm dòng đầu sẽ dễ bị nhầm. Trong chương trình Ngữ văn Mười, các em
+          gặp Mùa xuân nho nhỏ là thơ năm chữ, Đồng chí là thơ bảy chữ theo thể tự do, Tây Tiến
+          là thơ bảy chữ và Đây thôn Vĩ Dạ cũng bảy chữ.
+        card:
+          display: "Bốn thể thơ cần phân biệt"
+          lead: "Năm chữ · bảy chữ · lục bát · tự do. Đếm ba dòng là đủ để xác định."
+        beats:
+          - label: "NĂM CHỮ"
+            title: "Ngũ ngôn hiện đại"
+            body: "Mùa xuân nho nhỏ — số dòng không cố định, vần liền hoặc cách."
+          - label: "BẢY CHỮ"
+            title: "Thất ngôn / thơ mới"
+            body: "Tây Tiến, Đây thôn Vĩ Dạ — mỗi dòng bảy tiếng."
+          - label: "LỤC BÁT"
+            title: "Sáu – tám"
+            body: "Cặp câu sáu tiếng và tám tiếng, vần chân."
+          - label: "TỰ DO"
+            title: "Số chữ không đều"
+            body: "Nhịp điệu do ngắt dòng và khoảng trắng tạo ra."
+
+      o3:
+        say: >-
+          Bây giờ chúng ta đọc kỹ khổ thơ liên quan trực tiếp đến câu hỏi này. Khổ thứ nhất
+          của Mùa xuân nho nhỏ gồm sáu dòng: Mọc giữa dòng sông xanh, một bông hoa tím biếc,
+          ơi con chim chiền chiện, hót chi mà vang trời, từng giọt long lanh rơi, tôi đưa tay
+          tôi hứng. Đếm số chữ: dòng một năm chữ, dòng hai năm chữ, dòng ba năm chữ, dòng bốn
+          năm chữ, dòng năm năm chữ, dòng sáu năm chữ. Cả sáu dòng đều năm chữ. Các em hãy chú ý
+          một điều tinh tế: mặc dù cùng năm chữ, các dòng không đọc đều nhau. Dòng Mọc giữa dòng
+          sông xanh ngắt nhịp hai trên ba, nghe khoan thai. Dòng Hót chi mà vang trời có thể ngắt
+          ba trên hai, nghe dồn dập hơn, như câu hỏi tu từ vang lên. Đó là lý do vì sao thơ năm
+          chữ hiện đại không bị nhàm chán dù số chữ bằng nhau: nhịp điệu bên trong mỗi dòng được
+          tác giả thay đổi linh hoạt. Khi đọc to khổ thơ này, các em hãy thử hai cách: đọc đều
+          theo nhịp hai ba, rồi đọc theo nhịp tự nhiên của hơi thở. Các em sẽ nghe thấy bài thơ
+          chuyển từ đều đặn sang sống động. Chính sự linh hoạt ấy là dấu hiệu của một nhà thơ
+          đã nhuần nhuyễn thể thơ mình chọn.
+        card:
+          display: "Sáu dòng — sáu lần năm chữ"
+          lead: "Cùng năm chữ nhưng nhịp trong dòng thay đổi: 2/3, 3/2, 1/4."
+        beats:
+          - label: "DÒNG 1"
+            title: "Mọc giữa / dòng sông xanh"
+            body: "Nhịp 2/3 — khoan thai, như hơi thở mở ra."
+          - label: "DÒNG 4"
+            title: "Hót chi mà / vang trời"
+            body: "Nhịp 3/2 — dồn dập, như câu hỏi tu từ."
+
+      o4:
+        say: >-
+          Kỹ thuật làm bài. Khi gặp câu hỏi xác định thể thơ, các em thực hiện bốn động tác
+          trong vòng ba mươi giây. Động tác một: đếm số chữ của dòng đầu tiên bằng cách đánh số
+          nhỏ trên đầu từng chữ trong đề. Đừng đếm bằng mắt; hãy đánh số, vì mắt rất dễ bỏ sót.
+          Động tác hai: kiểm tra dòng thứ hai và dòng thứ ba. Nếu cả ba dòng cùng số chữ, chuyển
+          sang động tác ba. Nếu khác nhau, ghi ngay thơ tự do. Động tác ba: kiểm tra có phải lục
+          bát không bằng cách xem hai dòng liên tiếp có phải sáu và tám chữ hay không. Động tác
+          bốn: kiểm tra niêm luật. Nếu là bảy chữ và có cấu trúc tám câu với các cặp đối chặt chẽ,
+          đó là thất ngôn bát cú Đường luật. Nếu bảy chữ nhưng không theo niêm luật, đó là thơ
+          bảy chữ hiện đại. Một mẹo ghi nhớ: Nhìn dòng đầu, đếm – kiểm – gọi tên. Ba bước, ba
+          giây mỗi bước. Và đừng quên bước cuối cùng, cũng là bước làm nên điểm số: viết một câu
+          giải thích ngắn kèm theo. Ví dụ: Văn bản được viết theo thể thơ năm chữ, thể hiện qua
+          việc cả sáu khổ thơ đều có năm chữ mỗi dòng. Câu giải thích ấy chứng minh rằng em không
+          đoán, mà em suy luận. Giám khảo chấm điểm dựa trên bằng chứng, và đây chính là bằng
+          chứng các em cung cấp.
+        card:
+          display: "Đếm – kiểm – gọi tên"
+          lead: "Bốn động tác trong ba mươi giây, kèm một câu chứng minh."
+        beats:
+          - label: "1"
+            title: "Đánh số chữ dòng đầu"
+            body: "Không đếm bằng mắt — mắt hay bỏ sót chữ."
+          - label: "2"
+            title: "Kiểm dòng 2 và dòng 3"
+            body: "Cùng số chữ → thể cố định. Khác → thơ tự do."
+          - label: "3"
+            title: "Kiểm niêm luật"
+            body: "Bảy chữ + tám câu + đối chặt = Đường luật."
+          - label: "4"
+            title: "Gọi tên + chứng minh"
+            body: "“Thể thơ năm chữ, vì cả sáu khổ đều năm chữ mỗi dòng.”"
+
+      o5:
+        say: >-
+          Workshop: bài làm mẫu. Chúng ta cùng đọc một bài làm hoàn chỉnh cho câu hỏi này, viết
+          theo đúng cách một học sinh giỏi nên viết trong phòng thi. Câu thứ nhất: Văn bản trên
+          được viết theo thể thơ năm chữ, còn gọi là ngũ ngôn hiện đại. Câu thứ hai: Toàn bộ sáu
+          khổ của bài thơ — từ khổ mở đầu Mọc giữa dòng sông xanh đến khổ cuối Nhịp phách tiền
+          đất Huế — đều được cấu tạo từ những dòng năm chữ. Câu thứ ba: Cách gieo vần trong bài
+          khá linh hoạt, khi thì vần chân liền, khi thì vần cách, cho thấy tác giả không bị ràng
+          buộc bởi niêm luật chặt chẽ như thơ ngũ ngôn cổ điển. Các em thấy không? Ba câu, chưa
+          đến bốn mươi chữ. Nhưng ba câu ấy đã làm được ba việc: nêu kết luận, đưa dẫn chứng,
+          và mở rộng một chút để chứng tỏ hiểu biết. Đây là cấu trúc kinh điển của một câu trả
+          lời mức Biết: kết luận trước, dẫn chứng sau, mở rộng nếu còn chỗ. Hãy chú ý thứ tự.
+          Học sinh yếu thường kể lể trước rồi mới kết luận, khiến giám khảo phải đi tìm câu trả
+          lời trong một đoạn dài. Học sinh giỏi trả lời trước, giải thích sau, khiến giám khảo
+          gật đầu ngay từ câu đầu tiên. Cách trình bày này áp dụng được cho cả sáu câu hỏi mức
+          Biết trong đề.
+        card:
+          display: "Ba câu, bốn mươi chữ"
+          lead: "Kết luận — dẫn chứng — mở rộng. Chấm xong ngay ở câu thứ nhất."
+        beats:
+          - label: "CÂU 1"
+            title: "Kết luận"
+            body: "“Văn bản được viết theo thể thơ năm chữ, còn gọi là ngũ ngôn hiện đại.”"
+          - label: "CÂU 2"
+            title: "Dẫn chứng"
+            body: "“Toàn bộ sáu khổ, từ khổ mở đầu đến khổ cuối, đều năm chữ mỗi dòng.”"
+          - label: "CÂU 3"
+            title: "Mở rộng"
+            body: "“Gieo vần linh hoạt, không bị ràng buộc bởi niêm luật Đường luật.”"
+
+      o6:
+        say: >-
+          Giờ hãy nghe chính giám khảo suy nghĩ khi đọc bài làm mẫu ấy. Đọc câu một, giám khảo
+          nghĩ: học sinh nêu đúng tên thể thơ, lại còn nêu được tên đầy đủ là ngũ ngôn hiện đại.
+          Đây là câu trả lời đầy đủ, không có gì để trừ. Cho nửa điểm. Nhưng hãy quan sát một
+          tình huống khác: nếu học sinh chỉ viết Năm chữ, giám khảo vẫn cho nửa điểm, nhưng sẽ
+          ghi vào phần nhận xét là trả lời quá sơ sài. Vậy khác biệt giữa một câu trả lời đúng và
+          một câu trả lời tốt không nằm ở điểm số, mà nằm ở ấn tượng. Mà ấn tượng lại ảnh hưởng
+          đến các câu sau theo tâm lý dây chuyền: nếu phần đầu sạch sẽ, chắc chắn, giám khảo đọc
+          phần sau với tâm thế nhẹ nhàng hơn. Bây giờ xét một tình huống ngược lại: học sinh trả
+          lời Lục bát. Giám khảo sẽ không chỉ ghi sai, mà còn nghi ngờ khả năng đọc thể thơ của
+          cả bài. Do đó, nếu chỉ được chắc chắn một điều khi làm câu một, hãy chắc chắn rằng em
+          đã đếm đúng số chữ. Đếm đúng là nền móng của mọi suy luận tiếp theo.
+        card:
+          display: "Giám khảo nghĩ gì khi đọc"
+          lead: "Đúng tên thể thơ = 0,5 điểm. Trả lời sạch sẽ = ấn tượng cho cả bài."
+        beats:
+          - label: "ĐÚNG ĐỦ"
+            title: "“Năm chữ (ngũ ngôn hiện đại)”"
+            body: "Điểm tối đa, ấn tượng tốt."
+          - label: "ĐÚNG SƠ"
+            title: "“Năm chữ”"
+            body: "Vẫn đủ điểm nhưng bị ghi nhận sơ sài."
+          - label: "SAI"
+            title: "“Lục bát”"
+            body: "Mất điểm và khiến giám khảo nghi ngờ phần còn lại."
+
+      o7:
+        say: >-
+          So sánh liên văn bản — kỹ năng làm nên chiều sâu của người học văn. Trong Bài 2, Vẻ
+          đẹp của thơ ca, các em đã gặp ba bài thơ rất khác nhau về thể thơ nhưng gần nhau về
+          cảm hứng dân tộc. Đồng chí của Chính Hữu là thơ bảy chữ tự do: những dòng thất ngôn
+          không theo niêm luật, thỉnh thoảng xuống thành câu sáu chữ để tạo độ dừng. Tây Tiến
+          của Quang Dũng cũng bảy chữ nhưng nhịp điệu khác hẳn: dồn dập, tang thương, như tiếng
+          vó ngựa. Đây thôn Vĩ Dạ của Hàn Mặc Tử bảy chữ, nhưng là thơ mới, mỗi dòng như một
+          lát cắt của giấc mộng. Mùa xuân nho nhỏ của Thanh Hải chọn thể năm chữ. Vì sao? Bởi
+          vì năm chữ tạo ra nhịp điệu gần với lời nguyện, gần với câu hát dân ca. Khi ghép các
+          bài thơ cạnh nhau, các em sẽ thấy một điều thú vị: thể thơ không phải là áo khoác bề
+          ngoài; nó là giọng nói của nội dung. Nhà thơ chọn năm chữ khi muốn nói lời dâng hiến,
+          bảy chữ khi muốn nói lời tráng ca, lục bát khi muốn nói lời ru. Hiểu điều này, các em
+          không còn trả lời câu hỏi thể thơ bằng cách đếm máy móc; các em trả lời bằng cách nghe
+          giọng điệu, và đếm chỉ để xác nhận điều mình đã nghe.
+        card:
+          display: "Thể thơ là giọng nói của nội dung"
+          lead: "Năm chữ nghe như lời nguyện. Bảy chữ nghe như tráng ca. Lục bát nghe như lời ru."
+        beats:
+          - label: "ĐỒNG CHÍ"
+            title: "Bảy chữ tự do"
+            body: "Nhịp dứt khoát, gần gũi lời nói."
+          - label: "TÂY TIẾN"
+            title: "Bảy chữ"
+            body: "Dồn dập, tang thương — như tiếng vó ngựa."
+          - label: "MÙA XUÂN NHO NHỎ"
+            title: "Năm chữ"
+            body: "Khoan thai, như lời nguyện, như câu hát."
+
+      o8:
+        say: >-
+          Bẫy nâng cao và các biến thể của đề. Dạng câu hỏi này có thể được hỏi theo ít nhất bốn
+          cách khác nhau. Cách một: Văn bản trên thuộc thể thơ nào? Cách hai: Xác định thể loại
+          của văn bản. — chú ý, thể loại khác thể thơ; thể loại là thơ trữ tình, còn thể thơ là
+          năm chữ. Cách ba: Bài thơ được sáng tác theo thể thơ gì? Cách bốn: Vì sao em xác định
+          văn bản trên là thơ năm chữ? — câu này đòi hỏi dẫn chứng, không chỉ nêu tên. Bẫy phổ
+          biến nhất là đánh tráo khái niệm thể thơ và thể loại. Câu hỏi về thể loại thì phải trả
+          lời thơ trữ tình, không phải năm chữ. Bẫy thứ hai: câu hỏi hỏi về phương thức biểu đạt.
+          Phương thức biểu đạt của bài thơ là biểu cảm, có kết hợp tự sự và miêu tả. Ba khái
+          niệm này — thể loại, thể thơ, phương thức biểu đạt — thường bị học sinh gộp làm một,
+          và đó là lý do mất điểm trong những đề khó hơn. Hãy ghi ba khái niệm ấy thành một cụm
+          ghi nhớ: thể loại là gia đình lớn, thể thơ là kiểu nhà, phương thức là cách sống trong
+          nhà. Gia đình lớn của Mùa xuân nho nhỏ là thơ trữ tình; kiểu nhà là thơ năm chữ; cách
+          sống là biểu cảm kết hợp tự sự và miêu tả. Phân biệt được ba lớp này, các em sẽ không
+          còn sợ những câu hỏi đổi từ.
+        card:
+          display: "Ba khái niệm hay bị gộp"
+          lead: "Thể loại = gia đình · Thể thơ = kiểu nhà · Phương thức = cách sống."
+        beats:
+          - label: "THỂ LOẠI"
+            title: "Thơ trữ tình"
+            body: "Gia đình lớn — loại văn bản."
+          - label: "THỂ THƠ"
+            title: "Năm chữ"
+            body: "Kiểu nhà — hình thức câu chữ."
+          - label: "PHƯƠNG THỨC"
+            title: "Biểu cảm"
+            body: "Cách sống trong nhà — có kèm tự sự, miêu tả."
+
+      o9:
+        say: >-
+          Đề luyện tập tự viết. Các em hãy tạm dừng video, lấy giấy, và thực hiện ba bài tập nhỏ
+          sau, mỗi bài ba phút. Bài tập một: Cho bốn khổ thơ đầu của bài Mùa xuân nho nhỏ, hãy
+          viết một đoạn bốn câu trả lời câu hỏi xác định thể thơ và nêu dẫn chứng. Bài tập hai:
+          Cho khổ thơ cuối cùng, hãy đếm số chữ từng dòng và cho biết khổ thơ này có giữ nguyên
+          thể thơ của cả bài không. Bài tập ba: Hãy tìm trong bài thơ hai dòng có cách ngắt nhịp
+          khác nhau, đọc to lên, và mô tả cảm giác nhịp điệu em nghe được. Ba bài tập này luyện
+          ba kỹ năng: nhận diện, kiểm chứng và cảm nhận. Kỹ năng thứ ba là kỹ năng quan trọng nhất
+          và cũng ít được luyện nhất. Học sinh thường được dạy đếm chữ nhưng hiếm khi được dạy
+          nghe nhịp. Nhưng chính việc nghe nhịp mới làm cho việc đếm chữ trở nên có ý nghĩa.
+          Viết xong, các em hãy đọc lại bài làm mẫu ở phần workshop và tự so sánh. Điểm khác
+          biệt giữa bài của em và bài mẫu chính là phần em cần luyện thêm.
+        card:
+          display: "Ba bài tập, chín phút"
+          lead: "Nhận diện · kiểm chứng · cảm nhận. Kỹ năng thứ ba ít ai luyện."
+        beats:
+          - label: "BÀI 1"
+            title: "Viết bốn câu có dẫn chứng"
+            body: "Ba phút — xác định thể thơ cho bốn khổ đầu."
+          - label: "BÀI 2"
+            title: "Đếm chữ khổ cuối"
+            body: "Khổ cuối có giữ nguyên thể thơ của cả bài không?"
+          - label: "BÀI 3"
+            title: "Nghe hai nhịp khác nhau"
+            body: "Đọc to, mô tả cảm giác nhịp điệu."
+
+      o10:
+        say: >-
+          Tổng kết câu hỏi. Chúng ta đã đi mười vòng quanh một câu hỏi nửa điểm. Từ chỗ hiểu vì
+          sao thể thơ quan trọng, qua kiến thức nền bốn thể thơ, qua việc đọc kỹ khổ thơ, kỹ thuật
+          đếm ba dòng, bài làm mẫu, nhận xét của giám khảo, so sánh liên văn bản, bẫy thể loại,
+          đến bài tập tự luyện. Câu trả lời cuối cùng vẫn chỉ là một dòng: thơ năm chữ, ngũ ngôn
+          hiện đại. Nhưng các em đã có được thứ quý hơn câu trả lời: phương pháp. Phương pháp đếm
+          ba dòng, phương pháp phân biệt thể loại – thể thơ – phương thức, và thói quen nghe nhịp
+          điệu trước khi gọi tên. Khi thi, các em chỉ cần bốn mươi chữ. Nhưng để viết được bốn
+          mươi chữ ấy một cách tự tin, các em đã chuẩn bị bốn mươi phút học sâu. Đó là bản chất
+          của việc ôn tập: chuẩn bị nhiều, trình bày gọn. Hẹn gặp lại các em ở câu hỏi số hai —
+          nơi chúng ta phân biệt nhân vật trữ tình và đối tượng trữ tình, một cặp khái niệm bị
+          nhầm nhiều hơn cả thể thơ.
+        card:
+          display: "Bốn mươi chữ — bốn mươi phút"
+          lead: "Ôn tập là chuẩn bị nhiều, trình bày gọn. Câu 2: nhân vật và đối tượng trữ tình."
+  2:
+    orbit:
+      o1:
+        say: >-
+          Vì sao câu hỏi về nhân vật trữ tình lại quan trọng đến thế? Bởi vì nó là câu hỏi đầu
+          tiên buộc học sinh phải phân biệt hai khái niệm gần giống nhau, và sự phân biệt ấy là
+          nền tảng cho toàn bộ phần đọc hiểu thơ. Trong bất kỳ bài thơ trữ tình nào, luôn có hai
+          thứ: người đang nói, và điều được nói tới. Người đang nói là nhân vật trữ tình. Điều
+          được nói tới là đối tượng trữ tình. Nếu em nhầm hai thứ này, mọi câu hỏi phân tích phía
+          sau sẽ sai dây chuyền: câu hỏi về tâm trạng, câu hỏi về cảm hứng, câu hỏi về thông điệp
+          — tất cả đều dựa trên việc em biết ai đang nói và nói về ai. Đó là lý do vì sao câu hỏi
+          nửa điểm này được xem là câu hỏi nền của cả phần Đọc hiểu. Hơn nữa, đây là dạng câu hỏi
+          mà giám khảo dùng để kiểm tra xem học sinh có đọc kỹ văn bản hay chỉ học thuộc bài giảng.
+          Một học sinh học thuộc có thể nói nhân vật trữ tình là tác giả. Nhưng chỉ học sinh đọc
+          kỹ mới chỉ ra được đại từ tôi ở khổ một và ta ở khổ bốn là bằng chứng cho câu trả lời ấy.
+          Bằng chứng chính là thứ phân biệt người hiểu bài với người nhớ bài.
+        card:
+          display: "Ai nói — nói về ai"
+          lead: "Câu hỏi nền: sai ở đây thì mọi câu phân tích sau đều sai dây chuyền."
+        beats:
+          - label: "NHÂN VẬT"
+            title: "Người đang nói"
+            body: "Chủ thể trữ tình — cái tôi cất tiếng trong bài thơ."
+          - label: "ĐỐI TƯỢNG"
+            title: "Điều được nói tới"
+            body: "Nội dung của cảm xúc — mùa xuân, đất nước, cuộc đời."
+
+      o2:
+        say: >-
+          Kiến thức nền. Thơ trữ tình là thể loại lấy cảm xúc của chủ thể làm đối tượng biểu đạt
+          trực tiếp. Chủ thể trữ tình không nhất thiết là tác giả theo nghĩa tiểu sử, nhưng trong
+          phần lớn bài thơ trữ tình trung đại và hiện đại Việt Nam, hai thứ này gần như trùng nhau.
+          Có bốn cách nhận diện nhân vật trữ tình. Cách một: tìm đại từ nhân xưng — tôi, ta, mình,
+          em, anh. Cách hai: tìm các từ chỉ cảm xúc trực tiếp — yêu, nhớ, thương, xót, mong. Cách
+          ba: tìm các câu hỏi tu từ, câu cảm thán — dấu hiệu của một chủ thể đang bộc lộ. Cách bốn:
+          xem cách xưng hô với đối tượng — em, người, ai. Đối tượng trữ tình thì ngược lại: đó là
+          cái mà cảm xúc hướng tới. Trong một bài thơ có thể có nhiều đối tượng trữ tình, xếp
+          thành lớp. Ví dụ trong Mùa xuân nho nhỏ, đối tượng lớp một là mùa xuân thiên nhiên, lớp
+          hai là đất nước, lớp ba là cuộc đời và khát vọng dâng hiến. Các em lưu ý phân biệt ba
+          khái niệm dễ nhầm: chủ thể trữ tình là người nói; tác giả là người viết; nhân vật trong
+          tác phẩm tự sự là người hành động. Thơ trữ tình không có nhân vật theo nghĩa thứ ba,
+          chỉ có chủ thể. Đây là điểm mà học sinh từng học kỹ truyện ngắn rất dễ nhầm khi chuyển
+          sang thơ.
+        card:
+          display: "Bốn cách nhận diện chủ thể"
+          lead: "Đại từ · từ cảm xúc · câu hỏi tu từ · cách xưng hô với đối tượng."
+        beats:
+          - label: "CÁCH 1"
+            title: "Đại từ nhân xưng"
+            body: "Tôi · ta · mình · em · anh."
+          - label: "CÁCH 2"
+            title: "Từ chỉ cảm xúc"
+            body: "Yêu · nhớ · thương · xót · mong."
+          - label: "CÁCH 3"
+            title: "Câu hỏi, cảm thán"
+            body: "Dấu hiệu chủ thể đang bộc lộ."
+          - label: "CÁCH 4"
+            title: "Cách xưng hô"
+            body: "Chủ thể gọi đối tượng là gì?"
+
+      o3:
+        say: >-
+          Đọc kỹ văn bản. Chúng ta tìm nhân vật trữ tình bằng chính văn bản, không bằng trí nhớ.
+          Khổ thứ nhất: Từng giọt long lanh rơi, tôi đưa tay tôi hứng. Đại từ tôi xuất hiện hai
+          lần, và đây là lần duy nhất trong bài. Khổ thứ tư: Ta làm con chim hót, ta làm một cành
+          hoa, ta nhập vào hòa ca. Đại từ ta xuất hiện ba lần. Khổ thứ năm: Một mùa xuân nho nhỏ,
+          lặng lẽ dâng cho đời. Không có đại từ, nhưng có hành động dâng — chủ thể ẩn. Khổ thứ
+          sáu: Mùa xuân ta xin hát. Đại từ ta lại xuất hiện, lần này gắn với hành động hát. Như
+          vậy, chủ thể trữ tình hiện diện khắp bài thơ, chỉ khác nhau ở đại từ. Các em hãy chú ý
+          sự chuyển đổi từ tôi sang ta. Tôi ở khổ một là cái tôi riêng tư của một con người đang
+          hứng từng giọt mùa xuân. Ta ở khổ bốn và khổ sáu là cái ta rộng hơn — cái ta của cộng
+          đồng, của thế hệ, của dân tộc. Sự chuyển đổi ấy là một thủ pháp nghệ thuật có chủ đích:
+          nó nói rằng khát vọng dâng hiến không phải chuyện riêng của một người, mà là chuyện
+          chung của cả một thế hệ. Và cũng chính vì thế, khi trả lời câu hỏi nhân vật trữ tình,
+          các em nên chỉ ra cả hai đại từ — tôi và ta — chứ không chỉ một trong hai.
+        card:
+          display: "Từ tôi đến ta"
+          lead: "Tôi ở khổ 1 là cái tôi riêng. Ta ở khổ 4 và 6 là cái ta cộng đồng."
+        beats:
+          - label: "KHỔ 1"
+            title: "Tôi đưa tay tôi hứng"
+            body: "Cái tôi riêng tư — hứng từng giọt mùa xuân."
+          - label: "KHỔ 4"
+            title: "Ta làm con chim hót"
+            body: "Cái ta rộng — hòa vào bản hòa ca."
+          - label: "KHỔ 6"
+            title: "Mùa xuân ta xin hát"
+            body: "Cái ta của cả một thế hệ."
+
+      o4:
+        say: >-
+          Kỹ thuật làm bài. Với câu hỏi nhân vật trữ tình, các em trả lời theo cấu trúc ba phần
+          ngắn. Phần một: gọi tên nhân vật trữ tình, kèm đại từ dẫn chứng. Ví dụ: Nhân vật trữ
+          tình là nhà thơ Thanh Hải, thể hiện qua đại từ tôi ở khổ thứ nhất và ta ở các khổ thứ
+          tư, thứ sáu. Phần hai: gọi tên đối tượng trữ tình, kèm danh sách lớp nghĩa. Ví dụ: Đối
+          tượng trữ tình là mùa xuân thiên nhiên, mùa xuân đất nước và khát vọng dâng hiến. Phần
+          ba: viết một câu tổng kết về mối quan hệ giữa hai thứ. Ví dụ: Sự chuyển đổi từ tôi sang
+          ta cho thấy khát vọng dâng hiến cá nhân đã hòa vào khát vọng chung của cả thế hệ. Ba
+          phần, khoảng năm mươi chữ, đủ nửa điểm. Các em hãy lưu ý một điều rất thực tế: giám khảo
+          chấm câu nửa điểm thường đọc rất nhanh, trong khoảng năm giây. Nếu em viết năm mươi chữ
+          mà câu đầu tiên nêu rõ kết luận, giám khảo đã thấy điểm. Nếu em viết một đoạn dài có
+          kết luận ở cuối, giám khảo có thể đã chuyển sang bài khác. Vì vậy, hãy đưa kết luận lên
+          đầu — sau đó mới giải thích, dẫn chứng, tổng kết.
+        card:
+          display: "Ba phần, năm mươi chữ"
+          lead: "Tên + đại từ · đối tượng + các lớp · một câu về mối quan hệ."
+        beats:
+          - label: "PHẦN 1"
+            title: "Gọi tên + đại từ"
+            body: "“Thanh Hải, qua tôi và ta.”"
+          - label: "PHẦN 2"
+            title: "Đối tượng + lớp nghĩa"
+            body: "“Mùa xuân thiên nhiên, đất nước, khát vọng dâng hiến.”"
+          - label: "PHẦN 3"
+            title: "Câu tổng kết"
+            body: "“Từ tôi sang ta — cá nhân hòa vào thế hệ.”"
+
+      o5:
+        say: >-
+          Workshop: bài làm mẫu. Các em nghe một bài làm trọn vẹn. Mở: Trong bài thơ Mùa xuân nho
+          nhỏ, nhân vật trữ tình là nhà thơ Thanh Hải — một con người đang nằm trên giường bệnh
+          và viết về mùa xuân. Thân: Chủ thể trữ tình hiện diện trực tiếp qua đại từ tôi ở khổ
+          thứ nhất, khi thi nhân hứng từng giọt mùa xuân, và qua đại từ ta ở khổ thứ tư và thứ
+          sáu, khi thi nhân nguyện hóa thân thành con chim, cành hoa, nốt trầm. Đối tượng trữ
+          tình mà cái tôi ấy hướng tới có ba tầng: tầng thứ nhất là mùa xuân của thiên nhiên xứ
+          Huế, tầng thứ hai là mùa xuân của đất nước bốn ngàn năm vất vả gian lao, tầng thứ ba —
+          và cũng là tầng sâu nhất — là cuộc đời và khát vọng dâng hiến một mùa xuân nho nhỏ.
+          Kết: Sự chuyển đổi từ tôi sang ta trong bài thơ chính là dấu hiệu cho thấy khát vọng
+          dâng hiến của một con người đã hòa vào khát vọng chung của cả một thế hệ. Các em thấy
+          không? Bài làm mẫu này dài hơn năm mươi chữ một chút, nhưng cấu trúc ba phần rất rõ ràng.
+          Điều quan trọng nhất là mỗi luận điểm đều có dẫn chứng văn bản đi kèm. Không có dẫn
+          chứng, câu trả lời là cảm tính. Có dẫn chứng, câu trả lời mới là văn học.
+        card:
+          display: "Bài làm mẫu, đọc chậm"
+          lead: "Mở — Thân (ba tầng đối tượng) — Kết. Mọi ý đều có dẫn chứng."
+        beats:
+          - label: "MỞ"
+            title: "Thanh Hải — người đang bệnh"
+            body: "Viết về mùa xuân từ giường bệnh."
+          - label: "THÂN"
+            title: "Tôi · ta · ba tầng đối tượng"
+            body: "Thiên nhiên → đất nước → cuộc đời."
+          - label: "KẾT"
+            title: "Cá nhân hòa vào thế hệ"
+            body: "Tôi → ta là một thủ pháp có chủ đích."
+
+      o6:
+        say: >-
+          Nghe nhận xét của giám khảo. Khi đọc bài làm mẫu, giám khảo sẽ chấm theo ba điểm dừng.
+          Điểm dừng một: có nêu đúng nhân vật trữ tình không? Nếu chỉ nêu Thanh Hải mà không có
+          đại từ, giám khảo cho điểm nhưng ghi nhận thiếu dẫn chứng. Điểm dừng hai: có nêu đủ các
+          lớp đối tượng không? Nếu nêu mùa xuân mà bỏ đất nước và khát vọng dâng hiến, giám khảo
+          trừ một phần tư đến một phần hai điểm nhỏ. Điểm dừng ba: có câu tổng kết về quan hệ giữa
+          nhân vật và đối tượng không? Đây là phần cộng thêm mà học sinh giỏi thường có và học
+          sinh trung bình thường thiếu. Bây giờ hãy xét một bài làm yếu, để các em nhận diện. Bài
+          làm yếu viết: Nhân vật trữ tình là mùa xuân. Giám khảo đọc câu này sẽ dừng lại hai giây,
+          vì đây là lỗi nhầm hoàn toàn hai khái niệm. Mùa xuân là đối tượng trữ tình, không phải
+          nhân vật trữ tình. Với lỗi này, câu trả lời mất toàn bộ nửa điểm, dù bài văn phía sau
+          có hay đến đâu. Đây là lý do vì sao câu hỏi nhỏ nhất trong đề lại có thể gây mất điểm
+          lớn nhất: nó là câu hỏi của khái niệm, và khái niệm thì không thể đúng một nửa.
+        card:
+          display: "Ba điểm dừng của giám khảo"
+          lead: "Đúng nhân vật · đủ các lớp đối tượng · có câu tổng kết."
+        beats:
+          - label: "DỪNG 1"
+            title: "Nhân vật trữ tình?"
+            body: "Thanh Hải — nhưng phải kèm đại từ."
+          - label: "DỪNG 2"
+            title: "Đối tượng đủ lớp?"
+            body: "Thiên nhiên · đất nước · khát vọng dâng hiến."
+          - label: "DỪNG 3"
+            title: "Câu tổng kết?"
+            body: "Quan hệ giữa hai thứ — phần cộng của học sinh giỏi."
+
+      o7:
+        say: >-
+          So sánh liên văn bản. Trong Bài 2, các em gặp nhiều kiểu nhân vật trữ tình khác nhau.
+          Ở Đồng chí của Chính Hữu, nhân vật trữ tình là người lính — không có đại từ tôi, chỉ có
+          những câu thơ tả hai người lính và một cái nhìn cộng đồng: Đồng chí. Chủ thể trữ tình
+          ở đây đứng giữa các nhân vật, quan sát và cảm nhận. Ở Tây Tiến của Quang Dũng, chủ thể
+          là người lính đã rời đơn vị, viết trong nỗi nhớ: Nhớ về rừng núi nhớ chơi vơi. Chủ thể
+          ở đây là người kể chuyện đồng thời là người trong cuộc. Ở Đây thôn Vĩ Dạ của Hàn Mặc
+          Tử, chủ thể là một cái tôi mộng mị, phân thân thành hai giọng: lời mời của người khác
+          và lời đáp của chính mình. Còn Mùa xuân nho nhỏ có chủ thể rõ ràng nhất trong bốn bài:
+          tôi và ta, nói trực tiếp, không cần suy đoán. Khi các em so sánh bốn bài thơ, các em
+          sẽ thấy một quy luật: bài nào càng gần với dâng hiến, chủ thể càng hiện rõ; bài nào
+          càng gần với nỗi nhớ, chủ thể càng ẩn vào cảnh. Đó là cách thơ trữ tình vận động —
+          cái tôi không phải lúc nào cũng đứng ở phía trước, có khi nó nấp trong ánh sáng, trong
+          bóng núi, trong màu mận, màu đào. Nhận ra điều ấy, các em sẽ đọc thơ chủ động hơn
+          nhiều so với việc lí giải từng câu hỏi riêng lẻ.
+        card:
+          display: "Bốn kiểu chủ thể trong Bài 2"
+          lead: "Càng gần dâng hiến, chủ thể càng hiện rõ. Càng gần nỗi nhớ, chủ thể càng ẩn."
+        beats:
+          - label: "ĐỒNG CHÍ"
+            title: "Chủ thể ẩn giữa cặp lính"
+            body: "Không có “tôi” — chỉ có cái nhìn cộng đồng."
+          - label: "TÂY TIẾN"
+            title: "Người đi — người nhớ"
+            body: "“Nhớ về rừng núi nhớ chơi vơi” — chủ thể trong cuộc."
+          - label: "ĐÂY THÔN VĨ DẠ"
+            title: "Cái tôi phân thân"
+            body: "Lời mời và lời đáp trong cùng một giọng."
+          - label: "MÙA XUÂN NHO NHỎ"
+            title: "Tôi và ta hiện rõ"
+            body: "Chủ thể trực tiếp nhất trong bốn bài."
+
+      o8:
+        say: >-
+          Bẫy nâng cao và biến thể. Dạng câu hỏi này có thể xuất hiện dưới bốn hình thức. Hình
+          thức một: Xác định chủ thể trữ tình. Hình thức hai: Ai là người nói trong bài thơ? Hình
+          thức ba: Nhân vật trữ tình đã bộc lộ tình cảm gì? — hình thức này hỏi cả nhân vật và
+          tình cảm, nên câu trả lời phải có hai phần. Hình thức bốn: Đối tượng trữ tình của bài
+          thơ là gì? — nhiều học sinh nhầm câu này với hình thức một. Bẫy thứ nhất: nhầm nhân
+          vật trữ tình với tác giả. Trong phần lớn trường hợp hai thứ trùng nhau, nhưng khi đề
+          hỏi chủ thể trữ tình chứ không phải tác giả, giám khảo muốn em nêu đại từ và cách
+          xưng hô, không chỉ nêu tên người viết. Bẫy thứ hai: nhầm nhân vật trữ tình với nhân vật
+          trong tác phẩm tự sự. Thơ trữ tình không kể chuyện, nên không có nhân vật theo nghĩa
+          hành động. Bẫy thứ ba: chỉ nêu một đại từ khi bài thơ dùng cả tôi và ta. Bẫy thứ tư:
+          bỏ qua tầng đối tượng sâu nhất là khát vọng dâng hiến, vì tầng ấy trừu tượng và không
+          có hình ảnh cụ thể trong bài.
+        card:
+          display: "Bốn biến thể, bốn bẫy"
+          lead: "Chủ thể ≠ tác giả. Không có nhân vật tự sự trong thơ. Đừng bỏ “ta”."
+        beats:
+          - label: "BẪY 1"
+            title: "Chủ thể = tác giả?"
+            body: "Phải có đại từ, không chỉ có tên."
+          - label: "BẪY 2"
+            title: "Nhân vật tự sự?"
+            body: "Thơ trữ tình không có nhân vật hành động."
+          - label: "BẪY 3"
+            title: "Chỉ nêu “tôi”"
+            body: "Bỏ sót “ta” ở khổ 4 và khổ 6."
+          - label: "BẪY 4"
+            title: "Bỏ tầng trừu tượng"
+            body: "Khát vọng dâng hiến không có hình ảnh cụ thể."
+
+      o9:
+        say: >-
+          Đề luyện tập tự viết. Ba bài tập, mỗi bài bốn phút. Bài một: Viết một đoạn năm câu trả
+          lời câu hỏi xác định nhân vật trữ tình và đối tượng trữ tình trong một bài thơ em tự
+          chọn trong Bài 2. Bài hai: Đọc lại khổ thứ tư và khổ thứ năm của Mùa xuân nho nhỏ, tìm
+          hai chỗ chủ thể trữ tình ẩn đi hoàn toàn, và giải thích vì sao tác giả lại chọn ẩn chủ
+          thể ở đúng những chỗ ấy. Bài ba: Viết một câu mở cho bài phân tích về sự chuyển đổi từ
+          tôi sang ta, biết rằng câu mở phải nêu được luận điểm và phải có dẫn chứng. Ba bài tập
+          này luyện ba thao tác: nhận diện, lí giải sự vắng mặt, và viết luận điểm. Thao tác thứ
+          hai là thao tác khó nhất, vì học sinh thường chỉ tìm cái gì có chứ không tìm cái gì
+          không có. Nhưng trong văn học, sự vắng mặt cũng là một cách nói. Khi chủ thể ẩn đi ở
+          hai khổ thơ giữa, tác giả đang nói: đây không còn là chuyện của riêng tôi. Đó là một
+          cách viết tinh tế, và là cách đọc mà đề thi mong đợi ở mức độ Hiểu và Vận dụng.
+        card:
+          display: "Ba bài tập, mười hai phút"
+          lead: "Nhận diện · lí giải sự vắng mặt · viết luận điểm."
+        beats:
+          - label: "BÀI 1"
+            title: "Năm câu, bài thơ tự chọn"
+            body: "Áp dụng vào một bài khác trong Bài 2."
+          - label: "BÀI 2"
+            title: "Hai chỗ chủ thể ẩn"
+            body: "Vì sao tác giả chọn ẩn ở đúng đó?"
+          - label: "BÀI 3"
+            title: "Viết câu mở luận điểm"
+            body: "Luận điểm + dẫn chứng trong một câu."
+
+      o10:
+        say: >-
+          Tổng kết câu hỏi số hai. Chúng ta đã học một cặp khái niệm mà phần lớn học sinh nhầm
+          lẫn: nhân vật trữ tình và đối tượng trữ tình. Nhân vật trữ tình là người nói — trong
+          bài thơ này là Thanh Hải, hiện qua tôi và ta. Đối tượng trữ tình là điều được nói tới
+          — ba tầng mùa xuân: thiên nhiên, đất nước, khát vọng dâng hiến. Chúng ta cũng đã học
+          ba thứ sâu hơn câu trả lời. Thứ nhất, sự chuyển đổi từ tôi sang ta là một thủ pháp có
+          chủ đích, không phải ngẫu nhiên. Thứ hai, chủ thể trữ tình có thể ẩn đi, và sự ẩn đi
+          ấy cũng là một cách biểu đạt. Thứ ba, trong thơ trữ tình không có nhân vật theo nghĩa
+          tự sự, chỉ có chủ thể — một điểm phân biệt quan trọng giữa thơ và truyện. Khi thi, các
+          em chỉ cần năm mươi chữ. Nhưng năm mươi chữ ấy sẽ rất khác nhau, tùy vào việc các em
+          có nhìn ra tôi và ta hay không. Hẹn gặp các em ở câu hỏi số ba, nơi chúng ta học cách
+          đọc một bức tranh mùa xuân bằng ba giác quan.
+        card:
+          display: "Người nói — điều được nói tới"
+          lead: "Tôi·ta · ba tầng đối tượng · sự ẩn đi cũng là một cách nói."
+  3:
+    orbit:
+      o1:
+        say: >-
+          Vì sao đề lại hỏi về hình ảnh mùa xuân thiên nhiên? Bởi vì khổ thơ đầu tiên là một
+          phép thử nhỏ của toàn bộ kỹ năng đọc thơ: nó đòi hỏi em phải nhìn, phải nghe, phải
+          cảm nhận, rồi phải kể lại bằng ngôn ngữ của mình. Câu hỏi nghe đơn giản — tìm những
+          từ ngữ, hình ảnh tiêu biểu — nhưng đằng sau nó là một nguyên tắc quan trọng của môn
+          Ngữ văn: nghĩa của bài thơ không nằm đâu đó phía sau chữ, mà nằm ngay trong chữ. Một
+          bông hoa tím biếc không phải cái cớ để nói về tâm hồn nhà thơ; bông hoa ấy đã là tâm
+          hồn nhà thơ. Cho nên khi đề hỏi về hình ảnh, đề đang dạy em cách đọc: trước khi diễn
+          giải, hãy quan sát; trước khi phát biểu cảm xúc, hãy đếm màu sắc và âm thanh. Trong
+          bản đặc tả, đây là câu hỏi thuộc mức độ Biết, nhưng nó cũng là câu hướng dẫn phương
+          pháp. Học sinh nào trả lời tốt câu này thường có khả năng làm tốt cả bài, vì em đã
+          quen với thao tác quan sát. Học sinh nào bỏ qua câu này thường sẽ viết văn lan man ở
+          các câu sau, vì em không có chất liệu cụ thể để bám vào. Chất liệu ấy chính là bông
+          hoa, là tiếng chim, là giọt long lanh.
+        card:
+          display: "Quan sát trước, diễn giải sau"
+          lead: "Nghĩa của bài thơ nằm ngay trong chữ — bắt đầu bằng việc nhìn cho đúng."
+        beats:
+          - label: "NGUYÊN TẮC"
+            title: "Nghĩa nằm trong chữ"
+            body: "Bông hoa tím biếc đã là tâm hồn, không phải cái cớ."
+          - label: "LỢI ÍCH"
+            title: "Câu này định hình cả bài"
+            body: "Quan sát tốt → có chất liệu cho các câu Hiểu và Vận dụng."
+
+      o2:
+        say: >-
+          Kiến thức nền về lý thuyết hình ảnh thơ. Một hình ảnh thơ gồm ba yếu tố: sự vật được
+          gợi tả, chi tiết cảm nhận, và liên tưởng mà nó mở ra. Ví dụ, một bông hoa tím biếc có
+          sự vật là bông hoa, chi tiết cảm nhận là màu tím biếc, và liên tưởng mà nó mở ra là
+          mùa xuân, sự sống, vẻ đẹp giữa dòng sông xanh. Ba yếu tố này tạo nên cái mà ta gọi là
+          sức gợi của hình ảnh. Một hình ảnh gợi tốt khi nó đủ cụ thể để nhìn thấy, đủ gần gũi để
+          cảm được, và đủ mơ hồ để nghĩ tiếp. Ngoài ra các em cần phân biệt hình ảnh thực và hình
+          ảnh tưởng tượng. Hình ảnh thực là thứ nhà thơ nhìn thấy trước mắt: dòng sông, bông hoa,
+          con chim. Hình ảnh tưởng tượng là thứ nhà thơ tạo ra bằng liên tưởng: giọt long lanh
+          rơi — vì giọt ấy có thể là giọt âm thanh, một thứ không rơi được. Trong khổ thơ đầu,
+          hai loại này đan xen rất khéo: ba dòng đầu là hình ảnh thực, ba dòng sau đã chuyển
+          sang hình ảnh tưởng tượng. Các em hãy ghi nhớ điều này, vì câu hỏi số bảy về sau sẽ
+          khai thác sâu đúng cái chỗ chuyển đổi ấy. Ở đây, khi trả lời câu ba, các em chỉ cần nêu
+          hình ảnh thực; nhưng biết có tầng tưởng tượng phía sau sẽ khiến câu trả lời của em có
+          chiều sâu hơn hẳn.
+        card:
+          display: "Ba yếu tố của một hình ảnh thơ"
+          lead: "Sự vật · chi tiết cảm nhận · liên tưởng. Thực và tưởng tượng đan xen."
+        beats:
+          - label: "SỰ VẬT"
+            title: "Bông hoa"
+            body: "Cái nhà thơ nhìn thấy trước mắt."
+          - label: "CHI TIẾT"
+            title: "Tím biếc"
+            body: "Màu sắc — phần cảm nhận của thị giác."
+          - label: "LIÊN TƯỞNG"
+            title: "Mùa xuân, sự sống"
+            body: "Cái hình ảnh mở ra phía sau."
+
+      o3:
+        say: >-
+          Đọc kỹ khổ thơ liên quan. Khổ một, sáu dòng, và chúng ta đọc chậm từng dòng để thu
+          thập hình ảnh. Dòng một: Mọc giữa dòng sông xanh. Hình ảnh: dòng sông, màu xanh. Trạng
+          thái: mọc — một động từ chỉ sự sống đang trồi lên. Dòng hai: một bông hoa tím biếc.
+          Hình ảnh: bông hoa, màu tím biếc. Chú ý sự đối lập màu sắc: xanh của sông và tím của
+          hoa là hai màu lạnh, nhưng đặt cạnh nhau lại tạo ra độ rực rỡ lạ thường. Dòng ba: Ơi
+          con chim chiền chiện. Hình ảnh: con chim chiền chiện, kèm từ cảm thán ơi — dấu hiệu
+          của sự reo vui. Dòng bốn: Hót chi mà vang trời. Hình ảnh âm thanh: tiếng hót vang tới
+          trời. Dòng năm: Từng giọt long lanh rơi. Hình ảnh: giọt long lanh — vừa là ánh sáng,
+          vừa là âm thanh, vừa là xúc giác. Dòng sáu: Tôi đưa tay tôi hứng. Hình ảnh hành động:
+          bàn tay đưa ra đón lấy. Như vậy, chúng ta có tám hình ảnh trong sáu dòng, và điều đáng
+          chú ý là số lượng giác quan tăng dần: từ thị giác sang thính giác, rồi sang xúc giác.
+          Đó là một bức tranh ba chiều, không phải một bức ảnh phẳng. Và chính khả năng tạo ra
+          chiều sâu giác quan ấy là dấu hiệu của một nhà thơ bậc thầy về hình ảnh.
+        card:
+          display: "Sáu dòng — tám hình ảnh"
+          lead: "Thị giác → thính giác → xúc giác. Bức tranh ba chiều, không phải bức ảnh phẳng."
+        beats:
+          - label: "THỊ GIÁC"
+            title: "Sông xanh · hoa tím biếc"
+            body: "Hai màu lạnh đặt cạnh nhau → rực rỡ lạ thường."
+          - label: "THÍNH GIÁC"
+            title: "Chim chiền chiện hót vang trời"
+            body: "Từ “ơi” là dấu hiệu reo vui."
+          - label: "XÚC GIÁC"
+            title: "Giọt long lanh · bàn tay hứng"
+            body: "Hành động đón lấy — chiều sâu thứ ba."
+
+      o4:
+        say: >-
+          Kỹ thuật làm bài. Với câu hỏi tìm hình ảnh, các em làm theo bốn bước. Bước một: giới
+          hạn phạm vi — đề nói khổ thứ nhất, nên chỉ đọc khổ thứ nhất. Bước hai: gạch chân mọi
+          danh từ chỉ sự vật và mọi tính từ chỉ màu sắc, âm thanh, trạng thái. Bước ba: nhóm các
+          từ ấy thành ba nhóm theo giác quan — nhìn, nghe, chạm. Bước bốn: chọn ra ba đến bốn
+          hình ảnh tiêu biểu nhất, không liệt kê tất cả. Tại sao không liệt kê tất cả? Vì đề hỏi
+          hình ảnh tiêu biểu, và tiêu biểu nghĩa là chọn lọc. Nếu em liệt kê tám hình ảnh, giám
+          khảo vẫn có thể cho đủ điểm, nhưng bài làm mất đi tính chọn lọc và trở nên như một bản
+          kê. Ngược lại, nếu em chọn ba hình ảnh và gắn với cảm nhận, bài làm có chất văn. Đây là
+          khác biệt giữa trả lời đúng và trả lời hay. Ngoài ra, các em có thể thêm một câu về đặc
+          điểm chung: bức tranh mùa xuân xứ Huế được vẽ bằng nhiều giác quan, với màu sắc tươi
+          sáng và âm thanh rộn ràng. Câu ấy không bắt buộc, nhưng nó cho thấy em đã tổng hợp
+          được, chứ không chỉ liệt kê.
+        card:
+          display: "Giới hạn – gạch – nhóm – chọn"
+          lead: "Ba đến bốn hình ảnh tiêu biểu, kèm một câu về đặc điểm chung."
+        beats:
+          - label: "1"
+            title: "Giới hạn phạm vi"
+            body: "Đề nói khổ thứ nhất — chỉ đọc khổ thứ nhất."
+          - label: "2"
+            title: "Gạch chân"
+            body: "Danh từ sự vật · tính từ màu sắc, âm thanh."
+          - label: "3"
+            title: "Nhóm theo giác quan"
+            body: "Nhìn · nghe · chạm."
+          - label: "4"
+            title: "Chọn, đừng kê"
+            body: "Tiêu biểu = chọn lọc, có cảm nhận kèm theo."
+
+      o5:
+        say: >-
+          Workshop: bài làm mẫu. Các em nghe một bài làm trọn vẹn. Những từ ngữ và hình ảnh tiêu
+          biểu miêu tả mùa xuân thiên nhiên ở khổ thơ thứ nhất là: dòng sông xanh — gợi một
+          không gian khoáng đạt, tươi mát; bông hoa tím biếc — một điểm sáng nhỏ nổi lên giữa
+          nền xanh, tạo nên sự hài hoà của hai sắc màu; con chim chiền chiện hót vang trời — âm
+          thanh của mùa xuân, rộn ràng và tự do; và từng giọt long lanh rơi — một hình ảnh vừa
+          là ánh sáng, vừa là âm thanh, vừa là hơi ấm của mùa xuân đọng lại. Đặc điểm chung của
+          những hình ảnh này là chúng được cảm nhận bằng nhiều giác quan: thị giác với màu sắc,
+          thính giác với tiếng chim, xúc giác với giọt và bàn tay. Nhờ vậy, bức tranh mùa xuân
+          không phải một phong cảnh tĩnh mà là một không gian sống động, đang cựa mình. Các em
+          thấy cấu trúc không? Câu đầu nêu danh sách có kèm cảm nhận ngắn. Câu sau nêu đặc điểm
+          chung. Tổng cộng khoảng một trăm hai mươi chữ. Một trăm hai mươi chữ cho nửa điểm là
+          rất nhiều, nhưng lợi ích thật sự không nằm ở điểm của câu này — nó nằm ở chỗ em đã có
+          sẵn chất liệu để dùng cho các câu sau, đặc biệt câu bảy về giá trị thẩm mĩ của hình
+          ảnh giọt long lanh.
+        card:
+          display: "Bài làm mẫu, đọc chậm"
+          lead: "Danh sách có cảm nhận + một câu đặc điểm chung = một trăm hai mươi chữ."
+        beats:
+          - label: "MỞ"
+            title: "Bốn hình ảnh, bốn cảm nhận"
+            body: "Sông xanh · hoa tím · chim hót · giọt long lanh."
+          - label: "ĐẶC ĐIỂM"
+            title: "Đa giác quan"
+            body: "Thị giác · thính giác · xúc giác."
+          - label: "GIÁ TRỊ"
+            title: "Chất liệu cho câu 7"
+            body: "Những hình ảnh này sẽ được khai thác tiếp."
+
+      o6:
+        say: >-
+          Nghe nhận xét của giám khảo. Giám khảo đọc bài làm mẫu và dừng ở ba chỗ. Chỗ thứ nhất:
+          học sinh có nêu đúng hình ảnh trong khổ thứ nhất không? Đây là điều kiện tối thiểu. Nếu
+          học sinh lấy hình ảnh ở khổ hai — lộc giắt đầy trên lưng, lộc trải dài nương mạ — thì
+          dù hình ảnh đẹp đến đâu cũng không tính điểm, vì đề giới hạn rõ. Chỗ thứ hai: học sinh
+          có kèm cảm nhận không, hay chỉ liệt kê? Nếu chỉ liệt kê, giám khảo cho điểm nhưng ghi
+          là trả lời khô. Nếu có cảm nhận, giám khảo ghi là có ý thức phân tích. Chỗ thứ ba: học
+          sinh có tổng hợp được đặc điểm chung không? Đây là chỗ phân loại điểm khá với điểm tốt.
+          Bài làm có tổng hợp cho thấy học sinh không chỉ thấy cây mà còn thấy rừng. Bây giờ hãy
+          xét một bài làm sai điển hình: học sinh trả lời bằng cách nêu biện pháp tu từ nhân hoá
+          ở dòng Mọc giữa dòng sông xanh. Nội dung ấy không sai, nhưng nó trả lời một câu hỏi
+          khác — câu hỏi về biện pháp tu từ. Đây là lỗi lệch đề, lỗi phổ biến nhất của phần đọc
+          hiểu: học sinh nói điều mình biết thay vì nói điều đề hỏi. Trước khi viết, các em hãy
+          đọc lại câu hỏi một lần nữa và tự hỏi: mình đang trả lời câu này hay câu khác?
+        card:
+          display: "Ba chỗ giám khảo dừng"
+          lead: "Đúng khổ · có cảm nhận · có tổng hợp. Lỗi hay gặp: trả lời câu khác."
+        beats:
+          - label: "DỪNG 1"
+            title: "Đúng phạm vi khổ 1?"
+            body: "Hình ảnh ở khổ 2 — không tính điểm."
+          - label: "DỪNG 2"
+            title: "Kê hay cảm?"
+            body: "Liệt kê không cảm nhận = điểm nhưng khô."
+          - label: "DỪNG 3"
+            title: "Có tổng hợp?"
+            body: "Đặc điểm chung — ranh giới khá và tốt."
+          - label: "SAI"
+            title: "Lệch đề"
+            body: "Nêu biện pháp tu từ khi đề hỏi hình ảnh."
+
+      o7:
+        say: >-
+          So sánh liên văn bản. Trong Bài 2, mỗi nhà thơ vẽ thiên nhiên theo một cách khác nhau.
+          Hàn Mặc Tử trong Đây thôn Vĩ Dạ vẽ khu vườn bằng màu sắc và ánh sáng: Vườn ai mướt quá
+          xanh như ngọc — một câu thơ nén cả sắc xanh, độ bóng, và ánh phản chiếu. Quang Dũng
+          trong Tây Tiến vẽ thiên nhiên bằng độ cao và sự dữ dội: Dốc lên khúc khuỷu dốc thăm
+          thẳm — ba từ láy cùng vần, tạo ra cảm giác trượt dài. Chính Hữu trong Đồng chí vẽ thiên
+          nhiên bằng sự khắc nghiệt: Đêm nay rừng hoang sương muối — một câu thơ ngắn mà lạnh
+          đến thấu xương. Còn Thanh Hải vẽ thiên nhiên bằng sự sống đang trồi lên: mọc, hót, rơi,
+          hứng — bốn động từ cho bốn hành động của mùa xuân. Điểm chung của bốn nhà thơ là họ
+          đều không tả cảnh vì cảnh. Cảnh trong thơ trữ tình luôn là cảnh đã qua lăng kính cảm
+          xúc. Vườn Vĩ Dạ mướt quá không phải vì khu vườn mướt, mà vì lòng người đang khát một
+          vẻ đẹp nguyên vẹn. Rừng hoang sương muối lạnh không phải vì sương muối lạnh, mà vì
+          người lính đang chịu đựng. Khi các em so sánh như vậy, các em không còn học từng bài
+          rời rạc; các em đang học một nguyên lý của thơ ca.
+        card:
+          display: "Bốn nhà thơ, bốn cách vẽ cảnh"
+          lead: "Ai cũng tả cảnh, nhưng cảnh nào cũng đã qua lăng kính cảm xúc."
+        beats:
+          - label: "VĨ DẠ"
+            title: "Màu và ánh sáng"
+            body: "“Vườn ai mướt quá xanh như ngọc.”"
+          - label: "TÂY TIẾN"
+            title: "Độ cao, độ dốc"
+            body: "“Dốc lên khúc khuỷu dốc thăm thẳm.”"
+          - label: "ĐỒNG CHÍ"
+            title: "Khắc nghiệt"
+            body: "“Đêm nay rừng hoang sương muối.”"
+          - label: "MÙA XUÂN"
+            title: "Sự sống trồi lên"
+            body: "Mọc · hót · rơi · hứng."
+
+      o8:
+        say: >-
+          Bẫy nâng cao và biến thể. Dạng câu hỏi này có thể biến thành: Liệt kê những hình ảnh
+          miêu tả mùa xuân trong khổ thơ đầu và cho biết chúng được cảm nhận bằng những giác quan
+          nào. — biến thể này yêu cầu cả liệt kê lẫn phân loại. Hoặc: Tại sao tác giả lại mở đầu
+          bài thơ bằng một bông hoa nhỏ giữa dòng sông lớn? — biến thể này đã chuyển sang mức
+          độ Hiểu, không còn là câu hỏi nhận biết. Bẫy thứ nhất: lẫn lộn giữa hình ảnh và biện
+          pháp tu từ. Hình ảnh là cái được gợi tả; biện pháp tu từ là cách gợi tả. Đề hỏi hình
+          ảnh thì phải trả lời bằng hình ảnh. Bẫy thứ hai: chỉ kể hình ảnh mà quên trạng thái.
+          Một bông hoa tím biếc chưa đủ; phải là một bông hoa tím biếc đang mọc lên — vì chữ mọc
+          là linh hồn của hình ảnh ấy. Bẫy thứ ba: bỏ qua từ cảm thán ơi, một dấu hiệu cảm xúc
+          trực tiếp của người nói. Bẫy thứ tư: dùng hình ảnh từ một bài thơ khác vì nhớ nhầm —
+          đây là lỗi rất phổ biến khi học sinh ôn nhiều bài cùng lúc.
+        card:
+          display: "Hình ảnh ≠ biện pháp tu từ"
+          lead: "Hình ảnh là cái được gợi tả; biện pháp là cách gợi tả."
+        beats:
+          - label: "BẪY 1"
+            title: "Lẫn hình ảnh / biện pháp"
+            body: "Đề hỏi hình ảnh → trả lời bằng hình ảnh."
+          - label: "BẪY 2"
+            title: "Bỏ trạng thái"
+            body: "“Mọc” là linh hồn của “một bông hoa”."
+          - label: "BẪY 3"
+            title: "Bỏ từ “ơi”"
+            body: "Một dấu hiệu cảm xúc trực tiếp của chủ thể."
+          - label: "BẪY 4"
+            title: "Nhớ nhầm bài"
+            body: "Lấy hình ảnh của bài thơ khác."
+
+      o9:
+        say: >-
+          Đề luyện tập tự viết. Ba bài tập, mỗi bài bốn phút. Bài một: Viết lại bài làm mẫu bằng
+          ngôn ngữ của chính em, giữ nguyên cấu trúc hai phần — danh sách có cảm nhận, rồi đặc
+          điểm chung. Bài hai: Đọc khổ thứ nhất và tìm ba động từ chỉ hành động của mùa xuân.
+          Viết một đoạn ngắn giải thích vì sao tác giả dùng động từ thay vì tính từ. Bài ba: Đọc
+          ba khổ thơ tiếp theo và tìm ba hình ảnh mùa xuân của đất nước, rồi so sánh với hình
+          ảnh mùa xuân thiên nhiên ở khổ một. Ba bài tập này luyện một kỹ năng duy nhất nhưng
+          rất quan trọng trong cảm nhận thơ: chuyển từ thấy sang hiểu. Bài một luyện chọn lọc.
+          Bài hai luyện phân tích từ loại. Bài ba luyện so sánh cấu trúc. Đó cũng chính là ba thao
+          tác mà các câu hỏi số bảy, số tám và số chín trong đề sẽ yêu cầu. Nói cách khác, em
+          đang chuẩn bị cho ba câu hỏi khó hơn bằng cách luyện đúng những kỹ năng chúng cần.
+        card:
+          display: "Thấy → Hiểu"
+          lead: "Chọn lọc · phân tích từ loại · so sánh cấu trúc — ba thao tác cho câu 7–9."
+        beats:
+          - label: "BÀI 1"
+            title: "Viết lại bằng lời mình"
+            body: "Giữ cấu trúc: danh sách + đặc điểm chung."
+          - label: "BÀI 2"
+            title: "Động từ mùa xuân"
+            body: "Vì sao động từ, không phải tính từ?"
+          - label: "BÀI 3"
+            title: "So sánh ba khổ"
+            body: "Hình ảnh mùa xuân đất nước khác mùa xuân thiên nhiên thế nào?"
+
+      o10:
+        say: >-
+          Tổng kết câu hỏi số ba. Một khổ thơ sáu dòng, tám hình ảnh, ba giác quan. Câu trả lời
+          cuối cùng chỉ cần khoảng một trăm chữ, nhưng những gì em học được lớn hơn nhiều: quy
+          tắc giới hạn phạm vi, quy tắc chọn lọc thay vì liệt kê, quy tắc tổng hợp thành đặc điểm
+          chung, và quan trọng nhất là nguyên lý đầu tiên của mọi bài đọc hiểu thơ — đọc cái được
+          viết trước khi đọc cái được gợi. Khi bước vào phòng thi và gặp khổ thơ này, các em đừng
+          đọc nó như một đoạn văn. Hãy đọc như một người vẽ tranh: đếm màu, đếm âm, đếm hướng
+          chuyển động. Rồi hãy trả lời bằng ngôn ngữ của mình, gọn và có chọn lọc. Câu trả lời
+          tốt nhất là câu trả lời khiến người đọc cảm thấy em đã thật sự đứng trong bức tranh ấy.
+          Hẹn gặp các em ở câu hỏi số bốn, nơi chúng ta làm quen với một ngón nghề kỹ thuật rất
+          cụ thể: cách gieo vần và cách ngắt nhịp — công cụ đo nhạc điệu của thơ.
+        card:
+          display: "Đọc cái được viết trước"
+          lead: "Đếm màu, đếm âm, đếm hướng chuyển động — rồi mới diễn giải."
+  4:
+    orbit:
+      o1:
+        say: >-
+          Vì sao đề hỏi về vần và nhịp? Bởi vì vần và nhịp là hai thứ đầu tiên ta cảm nhận được
+          khi nghe một bài thơ, trước cả khi hiểu nghĩa. Một đứa trẻ chưa biết chữ vẫn ngân nga
+          được một bài đồng dao vì nó nghe được nhịp. Một người nước ngoài không hiểu tiếng Việt
+          vẫn có thể cảm được bài thơ này đang buồn hay vui, vì nhịp điệu mang cảm xúc đi trước
+          ngôn từ. Câu hỏi về vần và nhịp vì thế là câu hỏi về cái nền vật lý của cảm xúc. Nó
+          cũng là câu hỏi kiểm tra một kỹ năng rất cụ thể: kỹ năng nghe. Học sinh thường học thơ
+          bằng mắt — đọc trên giấy, chép vào vở — mà quên mất rằng thơ được viết ra để đọc to.
+          Khi em đọc to hai dòng thơ Mọc giữa dòng sông xanh, một bông hoa tím biếc, em sẽ nghe
+          thấy chỗ ngắt, chỗ ngân, và cái âm vang ở cuối mỗi dòng. Đó chính là những gì câu hỏi
+          này muốn em chỉ ra. Và trong bản đặc tả, đây là câu hỏi thuộc mức độ Biết: em chỉ cần
+          gọi đúng tên hiện tượng, không phải phân tích dài. Nhưng để gọi đúng tên, em phải thật
+          sự nghe được.
+        card:
+          display: "Vần và nhịp — nền vật lý của cảm xúc"
+          lead: "Em cảm nhận được vần nhịp trước khi hiểu nghĩa. Đề hỏi điều nghe được."
+        beats:
+          - label: "VẦN"
+            title: "Âm vang ở cuối dòng"
+            body: "Cái tai nghe thấy trước khi mắt đọc nghĩa."
+          - label: "NHỊP"
+            title: "Chỗ ngắt của hơi thở"
+            body: "Nhịp là hơi thở của bài thơ, không phải dấu câu."
+
+      o2:
+        say: >-
+          Kiến thức nền về vần và nhịp trong thơ Việt Nam. Trước hết là vần. Vần là sự trùng
+          nhau hoặc gần nhau về âm ở vị trí cuối dòng hoặc giữa dòng. Có bốn loại vần các em cần
+          phân biệt. Vần chân: vần ở chữ cuối cùng của dòng thơ — loại phổ biến nhất. Vần lưng
+          hay vần yêu: vần ở giữa dòng, thường gặp trong thơ lục bát. Vần liền: hai dòng liền nhau
+          hiệp vần. Vần cách: các dòng không liền nhau hiệp vần, thường cách một dòng. Về mức độ
+          trùng khớp, có vần chính — trùng hoàn toàn cả âm đầu, âm đệm, âm chính và âm cuối, như
+          sông và hồng; và vần thông — chỉ trùng một phần, như anh và iếc trong hai dòng thơ
+          chúng ta đang xét. Trong thơ hiện đại, vần thông được dùng rất nhiều vì nó mềm hơn,
+          tự nhiên hơn. Bây giờ là nhịp. Nhịp là cách ngắt dòng thơ khi đọc, thường dựa trên số
+          chữ mỗi nhịp. Nhịp phổ biến của thơ năm chữ là hai trên ba hoặc ba trên hai. Nhịp hai
+          trên ba tạo cảm giác khoan thai, nhịp ba trên hai tạo cảm giác dồn dập. Các em cần nhớ
+          một điều quan trọng: nhịp không được đánh dấu bằng dấu câu. Nhịp là hơi thở của người
+          đọc, nên cùng một dòng thơ có thể ngắt khác nhau tùy cảm nhận. Điều giám khảo muốn
+          thấy là em biết cách ngắt thông thường nhất, và biết vì sao.
+        card:
+          display: "Bốn loại vần, hai kiểu nhịp"
+          lead: "Chân · lưng · liền · cách. Nhịp 2/3 khoan thai, 3/2 dồn dập."
+        beats:
+          - label: "VẦN CHÂN"
+            title: "Cuối dòng"
+            body: "Phổ biến nhất — sông xanh / tím biếc."
+          - label: "VẦN THÔNG"
+            title: "Trùng một phần"
+            body: "Mềm hơn vần chính — đặc trưng của thơ hiện đại."
+          - label: "NHỊP 2/3"
+            title: "Khoan thai"
+            body: "Mọc giữa / dòng sông xanh."
+          - label: "NHỊP 3/2"
+            title: "Dồn dập"
+            body: "Hót chi mà / vang trời."
+
+      o3:
+        say: >-
+          Đọc kỹ hai dòng thơ trong đề. Dòng thứ nhất: Mọc giữa dòng sông xanh. Dòng thứ hai:
+          một bông hoa tím biếc. Chúng ta bắt đầu với vần. Chữ cuối dòng một là xanh. Chữ cuối
+          dòng hai là biếc. Xanh có vần anh, gồm âm a, âm nh. Biếc có vần iêc, gồm âm iê và âm c.
+          Hai chữ này không trùng âm đầu trong vần: một bên là anh, một bên là iêc. Vậy chúng
+          không hiệp vần hoàn toàn. Nhưng khi đọc to lên, ta vẫn nghe một sự vang vọng — vì xanh
+          và biếc đều là âm đóng, đều có phần âm cuối cản hơi. Đó là vần thông, hay còn gọi là
+          vần hỗn hợp. Đây là cách gieo vần rất đặc trưng của thơ hiện đại: không theo khuôn âm
+          chính xác của Đường luật, mà theo cái nghe. Bây giờ là nhịp. Đọc dòng một tự nhiên:
+          Mọc giữa / dòng sông xanh. Hai chữ mọc giữa dính vào nhau thành một khối, ba chữ sau
+          chảy thành một dòng. Nhịp hai trên ba. Đọc dòng hai: một bông / hoa tím biếc. Cũng hai
+          trên ba. Nhịp này giữ cho hai dòng thơ đi song song, đều đặn, như hai bước chân đầu
+          tiên bước vào một khu vườn. Các em thử đọc ngược lại theo nhịp ba trên hai: mọc giữa
+          dòng / sông xanh. Nghe khác hẳn, phải không? Nó dứt khoát hơn, ít mềm hơn. Chính sự
+          khác biệt ấy chứng minh rằng nhịp mang nghĩa.
+        card:
+          display: "Xanh — biếc: vần thông"
+          lead: "Không trùng âm hoàn toàn, vang lên vì cùng là âm đóng. Nhịp 2/3 đều như bước chân."
+        beats:
+          - label: "VẦN"
+            title: "xanh — biếc"
+            body: "anh / iêc — vần thông, không phải vần chính."
+          - label: "NHỊP"
+            title: "2/3 + 2/3"
+            body: "Hai dòng đi song song như hai bước chân đầu tiên."
+          - label: "THỬ"
+            title: "Đọc 3/2"
+            body: "Nghe dứt khoát hơn, ít mềm hơn — nhịp mang nghĩa."
+
+      o4:
+        say: >-
+          Kỹ thuật làm bài. Câu hỏi về vần và nhịp là câu hỏi kỹ thuật, nên câu trả lời cũng phải
+          có cấu trúc kỹ thuật. Bước một: đọc to hai dòng thơ, đặt tay trước miệng để cảm được
+          chỗ hơi ra. Bước hai: khoanh tròn hai chữ cuối dòng, và đánh vần phần vần của chúng —
+          anh, iêc. So sánh và gọi tên loại vần. Bước ba: gõ nhẹ ngón tay xuống bàn theo từng
+          nhịp đọc tự nhiên, đếm xem mỗi nhịp có mấy chữ. Bước bốn: viết câu trả lời theo cấu
+          trúc hai phần rõ ràng — phần vần và phần nhịp. Một mẹo nhỏ: đừng bao giờ trả lời
+          chung chung là bài thơ có vần. Luôn nêu tên loại vần và chỉ ra đúng hai chữ hiệp vần.
+          Với nhịp cũng vậy, đừng nói bài thơ có nhịp hay; hãy nêu con số cụ thể hai trên ba.
+          Con số là bằng chứng, và bằng chứng là điểm. Ngoài ra, nếu em thấy hai dòng thơ này
+          ngắt nhịp không hoàn toàn giống nhau, hãy nói ra: dòng một có thể đọc hai trên ba,
+          dòng hai có thể đọc hai trên ba hoặc ba trên hai. Sự linh hoạt ấy cũng là một nhận xét
+          đáng giá, miễn là em chỉ ra được nó.
+        card:
+          display: "Đọc to – đánh vần – gõ nhịp – viết hai phần"
+          lead: "Nêu tên loại vần và con số nhịp. Con số là bằng chứng."
+        beats:
+          - label: "BƯỚC 1"
+            title: "Đọc to, cảm hơi ra"
+            body: "Đặt tay trước miệng để nghe chỗ ngắt."
+          - label: "BƯỚC 2"
+            title: "Đánh vần phần vần"
+            body: "anh / iêc → vần thông."
+          - label: "BƯỚC 3"
+            title: "Gõ nhịp, đếm chữ"
+            body: "2/3 cho cả hai dòng."
+          - label: "BƯỚC 4"
+            title: "Viết hai phần"
+            body: "Phần vần, phần nhịp — mỗi phần một câu."
+
+      o5:
+        say: >-
+          Workshop: bài làm mẫu. Các em nghe một bài làm hoàn chỉnh. Về cách gieo vần: hai dòng
+          thơ sử dụng vần chân — tức vần ở chữ cuối cùng của mỗi dòng. Chữ xanh ở cuối dòng một
+          và chữ biếc ở cuối dòng hai hiệp vần với nhau theo lối vần thông: tuy không trùng âm
+          hoàn toàn, hai chữ cùng thuộc nhóm âm đóng và tạo được sự vang vọng khi đọc lên. Về
+          cách ngắt nhịp: cả hai dòng đều được ngắt theo nhịp hai trên ba. Dòng Mọc giữa dòng
+          sông xanh ngắt sau hai chữ mọc giữa, dòng một bông hoa tím biếc ngắt sau hai chữ một
+          bông. Nhịp hai trên ba tạo cảm giác khoan thai, chậm rãi, phù hợp với hình ảnh một bông
+          hoa nhỏ đang mọc lên giữa dòng sông rộng. Các em thấy cấu trúc không? Bốn câu, chia
+          đều hai phần, mỗi phần có tên hiện tượng, dẫn chứng, và một câu nhận xét ngắn. Chú ý
+          câu cuối — nhịp hai trên ba tạo cảm giác khoan thai, phù hợp với hình ảnh bông hoa nhỏ.
+          Câu ấy không bắt buộc đối với mức Biết, nhưng nó nâng câu trả lời từ gọi tên lên lí
+          giải. Và chính những câu như thế làm nên khác biệt giữa một học sinh đủ điểm và một
+          học sinh giỏi.
+        card:
+          display: "Bốn câu, hai phần đều nhau"
+          lead: "Tên hiện tượng + dẫn chứng + một câu nhận xét nối nhịp với hình ảnh."
+        beats:
+          - label: "PHẦN VẦN"
+            title: "Vần chân, vần thông"
+            body: "xanh / biếc — cùng nhóm âm đóng, vang khi đọc."
+          - label: "PHẦN NHỊP"
+            title: "2/3 cả hai dòng"
+            body: "Mọc giữa | một bông — đều như bước chân."
+          - label: "CÂU CUỐI"
+            title: "Nhịp → hình ảnh"
+            body: "Khoan thai, phù hợp bông hoa nhỏ giữa sông rộng."
+
+      o6:
+        say: >-
+          Nhận xét của giám khảo cho câu này có ba điểm chấm. Điểm chấm một: em có gọi đúng loại
+          vần không? Nếu em nói vần chân, đó là đúng. Nếu em nói vần chính, giám khảo sẽ trừ, vì
+          anh và iêc không cùng vần. Nếu em nói vần thông, giám khảo ghi nhận là em biết phân
+          loại vần. Điểm chấm hai: em có chỉ ra đúng hai chữ không? Câu trả lời không có dẫn chứng
+          vẫn được điểm nhưng giám khảo ghi là thiếu chứng cứ. Điểm chấm ba: em có nêu con số nhịp
+          không? Học sinh thường viết câu thơ ngắt nhịp nhịp nhàng, một cụm từ vô nghĩa về mặt
+          kỹ thuật. Giám khảo chỉ chấp nhận con số. Bây giờ hãy xét một trường hợp thú vị: nhiều
+          học sinh đọc dòng một theo nhịp ba trên hai và dòng hai theo nhịp hai trên ba. Cách
+          đọc ấy sai hay đúng? Thực ra nó không sai, vì nhịp là hơi thở của người đọc. Nhưng
+          trong bài thi, giám khảo chấm theo cách ngắt phổ biến nhất. Vì vậy, nếu em chọn cách
+          ngắt khác, hãy giải thích ngay: theo cách đọc của em, nhịp là ba trên hai vì lí do này.
+          Giải thích rồi, em vẫn được điểm. Đây là nguyên tắc chung của môn Văn: câu trả lời mới
+          lạ không bị trừ điểm nếu có lí lẽ; câu trả lời lạ mà không có lí lẽ thì bị trừ.
+        card:
+          display: "Ba điểm chấm"
+          lead: "Tên loại vần · hai chữ dẫn chứng · con số nhịp. Câu mới lạ phải kèm lí lẽ."
+        beats:
+          - label: "CHẤM 1"
+            title: "Tên loại vần"
+            body: "Vần chân ✓ · vần chính ✗ · vần thông ✓."
+          - label: "CHẤM 2"
+            title: "Hai chữ dẫn chứng"
+            body: "Không có xanh / biếc = thiếu chứng cứ."
+          - label: "CHẤM 3"
+            title: "Con số nhịp"
+            body: "“Nhịp nhàng” không phải câu trả lời kỹ thuật."
+
+      o7:
+        say: >-
+          So sánh liên văn bản. Vần và nhịp trong Mùa xuân nho nhỏ thuộc về một truyền thống rất
+          dài. Trong bài Đồng chí của Chính Hữu — cũng ở Bài 2 — hai dòng mở đầu ngắt nhịp rất
+          lạ: Quê hương anh nước mặn đồng chua, Làng tôi nghèo đất cày lên sỏi đá. Mỗi dòng bảy
+          chữ nhưng được ngắt thành hai vế gần như đối nhau, tạo nhịp như câu tục ngữ. Đó là
+          mượn nhịp của ca dao để đưa vào thơ hiện đại. Trong Tây Tiến, Quang Dũng dùng nhịp bảy
+          chữ rất dồn dập, có khi bốn trên ba, có khi hai trên năm, tạo cảm giác đường núi gập
+          ghềnh. Trong Đây thôn Vĩ Dạ, Hàn Mặc Tử dùng nhịp nhiều khi chậm rãi, đều đặn, như một
+          giấc mơ lặp lại. Còn Mùa xuân nho nhỏ chọn nhịp hai trên ba rất ổn định ở khổ đầu, rồi
+          thay đổi linh hoạt về sau. Nếu các em xếp bốn bài cạnh nhau, các em sẽ thấy một quy
+          luật: nhà thơ chọn nhịp trước khi chọn vần, vì nhịp là sinh lý của cảm xúc còn vần là
+          trang điểm của âm thanh. Nhịp nói câu thơ đi nhanh hay chậm, nặng hay nhẹ. Vần chỉ nói
+          câu thơ có vang lên hay không. Nắm được điều này, khi phân tích bất kỳ bài thơ nào, em
+          hãy bắt đầu từ nhịp trước, vần sau.
+        card:
+          display: "Nhịp trước, vần sau"
+          lead: "Nhịp là sinh lý của cảm xúc; vần là trang điểm của âm thanh."
+        beats:
+          - label: "ĐỒNG CHÍ"
+            title: "Mượn nhịp ca dao"
+            body: "Bảy chữ ngắt hai vế — như tục ngữ."
+          - label: "TÂY TIẾN"
+            title: "Nhịp gập ghềnh"
+            body: "4/3, 2/5 — đường núi trong câu chữ."
+          - label: "VĨ DẠ"
+            title: "Nhịp của giấc mơ"
+            body: "Chậm, đều, lặp lại như mộng du."
+          - label: "MÙA XUÂN"
+            title: "2/3 ổn định"
+            body: "Rồi thay đổi linh hoạt ở các khổ sau."
+
+      o8:
+        say: >-
+          Bẫy nâng cao và các biến thể. Dạng câu hỏi này có thể hỏi: Phân tích tác dụng của cách
+          gieo vần. — biến thể này đã lên mức Hiểu, và câu trả lời phải nói vì sao vần ấy phù hợp
+          với cảm xúc. Hoặc: Chỉ ra sự độc đáo trong cách ngắt nhịp của tác giả. — biến thể này
+          yêu cầu em so sánh nhịp của dòng này với dòng khác trong bài. Bẫy thứ nhất: nhầm vần
+          với điệp âm. Điệp âm là lặp lại phụ âm đầu, như mọc — một — màu mè, còn vần là trùng
+          phần cuối của âm tiết. Bẫy thứ hai: nhầm nhịp với dấu câu. Nhịp không cần dấu câu; nhịp
+          là hơi thở. Bẫy thứ ba: đọc theo nhịp của bản dịch hoặc của một bài hát phổ thơ, rồi
+          tưởng đó là nhịp của tác giả. Bẫy thứ tư: trả lời chung chung là bài thơ giàu nhạc điệu
+          mà không chỉ ra bất kỳ con số hay cặp vần nào. Đây là lỗi phổ biến nhất vì nó nghe rất
+          văn chương mà không có thông tin. Với môn Ngữ văn, câu trả lời đúng luôn có thể được
+          kiểm chứng: chỉ ra được chữ, chỉ ra được dòng, chỉ ra được số. Nếu không kiểm chứng
+          được, đó là cảm nhận chung, không phải câu trả lời.
+        card:
+          display: "Kiểm chứng được mới là câu trả lời"
+          lead: "Vần ≠ điệp âm. Nhịp ≠ dấu câu. “Giàu nhạc điệu” không phải bằng chứng."
+        beats:
+          - label: "BẪY 1"
+            title: "Vần / điệp âm"
+            body: "Vần = phần cuối âm tiết. Điệp âm = phụ âm đầu."
+          - label: "BẪY 2"
+            title: "Nhịp / dấu câu"
+            body: "Nhịp là hơi thở, không phải chỗ có dấu."
+          - label: "BẪY 3"
+            title: "Nhịp của bản phổ nhạc"
+            body: "Không phải nhịp của tác giả."
+          - label: "BẪY 4"
+            title: "“Giàu nhạc điệu”"
+            body: "Không có chữ, dòng, số — không có điểm."
+
+      o9:
+        say: >-
+          Đề luyện tập tự viết. Bốn bài tập ngắn. Bài một: Tìm trong ba khổ thơ đầu của Mùa
+          xuân nho nhỏ ba cặp vần chân, và phân loại xem cặp nào là vần chính, cặp nào là vần
+          thông. Bài hai: Chọn một dòng thơ trong bài và đọc nó theo hai cách ngắt nhịp khác
+          nhau; viết một câu giải thích sự khác biệt về cảm xúc giữa hai cách đọc. Bài ba: Đọc
+          to toàn bộ khổ thơ thứ tư, đánh dấu chỗ ngắt hơi tự nhiên, rồi so sánh với cách ngắt
+          của khổ thơ đầu. Bài bốn: Tìm một bài thơ khác trong Bài 2 có cùng thể thơ năm chữ,
+          rồi so sánh cách gieo vần của hai bài. Bốn bài tập này đi theo bậc thang tư duy: nhận
+          diện, phân tích, so sánh, đánh giá. Đó cũng chính là bốn bậc mà đề thi sẽ hỏi em ở
+          các câu khác nhau. Làm xong bốn bài này, em đã đi trước một vòng quanh cả đề. Hãy dành
+          khoảng hai mươi phút, đừng vội. Kỹ năng nghe nhịp không thể học nhanh, nhưng một khi
+          đã có, nó theo em suốt những năm học văn còn lại.
+        card:
+          display: "Bốn bậc: nhận diện → phân tích → so sánh → đánh giá"
+          lead: "Hai mươi phút, bốn bài tập, một vòng quanh cả đề."
+        beats:
+          - label: "BÀI 1"
+            title: "Ba cặp vần"
+            body: "Chính hay thông? Phân loại từng cặp."
+          - label: "BÀI 2"
+            title: "Hai cách ngắt"
+            body: "Viết một câu về khác biệt cảm xúc."
+          - label: "BÀI 3"
+            title: "Khổ 4 so với khổ 1"
+            body: "Nhịp thay đổi thế nào khi cảm xúc chuyển?"
+          - label: "BÀI 4"
+            title: "So sánh liên bài"
+            body: "Cùng năm chữ, vần có giống nhau không?"
+
+      o10:
+        say: >-
+          Tổng kết câu hỏi số bốn. Hai dòng thơ, bốn thông tin: vần chân, vần thông, nhịp hai
+          trên ba, và một nhận xét về cảm giác khoan thai. Đó là câu trả lời đủ điểm. Nhưng điều
+          các em mang theo sau câu hỏi này lớn hơn nhiều: một phương pháp nghe. Đọc to trước,
+          đánh vần sau, đếm nhịp bằng tay, rồi mới viết. Phương pháp ấy áp dụng cho mọi bài thơ
+          trong chương trình, không chỉ bài này. Nó cũng thay đổi cách em đọc thơ ngoài giờ học:
+          thay vì lướt mắt qua chữ, em sẽ nghe thấy bài thơ đang đi nhanh hay chậm, đang buồn
+          hay vui, trước cả khi hiểu vì sao. Đó là món quà lớn nhất mà một bài học về vần nhịp
+          có thể trao cho người học. Hẹn gặp các em ở câu hỏi số năm, nơi chúng ta học cách gọi
+          tên một biện pháp tu từ — một kỹ năng mà chỉ cần nhớ đúng tên là đã có nửa điểm.
+        card:
+          display: "Một phương pháp nghe"
+          lead: "Đọc to → đánh vần → đếm nhịp → viết. Áp dụng được cho mọi bài thơ."
