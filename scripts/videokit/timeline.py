@@ -11,7 +11,8 @@ from dataclasses import dataclass, field
 
 from content import exam
 from content import narration_closing, narration_context, narration_intro
-from content import narration_deepdive, narration_poem, narration_q1_5, narration_q6_10, narration_writing
+from content import (narration_deepdive, narration_poem, narration_q1_5,
+                     narration_q6_10, narration_topics, narration_writing)
 
 SENT_SPLIT = re.compile(r"(?<=[.!?…])\s+")
 
@@ -99,8 +100,10 @@ def _section_frames() -> list[dict]:
             out.append({"section": {"id": "doc-hieu", "title": "Mười câu đọc hiểu", "kicker": "CHẶNG 4"},
                         "frame": {"kind": "answer", "qid": q["qid"], "answer": q["answer"]}})
     add_section({"id": "phan-viet", "kicker": "CHẶNG 5", "title": "Bài văn thuyết phục",
-                 "frames": [narration_writing.CHAPTER] + narration_writing.FRAMES
-                 + narration_writing.AFTER_ESSAY})
+                 "frames": [narration_writing.CHAPTER] + narration_writing.FRAMES})
+    add_section({"id": "phan-viet", "kicker": "CHẶNG 5", "title": "Bài văn thuyết phục",
+                 "frames": narration_topics.TOPIC_FRAMES
+                 + list(narration_writing.AFTER_ESSAY)})
     add_section(narration_closing.SECTION_PITFALLS)
     add_section(narration_closing.SECTION_CLOSING)
     return out
