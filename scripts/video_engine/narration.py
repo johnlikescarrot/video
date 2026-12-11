@@ -162,7 +162,6 @@ class Narrator:
                         self.voice = v
                         return ffprobe_duration(out), "edge"
                 self.mode = "gtts" if synth_gtts("Xin chào.", Path("/tmp/_g.mp3")) else "ambience"
-            os.environ["FILM_TTS_MODE"] = self.mode
             else:
                 for v in VOICE_PREFERENCE[1:]:
                     if synth_edge(text, out, v, self.rate):
