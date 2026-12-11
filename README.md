@@ -25,10 +25,10 @@ Bộ test `tests/test_content_coverage.py` **buộc** kịch bản phải chứa
 Đúng triết lý *HTML là nguồn truth* của [open-design](https://github.com/nexu-io/open-design) (HyperFrames: HTML+CSS → headless Chrome → FFmpeg):
 
 1. **Parser** (`scripts/video/script_parser.py`) — đọc `content/script/*.md`, chia scene ≤ 720 ký tự lời đọc.
-2. **TTS** (`tts_engine.py`) — edge-tts `vi-VN-HoaiMyNeural` (dự phòng `NamMinh`, `espeak-ng`), rate −12% cho giọng đọc chậm, rõ.
+2. **TTS** (`tts_engine.py`) — edge-tts `vi-VN-HoaiMyNeural` (dự phòng `NamMinh`, `espeak-ng`), rate −18% cho giọng đọc chậm, rõ.
 3. **Tự đảm bảo ≥ 95 phút** — nếu audio đo được < 95 phút, pipeline tự tính rate chậm hơn và TTS lại (tối đa 3 lần).
 4. **Slide** (`slide_renderer.py`) — HTML/CSS dark-gold 1920×1080, chụp bằng headless Chrome.
-5. **Encode** (`build_video.py`) — nối audio có đệm nghỉ 1,2 giây/scene, ghép ảnh theo duration (làm tròn frame 30 fps), mã hoá h264 CRF 18 + AAC 160k.
+5. **Encode** (`build_video.py`) — nối audio có đệm nghỉ 1,6 giây/scene, ghép ảnh theo duration (làm tròn frame 30 fps), mã hoá h264 CRF 18 + AAC 160k.
 6. **Kiểm tra cuối** — `ffprobe` bắt buộc duration ≥ 95 phút, nếu không build fail; report ghi `dist/report.json`.
 
 ## Tạo video
