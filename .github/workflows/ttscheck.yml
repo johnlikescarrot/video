@@ -1,0 +1,62 @@
+name: TTS check
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  tts:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install
+        run: python -m pip install --quiet edge-tts
+      - name: Try Vietnamese neural voices, dump the verdict as a base64 URL
+        run: |
+          python - <<'PY' > verdict.txt 2>&1
+          import asyncio, json, base64, time, traceback
+          res = {"when": time.strftime("%FT%TZ", time.gmtime())}
+          try:
+              import edge_tts
+              async def go():
+                  vs = await asyncio.wait_for(edge_tts.list_voices(), 25)
+                  vi = [v["ShortName"] for v in vs if v["Locale"].startswith("vi-")]
+                  comm = edge_tts.Communicate(
+                      "Xin chào các em học sinh lớp mười, đây là bản thử giọng đọc " * 3,
+                      "vi-VN-HoaiMyNeural", rate="+0%")
+                  audio = words = 0
+                  async for ch in comm.stream():
+                      if ch["type"] == "audio": audio += len(ch["data"])
+                      elif ch["type"] == "WordBoundary": words += 1
+                  return vi, audio, words
+              vi, audio, words = asyncio.run(asyncio.wait_for(go(), 90))
+              res.update(ok=audio > 4000, voices=vi, bytes=audio, words=words)
+          except Exception as exc:
+              res.update(ok=False, err=f"{type(exc).__name__}: {str(exc)[:300]}")
+          print("VERDICT_JSON=" + json.dumps(res, ensure_ascii=False))
+          uri = "odfacts://" + base64.urlsafe_b64encode(json.dumps(res).encode()).decode()
+          print(f"::notice title=TTS verdict::{uri}")
+          PY
+          cat verdict.txt
+          echo "--- mask as error to surface in the UI summary ---"
+          python - <<'PY'
+          import json, pathlib, base64, urllib.parse
+          line = [l for l in pathlib.Path("verdict.txt").read_text().splitlines()
+                  if l.startswith("VERDICT_JSON=")]
+          data = json.loads(line[0].split("=", 1)[1]) if line else {"ok": None}
+          print(f"### TTS verdict\n\n```json\n{json.dumps(data, ensure_ascii=False, indent=1)}\n```")
+          PY
+      - name: Publish verdict in the job summary
+        run: |
+          python - <<'PY' >> "$GITHUB_STEP_SUMMARY"
+          import pathlib
+          print("```")
+          print(pathlib.Path("verdict.txt").read_text()[:2000])
+          print("```")
+          PY
