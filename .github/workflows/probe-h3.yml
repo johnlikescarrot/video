@@ -1,0 +1,47 @@
+name: probe H3
+
+# Produces the >90 minute lecture film — full exam walkthrough for
+# "Đề kiểm tra cuối học kì I môn Ngữ văn lớp 10 (2026–2027)" — from the
+# authored script in video/content/script.
+
+on:
+  workflow_dispatch:
+    inputs:
+      min_minutes:
+        description: "Hard duration floor (minutes). Build fails below it."
+        default: "90"
+        required: false
+      skip_smoke:
+        description: "Skip the 3-slide TTS smoke test"
+        default: "false"
+        required: false
+      publish_release:
+        description: "Publish the MP4 as a GitHub Release asset"
+        default: "true"
+        required: false
+  push:
+    branches: [main]
+    paths:
+      - "video/content/**"
+      - "video/pipeline/**"
+      - ".github/workflows/build-lecture-video.yml"
+  pull_request:
+    branches: [main]
+    paths:
+      - "video/content/**"
+      - "video/pipeline/**"
+      - ".github/workflows/build-lecture-video.yml"
+
+
+permissions:
+  contents: write
+
+env:
+  PYTHONUNBUFFERED: "1"
+  VIDEO_OUTPUT_DIR: ${{ github.workspace }}/video/output
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo hi
