@@ -50,6 +50,7 @@ def ffprobe_duration(path: Path) -> float:
 
 # ------------------------------------------------------------------ backends
 def synth_edge(text: str, out: Path, voice: str = VOICE_PREFERENCE[0], rate: str = RATE) -> bool:
+    out = Path(out)
     try:
         import edge_tts
     except ImportError:
@@ -69,6 +70,7 @@ def synth_edge(text: str, out: Path, voice: str = VOICE_PREFERENCE[0], rate: str
 
 
 def synth_gtts(text: str, out: Path) -> bool:
+    out = Path(out)
     try:
         from gtts import gTTS
     except ImportError:
@@ -114,11 +116,14 @@ def write_wav_ambience(path: Path, seconds: float, seed: str, sr: int = 22050):
 
 # ------------------------------------------------------------------ public
 class Narrator:
+    """One object per build. The chosen backend is exported to the environment
+    so worker subprocesses (and a rebuilt Narrator) never re-probe the network."""
+
     def __init__(self, voice: str = VOICE_PREFERENCE[0], rate: str = RATE,
                  fallback_ambience: bool = True):
         self.voice = voice
         self.rate = rate
-        self.mode = "pending"
+        self.mode = os.environ.get("FILM_TTS_MODE", "pending")
         self.fallback_ambience = fallback_ambience
         self.fast_fail = True
 
@@ -138,10 +143,12 @@ class Narrator:
             self.mode = "ambience"
         tmp.unlink(missing_ok=True)
         self.fast_fail = fast_fail
+        os.environ["FILM_TTS_MODE"] = self.mode
         return self.mode
 
     def speak(self, text: str, out: Path, min_seconds: float = 2.0) -> tuple[float, str]:
         """Synthesise `text` to `out`; return (duration, engine_used)."""
+        out = Path(out)
         if self.mode == "pending":
             self.probe()
         if self.mode == "edge":
@@ -155,6 +162,7 @@ class Narrator:
                         self.voice = v
                         return ffprobe_duration(out), "edge"
                 self.mode = "gtts" if synth_gtts("Xin chào.", Path("/tmp/_g.mp3")) else "ambience"
+            os.environ["FILM_TTS_MODE"] = self.mode
             else:
                 for v in VOICE_PREFERENCE[1:]:
                     if synth_edge(text, out, v, self.rate):
@@ -163,10 +171,12 @@ class Narrator:
                 if synth_edge(text, out, VOICE_PREFERENCE[0], "-18%"):
                     return ffprobe_duration(out), "edge"
                 self.mode = "gtts" if synth_gtts("Xin chào.", Path("/tmp/_g.mp3")) else "ambience"
+            os.environ["FILM_TTS_MODE"] = self.mode
         if self.mode == "gtts":
             if synth_gtts(text, out):
                 return ffprobe_duration(out), "gtts"
             self.mode = "ambience"
+            os.environ["FILM_TTS_MODE"] = self.mode
         # ambience fallback: length scaled by syllable count so the film still
         # breathes at a readable pace for silent reading
         seconds = max(min_seconds, len(text) / 13.5)

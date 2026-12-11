@@ -51,7 +51,12 @@ jobs:
       - name: Unit tests (exam blueprint)
         run: python -m unittest discover -s tests -v 2>&1 || python -m pytest -q tests
       - name: Build the timeline
-        run: python scripts/build_film.py --timeline dist/timeline.json --cache .cache/audio --target 130
+        env:
+          FILM_TTS_MODE: ${{ vars.FILM_TTS_MODE || 'pending' }}
+        run: |
+          python scripts/build_film.py --timeline dist/timeline.json --cache .cache/audio --target 130
+          # the plan step must never be the long pole: cap TTS attempts
+          test -s dist/timeline.json
       - name: Upload timeline
         uses: actions/upload-artifact@v4
         with:
