@@ -513,6 +513,18 @@ def render_table(scene: dict, cache: dict) -> Image.Image:
     rule(d, X0, y, X1, (*RUBRIC, 110), s(2))
     y += s(12)
 
+    # auto-fit: shrink rows (and type) until the table clears the footnote band
+    foot = scene.get("foot")
+    bottom = s(1000) if foot else s(1030)
+    if rows:
+        avail = bottom - y
+        if len(rows) * row_h > avail:
+            row_h = avail / len(rows)
+    size = scene.get("size", 24)
+    if row_h < s(74):
+        size = max(18, int(size * (row_h / s(78)) ** 0.35))
+    line_h = max(s(22), min(s(34), row_h * 0.44))
+
     for ri, row in enumerate(rows):
         if ri % 2 == 0:
             d.rectangle((X0, y - s(8), X1, y + row_h - s(12)), fill=(*PAPER_LOW, 95))
@@ -520,13 +532,12 @@ def render_table(scene: dict, cache: dict) -> Image.Image:
         for ci, cell in enumerate(row):
             bold = ci == 0
             draw_rich(d, parse_rich(cell), (rx + s(14), y + s(8)),
-                      "sans_bold" if bold else "sans", scene.get("size", 24),
-                      widths[ci] - s(24), INK if bold else INK_SOFT, line_h=s(34))
+                      "sans_bold" if bold else "sans", size,
+                      widths[ci] - s(24), INK if bold else INK_SOFT, line_h=line_h)
             rx += widths[ci]
         y += row_h
-    if scene.get("foot"):
-        d.text((X0, min(y + s(26), s(960))), scene["foot"], font=face("sans", s(20)),
-               fill=MUTED)
+    if foot:
+        d.text((X0, min(y + s(22), s(1000))), foot, font=face("sans", s(20)), fill=MUTED)
     return canvas
 
 
