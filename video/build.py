@@ -88,22 +88,34 @@ def build_segment(seg_no, engine="auto", only_blocks=None):
     }
     with open(os.path.join(seg_dir, "blocks.json"), "w", encoding="utf-8") as fh:
         json.dump(meta, fh, ensure_ascii=False, indent=1)
-    # narration track: [audio + silence] per block
+    # narration track: normalize every block to uniform pcm wav, then concat
+    import ffutil
     concat_list = os.path.join(seg_dir, "concat.txt")
     sil_i = 0
+    norm_files = []
     with open(concat_list, "w", encoding="utf-8") as fh:
         for e in timeline:
             aud = os.path.join(seg_dir, e["audio"])
-            fh.write(f"file '{aud}'\n")
+            norm = os.path.splitext(aud)[0] + ".norm.wav"
+            subprocess.run([ffutil.ffmpeg_exe(), "-y", "-v", "error", "-i", aud,
+                            "-ar", "44100", "-ac", "1", "-c:a", "pcm_s16le", norm],
+                           check=True)
+            fh.write(f"file '{norm}'\n")
+            norm_files.append(norm)
             if e["pause"] > 0.01:
                 sil = os.path.join(seg_dir, f"sil_{sil_i:03d}.wav")
                 write_silence(sil, e["pause"])
                 fh.write(f"file '{sil}'\n")
                 sil_i += 1
     narration = os.path.join(seg_dir, "narration.wav")
-    import ffutil
     subprocess.run([ffutil.ffmpeg_exe(), "-y", "-v", "error", "-f", "concat", "-safe", "0",
-                    "-i", concat_list, "-ar", "44100", "-ac", "1", narration], check=True)
+                    "-i", concat_list, "-ar", "44100", "-ac", "1",
+                    "-c:a", "pcm_s16le", narration], check=True)
+    # verify narration length matches the timeline (guard against dropped segments)
+    ndur = tts.measure_seconds(narration)
+    if abs(ndur - t) > 2.5:
+        raise RuntimeError(f"narration.wav is {ndur:.2f}s but timeline expects {t:.2f}s "
+                           f"— concat dropped audio; refusing to render")
     print(f"[build] seg{seg_no} '{name}': {len(timeline)} blocks, "
           f"{t/60:.1f} min, engines={engines_used}")
     return meta

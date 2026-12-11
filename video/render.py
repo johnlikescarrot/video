@@ -35,13 +35,15 @@ def render_segment(seg_no, fps=25, out_path=None, limit_frames=None):
     narration = os.path.join(seg_dir, "narration.wav")
 
     import ffutil
+    total_s = n_frames / fps
     cmd = [ffutil.ffmpeg_exe(), "-y", "-v", "error",
            "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}", "-r", str(fps), "-i", "-",
            "-i", narration,
            "-c:v", "libx264", "-preset", "medium", "-crf", "22", "-tune", "stillimage",
-           "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "160k",
-           "-movflags", "+faststart", "-shortest", out_path]
-    proc = subprocess.Popen(cmd, stdin=subprocess.PIPE)
+           "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "160k", "-af", "apad",
+           "-t", f"{total_s:.3f}", "-movflags", "+faststart", out_path]
+    err_log = out_path + ".ffmpeg.log"
+    proc = subprocess.Popen(cmd, stdin=subprocess.PIPE, stderr=open(err_log, "wb"))
 
     scene = None
     cur_idx = None
@@ -66,14 +68,19 @@ def render_segment(seg_no, fps=25, out_path=None, limit_frames=None):
         local_t = t - b["start"]
         progress = (b["idx"] + min(1.0, local_t / b["dur"] if b["dur"] else 1)) / n
         frame = scene.compose(local_t, progress=progress, footer=True)
-        proc.stdin.write(frame.tobytes())
+        try:
+            proc.stdin.write(frame.tobytes())
+        except BrokenPipeError:
+            tail = open(err_log, "rb").read()[-2000:] if os.path.exists(err_log) else b""
+            raise RuntimeError(f"ffmpeg pipe broke at frame {i}: {tail!r}")
         if i % 500 == 0:
             print(f"[render] seg{seg_no} frame {i}/{n_frames} ({t/60:.1f}/{total/60:.1f} min)",
                   flush=True)
     proc.stdin.close()
     ret = proc.wait()
     if ret != 0:
-        raise RuntimeError(f"ffmpeg exited {ret}")
+        tail = open(err_log, "rb").read()[-2000:] if os.path.exists(err_log) else b""
+        raise RuntimeError(f"ffmpeg exited {ret}: {tail!r}")
     print(f"[render] seg{seg_no} done → {out_path}")
     return out_path
 
