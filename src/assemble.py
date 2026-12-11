@@ -14,7 +14,12 @@ from typing import Any, Mapping, Sequence
 
 LOG = logging.getLogger("assemble")
 
-FFMPEG = shutil.which("ffmpeg") or "ffmpeg"
+FFMPEG = (
+    shutil.which("ffmpeg")
+    or shutil.which("/usr/bin/ffmpeg")
+    or shutil.which("/usr/local/bin/ffmpeg")
+    or "ffmpeg"
+)
 
 FPS = 25
 CRF = 18

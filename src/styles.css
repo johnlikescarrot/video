@@ -310,8 +310,8 @@ h3 {
 .bullets li {
   position: relative;
   padding-left: 42px;
-  font-size: 31px;
-  line-height: 1.48;
+  font-size: 30px;
+  line-height: 1.44;
   color: #dfe6f1;
 }
 
@@ -333,8 +333,8 @@ h3 {
 .bullets.compact li { font-size: 28px; line-height: 1.42; }
 
 .callout {
-  margin-top: 28px;
-  padding: 22px 28px;
+  margin-top: 20px;
+  padding: 18px 24px;
   border: 1px solid rgba(111, 211, 199, 0.28);
   border-left: 5px solid var(--teal);
   border-radius: 4px 14px 14px 4px;
@@ -351,8 +351,8 @@ h3 {
 }
 
 .callout p {
-  font-size: 25px;
-  line-height: 1.45;
+  font-size: 23px;
+  line-height: 1.4;
   color: #dbe6f2;
 }
 
