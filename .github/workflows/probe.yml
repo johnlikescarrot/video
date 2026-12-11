@@ -3,26 +3,43 @@ on:
   workflow_dispatch:
   push:
     branches: ['arena/**']
+env:
+  GH_LOG: https://github.com/johnlikescarrot/video/commit/PENDING
 jobs:
   probe:
     runs-on: ubuntu-24.04
-    timeout-minutes: 20
+    timeout-minutes: 30
     steps:
       - uses: actions/checkout@v4
       - name: env
         run: |
           nproc; free -g | head -2; python3 -V; ffmpeg -version | head -1
+          echo "disk"; df -h / | tail -1
+      - name: install
+        run: python3 -m pip install --quiet edge-tts pillow
       - name: tts probe
+        continue-on-error: true
         run: |
-          python3 -m pip install --quiet edge-tts
           python3 - <<'PY'
           import asyncio, edge_tts
           async def main():
-              vs = await edge_tts.list_voices()
-              vi = [v["ShortName"] for v in vs if v["Locale"].startswith("vi-")]
-              print("VI voices:", vi)
-              t = edge_tts.Communicate("Xin chào, đây là bản thử nghiệm giọng đọc tiếng Việt cho video bài giảng Ngữ văn lớp mười.", vi[0], rate="-10%")
+              try:
+                  vs = await edge_tts.list_voices()
+                  print("VI voices:", [v["ShortName"] for v in vs if v["Locale"].startswith("vi-")])
+              except Exception as e:
+                  print("VOICES FAILED:", type(e).__name__, e)
+                  return
+              t = edge_tts.Communicate("Xin chào, đây là bản thử nghiệm giọng đọc tiếng Việt cho video bài giảng Ngữ văn lớp mười, năm học hai nghìn không trăm hai mươi sáu đến hai nghìn không trăm hai mươi bảy.", "vi-VN-HoaiMyNeural", rate="-10%")
               await t.save("probe.mp3")
           asyncio.run(main())
           PY
-          ffprobe -v error -show_entries format=duration -of default=nw=1:nk=1 probe.mp3
+          ffprobe -v error -show_entries format=duration -of default=nw=1:nk=1 probe.mp3 || true
+      - name: gtts probe
+        continue-on-error: true
+        run: |
+          python3 -m pip install --quiet gTTS
+          python3 -c "from gtts import gTTS; gTTS('Xin chào các em học sinh lớp mười, chúng ta cùng ôn tập Ngữ văn cuối học kì một.','vi').save('probe2.mp3'); print('gtts ok')"
+          ffprobe -v error -show_entries format=duration -of default=nw=1:nk=1 probe2.mp3 || true
+      - name: fonts
+        continue-on-error: true
+        run: fc-list :lang=vi | head -5
