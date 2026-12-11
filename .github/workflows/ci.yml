@@ -1,0 +1,44 @@
+name: CI (blueprint + engine)
+
+on:
+  push:
+    branches: [main, "arena/**"]
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    name: Unit tests
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install renderer deps
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq ffmpeg
+          python -m pip install --quiet Pillow
+      - name: Blueprint + engine tests
+        run: python -m unittest discover -s tests -v
+      - name: Plan (estimated durations, no network)
+        run: python scripts/build_film.py --timeline dist/timeline.json --no-tts --target 130
+      - name: Render smoke frame
+        run: |
+          python - <<'PY'
+          import sys; sys.path.insert(0, "scripts"); sys.path.insert(0, ".")
+          import build_film
+          from video_engine import render as R
+          from video_engine.compose import compose_base
+          film = build_film.build_film()
+          for scene in (film.scenes[0], film.scenes[len(film.scenes)//2], film.scenes[-1]):
+              img = compose_base(scene, R.build_env(film, scene, 0))
+              assert img.size == (1920, 1080), img.size
+              print("rendered", scene.id)
+          PY
