@@ -81,9 +81,27 @@ def render_frames(film, out_dir: Path, preview: float = 0.0, log=print) -> list[
 
 
 # ------------------------------------------------------------------ segments
-def _segment_cmd(img: str, dur: float, out: str, zoom: float = 0.012):
+def _segment_cmd(img: str, dur: float, out: str, zoom: float = 0.012,
+                 long_hold: float = 120.0):
+    """Encode one scene.
+
+    Short scenes get a slow Ken Burns zoom (alive, still cheap to encode).
+    Long holds — the poem reading and the timed sitting — are encoded as
+    streamed stills: a 30-minute zoom would cost minutes of CPU per block and
+    produce a pointless amount of motion in an exam hall.
+    """
+    if dur >= long_hold:
+        fps = FPS
+        return ["ffmpeg", "-hide_banner", "-loglevel", "error", "-y",
+                "-loop", "1", "-framerate", str(fps), "-i", img,
+                "-t", f"{dur:.3f}", "-c:v", "libx264", "-preset", "ultrafast",
+                "-crf", "27", "-pix_fmt", "yuv420p", "-g", str(fps * 2),
+                "-sc_threshold", "0", "-r", str(fps), "-threads", "2", out]
+    if dur > 45:
+        # long-ish blocks: slow the zoom down so the move never feels like a
+        # slideshow, and keep the 2-frame GOP for cheap seeking
+        zoom = 0.008
     frames = max(1, int(round(dur * FPS)))
-    # Ken Burns: zoom in by `zoom` over the segment, centred
     vf = (
         f"scale={T.W * 2}:{T.H * 2}:flags=lanczos,"
         f"zoompan=z='1+{zoom}*on/{frames}':x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)':"

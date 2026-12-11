@@ -102,13 +102,13 @@ jobs:
         run: |
           python scripts/build_film.py --timeline dist/timeline.json \
             --manifest dist/narration-manifest.json \
-            --cache .cache/audio --target 130
+            --cache audio-cache --target 130
       - name: Upload narration
         uses: actions/upload-artifact@v4
         with:
           name: narration
           path: |
-            .cache/audio/*.mp3
+            audio-cache/*.mp3
             dist/narration-manifest.json
             dist/timeline.json
           if-no-files-found: warn
@@ -138,7 +138,7 @@ jobs:
       - name: Render frames, segments and mux
         run: |
           python scripts/build_film.py --render --manifest dist/narration-manifest.json \
-            --cache .cache/audio --out dist/ngu-van-10-2026-2027.mp4
+            --cache audio-cache --out dist/ngu-van-10-2026-2027.mp4
       - name: Report duration
         run: ffprobe -v error -show_entries format=duration,size -of default=nw=1 dist/ngu-van-10-2026-2027.mp4
       - uses: actions/upload-artifact@v4
@@ -178,7 +178,7 @@ jobs:
         run: |
           python scripts/build_film.py --render \
             --preview "${{ inputs.preview_seconds || 180 }}" \
-            --out dist/preview.mp4 --cache .cache/audio
+            --out dist/preview.mp4 --cache audio-cache
       - uses: actions/upload-artifact@v4
         with:
           name: film-preview
