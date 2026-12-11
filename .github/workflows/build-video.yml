@@ -18,6 +18,7 @@ on:
 
 permissions:
   contents: read
+  pull-requests: write
 
 concurrency:
   group: build-video-${{ github.ref }}
@@ -67,11 +68,20 @@ jobs:
       - name: Smoke test FFmpeg
         run: ffmpeg -version | head -1
 
+      - name: Validate content model
+        run: |
+          python -c "import sys; sys.path.insert(0, 'src'); from build import load_content; m, s, sl = load_content(); print(f'content OK: {len(sl)} slides, {len(s)} sections')"
+
+      - name: Render check
+        run: |
+          python src/build.py --check --max-slides 2 --no-strict
+
       - name: Build video
         env:
           MAX_SLIDES_ARG: ${{ inputs.max_slides }}
         run: |
           set -euo pipefail
+          mkdir -p build
           args=(--voice-model models/vi_VN-vais1000-medium.onnx
                 --voice-config models/vi_VN-vais1000-medium.onnx.json
                 --length-scale "$LENGTH_SCALE"
@@ -79,7 +89,14 @@ jobs:
           if [ "${MAX_SLIDES_ARG:-0}" != "0" ]; then
             args+=(--max-slides "${MAX_SLIDES_ARG}")
           fi
-          python src/build.py "${args[@]}"
+          python src/build.py "${args[@]}" 2>&1 | tee build/build.log
+
+      - name: Report build failure
+        if: failure()
+        run: |
+          if [ -f build/build.log ]; then
+            gh pr comment 5 --body-file build/build.log --edit-last 2>/dev/null || true
+          fi
 
       - name: Upload video package
         uses: actions/upload-artifact@v4
