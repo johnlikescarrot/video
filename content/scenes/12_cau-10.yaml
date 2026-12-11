@@ -66,8 +66,8 @@ blocks:
     lead: 'Rút ra bài học có ý nghĩa cá nhân: 0,4 điểm. Liên hệ đúng tác phẩm trong Bài 2 và chỉ ra điểm gần gũi: 0,3 điểm. Bày tỏ quan điểm cá nhân có lí lẽ, dẫn chứng: 0,3 điểm. Kết hợp hiệu quả các yếu
       tố biể'
 - say: 'Những chỗ học sinh mất điểm ở câu 10 — hãy nhận diện trước khi tự mắc phải: Lỗi thứ 1: Liên hệ với một bài thơ không nằm trong Bài 2 — đề giới hạn rõ phạm vi liên hệ. Lỗi thứ 2: Bày tỏ quan điểm
-    cá nhân bằng cách kể lại cảm xúc mà không có lí lẽ, không có dẫn chứng. Lỗi thứ 3: Viết quá dài nhưng thiếu ý kiến độc lập — câu Vận dụng chấm vào chất lượng lập luận, không vào độ dài. Bản thân người
-    giỏi không phải người không mắc lỗi, mà là người mắc lỗi rất nhanh rồi sửa còn nhanh hơn.'
+    cá nhân bằng cách kể lại cảm xúc mà không có lí lẽ, không có dẫn chứng. Lỗi thứ 3: Viết quá dài nhưng thiếu ý kiến độc lập — câu Vận dụng chấm vào chất lượng lập luận, không vào độ dài. Giỏi không phải
+    là không mắc lỗi, mà là biết mình vừa mắc lỗi trước khi hết giờ.'
   card:
     kicker: CÂU 10 · 06 · LỖI
     display: Sổ tay lỗi

@@ -55,7 +55,7 @@ blocks:
     display: Thang điểm
     lead: 'Xác định đúng cách gieo vần: 0,25 điểm. Xác định đúng cách ngắt nhịp: 0,25 điểm.'
 - say: 'Những chỗ học sinh mất điểm ở câu 4 — hãy nhận diện trước khi tự mắc phải: Lỗi thứ 1: Gọi đây là vần chính (vần trùng hoàn toàn) — “anh” và “iếc” không cùng âm, chỉ là vần thông. Lỗi thứ 2: Ngắt
-    nhịp 3/2 và định nghĩa sai — hãy đọc to để nghe hơi thở tự nhiên của câu thơ. Bản thân người giỏi không phải người không mắc lỗi, mà là người mắc lỗi rất nhanh rồi sửa còn nhanh hơn.'
+    nhịp 3/2 và định nghĩa sai — hãy đọc to để nghe hơi thở tự nhiên của câu thơ. Giỏi không phải là không mắc lỗi, mà là biết mình vừa mắc lỗi trước khi hết giờ.'
   card:
     kicker: CÂU 4 · 06 · LỖI
     display: Sổ tay lỗi

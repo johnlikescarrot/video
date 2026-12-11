@@ -60,8 +60,8 @@ blocks:
     display: Thang điểm
     lead: 'Phân tích được giá trị của hình ảnh “giọt long lanh” (ẩn dụ chuyển đổi cảm giác): 0,25 điểm. Phân tích được động từ “hứng” (nâng niu, đón nhận sự sống): 0,25 điểm.'
 - say: 'Những chỗ học sinh mất điểm ở câu 7 — hãy nhận diện trước khi tự mắc phải: Lỗi thứ 1: Chỉ nói “đẹp” mà không gọi tên biện pháp — mất phần lớn điểm của câu Hiểu. Lỗi thứ 2: Bỏ qua động từ “hứng”,
-    chỉ phân tích “giọt long lanh” — đề hỏi cả hai. Lỗi thứ 3: Sa vào kể lại nội dung khổ thơ thay vì phân tích giá trị thẩm mĩ. Bản thân người giỏi không phải người không mắc lỗi, mà là người mắc lỗi rất
-    nhanh rồi sửa còn nhanh hơn.'
+    chỉ phân tích “giọt long lanh” — đề hỏi cả hai. Lỗi thứ 3: Sa vào kể lại nội dung khổ thơ thay vì phân tích giá trị thẩm mĩ. Giỏi không phải là không mắc lỗi, mà là biết mình vừa mắc lỗi trước khi hết
+    giờ.'
   card:
     kicker: CÂU 7 · 06 · LỖI
     display: Sổ tay lỗi

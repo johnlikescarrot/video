@@ -54,7 +54,7 @@ blocks:
     display: Thang điểm
     lead: 'Nêu đúng thể thơ năm chữ: 0,5 điểm. Nêu năm chữ mà không giải thích vẫn đạt điểm tối đa; nêu sai thể thơ: 0 điểm.'
 - say: 'Những chỗ học sinh mất điểm ở câu 1 — hãy nhận diện trước khi tự mắc phải: Lỗi thứ 1: Thấy sáu dòng mỗi khổ liền gọi là thơ lục bát — lục bát là câu sáu, câu tám. Lỗi thứ 2: Thấy có vần liền gọi
-    là thơ Đường luật — Đường luật là bảy chữ, tám câu, bố cục đề-thực-luận-kết. Bản thân người giỏi không phải người không mắc lỗi, mà là người mắc lỗi rất nhanh rồi sửa còn nhanh hơn.'
+    là thơ Đường luật — Đường luật là bảy chữ, tám câu, bố cục đề-thực-luận-kết. Giỏi không phải là không mắc lỗi, mà là biết mình vừa mắc lỗi trước khi hết giờ.'
   card:
     kicker: CÂU 1 · 06 · LỖI
     display: Sổ tay lỗi

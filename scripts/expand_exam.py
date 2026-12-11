@@ -156,7 +156,7 @@ TRAP_OPEN = [
 ]
 TRAP_CLOSE = [
     "Ghi lại ba lỗi này vào sổ tay lỗi; trước hôm thi, đọc sổ tay là đủ.",
-    "Bản thân người giỏi không phải người không mắc lỗi, mà là người mắc lỗi rất nhanh rồi sửa còn nhanh hơn.",
+    "Giỏi không phải là không mắc lỗi, mà là biết mình vừa mắc lỗi trước khi hết giờ.",
     "Sửa những lỗi này một lần trên giấy sẽ tiết kiệm cho em một lần mất điểm trong phòng thi.",
 ]
 
