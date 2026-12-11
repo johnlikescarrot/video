@@ -20,6 +20,8 @@ import sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import build_scenes as bs  # noqa: E402
 
+ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), ".."))
+
 MIN_WORDS_PER_BLOCK = 45
 MIN_DEEP_ORBITS = 10
 MAX_REPEAT_RATIO = 0.12
@@ -33,9 +35,24 @@ def sentences(text: str) -> list[str]:
     return [p.strip() for p in parts if len(p.strip()) > 25]
 
 
+def check_chapter_matrix() -> list:
+    """The CI matrix is dynamic now, but a plan with more chapters than the
+    workflow expects still means somebody changed the split and did not look."""
+    import assemble as a
+
+    plan_path = os.path.join(ROOT, ".cache", "plan.json")
+    if not os.path.exists(plan_path):
+        return []
+    plan = json.load(open(plan_path, encoding="utf-8"))
+    blocks = plan["blocks"] if isinstance(plan, dict) else plan
+    n = len(a.chapter_index(blocks))
+    return [f"matrix-drift: {n} chapters (workflow matrix is dynamic; expected 10-24)"] \
+        if n > 24 else []
+
+
 def main() -> int:
     plan = bs.build_plan()
-    errors, warns = [], []
+    errors, warns = check_chapter_matrix(), []
 
     # 1 — block length
     short = [(p["scene"], p["index"], p["words"]) for p in plan

@@ -205,7 +205,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        chapter: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+        chapter: ${{ fromJson(needs.plan.outputs.chapters) }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
