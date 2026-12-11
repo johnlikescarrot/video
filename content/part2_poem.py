@@ -10,7 +10,7 @@ CHAPTERS.append(("BỐI CẢNH", "02 · Bối cảnh & tác giả", [
           "Muốn hiểu Mùa xuân chín, các em cần biết ba thứ: một là phong trào Thơ mới đang làm gì vào năm một chín ba hai đến một chín bốn lăm; "
           "hai là Hàn Mặc Tử đứng ở đâu trong phong trào ấy; ba là bài thơ này ra đời trong hoàn cảnh nào. "
           "Chỉ mất mười phút cho phần này, nhưng nó sẽ giúp các em trả lời tốt hơn câu hỏi cảm hứng và câu hỏi liên hệ ở phần sau.",
-          section_no="II", kicker="PHẦN HAI · ĐỌC HIỂU",
+          section_no="II", kicker="PHẦN II · ĐỌC HIỂU",
           title="BỐI CẢNH RA ĐỜI",
           subtitle="Thơ mới 1932–1945 · Hàn Mặc Tử · tập Nắng xuân (1937)",
           body="Đặt bài thơ vào đúng thời đại và đúng con người, mọi hình ảnh sẽ sáng nghĩa hơn.",
@@ -127,7 +127,7 @@ STANZAS = [
 ]
 
 for title, lines, narration, kicker, blocks in STANZAS:
-    CHAPTERS.append(("ĐỌC TỪNG KHỔ", "02 · Đọc từng khổ", [
+    CHAPTERS.append(("ĐỌC TỪNG KHỔ", "02 · " + title.replace(" · ", " — ").title(), [
         scene("recitation", narration, kicker="ĐỌC · " + title.split(" · ")[0],
               lines=lines, active=0, numbered=True),
         scene("numbered", narration, kicker="PHÂN TÍCH · " + kicker, blocks=blocks),
@@ -140,7 +140,7 @@ CHAPTERS.append(("NGHỆ THUẬT", "02 · Tay nghề của bài thơ", [
           "Bài thơ hay ở đâu, và tại sao hay? Chúng ta sẽ đi qua năm phương diện: thể thơ và nhịp điệu, hệ thống hình ảnh, "
           "cách dùng từ loại, biện pháp tu từ, và cấu trúc cảm xúc của toàn bài. "
           "Đây là những kiến thức sẽ dùng lại ở câu ba, câu bốn và câu năm của đề.",
-          section_no="II", kicker="PHẦN HAI · NGHỆ THUẬT",
+          section_no="II", kicker="PHẦN II · NGHỆ THUẬT",
           title="TAY NGHỀ CỦA BÀI THƠ",
           subtitle="Nhịp · Hình ảnh · Từ loại · Tu từ · Cấu trúc cảm xúc",
           body="Nhìn bài thơ như một người thợ nhìn sản phẩm: mỗi chi tiết đều có lí do tồn tại.",

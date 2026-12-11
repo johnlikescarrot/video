@@ -118,56 +118,6 @@ def _exam_anatomy():
     ])
 
 
-def official_questions():
-    """The verbatim exam questions with their full teaching sequence."""
-    out = []
-    for i, q in enumerate(exam.QUESTIONS):
-        n = i + 1
-        out.append(scene("question",
-            f"Đây là câu hỏi chính thức số {n} của đề. Đề hỏi: {q['text']} "
-            "Hãy tạm dừng video, tự viết câu trả lời của các em ra giấy trong khoảng hai phút, rồi bật lại để so sánh với hướng dẫn.",
-            label=q["num"], num=q["num"], text=q["text"], tag=q["tag"],
-            points=q["points"], dots=(6, n), kicker=f"PHẦN I · ĐỌC HIỂU · CÂU {n}"))
-        out.append(scene("numbered",
-            f"Hướng dẫn chấm cho {q['num'].lower()}. " + " ".join(q["key_points"]) +
-            " Khi viết, các em nên triển khai đúng thứ tự các ý này, mỗi ý một đến hai câu, và luôn gắn với ngữ liệu của bài thơ.",
-            label="Hướng dẫn chấm", layout="numbered",
-            kicker="HƯỚNG DẪN CHẤM · " + q["points"].upper(),
-            blocks=[{"label": f"{j+1:02d}", "text": kp} for j, kp in enumerate(q["key_points"])]))
-        out.append(scene("grid",
-            f"Bây giờ chúng ta phân tích sâu {q['num'].lower()}. " +
-            " ".join(f"{a} {b}" for a, b in q["analysis"]) +
-            " Các em chú ý: phần phân tích này không cần chép vào bài, nhưng nó là nền để các em viết câu trả lời có chiều sâu, "
-            "đặc biệt khi cô giáo chấm theo hướng mở.",
-            label="Phân tích chi tiết", layout="grid", cols=2,
-            cells=[{"label": "Luận điểm", "text": a, "color": "#D9A441"} for a, b in q["analysis"]] +
-                  [{"label": "Lí giải", "text": b, "color": "#7FB069"} for a, b in q["analysis"]][:2],
-            kicker="PHÂN TÍCH SÂU · " + q["num"].upper()))
-        out.append(scene("advice",
-            "Với câu hỏi này, có một số lỗi rất dễ mắc. " + q["traps"] + " "
-            "Cách phòng tránh: trước khi viết, các em gạch chân từ khoá trong đề, xác định đề hỏi gì, và sau khi viết, đọc lại để chắc rằng câu trả lời có đủ dẫn chứng. "
-            "Hãy nhớ: một câu trả lời tốt là câu trả lời trả lời đúng câu hỏi, không phải câu trả lời dài nhất.",
-            label="Lỗi thường gặp", layout="advice",
-            kicker="LỖI THƯỜNG GẶP · " + q["num"].upper(),
-            headline="Đọc kỹ đề trước khi viết hai phút.",
-            body=q["traps"] + " Liên hệ mở rộng: " + q["compare"]))
-        out.append(scene("grid",
-            f"Luyện tập nào. Mình sẽ đọc năm câu hỏi nhanh, các em tự trả lời trong đầu trước khi nghe đáp án. " +
-            " ".join(f"{qq} … {aa}" for qq, aa in q["quiz"]) +
-            " Nếu các em trả lời đúng từ bốn câu trở lên, phần này đã ổn. Nếu sai nhiều, hãy quay lại phần hướng dẫn chấm một lần nữa.",
-            label="Luyện tập", layout="grid", cols=2,
-            cells=[{"label": f"Hỏi {j+1}", "text": qq, "color": "#C9A227"} for j, (qq, aa) in enumerate(q["quiz"])],
-            kicker="LUYỆN TẬP · " + q["num"].upper()))
-        out.append(scene("advice",
-            f"Đây là đáp án tham khảo cho {q['num'].lower()}, viết theo kiểu bài thi. {q['answer']} "
-            "Các em không cần chép nguyên văn; hãy học cách diễn đạt, cách nêu dẫn chứng, và cách kết câu. "
-            "Sau khi nghe, hãy viết lại câu trả lời bằng lời của mình trong thời gian đề cho phép.",
-            label="Đáp án tham khảo", layout="advice", kicker="ĐÁP ÁN THAM KHẢO",
-            headline=q["num"] + " · " + q["tag"] + " · " + q["points"],
-            body=q["answer"]))
-    return out
-
-
 def build():
     chapters = [_opening(), _exam_anatomy()]
     from . import part2_poem

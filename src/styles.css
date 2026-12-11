@@ -301,17 +301,17 @@ h3 {
 .bullets {
   list-style: none;
   padding: 0;
-  margin-top: 30px;
+  margin-top: 26px;
   display: flex;
   flex-direction: column;
-  gap: 20px;
+  gap: 17px;
 }
 
 .bullets li {
   position: relative;
   padding-left: 42px;
-  font-size: 31px;
-  line-height: 1.48;
+  font-size: 30px;
+  line-height: 1.44;
   color: #dfe6f1;
 }
 
@@ -333,8 +333,8 @@ h3 {
 .bullets.compact li { font-size: 28px; line-height: 1.42; }
 
 .callout {
-  margin-top: auto;
-  padding: 24px 30px;
+  margin-top: 20px;
+  padding: 18px 24px;
   border: 1px solid rgba(111, 211, 199, 0.28);
   border-left: 5px solid var(--teal);
   border-radius: 4px 14px 14px 4px;
@@ -351,8 +351,8 @@ h3 {
 }
 
 .callout p {
-  font-size: 25px;
-  line-height: 1.45;
+  font-size: 23px;
+  line-height: 1.4;
   color: #dbe6f2;
 }
 
@@ -546,15 +546,15 @@ h3 {
 .quote-slide .content { justify-content: center; }
 
 .poem {
-  margin: 34px 0 0;
-  padding: 30px 0;
+  margin: 18px 0 0;
+  padding: 18px 0;
   text-align: center;
 }
 
 .poem .poem-line {
   font-family: var(--serif);
-  font-size: 43px;
-  line-height: 1.72;
+  font-size: 33px;
+  line-height: 1.5;
   color: #e9eef7;
   letter-spacing: 0.005em;
 }
@@ -566,7 +566,7 @@ h3 {
   font-size: 28px;
 }
 
-.poem .stanza-gap { height: 18px; }
+.poem .stanza-gap { height: 12px; }
 
 .quote-note {
   margin-top: 34px;

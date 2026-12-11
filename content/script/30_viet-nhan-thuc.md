@@ -6,6 +6,7 @@ Chúng ta bước sang phần quan trọng nhất của đề: phần Viết, b�
 Đây là phần quyết định thứ hạng của các em.
 
 SCENE: exam
+Đề bài nguyên văn: Viết bài văn nghị luận thuyết phục người khác từ bỏ một thói quen hay một quan niệm trong đời sống giới trẻ hiện nay (ví dụ: thói quen thức khuya chơi điện tử, quan niệm "học tủ", thói quen sống ảo, quan niệm coi nhẹ việc đọc sách...).
 [KICKER: Câu 11 · 4,0 điểm · Biết 1,0 · Hiểu 1,0 · Vận dụng 2,0]
 [TITLE: Viết một bài văn nghị luận (khoảng 600 – 800 chữ) thuyết phục người khác từ bỏ một thói quen hoặc một quan niệm chưa phù hợp trong đời sống của giới trẻ hiện nay.]
 [SUB: Gợi ý chọn vấn đề: thức khuya lướt màn hình; so sánh bản thân trên mạng xã hội; học để đối phó; cho rằng học văn là học thuộc.]

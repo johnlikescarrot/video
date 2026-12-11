@@ -70,6 +70,12 @@ def scene_kind(scene: Scene) -> str:
         return "checklist"
     if n == 19:
         return "eval"
+    if n == 21:
+        return "foundations"
+    if n == 22:
+        return "countdown"
+    if n == 23:
+        return "recap_all"
     return "outro"
 
 
@@ -412,6 +418,101 @@ def render_eval(im, d, scene, topic, page):
     return im
 
 
+def render_foundations(im, d, scene, topic, page):
+    chrome(im, d, kicker="Ôn nhanh", section="06 / Kiến thức nền", page=page)
+    d = ImageDraw.Draw(im)
+    d.text((t.MARGIN_X, 142), "Ba nhóm kiến thức nền", font=sans(58, "black"), fill=t.TEXT)
+    d.text((t.MARGIN_X, 220), "Hệ thống hóa trước khi vào phòng thi — đọc nhanh, nhớ lâu.",
+           font=sans(27), fill=t.TEXT_MUTED)
+    cols = [
+        ("THỂ THƠ & HÌNH THỨC", t.ACCENT, [
+            "Số chữ · số dòng", "Cách gieo vần", "Nhịp và phép đối",
+            "Lục bát: 6/8, vần chân", "Đường luật: niêm luật", "Tự do: không khuôn"]),
+        ("BIỆN PHÁP TU TỪ", t.TEAL, [
+            "So sánh: như, tựa, là", "Nhân hóa: hành động người",
+            "Ẩn dụ: tương đồng", "Hoán dụ: gần gũi",
+            "Điệp ngữ · đảo ngữ", "Câu hỏi tu từ"]),
+        ("NGHỊ LUẬN XÃ HỘI", "#B0A27A", [
+            "Vấn đề rõ ràng", "Luận điểm mạch lạc", "Dẫn chứng cụ thể",
+            "Giọng cảm thông", "Dàn ý 3 phần", "Quản lí thời gian"]),
+    ]
+    x = t.MARGIN_X
+    for title, color, items in cols:
+        rounded_card(im, (x, 290, x + 538, 850), fill=t.INK_2, outline="#2B353D", radius=20)
+        d = ImageDraw.Draw(im)
+        tracked_text(d, (x + 32, 318), title, sans(20, "semi"), color, tracking=1.4)
+        hairline(im, (x + 32, 358, x + 506, 358), "#39434B", width=1)
+        d = ImageDraw.Draw(im)
+        for i, item in enumerate(items):
+            d.text((x + 32, 384 + i * 68), f"{i + 1:02d}", font=sans(18, "black"), fill=color)
+            d.text((x + 84, 380 + i * 68), item, font=sans(25), fill=t.TEXT)
+        x += 566
+    return im
+
+
+def render_countdown(im, d, scene, topic, page):
+    window = topic.get("writing_window", {"minutes": 40})
+    minutes = int(window.get("minutes", 40))
+    chrome(im, d, kicker="Tự viết bài", section="05 / Viết · luyện tập", page=page)
+    d = ImageDraw.Draw(im)
+    d.text((t.MARGIN_X, 138), "Bốn mươi phút tự viết", font=sans(58, "black"), fill=t.TEXT)
+    d.text((t.MARGIN_X, 218), window.get("hint", ""), font=sans(26), fill=t.TEXT_MUTED,
+           )
+    # left: the prompt again, compact
+    q = next(q for q in topic["questions"] if q["id"] == 11)
+    rounded_card(im, (t.MARGIN_X, 300, 1110, 700), fill=t.PAPER, radius=20, shadow=True)
+    d = ImageDraw.Draw(im)
+    tracked_text(d, (t.MARGIN_X + 40, 326), "ĐỀ BÀI", sans(20, "semi"), t.ACCENT_SOFT, tracking=1.4)
+    draw_paragraph(d, q["text"], (t.MARGIN_X + 40, 368), serif(32), t.INK_TEXT, 700, leading=1.45)
+    d.text((t.MARGIN_X + 40, 620), "500–600 chữ · mở – thân – kết · giọng khích lệ",
+           font=sans(22, "semi"), fill=t.INK_MUTED)
+    # right: the countdown frame (numbers are drawn per second by FFmpeg)
+    rounded_card(im, (1150, 300, t.W - t.MARGIN_X, 700), fill=t.INK_2, outline="#2C363E", radius=20)
+    d = ImageDraw.Draw(im)
+    tracked_text(d, (1182, 326), "ĐỒNG HỒ TỰ VIẾT", sans(20, "semi"), t.ACCENT, tracking=1.6)
+    d.text((1210, 376), "Tự viết trước,", font=sans(42, "black"), fill=t.TEXT)
+    d.text((1210, 426), "đối chiếu sau.", font=sans(42, "black"), fill=t.ACCENT)
+    # the countdown itself is drawn per second at encode time (bottom of card)
+    d.text((1182, 660), "Cảnh sau: bài mẫu để so sánh.", font=sans(21), fill=t.TEXT_MUTED)
+    # checklist strip
+    y = 760
+    for i, item in enumerate(["5 phút: đọc đề + dàn ý", "30 phút: viết bài", "5 phút: rà soát lỗi"]):
+        d.text((t.MARGIN_X + i * 590, y), f"{i + 1:02d}", font=sans(30, "black"), fill=t.ACCENT)
+        d.text((t.MARGIN_X + i * 590 + 52, y + 6), item, font=sans(25), fill=t.TEXT)
+    return im
+
+
+def render_recap_all(im, d, scene, topic, page):
+    chrome(im, d, kicker="Tổng kết toàn đề", section="06 / Nhìn lại", page=page)
+    d = ImageDraw.Draw(im)
+    d.text((t.MARGIN_X, 140), "Một đề, mười một câu, ba nguyên tắc", font=sans(56, "black"), fill=t.TEXT)
+    rows = [
+        ["Đọc hiểu", "Câu 1–6 · Nhận biết", "3,0"],
+        ["Đọc hiểu", "Câu 7–9 · Thông hiểu", "2,0"],
+        ["Đọc hiểu", "Câu 10 · Vận dụng", "1,0"],
+        ["Viết", "Câu 11 · Nghị luận thuyết phục", "4,0"],
+    ]
+    table(im, d, (t.MARGIN_X, 232, 1130, 232 + 58 + 4 * 66), ["Phần", "Nội dung", "Điểm"],
+          rows, col_widths=[190, 540, 120], size=25, row_h=66)
+    d = ImageDraw.Draw(im)
+    d.text((1210, 236), "BA NGUYÊN TẮC", font=sans(20, "semi"), fill=t.ACCENT)
+    for i, item in enumerate(["Đọc kĩ đề trước khi viết",
+                              "Mọi nhận định neo vào văn bản",
+                              "Viết bằng sự chân thành"]):
+        d.text((1210, 280 + i * 104), f"{i + 1:02d}", font=sans(26, "black"), fill=t.ACCENT)
+        draw_paragraph(d, item, (1262, 278 + i * 104), sans(25), t.TEXT, 480, leading=1.3, max_lines=2)
+    rounded_card(im, (t.MARGIN_X, 566, t.W - t.MARGIN_X, 840), fill=t.PAPER, radius=18)
+    d = ImageDraw.Draw(im)
+    tracked_text(d, (t.MARGIN_X + 34, 592), "GHI NHỚ", sans(19, "semi"), t.ACCENT_SOFT, tracking=1.4)
+    draw_paragraph(
+        d,
+        "Kĩ năng ở lại với em lâu hơn bài giải. Đề có thể thay ngữ liệu, nhưng cách đọc đề, tìm dẫn chứng, "
+        "triển khai luận điểm và giữ bình tĩnh dưới áp lực thời gian thì luôn dùng được.",
+        (t.MARGIN_X + 34, 632), serif(31), t.INK_TEXT, t.W - 2 * t.MARGIN_X - 68, leading=1.4, max_lines=4,
+    )
+    return im
+
+
 def render_outro(im, d, scene, topic, page):
     d = ImageDraw.Draw(im)
     d.rectangle((t.MARGIN_X, 300, t.MARGIN_X + 8, 560), fill=t.ACCENT)
@@ -446,13 +547,17 @@ RENDERERS = {
     "essay": render_essay,
     "checklist": render_checklist,
     "eval": render_eval,
+    "foundations": render_foundations,
+    "countdown": render_countdown,
+    "recap_all": render_recap_all,
     "outro": render_outro,
 }
 
 
 def render_scene(scene: Scene, topic: dict, page: str) -> Image.Image:
     kind = scene_kind(scene)
-    dark_kinds = {"cover", "matrix", "question", "recap", "outline", "checklist", "eval", "outro"}
+    dark_kinds = {"cover", "matrix", "question", "recap", "outline", "checklist", "eval",
+                  "foundations", "countdown", "recap_all", "outro"}
     bg = t.INK if kind in dark_kinds else t.PAPER
     im, d = canvas(bg)
     im = RENDERERS[kind](im, d, scene, topic, page)

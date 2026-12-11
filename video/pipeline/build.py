@@ -13,12 +13,13 @@ import shutil
 import subprocess
 import wave
 
-from design import (render_cover, render_divider, render_outro, render_slide,
-                    resolved_fonts)
+from design import (render_cover, render_divider, render_outro, render_pause,
+                    render_slide, resolved_fonts)
 from theme import FPS, HEIGHT, WIDTH
 
 SAMPLE_RATE = 24000
-GAP = {"default": 1.15, "verse": 1.9, "cover": 2.6, "divider": 2.2}
+GAP = {"default": 1.5, "verse": 2.4, "cover": 2.8, "divider": 2.6, "pause": 1.5}
+MAX_EXTRA_HOLD = 6.0   # seconds a slide may be held beyond its narration
 
 
 def _ffmpeg() -> str:
@@ -77,6 +78,9 @@ def render_slides(slides, workdir: str, log=print) -> list[str]:
             render_divider(f"{num:02d}", slide.title, slide.kicker, path)
         elif kind == "outro":
             render_outro(slide.title, slide.bullets, path)
+        elif kind == "pause":
+            render_pause(slide.title, slide.bullets, slide.pause,
+                         slide.quote_meta or "Tự làm trước, rồi so với đáp án phía sau", path)
         else:
             render_slide(slide, path, section_label=label, index=counter,
                          total=total, counter=f"{counter:03d} / {total:03d}")
@@ -87,15 +91,31 @@ def render_slides(slides, workdir: str, log=print) -> list[str]:
     return paths
 
 
-def build(slides, clips, workdir: str, output_path: str, log=print) -> dict:
+def build(slides, clips, workdir: str, output_path: str, *, target_seconds: float = 0.0,
+          log=print) -> dict:
     image_paths = render_slides(slides, workdir, log=log)
 
     # ---- timeline -----------------------------------------------------
+    # Pacing: if the narration track lands short of the target runtime, hold each
+    # slide a little longer instead of padding one place. Capped, so the film
+    # still breathes like a lecture rather than a slideshow on a timer.
+    def span_of(slide, clip_dur, extra=0.0):
+        if slide.kind == "pause" and slide.pause > 0:
+            return max(clip_dur + GAP["pause"], slide.pause)
+        return clip_dur + GAP.get(slide.kind, GAP["default"]) + extra
+
+    base = sum(span_of(s, c["duration"]) for s, c in zip(slides, clips))
+    extra_hold = 0.0
+    if target_seconds and base < target_seconds and slides:
+        extra_hold = min(MAX_EXTRA_HOLD, (target_seconds - base) / len(slides))
+        log(f"[pacing] base {base/60:.1f} min < target {target_seconds/60:.1f} min "
+            f"-> +{extra_hold:.2f}s hold per slide")
+
     timeline, audio_chunks, cursor = [], [], 0.0
     for slide, clip, image in zip(slides, clips, image_paths):
         dur = clip["duration"]
-        gap = GAP.get(slide.kind, GAP["default"])
-        span = dur + gap
+        span = span_of(slide, dur, extra_hold)
+        gap = span - dur
         timeline.append({
             "index": len(timeline),
             "title": slide.title,
@@ -174,7 +194,7 @@ def build(slides, clips, workdir: str, output_path: str, log=print) -> dict:
          "-map", "0:v", "-map", "1:a",
          "-af", f"afade=t=in:st=0:d=1.0,afade=t=out:st={fade_out_start:.2f}:d=3.0",
          "-c:v", "copy",
-         "-c:a", "aac", "-b:a", "128k", "-ar", "44100",
+         "-c:a", "aac", "-b:a", "96k", "-ac", "1", "-ar", "44100",
          "-map_metadata", "2", "-map_chapters", "2",
          "-movflags", "+faststart", "-shortest",
          output_path])
