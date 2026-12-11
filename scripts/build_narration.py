@@ -30,6 +30,7 @@ import re
 import shutil
 import subprocess
 import sys
+import time
 import wave
 from dataclasses import dataclass, field
 from pathlib import Path
@@ -102,7 +103,13 @@ def _probe(host: str, port: int = 443, timeout: float = 4.0) -> bool:
 
 
 def try_neural(chunks: list[Chunk], attempts: int = 2) -> bool:
-    """Return True when every chunk was synthesised by a neural provider."""
+    """Return True when every chunk was synthesised by a neural provider.
+
+    Chunks run concurrently (bounded) because the corpus is ~180 chunks: a
+    sequential loop overran the step's 45-minute timeout in CI. A wall-clock
+    budget guarantees we still reach the offline fallback well inside that
+    timeout even when every request stalls.
+    """
     if os.environ.get("NARRATION_MODE", "").lower() == "offline":
         print("[tts] NARRATION_MODE=offline — skipping neural providers")
         return False
@@ -116,27 +123,47 @@ def try_neural(chunks: list[Chunk], attempts: int = 2) -> bool:
         return False
 
     voice = VOICES[0][0]
-    ok = 0
-    for n, chunk in enumerate(chunks, 1):
+    budget = float(os.environ.get("NARRATION_BUDGET_S", "1500"))
+    started = time.monotonic()
+    workers = int(os.environ.get("NARRATION_WORKERS", "4"))
+
+    async def _one(chunk: Chunk, sem: asyncio.Semaphore) -> bool:
         out = AUDIO_DIR / f"{chunk.key}.mp3"
-        for attempt in range(1, attempts + 1):
-            try:
-                asyncio.run(_edge_one(chunk, voice, out, timeout=90))
-                if out.stat().st_size < 2000:
-                    raise RuntimeError("empty audio")
-                chunk.provider = f"edge-tts:{voice}"
-                chunk.seconds = probe_duration(out)
-                ok += 1
-                print(f"[tts] {n}/{len(chunks)} {chunk.key} "
-                      f"{chunk.seconds:.1f}s ({voice}, attempt {attempt})")
-                break
-            except Exception as exc:  # noqa: BLE001
-                print(f"[tts] {n}/{len(chunks)} {chunk.key} attempt {attempt} failed: {exc}")
-                out.unlink(missing_ok=True)
-        else:
-            print(f"[tts] giving up on {chunk.key}; falling back to offline renderer")
-            return False
-    return ok == len(chunks)
+        async with sem:
+            for attempt in range(1, attempts + 1):
+                if time.monotonic() - started > budget:
+                    return False
+                try:
+                    await _edge_one(chunk, voice, out, timeout=90)
+                    if out.stat().st_size < 2000:
+                        raise RuntimeError("empty audio")
+                    chunk.provider = f"edge-tts:{voice}"
+                    chunk.seconds = await asyncio.to_thread(probe_duration, out)
+                    print(f"[tts] {chunk.key} {chunk.seconds:.1f}s "
+                          f"({voice}, attempt {attempt}, "
+                          f"{time.monotonic() - started:.0f}s elapsed)", flush=True)
+                    return True
+                except Exception as exc:  # noqa: BLE001
+                    print(f"[tts] {chunk.key} attempt {attempt} failed: {exc}", flush=True)
+                    out.unlink(missing_ok=True)
+        return False
+
+    async def _all() -> list[bool]:
+        sem = asyncio.Semaphore(max(1, workers))
+        return list(await asyncio.gather(*(_one(c, sem) for c in chunks)))
+
+    results = asyncio.run(_all())
+    ok = sum(results)
+    print(f"[tts] neural {ok}/{len(chunks)} chunks in {time.monotonic() - started:.0f}s")
+    if ok == len(chunks):
+        return True
+    if ok:
+        # all-or-nothing: drop partial neural audio so the offline pass below
+        # renders every chunk with one consistent provider.
+        print("[tts] partial neural result — discarding and going offline")
+        for chunk in chunks:
+            (AUDIO_DIR / f"{chunk.key}.mp3").unlink(missing_ok=True)
+    return False
 
 
 def probe_duration(path: Path) -> float:
