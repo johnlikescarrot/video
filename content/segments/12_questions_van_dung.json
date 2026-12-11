@@ -1,0 +1,65 @@
+{
+  "segments": [
+    {
+      "id": "q10-req",
+      "kind": "question",
+      "question_id": "q10",
+      "kicker": "CÂU 10 · MỨC VẬN DỤNG · 1,0 ĐIỂM",
+      "title": "Rút bài học · Liên hệ · Bày tỏ",
+      "points_label": "1,0 điểm",
+      "bullets": [
+        "Yêu cầu: 3 nhiệm vụ trong 1 câu",
+        "① Rút bài học về cách nghĩ, cách ứng xử cho bản thân",
+        "② Liên hệ với tác phẩm đã học (Bài 2: Vẻ đẹp của thơ ca)",
+        "③ Bày tỏ rung động, quan điểm cá nhân"
+      ],
+      "narration": "Câu số mười, mức Vận dụng, một điểm, câu khó nhất của phần đọc hiểu. Yêu cầu gồm ba nhiệm vụ đan vào nhau. Nhiệm vụ một: rút ra được bài học về cách nghĩ, cách ứng xử, hoặc thông điệp có ý nghĩa đối với bản thân từ nội dung bài thơ. Nhiệm vụ hai: liên hệ, so sánh được điểm gần gũi về nội dung hoặc về cách biểu đạt cảm xúc giữa bài thơ trong đề với một tác phẩm thơ đã học, cụ thể trong Bài hai: Vẻ đẹp của thơ ca. Nhiệm vụ ba: bày tỏ được sự rung động và quan điểm cá nhân trước vẻ đẹp của thiên nhiên, con người, cuộc sống được gợi ra từ tác phẩm. Vì đây là câu vận dụng, các em bắt buộc phải có tiếng nói riêng, nhưng tiếng nói riêng không có nghĩa là viết tự do, mà là viết có dẫn chứng, có so sánh, có chính kiến. Ba nhiệm vụ, ba đoạn ngắn, mỗi đoạn khoảng năm đến bảy câu.",
+      "min_seconds": 56
+    },
+    {
+      "id": "q10-part1",
+      "kind": "content",
+      "question_id": "q10",
+      "kicker": "CÂU 10 · Ở PHẦN 1",
+      "title": "Nhiệm vụ 1 & 2: Bài học và liên hệ",
+      "bullets": [
+        "Bài học: gắn bài thơ với đời sống của CHÍNH em (cụ thể, không chung chung)",
+        "Liên hệ: nêu rõ tên tác phẩm đã học + 1 điểm gần gũi (nội dung HOẶC cách biểu đạt)",
+        "Mẫu: “Bài thơ gợi cho em bài học …; điều này gần với … trong bài … (Bài 2)”",
+        "Tránh: liên hệ mà không nêu tên tác phẩm cụ thể"
+      ],
+      "narration": "Giờ đi sâu vào từng nhiệm vụ của câu số mười. Nhiệm vụ một, rút bài học. Các em hãy gắn bài thơ vào chính cuộc sống của mình, cụ thể và gần gũi, ví dụ: bài học hãy biết trân trọng những ngày bình yên bên gia đình, hoặc bài học đừng để nuối tiếc khi thời gian trôi qua. Bài học chung chung như sống tốt đẹp sẽ khó có điểm, vì người chấm cần thấy em thực sự đã suy ngẫm. Nhiệm vụ hai, liên hệ. Các em nêu rõ tên một tác phẩm thơ đã học, đặc biệt lưu ý bài thơ trong Bài hai: Vẻ đẹp của thơ ca, rồi chỉ ra một điểm gần gũi: có thể về nội dung, ví dụ cùng nói về nỗi nhớ quê, hoặc về cách biểu đạt cảm xúc, ví dụ cùng dùng hình ảnh cánh chim để gợi nỗi lên đường. Cấu trúc câu: trước tiên nêu tên tác phẩm, sau đó nói điểm gần gũi, cuối cùng khẳng định mối liên hệ đó cho thấy điều gì. Một lưu ý bị trừ điểm hay gặp: liên hệ mơ hồ mà không nêu được tên tác phẩm, khi đó giám khảo không thể cộng điểm nhiệm vụ hai.",
+      "min_seconds": 62
+    },
+    {
+      "id": "q10-part2",
+      "kind": "content",
+      "question_id": "q10",
+      "kicker": "CÂU 10 · Ở PHẦN 2",
+      "title": "Nhiệm vụ 3: Tiếng nói cá nhân",
+      "bullets": [
+        "Bày tỏ rung động: cảm nhận thật, gắn với trải nghiệm của em",
+        "Quan điểm cá nhân: em đồng ý/ trăn trở/ muốn làm gì với bài học",
+        "Ví dụ khung: “Em rung động trước … ; với em, điều đáng học nhất là … ; từ nay em sẽ …”",
+        "Đây là điểm nhấn phân biệt bài 7 điểm với bài 9 điểm"
+      ],
+      "narration": "Nhiệm vụ thứ ba của câu số mười, và cũng là phần tạo nên sự khác biệt giữa bài trung bình và bài giỏi. Bày tỏ sự rung động: các em hãy nói thật, cảm nhận của em trước hình ảnh nào, trước câu thơ nào đã khiến em dừng lại, ngơ ngác, hay xúc động. Sau đó, nêu quan điểm cá nhân: em đồng ý với thông điệp nào của bài thơ, em trăn trở với điều gì, và em muốn làm gì với bài học đó trong cuộc sống sắp tới. Một khung câu gợi ý: em rung động trước vẻ đẹp nào đó, với em điều đáng học nhất là điều gì, và từ nay em sẽ làm gì khác đi. Hãy nhớ, điểm vận dụng đến từ sự chân thành có lập luận, chứ không đến từ những câu sáo rỗng. Bài thơ là của tác giả, nhưng bài học là của các em. Nói được như vậy, các em đã chạm vào yêu cầu vận dụng thật sự.",
+      "min_seconds": 56
+    },
+    {
+      "id": "q10-hold",
+      "kind": "hold",
+      "question_id": "q10",
+      "kicker": "LUYỆN TẬP · CÂU 10",
+      "title": "Viết 3 đoạn ngắn cho 3 nhiệm vụ",
+      "bullets": [
+        "Đoạn 1: bài học cụ thể cho bản thân",
+        "Đoạn 2: tên tác phẩm liên hệ + điểm gần gũi",
+        "Đoạn 3: rung động + quan điểm cá nhân",
+        "Tạm dừng 90 giây"
+      ],
+      "narration": "Luyện tập câu số mười, câu một điểm khó nhất: tạm dừng video chín mươi giây và viết ba đoạn ngắn. Đoạn một: bài học cụ thể em rút ra cho bản thân. Đoạn hai: tên tác phẩm em chọn để liên hệ và điểm gần gũi. Đoạn ba: rung động và quan điểm cá nhân của em. Ba đoạn, mỗi đoạn hai đến ba câu là đủ. Bấm tiếp tục khi đã hoàn thành.",
+      "min_seconds": 96
+    }
+  ]
+}

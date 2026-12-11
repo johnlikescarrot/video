@@ -52,8 +52,8 @@ Kí hiệu **(1\*)** ở phần Viết cho biết câu hỏi tự luận tích h
 trong Hướng dẫn chấm để đảm bảo đúng tỉ lệ chuẩn hóa đánh giá năng lực
 **40% Biết – 30% Hiểu – 30% Vận dụng**.
 
-## IV. HỆ QUẢ ĐỐI VỚI VIDEO ÔN TẬP
-- Video **phải phủ đủ 13 câu hỏi** (10 câu Đọc hiểu + 3 câu Viết đánh số theo 1*), mỗi câu
-  có: yêu cầu sát đặc tả, phương pháp làm bài, ví dụ minh hoạ, đáp án/gợi ý đạt điểm tối đa.
-- Phân bổ thời lượng bám tỉ lệ 60% Đọc hiểu / 40% Viết, ưu tiên "dài nhất có thể" nhưng
-  **tuyệt đối không cắt xén câu hỏi nào**.
+## IV. ÁP DỤNG MA TRẬN VÀO VIDEO LUYỆN TẬP
+
+- DOCX cung cấp cấu trúc và tiêu chí chấm, **không cung cấp nguyên văn đề**. Phần Đọc hiểu có 10 câu; phần Viết là một bài nghị luận tích hợp ba mức độ (Biết 1,0 điểm; Hiểu 1,0 điểm; Vận dụng 2,0 điểm). Ba mức ở phần Viết là các tiêu chí tích hợp của một bài viết, không được khẳng định là ba câu hỏi chính thức riêng biệt.
+- Video hiện dùng 10 câu đọc hiểu mô phỏng và một đề bài viết mô phỏng; phần gợi ý sau khi làm bao quát đủ các yêu cầu của bản đặc tả. Bài thơ và câu hỏi trong `content/exam.json` do dự án biên soạn, không phải đề gốc.
+- Bộ đếm trong video giữ đúng 90 phút làm bài. Thời lượng storyboard dài hơn 90 phút nhờ phần giới thiệu, tự thử, gợi ý chữa bài và phòng luyện viết; manifest của lần dựng ghi thời lượng MP4 thực đo.

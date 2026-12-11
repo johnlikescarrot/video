@@ -1,0 +1,42 @@
+{
+  "$schema": "https://open-design.ai/schemas/design-tokens/v1.json",
+  "generatedFrom": "design-systems/ngu-van-10/tokens.css",
+  "color": {
+    "bg": { "$value": "#fbf7f0", "$type": "color" },
+    "surface": { "$value": "#fffdf8", "$type": "color" },
+    "surface-warm": { "$value": "#f1e6d6", "$type": "color" },
+    "fg": { "$value": "#1f1a16", "$type": "color" },
+    "fg-2": { "$value": "#4b4038", "$type": "color" },
+    "muted": { "$value": "#6f635a", "$type": "color" },
+    "meta": { "$value": "#9a5a2f", "$type": "color" },
+    "border": { "$value": "#ded3c5", "$type": "color" },
+    "accent": { "$value": "#9a5a2f", "$type": "color" },
+    "accent-on": { "$value": "#ffffff", "$type": "color" },
+    "success": { "$value": "#4f8a4f", "$type": "color" },
+    "warn": { "$value": "#c9822f", "$type": "color" },
+    "danger": { "$value": "#b33a3a", "$type": "color" },
+    "highlight": { "$value": "#f6e3b4", "$type": "color" },
+    "board": { "$value": "#22303a", "$type": "color" },
+    "board-fg": { "$value": "#eaf2f4", "$type": "color" }
+  },
+  "font": {
+    "display": { "$value": "Playfair Display", "$type": "fontFamily" },
+    "body": { "$value": "Be Vietnam Pro", "$type": "fontFamily" },
+    "serif": { "$value": "Lora", "$type": "fontFamily" }
+  },
+  "size": {
+    "xs": { "$value": "20px", "$type": "dimension" },
+    "sm": { "$value": "26px", "$type": "dimension" },
+    "base": { "$value": "34px", "$type": "dimension" },
+    "lg": { "$value": "42px", "$type": "dimension" },
+    "xl": { "$value": "54px", "$type": "dimension" },
+    "2xl": { "$value": "68px", "$type": "dimension" },
+    "3xl": { "$value": "88px", "$type": "dimension" },
+    "4xl": { "$value": "116px", "$type": "dimension" }
+  },
+  "motion": {
+    "fast": { "$value": "220ms", "$type": "duration" },
+    "base": { "$value": "340ms", "$type": "duration" },
+    "ease": { "$value": "cubic-bezier(0.23, 1, 0.32, 1)", "$type": "cubicBezier" }
+  }
+}

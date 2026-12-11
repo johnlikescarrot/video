@@ -1,0 +1,346 @@
+{
+  "metadata": {
+    "title": "ĐỀ MÔ PHỎNG CUỐI HỌC KÌ I",
+    "subtitle": "NGỮ VĂN · LỚP 10 · NĂM HỌC 2026–2027",
+    "session_title": "ĐỀ LUYỆN TẬP THAM KHẢO",
+    "total_duration_seconds": 7200,
+    "exam_duration_seconds": 5400,
+    "disclaimer": "Tệp được cung cấp là ma trận và bản đặc tả, không có văn bản thơ hay câu hỏi gốc. Bài thơ và hệ thống câu hỏi trong video được biên soạn mới để luyện tập theo ma trận; đây không phải đề chính thức của nhà trường hoặc cơ quan quản lý giáo dục."
+  },
+  "opening": [
+    {
+      "id": "opening-title",
+      "kind": "title",
+      "phase": "opening",
+      "duration_seconds": 60,
+      "kicker": "BUỔI LUYỆN TẬP · 120 PHÚT",
+      "title": "Ngữ văn 10",
+      "subtitle": "Đề mô phỏng cuối học kì I",
+      "body": "Năm học 2026–2027  ·  Làm bài 90 phút  ·  Tự rà và ôn tập 30 phút",
+      "caption": "Đề mô phỏng cuối học kì I môn Ngữ văn lớp 10, năm học 2026–2027. Tổng thời lượng video 120 phút; phần làm bài được giữ đúng 90 phút."
+    },
+    {
+      "id": "opening-source-note",
+      "kind": "briefing",
+      "phase": "opening",
+      "duration_seconds": 60,
+      "title": "Lưu ý về nguồn đề",
+      "subtitle": "Minh bạch để không nhầm đề luyện tập với đề chính thức",
+      "bullets": [
+        "Tài liệu nguồn là ma trận và bản đặc tả, không kèm bài thơ hay câu hỏi gốc.",
+        "Vì vậy, văn bản thơ và câu hỏi ở đây là nội dung mô phỏng do dự án biên soạn mới.",
+        "Hãy dùng video để luyện cách đọc, phân tích và viết; đối chiếu với đề chính thức khi có bản đề đầy đủ."
+      ],
+      "caption": "Lưu ý: nguồn được cung cấp chỉ là ma trận và bản đặc tả, không có đề thi đầy đủ. Nội dung trong video là đề mô phỏng, không phải đề chính thức."
+    },
+    {
+      "id": "opening-score-map",
+      "kind": "briefing",
+      "phase": "opening",
+      "duration_seconds": 90,
+      "title": "Cấu trúc và thang điểm",
+      "subtitle": "100% tự luận · Tổng 10 điểm",
+      "bullets": [
+        "Đọc hiểu: 10 câu về một văn bản thơ trữ tình hiện đại · 6,0 điểm.",
+        "Trong phần Đọc hiểu: 6 câu Biết = 3,0 điểm; 3 câu Hiểu = 2,0 điểm; 1 câu Vận dụng = 1,0 điểm.",
+        "Viết: 01 bài văn thuyết phục người khác từ bỏ một thói quen hoặc quan niệm chưa phù hợp · 4,0 điểm.",
+        "Bài viết được chấm tích hợp: Biết 1,0 điểm · Hiểu 1,0 điểm · Vận dụng 2,0 điểm."
+      ],
+      "caption": "Cấu trúc: Đọc hiểu 10 câu, 6 điểm; Viết 1 bài nghị luận thuyết phục, 4 điểm. Tổng 10 điểm, hình thức tự luận."
+    },
+    {
+      "id": "opening-time-map",
+      "kind": "briefing",
+      "phase": "opening",
+      "duration_seconds": 90,
+      "title": "Bản đồ 90 phút làm bài",
+      "subtitle": "Phân bổ gợi ý theo tỉ lệ 60% Đọc hiểu · 40% Viết",
+      "bullets": [
+        "Đọc văn bản 6 phút · Câu 1–6: 18 phút · Câu 7–9: 16 phút.",
+        "Câu 10: 10 phút · Rà soát Đọc hiểu: 4 phút · Tổng phần Đọc hiểu: 54 phút.",
+        "Lập dàn ý 5 phút · Viết bài 26 phút · Chỉnh sửa 5 phút · Tổng phần Viết: 36 phút.",
+        "Video có thêm 5 phút hướng dẫn, 20 phút tự rà sau bài và 5 phút kết thúc; đồng hồ làm bài vẫn đúng 90 phút."
+      ],
+      "caption": "Phân bổ thời gian gợi ý: 54 phút Đọc hiểu và 36 phút Viết. Video có 30 phút hướng dẫn, tự rà và kết thúc ngoài thời gian làm bài."
+    }
+  ],
+  "poem": {
+    "title": "MƯA QUA SÂN CŨ",
+    "author_note": "Văn bản thơ được biên soạn mới cho đề luyện tập này.",
+    "stanzas": [
+      [
+        "Mưa vừa khép cánh cửa trời,",
+        "sân trường còn giữ một vệt mây non.",
+        "Chiếc lá nằm im trên lối nhỏ,",
+        "xanh như lời hẹn chưa tròn."
+      ],
+      [
+        "Mẹ đứng đợi bên hiên lớp vắng,",
+        "bàn tay hong ấm trang vở nhòe.",
+        "Con nghe tiếng mưa thưa hạt",
+        "mà thấy mùa xa gọi về."
+      ],
+      [
+        "Một hạt nắng nằm trên vai áo,",
+        "một bước chân dẫm nhẹ bóng chiều.",
+        "Ta lớn lên từ điều rất nhỏ:",
+        "một bàn tay, một tiếng “đừng lo”."
+      ],
+      [
+        "Mai nếu đường dài thêm gió,",
+        "xin nhớ cơn mưa đã đi qua.",
+        "Sau mỗi lần trời buông màu xám,",
+        "mầm xanh lại mở cửa cho ta."
+      ]
+    ]
+  },
+  "questions": [
+    {
+      "id": 1,
+      "level": "Biết",
+      "points": 0.5,
+      "prompt": "Bài thơ được viết theo thể thơ nào? Nêu một dấu hiệu hình thức làm căn cứ cho câu trả lời.",
+      "caption": "Câu 1. Bài thơ được viết theo thể thơ nào? Nêu một dấu hiệu hình thức làm căn cứ."
+    },
+    {
+      "id": 2,
+      "level": "Biết",
+      "points": 0.5,
+      "prompt": "Xác định nhân vật trữ tình qua từ tự xưng ở khổ thơ thứ hai và cho biết người thân nào được nói đến trong khổ thơ ấy.",
+      "caption": "Câu 2. Xác định nhân vật trữ tình qua từ tự xưng ở khổ hai và cho biết người thân được nói đến."
+    },
+    {
+      "id": 3,
+      "level": "Biết",
+      "points": 0.5,
+      "prompt": "Chép lại một hình ảnh trong bài thơ gợi niềm tin hoặc hi vọng sau cơn mưa.",
+      "caption": "Câu 3. Chép lại một hình ảnh gợi niềm tin hoặc hi vọng sau cơn mưa."
+    },
+    {
+      "id": 4,
+      "level": "Biết",
+      "points": 0.5,
+      "prompt": "Tìm một từ ngữ hoặc cụm từ trực tiếp bộc lộ thái độ, cảm xúc của nhân vật trữ tình ở khổ thơ cuối.",
+      "caption": "Câu 4. Tìm một từ ngữ hoặc cụm từ trực tiếp bộc lộ thái độ, cảm xúc ở khổ thơ cuối."
+    },
+    {
+      "id": 5,
+      "level": "Biết",
+      "points": 0.5,
+      "prompt": "Chỉ ra biện pháp tu từ được sử dụng trong câu thơ: “Mưa vừa khép cánh cửa trời”.",
+      "caption": "Câu 5. Chỉ ra biện pháp tu từ trong câu thơ “Mưa vừa khép cánh cửa trời”."
+    },
+    {
+      "id": 6,
+      "level": "Biết",
+      "points": 0.5,
+      "prompt": "Chỉ ra cặp vần chân ở dòng thơ thứ hai và dòng thơ thứ tư của khổ thơ đầu.",
+      "caption": "Câu 6. Chỉ ra cặp vần chân ở dòng thứ hai và dòng thứ tư của khổ thơ đầu."
+    },
+    {
+      "id": 7,
+      "level": "Hiểu",
+      "points": 0.5,
+      "prompt": "Hình ảnh “bàn tay hong ấm trang vở nhòe” gợi cho em hiểu gì về tình cảm của người mẹ dành cho con?",
+      "caption": "Câu 7. Hình ảnh “bàn tay hong ấm trang vở nhòe” gợi cho em hiểu gì về tình cảm của người mẹ dành cho con?"
+    },
+    {
+      "id": 8,
+      "level": "Hiểu",
+      "points": 0.5,
+      "prompt": "Phân tích tác dụng của hình ảnh nhân hóa “mầm xanh lại mở cửa cho ta” trong khổ thơ cuối.",
+      "caption": "Câu 8. Phân tích tác dụng của hình ảnh nhân hóa “mầm xanh lại mở cửa cho ta”."
+    },
+    {
+      "id": 9,
+      "level": "Hiểu",
+      "points": 1.0,
+      "prompt": "Phân tích sự chuyển biến cảm xúc của nhân vật trữ tình từ đầu đến cuối bài thơ. Qua đó, nêu chủ đề hoặc thông điệp chính của văn bản.",
+      "caption": "Câu 9. Phân tích sự chuyển biến cảm xúc từ đầu đến cuối bài thơ; nêu chủ đề hoặc thông điệp chính."
+    },
+    {
+      "id": 10,
+      "level": "Vận dụng",
+      "points": 1.0,
+      "prompt": "Từ bài thơ, em rút ra bài học nào có ý nghĩa với bản thân khi gặp khó khăn? Nêu một việc làm cụ thể thể hiện bài học ấy.",
+      "caption": "Câu 10. Rút ra một bài học khi gặp khó khăn và nêu việc làm cụ thể để thực hiện bài học ấy."
+    }
+  ],
+  "essay": {
+    "points": 4.0,
+    "title": "BÀI VIẾT · 4,0 ĐIỂM",
+    "prompt": "Viết bài văn nghị luận thuyết phục một người bạn cùng lứa từ bỏ thói quen lướt mạng xã hội đến khuya khiến việc học thường bị trì hoãn. Hãy nêu biểu hiện và nguyên nhân; phân tích những ảnh hưởng; sử dụng lí lẽ và bằng chứng phù hợp; đề xuất các bước thay đổi khả thi; thể hiện sự cảm thông và phản hồi một băn khoăn của người bạn.",
+    "caption": "Đề Viết, 4 điểm. Thuyết phục một người bạn cùng lứa từ bỏ thói quen lướt mạng xã hội đến khuya khiến việc học bị trì hoãn.",
+    "stages": [
+      {
+        "id": "essay-plan",
+        "title": "Lập dàn ý · 5 phút",
+        "duration_seconds": 300,
+        "bullets": [
+          "Chốt vấn đề và người cần thuyết phục; giữ giọng tôn trọng, không phán xét.",
+          "Gạch nhanh: biểu hiện · nguyên nhân · hệ quả · giải pháp.",
+          "Chọn một bằng chứng thật, gần gũi; dự đoán điều bạn ấy có thể ngại thay đổi."
+        ]
+      },
+      {
+        "id": "essay-draft",
+        "title": "Viết bài · 26 phút",
+        "duration_seconds": 1560,
+        "bullets": [
+          "Mở bài: gọi đúng thói quen và mục đích thuyết phục.",
+          "Thân bài: lí lẽ rõ, bằng chứng xác thực; phân tích ảnh hưởng và nguyên nhân.",
+          "Đề xuất từng bước vừa sức; giải đáp băn khoăn bằng cảm thông và ví dụ tích cực.",
+          "Kết bài: khích lệ một hành động đầu tiên, cụ thể và có thể thực hiện ngay."
+        ]
+      },
+      {
+        "id": "essay-revise",
+        "title": "Chỉnh sửa · 5 phút",
+        "duration_seconds": 300,
+        "bullets": [
+          "Đủ Mở bài – Thân bài – Kết bài; các luận điểm có trật tự.",
+          "Mỗi lí lẽ có bằng chứng hoặc tình huống minh họa phù hợp.",
+          "Lời khuyên khả thi, có sự cảm thông; không áp đặt hay hô hào chung chung.",
+          "Soát liên kết, chính tả, dùng từ và ngữ pháp tiếng Việt."
+        ]
+      }
+    ]
+  },
+  "schedule": [
+    {
+      "kind": "poem",
+      "id": "read-poem",
+      "duration_seconds": 360,
+      "title": "Đọc văn bản · 6 phút",
+      "subtitle": "Đọc chậm một lượt, sau đó đánh dấu hình ảnh và từ ngữ gợi cảm xúc.",
+      "caption": "Đọc văn bản thơ trong 6 phút. Chú ý hình ảnh, cảm xúc, vần và nhịp."
+    },
+    {
+      "kind": "question_range",
+      "ids": [1, 2, 3, 4, 5, 6],
+      "duration_seconds_each": 180
+    },
+    {
+      "kind": "question",
+      "id": 7,
+      "duration_seconds": 240
+    },
+    {
+      "kind": "question",
+      "id": 8,
+      "duration_seconds": 240
+    },
+    {
+      "kind": "question",
+      "id": 9,
+      "duration_seconds": 480
+    },
+    {
+      "kind": "question",
+      "id": 10,
+      "duration_seconds": 600
+    },
+    {
+      "kind": "reading_review",
+      "duration_seconds": 240,
+      "title": "Rà soát Đọc hiểu · 4 phút",
+      "bullets": [
+        "Đã trả lời đủ 10 câu và ghi đúng số câu chưa?",
+        "Câu hỏi phân tích đã bám vào chi tiết cụ thể của văn bản chưa?",
+        "Câu vận dụng có bài học rõ và hành động thực tế chưa?"
+      ],
+      "caption": "Rà soát phần Đọc hiểu trong 4 phút: đủ 10 câu, có căn cứ văn bản và bài học cụ thể."
+    },
+    {
+      "kind": "essay_stage",
+      "stage_id": "essay-plan"
+    },
+    {
+      "kind": "essay_stage",
+      "stage_id": "essay-draft"
+    },
+    {
+      "kind": "essay_stage",
+      "stage_id": "essay-revise"
+    }
+  ],
+  "review": [
+    {
+      "id": "review-reading-evidence",
+      "kind": "reflection",
+      "phase": "review",
+      "duration_seconds": 300,
+      "title": "Tự rà Đọc hiểu · Dẫn chứng",
+      "subtitle": "5 phút · Không có đáp án chính thức trong video",
+      "bullets": [
+        "Mỗi nhận xét có trích dẫn hoặc nhắc đúng một từ ngữ, hình ảnh, nhịp thơ cụ thể không?",
+        "Em đã phân biệt “chỉ ra” với “phân tích tác dụng” chưa?",
+        "Khi nói về tác dụng, em có liên hệ chi tiết ấy với cảm xúc hoặc chủ đề không?",
+        "Bài học rút ra có cụ thể, khả thi và gắn với trải nghiệm của mình không?"
+      ],
+      "caption": "Tự rà Đọc hiểu: dùng chi tiết văn bản làm bằng chứng, giải thích tác dụng gắn với chủ đề và nêu bài học cụ thể."
+    },
+    {
+      "id": "review-poetry-method",
+      "kind": "reflection",
+      "phase": "review",
+      "duration_seconds": 300,
+      "title": "Khung đọc một hình ảnh thơ",
+      "subtitle": "Chi tiết → liên tưởng → cảm xúc → ý nghĩa",
+      "bullets": [
+        "Gọi đúng hình ảnh hoặc từ ngữ; không kể lại cả khổ thơ.",
+        "Nêu điều hình ảnh gợi ra bằng một liên tưởng có căn cứ.",
+        "Giải thích tác dụng trong mạch cảm xúc, giọng điệu hoặc chủ đề.",
+        "Tránh nhận xét chung chung như “làm câu thơ sinh động” nếu chưa giải thích vì sao."
+      ],
+      "caption": "Khung đọc hình ảnh thơ: xác định chi tiết, nêu liên tưởng, gắn với cảm xúc và ý nghĩa của văn bản."
+    },
+    {
+      "id": "review-essay-rubric",
+      "kind": "reflection",
+      "phase": "review",
+      "duration_seconds": 300,
+      "title": "Tự rà bài nghị luận",
+      "subtitle": "Đúng người · rõ lí lẽ · giải pháp làm được",
+      "bullets": [
+        "Đã xác định vấn đề, mục đích và người cần thuyết phục chưa?",
+        "Bài viết có đủ ba phần; mỗi luận điểm có lí lẽ và bằng chứng phù hợp không?",
+        "Đã nhìn nhận nguyên nhân với sự cảm thông và đưa ra bước thay đổi khả thi chưa?",
+        "Có trả lời một nỗi ngại thực tế, rồi đọc lại để sửa liên kết và lỗi tiếng Việt không?"
+      ],
+      "caption": "Tự rà bài nghị luận: đúng đối tượng, bố cục ba phần, lí lẽ và bằng chứng, sự cảm thông, giải pháp khả thi."
+    },
+    {
+      "id": "review-reflection",
+      "kind": "reflection",
+      "phase": "review",
+      "duration_seconds": 300,
+      "title": "Ghi lại một bước tiến",
+      "subtitle": "Bài làm tốt lên nhờ một lần đọc lại có mục đích",
+      "bullets": [
+        "Khoanh một câu trả lời em muốn giữ lại và nêu lí do.",
+        "Chọn một chỗ cần viết rõ hơn; thử thay bằng một câu có dẫn chứng cụ thể.",
+        "Với bài nghị luận, đánh dấu luận điểm thuyết phục nhất và một giải pháp cần thực tế hơn.",
+        "Ghi một việc nhỏ sẽ thử trong tuần tới để duy trì thói quen học tập tốt."
+      ],
+      "caption": "Tự phản hồi: giữ lại một điểm mạnh, sửa một chỗ cụ thể và chọn một hành động học tập nhỏ cho tuần tới."
+    }
+  ],
+  "closing": [
+    {
+      "id": "closing-card",
+      "kind": "closing",
+      "phase": "closing",
+      "duration_seconds": 300,
+      "title": "Khép lại buổi luyện tập",
+      "subtitle": "90 phút làm bài · 30 phút hướng dẫn và tự rà",
+      "bullets": [
+        "Đây là đề mô phỏng bám theo ma trận được cung cấp, không phải đề thi chính thức.",
+        "Bài thơ và câu hỏi được biên soạn mới; video không đưa đáp án thay cho hướng dẫn chấm của đề thật.",
+        "Khi có đề chính thức, hãy ưu tiên văn bản, câu hỏi và hướng dẫn chấm của đơn vị ra đề.",
+        "Cảm ơn em đã học tập nghiêm túc. Hẹn gặp lại trong một bài đọc mới."
+      ],
+      "caption": "Kết thúc buổi luyện tập. Nội dung là đề mô phỏng, không phải đề chính thức."
+    }
+  ]
+}
