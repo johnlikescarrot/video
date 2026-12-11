@@ -23,8 +23,8 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
 
 import build_deck  # noqa: E402
-import render  # noqa: E402
-import tts as tts_mod  # noqa: E402
+import render_exam_slides as render  # noqa: E402
+import tts_exam_slides as tts_mod  # noqa: E402
 
 ROOT = os.path.normpath(os.path.join(HERE, ".."))
 BUILD = os.path.join(ROOT, "build")
