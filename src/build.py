@@ -117,13 +117,13 @@ def validate(meta: Mapping[str, Any], sections: Sequence[Mapping[str, Any]], sli
 # steps
 # ---------------------------------------------------------------------------
 
-def render_all(slides: Sequence[Mapping[str, Any]], *, strict: bool = True) -> None:
+def render_all(slides: Sequence[Mapping[str, Any]], *, strict: bool = True, check_only: bool = False) -> None:
     LOG.info("Rendering %d slides", len(slides))
     results = render_slides(
         slides,
         BUILD_DIR / "slides",
         strict=strict,
-        check_only=False,
+        check_only=check_only,
         log_every=20,
     )
     write_metrics(BUILD_DIR / "render-metrics.json", results)
@@ -284,7 +284,7 @@ def main(argv: Sequence[str] | None = None) -> int:
         sections = [s for s in sections if any(sl.get("id") in ids for sl in s.get("slides", []))]
 
     if args.check:
-        render_all(slides, strict=not args.no_strict)
+        render_all(slides, strict=not args.no_strict, check_only=True)
         LOG.info("Check complete: %d slides", len(slides))
         return 0
 
