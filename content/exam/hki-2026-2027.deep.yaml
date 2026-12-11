@@ -2623,3 +2623,302 @@ questions:
         card:
           display: "Biết mình đang ở tầng nào"
           lead: "Người đọc giỏi là người biết mình đang đọc tầng nào của tác phẩm."
+  10:
+    orbit:
+      o1:
+        say: >-
+          Vì sao câu mười là câu hỏi khó nhất trong phần Đọc hiểu? Không phải vì nó dài, mà vì
+          nó hỏi ba điều cùng lúc và cả ba điều đều không có sẵn để chép. Thứ nhất, rút ra bài
+          học về cách nghĩ, cách ứng xử có ý nghĩa với bản thân — đây là câu hỏi về đời sống,
+          không phải về văn bản. Thứ hai, liên hệ với một tác phẩm thơ đã học trong Bài 2 — đây
+          là câu hỏi về hệ thống, không phải về một bài. Thứ ba, bày tỏ quan điểm cá nhân về vẻ
+          đẹp của thiên nhiên, con người, cuộc sống — đây là câu hỏi về chính em. Ba điều ấy
+          thuộc ba phạm vi khác nhau, và chính vì thế, câu mười là câu mà học sinh hay viết lan
+          man nhất. Có em viết toàn về bài học, bỏ liên hệ. Có em viết toàn về bài thơ khác, bỏ
+          bài học. Có em viết cảm xúc mà không có lí lẽ. Đề đã cấu trúc câu hỏi rất rõ bằng ba
+          mệnh đề nối với nhau; việc của em là trả lời đúng ba mệnh đề ấy, mỗi mệnh đề một phần.
+          Trong bản đặc tả, đây là mức độ Vận dụng: giám khảo chấm sự độc lập của người viết.
+          Độc lập nghĩa là em có ý riêng, và ý riêng ấy được bảo vệ bằng lí lẽ từ văn bản. Đó
+          là tiêu chuẩn của một điểm.
+        card:
+          display: "Ba mệnh đề, ba phạm vi"
+          lead: "Bài học (đời sống) · liên hệ (hệ thống) · quan điểm (chính em)."
+        beats:
+          - label: "MỆNH ĐỀ 1"
+            title: "Bài học cho bản thân"
+            body: "Về đời sống — không phải về văn bản."
+          - label: "MỆNH ĐỀ 2"
+            title: "Liên hệ bài trong Bài 2"
+            body: "Về hệ thống — không phải về một bài."
+          - label: "MỆNH ĐỀ 3"
+            title: "Quan điểm cá nhân"
+            body: "Về chính em — phải có ý riêng, có lí lẽ."
+
+      o2:
+        say: >-
+          Kiến thức nền về kỹ năng liên hệ văn bản. Trước hết, liên hệ không phải là nói thêm về
+          một bài thơ khác. Đó là lỗi phổ biến nhất: học sinh viết một đoạn về Đồng chí, một đoạn
+          về Tây Tiến, rồi nói hai bài ấy hay. Như vậy là viết hai bài phân tích nhỏ, không phải
+          liên hệ. Liên hệ đúng phải có ba yếu tố. Yếu tố thứ nhất: điểm gần gũi — hai bài giống
+          nhau ở đâu. Yếu tố thứ hai: điểm khác biệt — hai bài khác nhau ở đâu, vì sao. Yếu tố
+          thứ ba: giá trị của sự liên hệ — việc so sánh hai bài giúp ta hiểu gì sâu hơn. Ba yếu
+          tố ấy tạo nên một liên hệ có nghĩa. Bây giờ là yếu tố thứ hai của câu mười: bày tỏ
+          quan điểm cá nhân. Điều này không có nghĩa là em được nói bất cứ điều gì mình nghĩ.
+          Quan điểm cá nhân phải có ba phẩm chất: rõ ràng — nói được trong một câu; có lí lẽ —
+          được bảo vệ bằng dẫn chứng từ văn bản; và có tính cá nhân — không phải câu có thể chép
+          từ sách tham khảo. Ba phẩm chất ấy phân biệt một quan điểm với một cảm xúc. Cảm xúc thì
+          ai cũng có; quan điểm thì phải xây. Và đề thi chấm quan điểm, không chấm cảm xúc. Đây
+          là lý do câu mười khó: nó không cho em chép, và cũng không cho em nói suông.
+        card:
+          display: "Liên hệ ba yếu tố, quan điểm ba phẩm chất"
+          lead: "Gần gũi · khác biệt · giá trị. Rõ ràng · có lí lẽ · có tính cá nhân."
+        beats:
+          - label: "LIÊN HỆ 1"
+            title: "Điểm gần gũi"
+            body: "Hai bài giống nhau ở đâu?"
+          - label: "LIÊN HỆ 2"
+            title: "Điểm khác biệt"
+            body: "Khác ở đâu, và vì sao?"
+          - label: "LIÊN HỆ 3"
+            title: "Giá trị của sự liên hệ"
+            body: "So sánh giúp ta hiểu gì sâu hơn?"
+          - label: "QUAN ĐIỂM"
+            title: "Rõ — Có lí lẽ — Cá nhân"
+            body: "Cảm xúc ai cũng có; quan điểm phải xây."
+
+      o3:
+        say: >-
+          Đọc kỹ văn bản để tìm chất liệu cho câu trả lời. Câu mười yêu cầu em rút bài học và
+          bày tỏ quan điểm, nhưng mọi bài học và quan điểm đều phải bắt nguồn từ văn bản. Vậy
+          hãy tìm những chỗ trong bài thơ có thể mở ra bài học. Thứ nhất, khổ bốn và khổ năm:
+          Ta làm con chim hót, ta làm một cành hoa, một mùa xuân nho nhỏ, lặng lẽ dâng cho đời.
+          Bài học từ đây là: mỗi người không cần làm điều lớn lao, chỉ cần làm tốt phần việc nhỏ
+          của mình với thái độ chân thành. Thứ hai, khổ một và khổ hai: mọc, hót, hứng — những
+          hành động nhỏ bé nhưng đầy sức sống. Bài học từ đây là: hãy chú ý đến những điều bình
+          dị, vì chính chúng làm nên mùa xuân. Thứ ba, khổ ba: đất nước như vì sao, cứ đi lên
+          phía trước. Bài học từ đây là: niềm tin vào tương lai là một lựa chọn, kể cả khi hoàn
+          cảnh không cho phép. Ba chỗ, ba bài học, và em chỉ cần chọn một. Chọn bài học nào? Hãy
+          chọn bài học mà em thật sự có trải nghiệm. Nếu em đã từng làm một việc nhỏ và thấy nó
+          có ích, chọn bài học thứ nhất. Nếu em đã từng nhận ra một điều bình dị quan trọng, chọn
+          bài học thứ hai. Nếu em đã từng giữ niềm tin trong hoàn cảnh khó, chọn bài học thứ ba.
+          Câu mười thưởng điểm cho sự thật, không thưởng cho sự hoàn hảo.
+        card:
+          display: "Ba chỗ, ba bài học, chọn một"
+          lead: "Chọn bài học em thật sự có trải nghiệm. Đề thưởng cho sự thật."
+        beats:
+          - label: "KHỔ 4–5"
+            title: "Việc nhỏ, thái độ chân thành"
+            body: "Không cần làm lớn — chỉ cần làm tốt phần mình."
+          - label: "KHỔ 1–2"
+            title: "Những điều bình dị"
+            body: "Mọc, hót, hứng — chính chúng làm nên mùa xuân."
+          - label: "KHỔ 3"
+            title: "Niềm tin là lựa chọn"
+            body: "“Cứ đi lên phía trước” — kể cả khi hoàn cảnh không cho phép."
+
+      o4:
+        say: >-
+          Kỹ thuật làm bài. Câu mười có mẫu trả lời bốn phần rất rõ, và mỗi phần nên viết thành
+          một đoạn riêng. Phần một: phát biểu bài học trong một câu. Ví dụ: bài học em rút ra là
+          mỗi người không cần làm điều gì lớn lao để trở nên có ích; chỉ cần làm tốt phần việc
+          nhỏ của mình với thái độ chân thành và bền bỉ. Phần hai: lí giải bài học ấy bằng dẫn
+          chứng từ văn bản. Phần ba: liên hệ với một tác phẩm trong Bài 2, đủ ba yếu tố — gần
+          gũi, khác biệt, giá trị. Phần bốn: bày tỏ quan điểm cá nhân về vẻ đẹp của thiên nhiên,
+          con người, cuộc sống, kèm một dẫn chứng từ chính bài thơ. Bốn phần, khoảng hai trăm
+          đến hai trăm năm mươi chữ. Về tỉ lệ, hãy phân bổ đều: phần một và phần hai chiếm
+          khoảng một nửa độ dài, phần ba và phần bốn chiếm nửa còn lại. Nhiều học sinh viết phần
+          một và hai rất dài rồi bỏ phần bốn — đó là lỗi phổ biến nhất ở câu mười, và mất trọn
+          nửa điểm. Vì đề có ba mệnh đề nhưng chấm theo bốn phần, hãy lấy giấy nháp đánh dấu bốn
+          ô trước khi viết. Viết xong mỗi ô, gạch đi. Khi cả bốn ô đã gạch, em yên tâm không bỏ
+          sót. Đây là một kỹ thuật rất đơn giản nhưng đáng tin cậy.
+        card:
+          display: "Bốn phần, bốn ô trên giấy nháp"
+          lead: "Bài học · lí giải · liên hệ · quan điểm. Gạch mỗi ô khi viết xong."
+        beats:
+          - label: "PHẦN 1"
+            title: "Bài học trong một câu"
+            body: "Nêu rõ, có chủ thể là em."
+          - label: "PHẦN 2"
+            title: "Lí giải bằng dẫn chứng"
+            body: "Từ khổ 4–5, khổ 1–2, hoặc khổ 3."
+          - label: "PHẦN 3"
+            title: "Liên hệ đủ ba yếu tố"
+            body: "Gần gũi · khác biệt · giá trị."
+          - label: "PHẦN 4"
+            title: "Quan điểm cá nhân"
+            body: "Rõ ràng, có lí lẽ, có tính cá nhân."
+
+      o5:
+        say: >-
+          Workshop: bài làm mẫu. Bài học em rút ra từ bài thơ là: mỗi người không cần làm điều gì
+          lớn lao để trở nên có ích; chỉ cần làm tốt phần việc nhỏ của mình với thái độ chân
+          thành và bền bỉ. Bài học ấy hiện ra rõ nhất trong hai khổ thơ giữa, khi nhà thơ chỉ xin
+          làm con chim hót, một cành hoa, một nốt trầm — những hình ảnh nhỏ bé nhưng cần thiết
+          cho bản hòa ca của cuộc đời. Đặc biệt, cấu trúc dù là tuổi hai mươi, dù là khi tóc bạc
+          cho thấy sự dâng hiến không phụ thuộc vào tuổi tác hay hoàn cảnh. Liên hệ với bài thơ
+          Đồng chí của Chính Hữu — cũng đã học trong Bài 2 — em thấy một điểm gần gũi: cả hai
+          nhà thơ đều tin rằng vẻ đẹp của con người không nằm ở sự phô trương mà ở sự tận tụy
+          thầm lặng. Nhưng cũng có điểm khác biệt: Chính Hữu nói về sự tận tụy trong tình đồng
+          đội, còn Thanh Hải nói về sự tận tụy trong mối quan hệ giữa cá nhân và cộng đồng. Sự
+          khác biệt ấy cho thấy tận tụy có nhiều hình thức, và mỗi thế hệ chọn một hình thức phù
+          hợp với thời mình. Từ đó, quan điểm cá nhân của em là: vẻ đẹp của cuộc sống được gợi
+          ra từ bài thơ chính là vẻ đẹp của những điều bình dị — một bông hoa, một tiếng chim,
+          một nốt trầm — bởi khi được yêu thương và trân trọng, chính những điều ấy trở thành
+          mùa xuân của cả một đời người. Các em thấy bốn phần không? Bài học, lí giải, liên hệ
+          đủ ba yếu tố, quan điểm cá nhân có lí lẽ và có dẫn chứng. Độ dài khoảng hai trăm ba
+          mươi chữ. Đây là bài làm đạt điểm tối đa cho câu mười.
+        card:
+          display: "Bốn phần, đủ dẫn chứng"
+          lead: "Bài học nhỏ bé nhưng cần thiết · liên hệ Đồng chí đủ ba yếu tố · quan điểm về điều bình dị."
+        beats:
+          - label: "BÀI HỌC"
+            title: "Việc nhỏ, thái độ chân thành"
+            body: "Chim hót · cành hoa · nốt trầm."
+          - label: "LIÊN HỆ"
+            title: "Gần: tận tụy thầm lặng"
+            body: "Khác: đồng đội (Chính Hữu) / cá nhân–cộng đồng (Thanh Hải)."
+          - label: "QUAN ĐIỂM"
+            title: "Vẻ đẹp của điều bình dị"
+            body: "Khi được yêu thương, điều nhỏ thành mùa xuân của một đời."
+
+      o6:
+        say: >-
+          Nhận xét của giám khảo. Câu mười là câu mà giám khảo đọc kỹ nhất trong phần Đọc hiểu,
+          vì nó cho thấy con người người viết. Có bốn điều giám khảo tìm. Thứ nhất: bài học có
+          thật sự là của em không? Nếu bài học ấy có thể chép từ bất kỳ bài văn mẫu nào, giám khảo
+          sẽ cho điểm nhưng không cao. Thứ hai: lí giải có bám văn bản không? Nếu bài học đúng
+          nhưng không có dẫn chứng nào từ bài thơ, giám khảo trừ điểm vì thiếu tính văn học.
+          Thứ ba: liên hệ có đúng phạm vi Bài 2 không? Đây là yêu cầu bắt buộc của bản đặc tả,
+          và nhiều học sinh mất điểm vì liên hệ với một bài ngoài chương trình — dù bài ấy hay
+          đến đâu. Thứ tư: quan điểm cá nhân có thật sự cá nhân không? Giám khảo phân biệt được
+          một câu văn của học sinh với một câu văn của sách tham khảo rất nhanh, bằng giọng điệu.
+          Một mẹo thực tế: hãy viết quan điểm cá nhân bằng ngôi thứ nhất — theo em, em cho rằng,
+          với em. Ngôi thứ nhất buộc em phải nói bằng giọng của mình, và giọng của mình là dấu
+          hiệu của sự thật. Điều này nghe nhỏ, nhưng nó thay đổi hoàn toàn cách giám khảo đọc bài
+          của em.
+        card:
+          display: "Bốn điều giám khảo tìm"
+          lead: "Bài học có thật · lí giải bám văn bản · liên hệ trong Bài 2 · quan điểm bằng ngôi thứ nhất."
+        beats:
+          - label: "1"
+            title: "Bài học của em?"
+            body: "Chép được từ mẫu → điểm, nhưng không cao."
+          - label: "2"
+            title: "Bám văn bản?"
+            body: "Không có dẫn chứng → thiếu tính văn học."
+          - label: "3"
+            title: "Đúng phạm vi Bài 2?"
+            body: "Bài ngoài chương trình = mất điểm."
+          - label: "4"
+            title: "Thật sự cá nhân?"
+            body: "Viết bằng ngôi thứ nhất — giọng mình là dấu hiệu của thật."
+
+      o7:
+        say: >-
+          So sánh liên văn bản — và ở câu mười, đây không chỉ là một kỹ năng mà là một phần bắt
+          buộc của đề. Hãy xem ba cách liên hệ có thể dùng. Cách thứ nhất: liên hệ cùng đề tài.
+          Đồng chí của Chính Hữu cũng nói về sự tận tụy, cũng nói về những con người bình dị làm
+          nên điều lớn lao. Đây là cách dễ nhất và an toàn nhất. Cách thứ hai: liên hệ cùng thế
+          hệ. Tây Tiến của Quang Dũng cũng viết về thế hệ thanh niên trong chiến tranh, cũng có
+          khát vọng dâng hiến, nhưng dâng hiến bằng ra đi thay vì bằng ở lại. Đây là cách hay
+          hơn, vì nó cho thấy em đọc theo dòng thời gian. Cách thứ ba: liên hệ cùng kỹ thuật.
+          Đây thôn Vĩ Dạ của Hàn Mặc Tử cũng dùng hình ảnh nhỏ bé để nói điều lớn lao — một khu
+          vườn để nói cả một nỗi khát khao. Đây là cách tinh tế nhất, vì nó so sánh cách viết
+          chứ không chỉ so sánh nội dung. Ba cách, ba mức độ. Trong bài thi, hãy chọn cách mà em
+          tự tin nhất — và nhớ rằng cách thứ nhất vẫn đủ điểm nếu em làm đúng ba yếu tố. Đừng
+          cố chọn cách khó nhất rồi làm dở. Điểm là của người làm chắc, không phải của người làm
+          tham.
+        card:
+          display: "Ba cách liên hệ, ba mức độ"
+          lead: "Cùng đề tài (an toàn) · cùng thế hệ (hay hơn) · cùng kỹ thuật (tinh tế nhất)."
+        beats:
+          - label: "CÁCH 1"
+            title: "Cùng đề tài"
+            body: "Đồng chí — cũng nói về sự tận tụy bình dị. An toàn."
+          - label: "CÁCH 2"
+            title: "Cùng thế hệ"
+            body: "Tây Tiến — dâng hiến bằng ra đi, không bằng ở lại."
+          - label: "CÁCH 3"
+            title: "Cùng kỹ thuật"
+            body: "Vĩ Dạ — hình ảnh nhỏ bé nói điều lớn lao."
+
+      o8:
+        say: >-
+          Bẫy nâng cao và biến thể. Dạng câu hỏi này có thể thành: Từ bài thơ, em hãy nêu suy
+          nghĩ về lẽ sống của tuổi trẻ hôm nay. — câu này bỏ phần liên hệ, chỉ còn bài học và
+          quan điểm. Hoặc: Cảm nhận của em về vẻ đẹp con người trong bài thơ. — câu này là câu
+          cảm nhận, nhưng muốn được điểm cao vẫn phải có lí lẽ và dẫn chứng. Hoặc: Bài thơ gợi
+          cho em điều gì về trách nhiệm của thế hệ mình? — câu này đã rất gần với câu mười một
+          phần Viết, và đây là dấu hiệu cho thấy hai câu có cùng một kỹ năng. Bẫy thứ nhất: viết
+          lan man không theo bốn phần. Bẫy thứ hai: liên hệ ngoài phạm vi Bài 2. Bẫy thứ ba: quan
+          điểm cá nhân thực ra là câu chép từ mạng. Bẫy thứ tư: bày tỏ quan điểm mà không có dẫn
+          chứng từ văn bản — biến câu Vận dụng thành một đoạn nghị luận xã hội thuần túy. Bẫy
+          thứ năm: viết bài học quá chung chung — hãy sống đẹp, hãy cống hiến — mà không nói
+          được cụ thể sống đẹp là gì. Câu mười chấm sự cụ thể. Một bài học nhỏ mà cụ thể luôn
+          thắng một bài học lớn mà mơ hồ. Đó là điều các em cần nhớ khi viết câu cuối cùng của
+          phần Đọc hiểu.
+        card:
+          display: "Cụ thể thắng mơ hồ"
+          lead: "“Hãy sống đẹp” không phải bài học. Phải nói được sống đẹp là gì."
+        beats:
+          - label: "BẪY 1"
+            title: "Không theo bốn phần"
+            body: "Viết liền mạch → bỏ sót mệnh đề."
+          - label: "BẪY 2"
+            title: "Liên hệ ngoài Bài 2"
+            body: "Mất điểm dù bài ấy hay đến đâu."
+          - label: "BẪY 3"
+            title: "Quan điểm chép mạng"
+            body: "Giám khảo nhận ra bằng giọng điệu."
+          - label: "BẪY 4"
+            title: "Không dẫn chứng"
+            body: "Thành nghị luận xã hội thuần túy — mất tính văn học."
+          - label: "BẪY 5"
+            title: "Bài học mơ hồ"
+            body: "“Hãy sống đẹp” — sống đẹp là gì?"
+
+      o9:
+        say: >-
+          Đề luyện tập tự viết. Bốn bài, mỗi bài sáu phút. Bài một: Viết lại bài làm mẫu bằng
+          lời của em, giữ bốn phần. Bài hai: Chọn một bài học khác từ bài thơ và viết lại phần
+          thứ nhất và thứ hai. Bài ba: Viết phần liên hệ theo cách thứ hai — liên hệ cùng thế
+          hệ với Tây Tiến. Bài bốn: Viết phần quan điểm cá nhân, giới hạn trong tám mươi chữ,
+          dùng ngôi thứ nhất, có một dẫn chứng. Bốn bài này luyện bốn phần riêng biệt của câu
+          mười. Khi em luyện riêng từng phần, em sẽ thấy phần nào khó nhất — và với hầu hết học
+          sinh, đó là phần bốn, phần quan điểm cá nhân, vì nó đòi hỏi em phải nói thật về mình.
+          Đây cũng là phần thú vị nhất của câu mười: nó là câu duy nhất trong phần Đọc hiểu mà
+          giám khảo thật sự muốn biết em nghĩ gì. Hãy tận dụng cơ hội ấy. Hãy viết như em đang
+          nói với một người bạn thông minh, không phải như em đang nộp bài. Chính giọng ấy tạo
+          nên điểm của phần bốn.
+        card:
+          display: "Phần bốn là phần đáng giá nhất"
+          lead: "Câu duy nhất trong Đọc hiểu mà giám khảo thật sự muốn biết em nghĩ gì."
+        beats:
+          - label: "BÀI 1"
+            title: "Viết lại bốn phần"
+            body: "Giữ cấu trúc, đổi lời."
+          - label: "BÀI 2"
+            title: "Bài học khác"
+            body: "Viết lại phần một và phần hai."
+          - label: "BÀI 3"
+            title: "Liên hệ Tây Tiến"
+            body: "Luyện cách liên hệ theo thế hệ."
+          - label: "BÀI 4"
+            title: "Tám mươi chữ quan điểm"
+            body: "Ngôi thứ nhất, có dẫn chứng — nói thật."
+
+      o10:
+        say: >-
+          Tổng kết câu mười. Ba mệnh đề, bốn phần, hai trăm năm mươi chữ, một điểm. Bài học phải
+          là của em; lí giải phải bám văn bản; liên hệ phải trong Bài 2 và đủ ba yếu tố; quan
+          điểm phải rõ, có lí lẽ, và có giọng của em. Đó là cấu trúc của câu Vận dụng duy nhất
+          trong phần Đọc hiểu. Nhưng điều các em mang theo lớn hơn: một cách đọc có trách nhiệm.
+          Đọc một bài thơ không phải là biết nó hay ở đâu; đọc là để bài thơ thay đổi cách em
+          sống. Câu mười hỏi chính điều ấy: bài thơ này đã thay đổi em thế nào. Và một điều cuối
+          cùng, rất thực dụng: câu mười là câu chuẩn bị trực tiếp cho câu mười một. Cả hai đều
+          yêu cầu lập luận, dẫn chứng, và giọng điệu của người viết. Nếu em làm tốt câu mười,
+          em đã đi được một nửa con đường đến bài văn bốn điểm. Hẹn gặp các em ở câu mười một —
+          bài nghị luận xã hội, câu hỏi lớn nhất của cả đề thi.
+        card:
+          display: "Đọc là để bài thơ thay đổi cách em sống"
+          lead: "Câu 10 là nửa con đường đến bài văn bốn điểm ở câu 11."
