@@ -8,12 +8,12 @@
 
 ## Kết luận kiểm kê
 
-Tệp `.docx` là **MA TRẬN, BẢN ĐẶC TẢ ĐỀ KIỂM TRA**, không phải đề thi in sẵn. 
-Toàn bộ `word/document.xml` đã được trích xuất; không có phần đề, ngữ liệu thơ, 
-câu hỏi cụ thể, đáp án hay hướng dẫn chấm. Không có header, footer, textbox, 
-footnote, endnote, comment, hyperlink, drawing hoặc object chứa nội dung bổ sung. 
-Vì vậy, để video bao phủ 'tất cả các câu hỏi', dự án dựng lại một đề hoàn chỉnh 
-**11 câu** đúng cấu trúc ma trận/bản đặc tả, dùng ngữ liệu thơ nguyên tác CC0; 
+Tệp `.docx` là **MA TRẬN, BẢN ĐẶC TẢ ĐỀ KIỂM TRA**, không phải đề thi in sẵn.
+Toàn bộ `word/document.xml` đã được trích xuất; không có phần đề, ngữ liệu thơ,
+câu hỏi cụ thể, đáp án hay hướng dẫn chấm. Không có header, footer, textbox,
+footnote, endnote, comment, hyperlink, drawing hoặc object chứa nội dung bổ sung.
+Vì vậy, để video bao phủ 'tất cả các câu hỏi', dự án dựng lại một đề hoàn chỉnh
+**11 câu** đúng cấu trúc ma trận/bản đặc tả, dùng ngữ liệu thơ nguyên tác CC0;
 đề tái tạo được ghi rõ là đề tái tạo, không gán cho tài liệu gốc.
 
 ## Toàn bộ văn bản trích xuất
@@ -40,4 +40,3 @@ II. BẢN ĐẶC TẢ ĐỀ KIỂM TRA
 | 2 | Viết | Viết bài văn nghị / thuyết phục người khác từ bỏ một thói quen hay một quan niệm | Biết: / - Xác định đúng vấn đề nghị luận liên quan đến tuổi trẻ (một thói quen hoặc một quan niệm cần từ bỏ/điều chỉnh trong đời sống giới trẻ hiện nay). / - Xác định rõ mục đích nghị luận (thuyết phục người đọc/người trẻ từ bỏ thói quen hay quan niệm chưa phù hợp) và đối tượng hướng tới. / - Đảm bảo cấu trúc 3 phần (Mở bài, Thân bài, Kết bài) của bài văn nghị luận xã hội; triển khai đúng kiểu bài thuyết phục người khác từ bỏ một thói quen hay một quan niệm. / Hiểu: / - Triển khai vấn đề nghị luận thành hệ thống luận điểm rõ ràng, mạch lạc, logic (trình bày biểu hiện; phân tích lí do cần từ bỏ; đề xuất cách từ bỏ). / - Kết hợp chặt chẽ giữa lí lẽ sắc bén và bằng chứng thực tiễn tiêu biểu, xác thực, gần gũi với đời sống tuổi trẻ để làm sáng tỏ từng luận điểm. / - Đảm bảo tính mạch lạc, liên kết giữa các câu và các đoạn văn; diễn đạt đúng chuẩn chính tả, dùng từ, ngữ pháp tiếng Việt. / Vận dụng: / - Lựa chọn giọng điệu thuyết phục phù hợp: Thể hiện sự cảm thông, hiểu biết về nguyên nhân dẫn đến thói quen, quan niệm; thể hiện thái độ tôn trọng đối tượng thuyết phục, tránh hô hào chung chung hay áp đặt. / - Nêu được những bằng chứng tích cực mang tính khích lệ, động viên; dự đoán và hóa giải được tâm lí e ngại của người nghe. / - Vận dụng linh hoạt các yếu tố biểu cảm, miêu tả hoặc tự sự và các biện pháp tu từ để tăng sức hấp dẫn, truyền cảm hứng; thể hiện được suy nghĩ độc lập, góc nhìn sáng tạo, cá tính của người viết. | 1* / (1,0đ) | 1* / (1,0đ) | 1* / (2,0đ) |
 
 Ghi chú: Kí hiệu (1*) ở phần Viết cho biết câu hỏi tự luận tích hợp cả 3 mức độ nhận thức (Biết: 1,0 điểm; Hiểu: 1,0 điểm; Vận dụng: 2,0 điểm) được chấm theo các tiêu chí cụ thể trong Hướng dẫn chấm để đảm bảo đúng tỉ lệ chuẩn hóa đánh giá năng lực 40% Biết – 30% Hiểu – 30% Vận dụng.
-

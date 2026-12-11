@@ -1,0 +1,268 @@
+{
+  "segments": [
+    {
+      "id": "q01-req",
+      "kind": "question",
+      "question_id": "q01",
+      "kicker": "CÂU 1 · MỨC BIẾT · 0,5 ĐIỂM",
+      "title": "Nhận biết thể thơ, bố cục",
+      "points_label": "0,5 điểm",
+      "bullets": [
+        "Yêu cầu: Nhận biết được thể thơ, bố cục của bài thơ trữ tình hiện đại",
+        "Hành động: Gọi tên thể thơ + chỉ ra cấu trúc, chia bố cục",
+        "Lưu ý: Điểm nhận biết, trả lời đúng thuật ngữ là có điểm"
+      ],
+      "narration": "Và bây giờ, toàn bộ câu hỏi của đề thi. Câu số một, mức Biết, nửa điểm. Yêu cầu chính thức: nhận biết được thể thơ và bố cục của bài thơ trữ tình hiện đại. Câu này kiểm tra khả năng gọi tên. Các em cần làm hai việc. Việc thứ nhất: đọc bài thơ và xác định nó thuộc thể thơ nào, ví dụ như lục bát, thơ bốn câu, thơ năm chữ, thơ bảy chữ, hay thể thơ cửa. Việc thứ hai: chỉ ra bố cục của bài thơ, tức là bài được chia thành mấy đoạn, mấy phần, đoạn nào mở đầu, đoạn nào kết thúc, có câu nào đóng vai trò chốt lại không. Vì đây là câu mức Biết, nên câu trả lời ngắn gọn, đúng thuật ngữ là đã đủ điểm. Các em không cần phân tích sâu, không cần bình luận cảm xúc. Gọi đúng tên, chỉ đúng chỗ, nửa điểm nằm trong tay.",
+      "min_seconds": 44
+    },
+    {
+      "id": "q01-guide",
+      "kind": "content",
+      "question_id": "q01",
+      "kicker": "CÂU 1 · GỢI Ý TRẢ LỜI",
+      "title": "Cách làm câu thể thơ – bố cục",
+      "bullets": [
+        "Bước 1: Xác định thể thơ bằng đặc điểm: số chữ/ câu, vần, nhịp",
+        "Bước 2: Đọc toàn bài, đánh số các đoạn/ phần",
+        "Bước 3: Mô tả bố cục: mở – triển khai – kết (hoặc tương ứng)",
+        "Câu mẫu: “Bài thơ viết theo thể lục bát, bố cục gồm 2 phần: …”"
+      ],
+      "narration": "Hướng dẫn làm câu số một. Bước một, xác định thể thơ: các em dựa vào đặc điểm hình thức, số chữ trong mỗi câu, cách gieo vần, cách ngắt nhịp. Ví dụ, câu sáu chữ nối vần liền theo cặp là lục bát; bài bốn câu đều bốn chữ là bốn câu; bài bảy chữ đều nhau là bảy chữ lưu. Bước hai, đọc toàn bài một lượt và đánh số các đoạn hoặc các phần. Bước ba, mô tả bố cục bằng một câu hoặc hai câu, nêu rõ phần nào là phần mở, phần nào là phần triển khai, phần nào là phần kết. Câu trả lời mẫu có thể diễn đạt như sau: bài thơ được viết theo thể lục bát, bố cục gồm hai phần: phần đầu giới thiệu khung cảnh và tâm trạng mở đầu, phần sau khắc sâu cảm xúc và chốt lại thông điệp. Chỉ cần đúng thể thơ, đúng số phần, em đã có trọn vẹn nửa điểm. Mẹo nhỏ: nếu lỡ quên tên thể thơ, hãy mô tả đặc điểm của nó, ví dụ bài thơ sáu chữ, vần bốn cặp, thì giám khảo vẫn chấp nhận.",
+      "min_seconds": 52
+    },
+    {
+      "id": "q01-hold",
+      "kind": "hold",
+      "question_id": "q01",
+      "kicker": "LUYỆN TẬP · CÂU 1",
+      "title": "Thử tự trả lời trong 45 giây",
+      "bullets": [
+        "Gọi tên thể thơ bài thơ trong đề",
+        "Chỉ ra bố cục: mấy phần, phần nào mở, phần nào kết",
+        "Bấm tạm dừng trước khi nghe đáp án"
+      ],
+      "narration": "Đến lượt các em. Bấm tạm dừng video, lấy bài thơ trong đề ra, và thử trả lời câu số một trong bốn mươi lăm giây: thể thơ là gì, bố cục gồm mấy phần. Khi nào viết xong, hãy bấm tiếp tục.",
+      "min_seconds": 48
+    },
+    {
+      "id": "q02-req",
+      "kind": "question",
+      "question_id": "q02",
+      "kicker": "CÂU 2 · MỨC BIẾT · 0,5 ĐIỂM",
+      "title": "Từ ngữ, hình ảnh tiêu biểu",
+      "points_label": "0,5 điểm",
+      "bullets": [
+        "Yêu cầu: Nhận biết từ ngữ, hình ảnh tiêu biểu được sử dụng trong bài thơ",
+        "Trích dẫn nguyên văn từ ngữ, hình ảnh từ bài thơ",
+        "Chỉ ra vị trí: dòng mấy, đoạn mấy"
+      ],
+      "narration": "Câu số hai, mức Biết, nửa điểm: nhận biết được từ ngữ và hình ảnh tiêu biểu được sử dụng trong bài thơ. Từ khóa của câu này là trích dẫn. Các em phải lấy từ ngữ, hình ảnh trực tiếp từ bài thơ, không được bịa ra, không được suy diễn. Câu trả lời gồm hai phần: một, nêu từ ngữ hoặc hình ảnh tiêu biểu, ví dụ như tiếng chuông, bóng trăng, con đò, mái nhà tranh; hai, chỉ rõ nó xuất hiện ở đâu, dòng mấy hoặc đoạn mấy. Các em nên chọn từ ngữ đậm hình, giàu sức gợi, tức là những từ mà chỉ đọc lên đã thấy hình ảnh hiện ra. Một nửa điểm cho khoảng ba đến năm dẫn chứng chính xác. Hãy nhớ: dẫn chứng sai nguồn, dù hay đến đâu cũng không được điểm, vì đây là câu mức Biết, đòi hỏi đúng chứ chưa đòi hay.",
+      "min_seconds": 44
+    },
+    {
+      "id": "q02-guide",
+      "kind": "content",
+      "question_id": "q02",
+      "kicker": "CÂU 2 · GỢI Ý TRẢ LỜI",
+      "title": "Chọn từ ngữ – hình ảnh thế nào cho đúng?",
+      "bullets": [
+        "Ưu tiên danh từ, động từ tạo hình: con đò, tiếng chuông, ngón tay, bóng",
+        "Ghép với hình ảnh 5 sense: thị giác, thính giác, xúc giác",
+        "Trích dẫn + vị trí: “Hình ảnh tiêu biểu: … (dòng …)”, “… (đoạn …)”",
+        "Tránh: ngữ pháp giải thích, nhận xét cảm xúc (thuộc câu Hiểu)"
+      ],
+      "narration": "Hướng dẫn câu số hai. Làm thế nào để chọn đúng từ ngữ, hình ảnh tiêu biểu? Thứ nhất, ưu tiên những từ có sức tạo hình mạnh: danh từ chỉ sự vật cụ thể như con đò, ngọn lửa, cánh diều; động từ tạo chuyển động như trôi, buông, gọi; và những từ gắn với ngũ quan, ngũ quan tức là thị giác, thính giác, khứu giác, vị giác, xúc giác. Hình ảnh thị giác và thính giác thường xuất hiện nhiều nhất trong thơ trữ tình. Thứ hai, mỗi dẫn chứng nên kèm vị trí, ví dụ: hình ảnh cánh chim trời xuất hiện ở đoạn hai, dòng thứ ba. Thứ ba, phần này các em chỉ trích dẫn và định vị, không bình luận, không giảng nghĩa, vì giảng nghĩa thuộc câu Hiểu, câu số bảy và số tám. Nếu các em trộn bình luận vào, cũng không mất điểm, nhưng sẽ mất thời gian quý giá của chín mươi phút thi. Một mẹo chuẩn bị trước khi thi: hãy học thuộc vài hình ảnh đặc trưng của các bài thơ trọng tâm trong chương trình, như bài thơ được chọn trong Bài hai: Vẻ đẹp của thơ ca, để khi thi nhận ra ngay.",
+      "min_seconds": 54
+    },
+    {
+      "id": "q02-hold",
+      "kind": "hold",
+      "question_id": "q02",
+      "kicker": "LUYỆN TẬP · CÂU 2",
+      "title": "Liệt kê 3 hình ảnh tiêu biểu",
+      "bullets": [
+        "Mỗi hình ảnh một dòng, kèm vị trí trong bài",
+        "Chỉ dùng từ ngữ có trong bài thơ",
+        "Tạm dừng 45 giây"
+      ],
+      "narration": "Luyện tập câu số hai: tạm dừng video, và liệt kê ba hình ảnh tiêu biểu nhất trong bài thơ, mỗi hình ảnh một dòng, kèm theo vị trí của nó. Nhớ chỉ dùng từ ngữ có thật trong bài. Bấm tiếp tục khi đã viết xong.",
+      "min_seconds": 46
+    },
+    {
+      "id": "q03-req",
+      "kind": "question",
+      "question_id": "q03",
+      "kicker": "CÂU 3 · MỨC BIẾT · 0,5 ĐIỂM",
+      "title": "Cách gieo vần, ngắt nhịp",
+      "points_label": "0,5 điểm",
+      "bullets": [
+        "Yêu cầu: Nhận biết cách gieo vần, ngắt nhịp trong bài thơ",
+        "Chỉ ra kiểu vần: vần bằng, vần lẻ, vần trắc, liên vận",
+        "Chỉ ra nhịp: nhịp 2-2, 2-3, ngắt sau chữ mấy"
+      ],
+      "narration": "Câu số ba, mức Biết, nửa điểm: nhận biết được cách gieo vần và ngắt nhịp trong bài thơ. Hai mảng kiến thức hình thức này thường khiến các em e ngại, nhưng ở mức Biết, câu trả lời rất khuôn mẫu. Về gieo vần: các em chỉ ra bài dùng vần bằng hay vần trắc, vần lẻ hay vần chẵn, có dùng liên vận tức là nối vần từ câu này sang câu khác không, và vần rơi ở cuối dòng nào. Về ngắt nhịp: các em chỉ ra nhịp điệu chủ đạo của câu thơ, ví dụ nhịp hai hai, hai ba, ba hai, và vị trí ngắt, tức là ngừng sau chữ thứ mấy trong câu. Câu trả lời nên đưa ra ví dụ cụ thể: một dòng thơ để minh họa cho cách gieo vần, một dòng thơ để minh họa cho cách ngắt nhịp. Với nửa điểm này, các em chỉ cần nêu đúng tên và chỉ đúng chỗ, không cần giải thích vì sao tác giả chọn cách gieo vần đó.",
+      "min_seconds": 50
+    },
+    {
+      "id": "q03-guide",
+      "kind": "content",
+      "question_id": "q03",
+      "kicker": "CÂU 3 · GỢI Ý TRẢ LỜI",
+      "title": "Bảng gieo vần – ngắt nhịp cần nhớ",
+      "bullets": [
+        "Vần bằng (o, ơ, â, u, i…) → êm, dịu, kéo dài · Vần trắc (a, â, e, ê, o…) → dồn dập",
+        "Vần lẻ: 1,3,5,7 … nối nhau · Vần chẵn: 2,4,6 … · Liên vận: câu cuối nối câu đầu",
+        "Ngắt nhịp: đọc thử, chỗ ngừng tự nhiên; ghi rõ “ngắt sau chữ thứ …”",
+        "Đưa 1 dòng chứng minh cho mỗi nhận định"
+      ],
+      "narration": "Hướng dẫn câu số ba, dưới dạng bảng ghi nhớ. Về vần: vần bằng gồm các âm o, ơ, â, u, i, đọc lên êm ái, kéo dài, hợp với trầm lắng, trữ tình; vần trắc gồm các âm a, â, e, ê, o, đọc lên dồn dập, gấp gáp, hợp với xung đột, cảm xúc mạnh. Vần lẻ là các dòng lẻ một, ba, năm, bảy nối vần với nhau; vần chẵn là các dòng hai, bốn, sáu nối vần; còn liên vận là kiểu nối vần chạy dài qua nhiều câu, tạo mạch chảy liên tục. Về ngắt nhịp: cách nhanh nhất là các em đọc thầm bài thơ, chỗ nào hơi ngừng tự nhiên thì đó là chỗ ngắt; rồi xác định nhịp, ví dụ câu bốn chữ có nhịp hai hai, câu năm chữ có nhịp hai ba. Câu trả lời hoàn chỉnh ví dụ: bài thơ gieo vần bằng ở các dòng lẻ, tạo âm hưởng êm dịu; ngắt nhịp chủ yếu hai hai, ngắt sau chữ thứ hai. Thêm một dòng trích dẫn làm chứng, là đủ trọn vẹn nửa điểm.",
+      "min_seconds": 56
+    },
+    {
+      "id": "q03-hold",
+      "kind": "hold",
+      "question_id": "q03",
+      "kicker": "LUYỆN TẬP · CÂU 3",
+      "title": "Đọc thầm, tìm nhịp và vần",
+      "bullets": [
+        "Xác định: vần bằng hay trắc? lẻ hay chẵn?",
+        "Đọc thầm tìm chỗ ngắt, ghi rõ vị trí",
+        "Tạm dừng 45 giây"
+      ],
+      "narration": "Đến lượt luyện tập câu số ba. Hãy tạm dừng video, đọc thầm bài thơ một lần, rồi trả lời: bài dùng vần bằng hay vần trắc, vần lẻ hay vần chẵn, và bạn ngắt nhịp sau chữ thứ mấy. Bấm tiếp tục khi đã có câu trả lời.",
+      "min_seconds": 46
+    },
+    {
+      "id": "q04-req",
+      "kind": "question",
+      "question_id": "q04",
+      "kicker": "CÂU 4 · MỨC BIẾT · 0,5 ĐIỂM",
+      "title": "Đối và biện pháp tu từ",
+      "points_label": "0,5 điểm",
+      "bullets": [
+        "Yêu cầu: Nhận biết đối và các biện pháp tu từ trong bài thơ",
+        "Liệt kê tên biện pháp + trích dẫn ví dụ",
+        "Các BTTP thường gặp: ẩn dụ, so sánh, nhân hóa, hoán dụ, lặp, tái đi tái lại"
+      ],
+      "narration": "Câu số bốn, mức Biết, nửa điểm: nhận biết được cách sử dụng đối và các biện pháp tu từ trong bài thơ. Câu này có hai nhánh. Nhánh thứ nhất là đối: các em cần chỉ ra bài thơ có dùng biện pháp đối không, nếu có thì đối ở đâu, ví dụ đối giữa trời và đất, giữa xưa và nay, giữa tiếng cười và nước mắt. Nhánh thứ hai là biện pháp tu từ: các em liệt kê tên các biện pháp mà bài sử dụng, kèm theo một dẫn chứng cho mỗi biện pháp. Các biện pháp thường gặp nhất trong thơ trữ tình hiện đại bao gồm: ẩn dụ, so sánh, nhân hóa, hoán dụ, lặp từ ngữ, điệp từ, đảo ngữ, nói quá, tức là phóng đại, và nghịch lý. Cấu trúc câu trả lời: tên biện pháp, gạch nối, dẫn chứng. Lặp lại bốn đến năm biện pháp như vậy là em đã có trọn vẹn nửa điểm. Đây là câu dễ ăn điểm nhất trong sáu câu Biết, vì các em đã học kỹ thuật này từ những năm lớp dưới.",
+      "min_seconds": 54
+    },
+    {
+      "id": "q04-guide",
+      "kind": "content",
+      "question_id": "q04",
+      "kicker": "CÂU 4 · GỢI Ý TRẢ LỜI",
+      "title": "Checklist biện pháp tu từ hay gặp",
+      "bullets": [
+        "So sánh: có “như, tựa, giống, là” · Ẩn dụ: so sánh gián tiếp, không từ so sánh",
+        "Nhân hóa: vật có tính người · Hoán dụ: lấy bộ phận/ thuộc tính chỉ whole",
+        "Lặp, điệp: lặp từ ở gần (lặp) hay xa (điệp) · Đảo ngữ: đảo trật tự",
+        "Mỗi biện pháp: tên + 1 dòng trích dẫn → không giải thích dài"
+      ],
+      "narration": "Danh sách kiểm tra biện pháp tu từ cho câu số bốn. Một, so sánh: nhận biết bằng các từ so sánh như là, như, tựa, giống. Hai, ẩn dụ: sự so sánh gián cấp, không dùng từ so sánh, ví dụ gọi nỗi nhớ là con đò. Ba, nhân hóa: con vật, sự vật được mang tính người, ví dụ ngọn gió thì thầm. Bốn, hoán dụ: dùng một bộ phận hoặc một thuộc tính để chỉ cả sự vật, ví dụ gọi người lính là chiếc mũ tai bèo. Năm, lặp từ ngữ: lặp lại từ ở khoảng cách gần; điệp từ: lặp lại từ ở khoảng cách xa, giữa các câu hoặc các đoạn. Sáu, đảo ngữ: đảo trật tự thông thường của câu để tạo điểm nhấn. Bảy, ẩn dụ kép, hoán dụ kép khi bài thơ dùng nhiều lớp ẩn dụ chồng lên nhau. Cấu trúc làm bài khuyến nghị: viết tên biện pháp, gạch nối, rồi trích dẫn nguyên dòng thơ. Không cần nói tại sao tác giả dùng biện pháp đó, vì đó là phần của câu Hiểu. Chỉ cần nhận diện đúng, trích dẫn đúng, là xong.",
+      "min_seconds": 58
+    },
+    {
+      "id": "q04-hold",
+      "kind": "hold",
+      "question_id": "q04",
+      "kicker": "LUYỆN TẬP · CÂU 4",
+      "title": "Đếm biện pháp tu từ trong bài",
+      "bullets": [
+        "Liệt kê tối thiểu 4 biện pháp kèm dẫn chứng",
+        "Đừng quên kiểm tra biện pháp “đối”",
+        "Tạm dừng 45 giây"
+      ],
+      "narration": "Luyện tập câu số bốn: tạm dừng video và liệt kê ít nhất bốn biện pháp tu từ xuất hiện trong bài thơ, mỗi biện pháp kèm một dòng dẫn chứng. Đừng quên kiểm tra xem bài có dùng biện pháp đối không. Bấm tiếp tục khi đã hoàn thành.",
+      "min_seconds": 46
+    },
+    {
+      "id": "q05-req",
+      "kind": "question",
+      "question_id": "q05",
+      "kicker": "CÂU 5 · MỨC BIẾT · 0,5 ĐIỂM",
+      "title": "Nhân vật & đối tượng trữ tình",
+      "points_label": "0,5 điểm",
+      "bullets": [
+        "Yêu cầu: Xác định nhân vật trữ tình (chủ thể) và đối tượng trữ tình",
+        "Nhân vật trữ tình = “tôi” nói lên, cảm nghĩ trong bài",
+        "Đối tượng trữ tình = người/ việc/ vật mà tình cảm hướng tới"
+      ],
+      "narration": "Câu số năm, mức Biết, nửa điểm: xác định được nhân vật trữ tình, còn gọi là chủ thể trữ tình, và đối tượng trữ tình trong bài thơ. Đây là cặp thuật ngữ mà các em phải phân biệt rạch ròi. Nhân vật trữ tình, hay chủ thể trữ tình, là cái tôi nói lên trong bài thơ, là người quan sát, cảm nhận, bộc lộ tình cảm; thường là tác giả, đôi khi là một persona khác, một người kể chuyện được hóa thân. Đối tượng trữ tình là người, sự việc hoặc vật mà tình cảm của nhân vật trữ tình hướng tới, ví dụ: đối tượng là người mẹ, là quê hương, là mùa thu, là nỗi nhớ. Câu trả lời cần nêu rõ cả hai: chủ thể là ai, đối tượng là gì. Ví dụ mẫu: nhân vật trữ tình là cái tôi nhà thơ đứng nhìn cánh đồng, đối tượng trữ tình là quê hương của người lính. Chỉ cần đúng hai thuật ngữ, nửa điểm hoàn toàn trong tầm tay.",
+      "min_seconds": 50
+    },
+    {
+      "id": "q05-guide",
+      "kind": "content",
+      "question_id": "q05",
+      "kicker": "CÂU 5 · GỢI Ý TRẢ LỜI",
+      "title": "Phân biệt chủ thể – đối tượng trữ tình",
+      "bullets": [
+        "Chủ thể: tìm từ “tôi, ta, mình” hoặc chủ ngữ cảm xúc; tìm câu miêu tả nội tâm",
+        "Đối tượng: tìm mục tiêu tình cảm (ai/ cái gì được nhớ, được yêu, được tiếc)",
+        "Có thể 1 đối tượng chính + vài đối tượng phụ → ghi rõ cái chính",
+        "Câu mẫu: “Chủ thể: cái tôi … · Đối tượng: …”"
+      ],
+      "narration": "Hướng dẫn câu số năm để phân biệt chủ thể và đối tượng trữ tình. Để tìm chủ thể trữ tình, các em tìm cái tôi nói lên, đó là các từ tôi, ta, mình, hoặc chủ ngữ của những câu miêu tả nội tâm, những câu bộc lộ suy nghĩ và cảm xúc. Để tìm đối tượng trữ tình, các em hỏi một câu đơn giản: tình cảm này hướng về ai, về cái gì, cái gì được nhớ, được yêu, được tiếc, được mong chờ. Bài thơ có thể có một đối tượng chính và vài đối tượng phụ, khi đó các em ghi rõ cái nào là chính. Cấu trúc câu trả lời gồm hai vế nối nhau bằng dấu chấm phẩy: vế một nêu chủ thể, vế hai nêu đối tượng. Ví dụ: chủ thể là cái tôi nhà thơ đứng bên khung cửa, đối tượng trữ tình là người em đi bộ đội nơi miền xa. Một lưu ý nhỏ: có bài thơ chủ thể trữ tình là con chim, là ngọn gió, là chiếc lá, thì các em cứ mạnh dạn nêu đúng theo bài, đó là cách tác giả dụng nhân hóa để kể chuyện.",
+      "min_seconds": 54
+    },
+    {
+      "id": "q05-hold",
+      "kind": "hold",
+      "question_id": "q05",
+      "kicker": "LUYỆN TẬP · CÂU 5",
+      "title": "Chỉ ra ai nói và nói về ai",
+      "bullets": [
+        "Chủ thể trữ tình là ai?",
+        "Đối tượng trữ tình chính là gì?",
+        "Tạm dừng 45 giây"
+      ],
+      "narration": "Luyện tập câu số năm: tạm dừng video, và viết một câu trả lời gồm hai vế. Vế thứ nhất: nhân vật trữ tình trong bài thơ là ai. Vế thứ hai: đối tượng trữ tình chính là gì. Bấm tiếp tục khi đã có câu trả lời của riêng bạn.",
+      "min_seconds": 46
+    },
+    {
+      "id": "q06-req",
+      "kind": "question",
+      "question_id": "q06",
+      "kicker": "CÂU 6 · MỨC BIẾT · 0,5 ĐIỂM",
+      "title": "Biểu hiện trực tiếp tình cảm, giọng điệu",
+      "points_label": "0,5 điểm",
+      "bullets": [
+        "Yêu cầu: Nhận biết biểu hiện TRỰC TIẾP của tình cảm, cảm xúc, giọng điệu",
+        "Chỉ ra câu thơ bộc lộ cảm xúc ngay, không suy luận sâu",
+        "Giọng điệu: trầm lắng, da diết, hồn nhiên, tiếc nuối, tự hào…"
+      ],
+      "narration": "Câu số sáu, câu cuối cùng ở mức Biết, nửa điểm: nhận biết được những biểu hiện trực tiếp của tình cảm, cảm xúc và giọng điệu của nhân vật trữ tình. Chữ trực tiếp trong yêu cầu này là chìa khóa. Các em hãy trích dẫn những câu thơ mà tình cảm bộc lộ ra ngay, đọc lên là thấy cảm xúc, không cần suy luận nhiều lớp. Ví dụ: câu thơ có các từ như nhớ, thương, mong, tiếc, vui, buồn, khóc, cười, thì đó là biểu hiện trực tiếp của tình cảm. Về giọng điệu, các em gọi tên cảm giác chung của bài: giọng điệu trầm lắng, da diết, hồn nhiên, xót xa, tự hào, thiết tha, nồng nàn. Câu trả lời nên có hai phần: một là trích dẫn hai đến ba câu thơ bộc lộ tình cảm trực tiếp; hai là nêu tên giọng điệu chủ đạo. Với nửa điểm này, các em không cần phải chứng minh, chỉ cần chỉ ra đúng chỗ, gọi đúng tên.",
+      "min_seconds": 52
+    },
+    {
+      "id": "q06-guide",
+      "kind": "content",
+      "question_id": "q06",
+      "kicker": "CÂU 6 · GỢI Ý TRẢ LỜI",
+      "title": "Dấu hiệu nhận ra biểu hiện trực tiếp",
+      "bullets": [
+        "Từ cảm xúc lộ rõ: nhớ, thương, mong, tiếc, khóc, cười, nhớ nhung",
+        "Câu bộc lộ nội tâm: “ta”, “tôi” + trạng thái tâm hồn",
+        "Giọng điệu: gọi tên 1 tính từ chính, kèm 1 dẫn chứng",
+        "Tránh: phân tích nguyên nhân cảm xúc (thuộc câu 8)"
+      ],
+      "narration": "Hướng dẫn câu số sáu. Làm sao để nhận ra biểu hiện trực tiếp? Hãy lướt bài thơ và quét các từ cảm xúc: nhớ, thương, mong, ngóng, tiếc nuối, thổn thức, khóc, cười, hạnh phúc, xót xa. Bất cứ đâu thấy các từ này, đó gần như chắc chắn là biểu hiện trực tiếp của tình cảm. Ngoài ra, các câu mà cái tôi bộc lộ trạng thái tâm hồn, ví dụ lòng ta xao xuyến, mắt tôi cay cay, cũng là biểu hiện trực tiếp. Về giọng điệu, các em chọn một tính từ chủ đạo và kèm dẫn chứng: giọng điệu thiết tha, thể hiện qua câu nào; hoặc giọng điệu hồn nhiên, bộc lộ qua đoạn nào. Một lần nữa, lưu ý ranh giới: các em chỉ trích dẫn và gọi tên, không giải thích vì sao tác giả buồn, vì sao giọng điệu lại da diết, phần giải thích đó thuộc câu số tám. Kết thúc sáu câu mức Biết, tổng cộng ba điểm đã nằm trong tầm tay nếu các em nắm chắc thuật ngữ. Giờ hãy tạm dừng, luyện tập câu số sáu, rồi chúng ta chuyển sang mức Hiểu.",
+      "min_seconds": 58
+    },
+    {
+      "id": "q06-hold",
+      "kind": "hold",
+      "question_id": "q06",
+      "kicker": "LUYỆN TẬP · CÂU 6",
+      "title": "Kết thúc phần Biết — 3,0 điểm",
+      "bullets": [
+        "Trích 2 câu bộc lộ tình cảm trực tiếp",
+        "Gọi tên 1 giọng điệu chủ đạo",
+        "Tạm dừng 45 giây"
+      ],
+      "narration": "Luyện tập câu số sáu, cũng là câu kết thúc phần mức Biết: tạm dừng video, trích dẫn hai câu thơ bộc lộ tình cảm trực tiếp nhất, và gọi tên một giọng điệu chủ đạo của bài. Đây là mốc ba điểm đầu tiên của phần đọc hiểu. Bấm tiếp tục khi đã sẵn sàng bước sang mức Hiểu.",
+      "min_seconds": 48
+    }
+  ]
+}

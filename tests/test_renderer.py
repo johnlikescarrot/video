@@ -50,18 +50,35 @@ def test_narratable_includes_exam_question():
     sections = parse_script(SCRIPT)
     exam = sections[1].scene
     text = narratable_text(exam)
-    assert "Xác định thể thơ" in text
-    assert "Hướng dẫn đọc đề." in text
+    assert "Xác định thể thơ" in text          # the prompt itself is read aloud
+    assert "Hướng dẫn đọc đề." in text          # body narration is read aloud
+    assert "Phân tích" not in text              # kickers are read only on exam/chapter cards
 
 
-def test_quote_is_narrated_exactly_once():
-    quote = parse_script(
-        'SCENE: quote\n[TITLE: MÙA XUÂN CHÍN]\n[SUB: Khổ 1]\n'
-        "Trong làn nắng ửng: khói mơ tan,\nĐôi mái nhà tranh lấm tấm vàng.\n"
-    )[0].scene
-    text = narratable_text(quote)
-    assert text.count("khói mơ tan") == 1
-    assert text.count("Khổ 1") == 1
+def test_narratable_does_not_read_recap_titles():
+    """Recap cards show a title; the body already says everything, so the
+    narrator must not read a heading followed by prose."""
+    scene = Scene(kind="recap", kicker="GHI NHỚ", title="Bốn dòng đủ nửa điểm",
+                  bullets=["Ý một.", "Ý hai."], lines=["Nội dung đọc."])
+    text = narratable_text(scene)
+    assert text.strip() == "Nội dung đọc. Ý một. Ý hai."
+
+
+def test_verse_keeps_line_breaks_and_is_read():
+    script = """SCENE: quote
+[VERSE: Trong làn nắng ửng: khói mơ tan,]
+[VERSE: Đôi mái nhà tranh lấm tấm vàng.]
+[VERSE:]
+[VERSE: Sóng cỏ xanh tươi gợn tới trời]
+"""
+    scene = parse_script(script)[0].scene
+    assert scene.verse == [
+        "Trong làn nắng ửng: khói mơ tan,",
+        "Đôi mái nhà tranh lấm tấm vàng.",
+        "",
+        "Sóng cỏ xanh tươi gợn tới trời",
+    ]
+    assert "khói mơ tan" in narratable_text(scene)
 
 
 def test_wrap_never_splits_vietnamese_words():

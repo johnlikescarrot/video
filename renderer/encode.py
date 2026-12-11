@@ -86,8 +86,9 @@ class FrameSource:
         if span.scene.kind in {"chapter", "outro"}:
             img = self._static(i) if local > ENTRANCE_SECONDS else render_with_entrance(
                 span.scene, max(0.0, local / ENTRANCE_SECONDS), idx=i + 1,
-                total=len(self.tl.spans), left=span.chapter,
-                right=self._chapter_index(span.chapter),
+                total=len(self.tl.spans),
+                left=span.chapter_label or "NGỮ VĂN 10",
+                right=f"{i + 1} / {len(self.tl.spans)}",
             )
             return img.tobytes()
 

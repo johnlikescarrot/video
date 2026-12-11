@@ -1,0 +1,57 @@
+{
+  "segments": [
+    {
+      "id": "intro-cover",
+      "kind": "cover",
+      "kicker": "NĂM HỌC 2026 – 2027 · HỌC KỲ I",
+      "title": "Đề kiểm tra cuối học kỳ I\nNgữ văn lớp 10",
+      "bullets": [
+        "Thời gian: 90 phút · Hình thức: Tự luận 100%",
+        "Tổng điểm: 10,0 điểm · 2 kỹ năng · 11 câu hỏi"
+      ],
+      "narration": "Chào mừng các em đến với video luyện thi: Đề kiểm tra cuối học kỳ I môn Ngữ văn lớp 10, năm học hai nghìn lẻ hai mươi sáu đến hai nghìn lẻ hai mươi bảy. Video này do giáo viên chuẩn bị dựa trên tài liệu ma trận và bản đặc tả đề chính thức của nhà trường, giúp các em nắm trọn vẹn từng câu hỏi, từng mức điểm, trước khi bước vào phòng thi.",
+      "min_seconds": 24
+    },
+    {
+      "id": "intro-roadmap",
+      "kind": "content",
+      "kicker": "GIỚI THIỆU",
+      "title": "Video này gồm những gì?",
+      "bullets": [
+        "Phần 1 — Ma trận đề: cấu trúc, phân bổ điểm, tỉ lệ nhận thức",
+        "Phần 2 — Bản đặc tả: yêu cầu chi tiết từng mức Biết, Hiểu, Vận dụng",
+        "Phần 3 — Toàn bộ 11 câu hỏi: yêu cầu + gợi ý trả lời chi tiết",
+        "Phần 4 — Chiến lược làm bài 90 phút và tổng kết"
+      ],
+      "narration": "Video được chia thành bốn phần lớn. Phần một, chúng ta cùng đọc ma trận đề kiểm tra, để hiểu cấu trúc và cách phân bổ điểm. Phần hai, chúng ta đi vào bản đặc tả đề, nơi quy định rõ ràng từng yêu cầu ở ba mức độ nhận thức: Biết, Hiểu và Vận dụng. Phần quan trọng nhất là phần ba: toàn bộ mười một câu hỏi của đề sẽ được nêu lại đầy đủ, kèm theo hướng dẫn cách trả lời và mẹo lấy điểm. Cuối cùng, phần bốn đưa ra chiến lược làm bài trong chín mươi phút và những lời khuyên trước khi thi.",
+      "min_seconds": 30
+    },
+    {
+      "id": "intro-exam-info",
+      "kind": "content",
+      "kicker": "THÔNG TIN ĐỀ",
+      "title": "Đề thi gồm 2 kỹ năng, 10,0 điểm",
+      "bullets": [
+        "Kỹ năng 1 — Đọc hiểu văn bản thơ trữ tình hiện đại: 6,0 điểm (60%)",
+        "Kỹ năng 2 — Viết bài nghị luận thuyết phục: 4,0 điểm (40%)",
+        "Đề thi chính thức: 90 phút, tự luận 100%",
+        "Số câu hỏi: 11 câu (10 câu đọc hiểu + 1 câu viết)"
+      ],
+      "narration": "Về tổng quan, đề thi gồm hai kỹ năng. Kỹ năng thứ nhất là đọc hiểu một văn bản thơ trữ tình hiện đại, chiếm sáu điểm, tức là sáu mươi phần trăm tổng điểm. Kỹ năng thứ hai là viết một bài văn nghị luận xã hội theo lối thuyết phục người khác từ bỏ một thói quen hay một quan niệm, chiếm bốn điểm, tức là bao nhiêu phần trăm? Đúng vậy, bốn mươi phần trăm. Thời gian làm bài là chín mươi phút, hình thức tự luận hoàn toàn, tổng điểm là mười điểm tròn. Cấu trúc số câu: mười câu đọc hiểu cộng một câu viết, tổng cộng mười một câu hỏi. Các em hãy ghi con số mười một câu này vào vở, vì nó chính là thước đo để các em tự kiểm tra mức độ ôn tập của mình.",
+      "min_seconds": 34
+    },
+    {
+      "id": "intro-prep",
+      "kind": "hold",
+      "kicker": "CHUẨN BỊ",
+      "title": "Hãy chuẩn bị vở và bút",
+      "bullets": [
+        "Ghi lại ma trận và yêu cầu từng câu hỏi",
+        "Tự trả lời trước khi nghe hướng dẫn",
+        "Đếm đúng thời gian như thi thật"
+      ],
+      "narration": "Trước khi bắt đầu, các em hãy chuẩn bị một quyển vở và một cây bút. Trong quá trình xem video, mỗi khi một câu hỏi xuất hiện, các em hãy tạm dừng video, tự thử sức viết câu trả lời của mình trong khoảng một phút, rồi mới bấm tiếp để nghe hướng dẫn. Cách học chủ động này sẽ giúp các em nhớ lâu hơn nhiều so với việc chỉ ngồi nghe. Bây giờ, chúng ta chính thức bắt đầu.",
+      "min_seconds": 34
+    }
+  ]
+}

@@ -29,6 +29,7 @@ class Span:
     audio: str
     audio_duration: float
     chapter: str = ""
+    chapter_label: str = ""
     start: float = 0.0      # video start of the scene's stable (post-xfade) state
     end: float = 0.0        # video end (start of the next scene)
     xfade_in: float = 0.0   # length of the cross-dissolve that opens this scene
@@ -88,19 +89,34 @@ def build(spans: list[Span], *, tail_scale: float = 1.0) -> Timeline:
     return Timeline(spans=spans, chapters=chapters)
 
 
-def spans_from_sections(sections, audio_files: dict[str, str], narration: dict[str, str] | None = None) -> list[Span]:
+def spans_from_sections(
+    sections,
+    audio_files: dict[str, str],
+    narration: dict[str, str] | None = None,
+) -> list[Span]:
+    """Pair sections with their narration audio.
+
+    Section *names* are human-readable and may collide (two recap cards often
+    share a title), so ``audio_files`` is keyed by a stable, unique build key
+    supplied in the same order as ``sections``. Dict insertion order is the
+    contract here.
+    """
+    paths = list(audio_files.values())
+    if len(paths) != len(sections):
+        raise KeyError(f"audio/section mismatch: {len(paths)} audio files for {len(sections)} sections")
+    narr = narration or {}
+    narr_values = list(narr.values()) if len(narr) == len(sections) else []
     spans: list[Span] = []
-    for sec in sections:
-        path = audio_files.get(sec.name)
-        if path is None:
-            raise KeyError(f"missing narration for section {sec.name!r}")
+    for i, (sec, path) in enumerate(zip(sections, paths)):
+        text = narr_values[i] if narr_values else narr.get(sec.name, "")
         spans.append(
             Span(
                 scene=sec.scene,
-                narration=(narration or {}).get(sec.name, ""),
+                narration=text,
                 audio=path,
                 audio_duration=wav_duration(path),
                 chapter=sec.chapter,
+                chapter_label=getattr(sec, "chapter_label", ""),
             )
         )
     return spans

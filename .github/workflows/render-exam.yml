@@ -1,19 +1,19 @@
-name: Render Vietnamese literature exam video
+name: Build Vietnamese Literature Study Video
 
 on:
   workflow_dispatch:
     inputs:
       preview:
-        description: Render a short validation preview instead of the full 100-minute video
+        description: Render a short MP4 smoke preview instead of the full study video
         type: boolean
         default: false
         required: false
   push:
     branches: [main]
     paths:
-      - 'content/**'
-      - 'scripts/render_exam.py'
-      - '.github/workflows/render-exam.yml'
+      - "content/**"
+      - "scripts/**"
+      - ".github/workflows/render-exam.yml"
 
 permissions:
   contents: read
@@ -23,34 +23,66 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 360
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
+      - name: Check out source
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
         with:
-          python-version: '3.12'
-      - name: Install renderer and fonts
+          python-version: "3.12"
+
+      - name: Install FFmpeg and Vietnamese fonts
         run: |
           sudo apt-get update
           sudo apt-get install -y ffmpeg fonts-noto-core
-          python -m pip install --upgrade pip
-          python -m pip install Pillow
-      - name: Check exam blueprint and runtime
-        run: python -m unittest discover -s tests -v
-      - name: Smoke-test MP4 encoding
-        if: inputs.preview != true
+
+      - name: Install renderer dependencies
         run: |
-          python scripts/render_exam.py --preview --output dist/preview-smoke.mp4
-          rm dist/preview-smoke.mp4
-      - name: Render MP4
+          python -m pip install --upgrade pip
+          python -m pip install -r scripts/requirements.txt
+
+      - name: Validate source and matrix
+        run: python scripts/validate_content.py
+
+      - name: Run standalone video unit tests
+        run: |
+          python -m unittest discover -s tests -p 'test_content.py' -v
+          python -m unittest discover -s tests -p 'test_render_video.py' -v
+
+      - name: Smoke-test MP4 rendering
+        if: inputs.preview != true
+        run: python scripts/build_video.py --scale 0.001 --preview --output-dir /tmp/render-smoke
+
+      - name: Render MP4 and study handouts
         run: |
           if [[ "${{ inputs.preview }}" == "true" ]]; then
-            python scripts/render_exam.py --preview --output dist/preview.mp4
+            python scripts/build_video.py --scale 0.001 --preview --output-dir dist
           else
-            python scripts/render_exam.py --output dist/de-ngu-van-10-hki-2026-2027.mp4
+            python scripts/build_video.py --output-dir dist
           fi
-      - name: Publish video artifact
+
+      - name: Summarize measured MP4
+        run: |
+          python - <<'PY' >> "$GITHUB_STEP_SUMMARY"
+          import json
+          from pathlib import Path
+          manifest = json.loads(Path("dist/manifest.json").read_text(encoding="utf-8"))
+          video = manifest["video"]
+          print("## MP4 đã được đo bằng ffprobe")
+          print()
+          print(f"- **Thời lượng thực:** {manifest['duration_hms']} ({manifest['duration_seconds'] / 60:.2f} phút)")
+          print(f"- **Thời gian làm bài:** {manifest['timed_exam_seconds'] / 60:.0f} phút")
+          print(f"- **Khung hình:** {video['width']}×{video['height']}, {video['frame_rate']} fps, {video['codec']}")
+          print(f"- **Số câu mô phỏng:** {manifest['question_count']} ({manifest['reading_question_count']} đọc hiểu + {manifest['writing_question_count']} bài viết)")
+          print(f"- **SHA-256:** `{manifest['sha256']}`")
+          print("- **Lưu ý nguồn:** đề luyện tập mô phỏng; không phải đề chính thức.")
+          PY
+
+      - name: Publish measured video artifact
         uses: actions/upload-artifact@v4
         with:
-          name: ${{ inputs.preview == true && 'ngu-van-10-preview' || 'ngu-van-10-hki-2026-2027-video' }}
-          path: dist/*.mp4
+          name: ${{ inputs.preview == true && 'ngu-van-10-study-preview' || 'ngu-van-10-study-video' }}
+          path: dist/*
           if-no-files-found: error
-          retention-days: 30
+          retention-days: 90
+          compression-level: 0

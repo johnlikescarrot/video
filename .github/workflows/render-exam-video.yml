@@ -2,16 +2,7 @@ name: Render Ngữ văn 10 mock-exam video
 
 on:
   workflow_dispatch:
-  push:
-    branches:
-      - main
-    paths:
-      - "MA TRẬN CUỐI HKI NGỮ VĂN 10 NĂM 2026-2027.docx"
-      - "content/**"
-      - "scripts/**"
-      - "tests/**"
-      - "requirements.txt"
-      - ".github/workflows/render-exam-video.yml"
+  # Kept for reproducibility; the current 150-minute workflow is render-exam.yml.
 
 permissions:
   contents: read

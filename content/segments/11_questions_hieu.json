@@ -1,0 +1,137 @@
+{
+  "segments": [
+    {
+      "id": "q07-req",
+      "kind": "question",
+      "question_id": "q07",
+      "kicker": "CÂU 7 · MỨC HIỂU · 0,5 ĐIỂM",
+      "title": "Giá trị thẩm mĩ của yếu tố nghệ thuật",
+      "points_label": "0,5 điểm",
+      "bullets": [
+        "Yêu cầu: Phân tích, đánh giá giá trị thẩm mĩ, tác dụng biểu đạt của yếu tố nghệ thuật",
+        "Nhân tố: từ ngữ, hình ảnh, vần, nhịp, đối, biện pháp tu từ",
+        "Công thức: Trích dẫn → Chỉ ra nghệ thuật → Đánh giá tác dụng"
+      ],
+      "narration": "Chuyển sang mức Hiểu, câu số bảy, nửa điểm. Yêu cầu chính thức: phân tích và đánh giá được giá trị thẩm mĩ, tác dụng biểu đạt của một số yếu tố nghệ thuật đặc sắc trong thơ, như từ ngữ, hình ảnh, vần, nhịp, đối và các biện pháp tu từ. Khác với câu số hai và câu số bốn, câu này không dừng ở nhận biết, mà đòi hỏi các em giải thích. Công thức làm bài gồm ba bước: bước một, trích dẫn yếu tố nghệ thuật từ bài thơ; bước hai, chỉ ra yếu tố đó đẹp ở đâu, hay ở đâu, thuộc loại nào, ví dụ dùng từ lạ, dùng hình ảnh độc đáo, gieo vần bằng tạo êm ái; bước ba, đánh giá tác dụng biểu đạt, tức là nó giúp biểu đạt điều gì, cảm xúc gì, tạo không khí gì cho bài thơ. Vì điểm chỉ có nửa, các em làm kỹ một hoặc hai yếu tố là đủ, không cần liệt kê tất cả. Nhưng một yếu tố phải làm đủ ba bước, làm sâu một còn hơn làm nửa vời năm.",
+      "min_seconds": 56
+    },
+    {
+      "id": "q07-guide",
+      "kind": "content",
+      "question_id": "q07",
+      "kicker": "CÂU 7 · GỢI Ý TRẢ LỜI",
+      "title": "Ba bước phân tích một yếu tố nghệ thuật",
+      "bullets": [
+        "B1 Trích: “Tác giả dùng hình ảnh … (dòng …)”",
+        "B2 Chỉ đẹp: từ ngữ lạ/ hình ảnh tạo hình/ vần bằng êm/ nhịp chậm",
+        "B3 Đánh giá: “giúp biểu đạt nỗi … , tạo không khí …”",
+        "Mẫu: hình ảnh “mặt trời mọc sau lưng” → vừa thực vừa tượng trưng → gợi khát vọng"
+      ],
+      "narration": "Hướng dẫn chi tiết câu số bảy, qua ví dụ mẫu. Giả sử trong bài thơ có hình ảnh mặt trời mọc sau lưng người tiễn. Bước một, các em trích dẫn: tác giả dùng hình ảnh mặt trời mọc sau lưng ở dòng mười hai. Bước hai, chỉ ra giá trị thẩm mĩ: hình ảnh vừa thực, vì cảnh bình minh có thật, vừa tượng trưng, vì mặt trời tượng trưng cho hy vọng, cho ngày mới; lại được đặt sau lưng người tiễn, tạo nên một khung hình giàu sức gợi, người đi và ánh sáng đi về hai hướng. Bước ba, đánh giá tác dụng: hình ảnh này giúp biểu đạt niềm tin và khát vọng của nhân vật, đồng thời tạo không khí vừa rực rỡ vừa bùi ngùi cho đoạn thơ. Các em thấy đấy, ba bước chỉ gói gọn trong ba câu, nhưng đã đủ để chiếm trọn nửa điểm. Áp dụng đúng công thức này cho bất kỳ yếu tố nào: từ ngữ, vần, nhịp, đối, tu từ.",
+      "min_seconds": 54
+    },
+    {
+      "id": "q07-hold",
+      "kind": "hold",
+      "question_id": "q07",
+      "kicker": "LUYỆN TẬP · CÂU 7",
+      "title": "Phân tích 1 yếu tố nghệ thuật",
+      "bullets": [
+        "Chọn 1 yếu tố mạnh nhất trong bài",
+        "Làm đủ 3 bước: trích – chỉ đẹp – đánh giá",
+        "Tạm dừng 60 giây"
+      ],
+      "narration": "Luyện tập câu số bảy: tạm dừng video trong một phút, chọn một yếu tố nghệ thuật mà bạn cho là đặc sắc nhất trong bài thơ, và phân tích theo đúng ba bước: trích dẫn, chỉ ra cái đẹp, đánh giá tác dụng biểu đạt. Bấm tiếp tục khi đã viết xong.",
+      "min_seconds": 64
+    },
+    {
+      "id": "q08-req",
+      "kind": "question",
+      "question_id": "q08",
+      "kicker": "CÂU 8 · MỨC HIỂU · 0,5 ĐIỂM",
+      "title": "Lí giải tình cảm qua ngôn từ, hình ảnh",
+      "points_label": "0,5 điểm",
+      "bullets": [
+        "Yêu cầu: Lí giải tình cảm, cảm xúc, tâm trạng qua NGÔN TỪ, HÌNH ẢNH thơ",
+        "Bắt buộc: nêu cảm xúc + chỉ dẫn chứng + giải thích vì sao",
+        "Không chỉ nêu tên cảm xúc (đó là câu 6)"
+      ],
+      "narration": "Câu số tám, mức Hiểu, nửa điểm: lí giải được tình cảm, cảm xúc, tâm trạng của nhân vật trữ tình thể hiện qua ngôn từ và hình ảnh thơ. Động từ quan trọng nhất ở câu này là lí giải. Các em không được chỉ nêu tên cảm xúc, vì đó là câu số sáu, mà phải giải thích: vì sao qua từ ngữ đó, qua hình ảnh đó, ta thấy tâm trạng đó hiện lên. Cấu trúc câu trả lời gồm ba phần: một, nêu tình cảm hoặc tâm trạng, ví dụ nỗi nhớ quê da diết; hai, dẫn chứng là từ ngữ hoặc hình ảnh cụ thể trong bài; ba, lí giải, tức là giải thích cơ chế: từ nào gợi cảm xúc thế nào, hình ảnh đó chứa đựng suy nghĩ gì. Ví dụ: chữ ngóng ở dòng tám gợi nỗi chờ đợi khắc khoải của người ở lại. Làm được ba phần như vậy, nửa điểm chắc chắn thuộc về các em. Câu này là câu chuyển tiếp quan trọng, vì nó rèn kỹ năng mà bài luận điểm mười sẽ đòi hỏi ở mức cao hơn.",
+      "min_seconds": 54
+    },
+    {
+      "id": "q08-guide",
+      "kind": "content",
+      "question_id": "q08",
+      "kicker": "CÂU 8 · GỢI Ý TRẢ LỜI",
+      "title": "Mô hình cảm xúc – dẫn chứng – lí giải",
+      "bullets": [
+        "① Cảm xúc: nỗi nhớ, niềm vui, tiếc nuối, tự hào, xót xa…",
+        "② Dẫn chứng: từ khóa (“ngóng”, “chưa hẹn ngày về”) + vị trí",
+        "③ Lí giải: từ/hình ảnh đó gợi điều gì, gắn với hoàn cảnh nào",
+        "Mẫu: chữ “chưa” trong “chưa hẹn ngày về” → thời gian bị treo → day dứt"
+      ],
+      "narration": "Hướng dẫn câu số tám theo mô hình ba bước cảm xúc, dẫn chứng, lí giải. Bước một, xác định cảm xúc: bài thơ đang thể hiện điều gì, đó có thể là nỗi nhớ, niềm vui, sự tiếc nuối, niềm tự hào, hoặc nỗi xót xa. Bước hai, lấy dẫn chứng: tìm từ khóa gợi cảm xúc và ghi vị trí. Bước ba, lí giải, đây là phần quyết định: giải thích vì sao từ đó lại gợi cảm xúc đó, gắn với hoàn cảnh nào của nhân vật. Lấy ví dụ cụ thể: chữ chưa trong cụm từ chưa hẹn ngày về. Từ chưa treo thời gian lại, chưa cho phép ngày đoàn tụ đến, vì thế nó gợi một nỗi day dứt kéo dài: người đi chưa biết khi nào về, người ở chưa biết khi nào gặp. Chỉ một từ, nhưng lí giải được như vậy là em đã chạm vào cái hồn của thơ. Hãy luyện tập cách này với ba đến bốn từ khóa mạnh trong bài thơ, các em sẽ thấy câu số tám chẳng còn đáng sợ.",
+      "min_seconds": 56
+    },
+    {
+      "id": "q08-hold",
+      "kind": "hold",
+      "question_id": "q08",
+      "kicker": "LUYỆN TẬP · CÂU 8",
+      "title": "Lí giải 1 cảm xúc qua 1 từ khóa",
+      "bullets": [
+        "Cảm xúc là gì? Dẫn chứng từ nào? Vì sao?",
+        "Viết đủ 3 vế, mỗi vế một câu",
+        "Tạm dừng 60 giây"
+      ],
+      "narration": "Luyện tập câu số tám: tạm dừng video trong một phút. Chọn một cảm xúc chủ đạo của bài thơ, tìm một từ khóa dẫn chứng, và lí giải tại sao từ đó lại thể hiện được cảm xúc đó. Viết đủ ba vế, mỗi vế một câu. Bấm tiếp tục khi đã hoàn thành.",
+      "min_seconds": 64
+    },
+    {
+      "id": "q09-req",
+      "kind": "question",
+      "question_id": "q09",
+      "kicker": "CÂU 9 · MỨC HIỂU · 1,0 ĐIỂM",
+      "title": "Cảm hứng, chủ đề, tư tưởng, thông điệp",
+      "points_label": "1,0 điểm (câu đắt nhất mức Hiểu)",
+      "bullets": [
+        "Yêu cầu: Nêu cảm hứng chủ đạo, chủ đề, tư tưởng, thông điệp",
+        "4 khái niệm → cần phân biệt rạch ròi",
+        "Câu 1 điểm: làm đủ 4 ý, mỗi ý một câu chắc"
+      ],
+      "narration": "Câu số chín, mức Hiểu, một điểm, là câu đắt nhất trong nhóm câu Hiểu. Yêu cầu: nêu được cảm hứng chủ đạo, chủ đề, tư tưởng và thông điệp mà tác giả muốn gửi gắm qua bài thơ. Bốn khái niệm trong một câu hỏi, mỗi khái niệm là một ý, và mỗi ý đều có điểm. Hãy phân biệt chúng cho thật rõ. Cảm hứng chủ đạo là ngọn lửa cảm xúc bao trùm, ví dụ cảm hứng kỷ niệm, cảm hứng ngợi ca, cảm hứng chiêm nghiệm. Chủ đề là vấn đề được nói tới, ví dụ chủ đề về tình mẫu tử, về nỗi nhớ quê. Tư tưởng là quan điểm sống, quan điểm nhân sinh mà tác giả thể hiện, ví dụ sự trân trọng tuổi trẻ, niềm tin vào tương lai. Thông điệp là lời nhắn gửi đến người đọc, lời mà tác giả muốn ta mang về, ví dụ hãy sống khi còn có thể. Câu trả lời trọn vẹn phải có cả bốn ý, mỗi ý một câu ngắn gọn, không ý nào được bỏ.",
+      "min_seconds": 58
+    },
+    {
+      "id": "q09-guide",
+      "kind": "content",
+      "question_id": "q09",
+      "kicker": "CÂU 9 · GỢI Ý TRẢ LỜI",
+      "title": "Bốn khái niệm cần phân biệt",
+      "bullets": [
+        "Cảm hứng = cảm xúc bao trùm (kỷ niệm, ngợi ca, chiêm nghiệm, trách móc…)",
+        "Chủ đề = vấn đề được nói (tình cảm, thiên nhiên, cuộc sống…)",
+        "Tư tưởng = quan điểm sống bộc lộ qua bài thơ",
+        "Thông điệp = lời nhắn gửi tác giả muốn trao cho người đọc",
+        "Công thức: “Bài thơ thể hiện cảm hứng …, nói về chủ đề …, thể hiện tư tưởng …, gửi thông điệp …”"
+      ],
+      "narration": "Hướng dẫn chi tiết câu số chín. Trước hết, bảng phân biệt bốn khái niệm. Cảm hứng là sắc thái cảm xúc bao trùm toàn bài, các em có thể gọi bằng các từ như kỷ niệm, ngợi ca, chiêm nghiệm, tri ân, trách móc, nuối tiếc. Chủ đề là vấn đề mà bài thơ nói tới, gắn với các cụm từ về tình cảm, về thiên nhiên, về cuộc sống, về thân phận con người. Tư tưởng là quan điểm sống bộc lộ qua bài thơ, tức là tác giả đứng về phía nào, tin vào điều gì. Thông điệp là lời nhắn gửi cuối cùng, điều mà tác giả muốn người đọc mang về cho cuộc sống của mình. Công thức câu trả lời bốn ý: bài thơ thể hiện cảm hứng chủ đạo là gì, nói về chủ đề gì, thể hiện tư tưởng gì, và gửi gắm thông điệp gì. Mỗi ý một câu, tối đa tám mươi chữ. Nếu thời gian hạn chế, các em hãy làm bốn ý ngắn gọn thay vì hai ý dài dòng, vì người chấm sẽ cộng điểm theo từng ý có mặt. Đây là chiến lược điểm mười cực kỳ quan trọng.",
+      "min_seconds": 62
+    },
+    {
+      "id": "q09-hold",
+      "kind": "hold",
+      "question_id": "q09",
+      "kicker": "LUYỆN TẬP · CÂU 9",
+      "title": "Viết đủ 4 ý trong 60 giây",
+      "bullets": [
+        "Cảm hứng · Chủ đề · Tư tưởng · Thông điệp",
+        "Mỗi ý đúng một câu ngắn",
+        "Tạm dừng 60 giây"
+      ],
+      "narration": "Luyện tập câu số chín: tạm dừng video trong một phút và viết bốn ý ngắn: cảm hứng chủ đạo, chủ đề, tư tưởng, thông điệp của bài thơ. Mỗi ý đúng một câu ngắn gọn. Đây là câu một điểm, nên hãy chắc chắn cả bốn ý đều có mặt. Bấm tiếp tục khi đã viết xong.",
+      "min_seconds": 64
+    }
+  ]
+}

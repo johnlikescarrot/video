@@ -76,6 +76,7 @@ def _load_timeline(path: Path) -> tl.Timeline:
     for item in raw["spans"]:
         sc = Scene(**{k: v for k, v in item["scene"].items() if k in Scene.__dataclass_fields__})
         span = tl.Span(scene=sc, narration="", audio=item["audio"], audio_duration=item["audio_duration"], chapter=item.get("chapter", ""))
+        span.chapter_label = item.get("chapter_label", "")
         span.start, span.end, span.xfade_in = item["start"], item["end"], item["xfade_in"]
         spans.append(span)
     return tl.Timeline(spans=spans, chapters=raw.get("chapters", []))
@@ -95,6 +96,7 @@ def _save_timeline(timeline: tl.Timeline, path: Path, audio_stats: dict) -> None
                 "end": s.end,
                 "xfade_in": s.xfade_in,
                 "chapter": s.chapter,
+                "chapter_label": s.chapter_label,
             }
             for s in timeline.spans
         ],
@@ -138,12 +140,22 @@ def run_build(
         audio_stats = {}
     else:
         print("[build] synthesising narration", flush=True)
-        items = [(str(i).zfill(4) + "_" + _slug(s.name), narratable_text(s.scene)) for i, s in enumerate(sections)]
+        # Section names are human-readable and may repeat (e.g. two "Chúc các em
+        # thi tốt!" cards); audio keys must be stable and unique, so we key by
+        # file order + slug instead of by section name.
+        items: list[tuple[str, str]] = []
+        keys: list[str] = []
+        for i, sec in enumerate(sections):
+            key = f"{i:04d}_{_slug(sec.name)}"
+            keys.append(key)
+            items.append((key, narratable_text(sec.scene)))
         wavs, audio_stats = synth_all(
             items, audio_dir, "mock" if mock else "edge", name=voice_name, rate=rate
         )
-        files = {sec.name: wavs[key] for sec, (key, _) in zip(sections, items)}
-        spans = tl.spans_from_sections(sections, files, {s.name: narratable_text(s.scene) for s in sections})
+        files = {key: wavs[key] for key in keys}
+        spans = tl.spans_from_sections(
+            sections, files, {key: text for key, (_, text) in zip(keys, items)}
+        )
         timeline = tl.build(spans)
         _save_timeline(timeline, timeline_path, audio_stats)
         print(f"[build] narration audio: {timeline.duration / 60:.1f} min estimated video", flush=True)
