@@ -115,10 +115,14 @@ def cover(scene, env):
         x = M
         bw = (T.W - 2 * M) / max(1, len(chapters))
         for c in chapters[:9]:
-            d.text((x, T.H - 196), c["no"], font=sans(21, "bold"), fill=T.AMBER)
+            d.text((x, T.H - 200), c["no"], font=sans(21, "bold"), fill=T.AMBER)
             title = c["title"]
+            # each chapter gets ~180 px: shrink to fit rather than run into
+            # the neighbouring column
             f = sans(20, "medium")
-            d.text((x, T.H - 166), title[:22], font=f, fill=T.TEXT_ON_INK_SOFT)
+            while f.size > 12 and d.textlength(title, font=f) > bw - 26:
+                f = sans(f.size - 1, "medium")
+            d.text((x, T.H - 170), title, font=f, fill=T.TEXT_ON_INK_SOFT)
             C.rule(d, x, T.H - 200, x + bw - 18, color=(42, 62, 82), width=2)
             x += bw
     return im
@@ -654,8 +658,13 @@ def recap(scene, env):
         d.rounded_rectangle((x, y, x + cw, y + chh), radius=16, fill=T.INK_2,
                             outline=(38, 58, 78), width=2)
         d.text((x + 24, y + 16), it.get("no", f"{i+1:02d}"), font=sans(19, "bold"), fill=T.AMBER)
-        d.text((x + 24, y + 46), it["title"], font=sans(25, "semi"), fill=T.TEXT_ON_INK)
-        d.text((x + 24, y + 82), it.get("detail", ""), font=sans(20), fill=T.TEXT_ON_INK_SOFT)
+        d.text((x + 24, y + 44), it["title"], font=sans(24, "semi"), fill=T.TEXT_ON_INK)
+        detail = it.get("detail", "")
+        f, lines = fit_font(d, detail, lambda sz: sans(sz), cw - 48, chh - 96, 20, 1.42)
+        yy = y + 80
+        for line in lines[:3]:
+            d.text((x + 24, yy), line, font=f, fill=T.TEXT_ON_INK_SOFT)
+            yy += int(f.size * 1.42)
     return im
 
 

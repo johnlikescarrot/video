@@ -207,6 +207,7 @@ def scenes(exam, wpm):
                     "lạ, cách gọi tên cái đẹp, cách nói điều mình tin bằng giọng của một người bạn. "
                     "Những kĩ năng ấy sẽ còn ở lại với em lâu hơn mọi kì thi.",
             "sign": "Chúc em bình tĩnh, tự tin và viết được bài văn của chính mình.",
+            "no_chrome": False,
             "right": "CẢM ƠN EM ĐÃ ĐỒNG HÀNH",
         },
         narration=(
@@ -226,12 +227,12 @@ def scenes(exam, wpm):
             "kicker": "THÔNG TIN BỘ VIDEO", "title": "Về bộ video này",
             "right": "GHI CHÚ NGUỒN",
             "items": [
-                {"no": "01", "title": "Cơ sở", "detail": "Ma trận & bản đặc tả đề kiểm tra cuối HKI — Ngữ văn 10, 2026–2027 (DOCX trong kho)."},
-                {"no": "02", "title": "Thơ", "detail": "Mùa xuân nho nhỏ — Thanh Hải (1980), ngữ liệu của đề."},
-                {"no": "03", "title": "Đề", "detail": "11 câu, 10 điểm: 10 câu đọc hiểu (6,0) + 1 bài viết (4,0)."},
-                {"no": "04", "title": "Dựng phim", "detail": "Python · Pillow · FFmpeg · GitHub Actions."},
-                {"no": "05", "title": "Chữ", "detail": "Be Vietnam Pro & Lora (SIL Open Font License)."},
-                {"no": "06", "title": "Lưu ý", "detail": "Đề và đáp án là bản biên soạn theo ma trận; không phải đề chính thức."},
+                {"no": "01", "title": "Cơ sở", "detail": "Ma trận & đặc tả HKI — Ngữ văn 10 (DOCX)."},
+                {"no": "02", "title": "Thơ", "detail": "Mùa xuân nho nhỏ — Thanh Hải, 1980."},
+                {"no": "03", "title": "Đề", "detail": "11 câu · 10 điểm (6,0 + 4,0)."},
+                {"no": "04", "title": "Dựng phim", "detail": "Python · Pillow · FFmpeg · CI."},
+                {"no": "05", "title": "Chữ", "detail": "Be Vietnam Pro & Lora (OFL)."},
+                {"no": "06", "title": "Lưu ý", "detail": "Đề biên soạn theo ma trận, không phải đề chính thức."},
             ],
         },
         narration=(

@@ -95,7 +95,7 @@ def _segment_cmd(img: str, dur: float, out: str, zoom: float = 0.012,
         return ["ffmpeg", "-hide_banner", "-loglevel", "error", "-y",
                 "-loop", "1", "-framerate", str(fps), "-i", img,
                 "-t", f"{dur:.3f}", "-c:v", "libx264", "-preset", "ultrafast",
-                "-crf", "27", "-pix_fmt", "yuv420p", "-g", str(fps * 2),
+                "-crf", "30", "-pix_fmt", "yuv420p", "-g", str(fps * 2),
                 "-sc_threshold", "0", "-r", str(fps), "-threads", "2", out]
     if dur > 45:
         # long-ish blocks: slow the zoom down so the move never feels like a
@@ -110,7 +110,7 @@ def _segment_cmd(img: str, dur: float, out: str, zoom: float = 0.012,
     return ["ffmpeg", "-hide_banner", "-loglevel", "error", "-y",
             "-loop", "1", "-framerate", str(FPS), "-i", img,
             "-vf", vf, "-t", f"{dur:.3f}",
-            "-c:v", "libx264", "-preset", "veryfast", "-crf", "21",
+            "-c:v", "libx264", "-preset", "veryfast", "-crf", "26",
             "-pix_fmt", "yuv420p", "-g", str(FPS * 2), "-sc_threshold", "0",
             "-r", str(FPS), "-threads", "2", out]
 
@@ -201,6 +201,24 @@ def concat_video(segs: list[Path], work: Path, total: float) -> Path:
     run(["ffmpeg", "-hide_banner", "-loglevel", "error", "-y",
          "-f", "concat", "-safe", "0", "-i", str(lst),
          "-c", "copy", "-t", f"{total:.3f}", str(out)])
+    return out
+
+
+def compress(video: Path, audio: Path, out: Path, total: float, crf: int = 30) -> Path:
+    """Single final pass: one continuous stream, small file, 2 s GOP.
+
+    Exported segments carry keyframes every 2 s; re-encoding the joined film at
+    a still-image-appropriate CRF drops the file from ~800 MB to well under the
+    artifact cap while keeping text razor sharp.
+    """
+    out.parent.mkdir(parents=True, exist_ok=True)
+    run(["ffmpeg", "-hide_banner", "-loglevel", "error", "-y",
+         "-i", str(video), "-i", str(audio),
+         "-map", "0:v:0", "-map", "1:a:0",
+         "-c:v", "libx264", "-preset", "veryfast", "-crf", str(crf),
+         "-pix_fmt", "yuv420p", "-g", str(FPS * 2), "-sc_threshold", "0",
+         "-r", str(FPS), "-c:a", "aac", "-b:a", "128k", "-ar", str(SR),
+         "-t", f"{total:.3f}", "-movflags", "+faststart", str(out)])
     return out
 
 
