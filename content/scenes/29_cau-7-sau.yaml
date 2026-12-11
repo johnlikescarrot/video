@@ -1,0 +1,219 @@
+id: d09-cau-7-sau
+kind: question
+question_no: 7
+tier: HIỂU
+marks: 0,5 điểm
+eyebrow: ÔN SÂU · CÂU 7 · HIỂU
+footer: Ôn sâu · Câu 7 · Thanh Hải — Mùa Xuân Nho Nhỏ
+date: sâu 07
+question: Phân tích giá trị thẩm mĩ của hình ảnh “giọt long lanh rơi” và động từ “hứng” trong khổ thơ thứ nhất.
+blocks:
+- say: 'Vì sao câu bảy mở đầu mức độ Hiểu? Sáu câu trước của đề đều là câu hỏi nhận biết: gọi tên thể thơ, chỉ ra nhân vật, kể hình ảnh, phân loại vần, gọi tên biện pháp, nhận diện giọng điệu. Tất cả đều
+    có một điểm chung: câu trả lời nằm sẵn trong văn bản, chỉ cần tìm và gọi tên. Câu bảy khác hẳn. Đề hỏi em phân tích giá trị thẩm mĩ của hình ảnh giọt long lanh rơi và động từ hứng. Không có giá trị
+    thẩm mĩ nào nằm sẵn trong văn bản để em nhặt lên. Giá trị thẩm mĩ là thứ được tạo ra trong quá trình đọc — bởi tác giả viết, và bởi người đọc cảm. Vì vậy câu hỏi này kiểm tra một năng lực mới: năng
+    lực phân tích. Nó cũng là câu hỏi đầu tiên trong đề mà câu trả lời không thể học thuộc lòng. Một học sinh có thể học thuộc thể thơ là năm chữ và quên, nhưng không ai có thể học thuộc một phân tích mà
+    vẫn viết ra được phân tích ấy bằng lời của mình. Đây là lý do câu bảy quan trọng: nó là cánh cửa mở sang nửa sau của bài thi, nơi điểm số không còn phụ thuộc vào trí nhớ mà phụ thuộc vào khả năng tư
+    duy.'
+  card:
+    display: Câu đầu tiên không thể học thuộc
+    lead: Giá trị thẩm mĩ không nằm sẵn trong văn bản — nó được tạo ra khi đọc.
+    kicker: CÂU 7 · 01 · VÌ SAO CÂU HỎI NÀY TỒN TẠI
+  beats:
+  - label: CÂU 1–6
+    title: Nhận biết
+    body: 'Câu trả lời nằm sẵn trong văn bản: tìm và gọi tên.'
+  - label: CÂU 7
+    title: Phân tích
+    body: Không có sẵn để nhặt — phải tạo ra bằng tư duy.
+- say: 'Kiến thức nền về giá trị thẩm mĩ và ẩn dụ chuyển đổi cảm giác. Giá trị thẩm mĩ là cái làm cho một chi tiết nghệ thuật trở nên đẹp và có sức lay động. Nó gồm ba tầng: tầng hình — cái ta thấy; tầng
+    nghĩa — cái ta hiểu; tầng cảm — cái ta cảm. Một hình ảnh có giá trị thẩm mĩ khi cả ba tầng ấy cùng hoạt động. Bây giờ là công cụ chính của câu hỏi này: ẩn dụ chuyển đổi cảm giác. Đây là một biện pháp
+    tu từ đặc biệt, trong đó tác giả dùng từ ngữ của một giác quan này để miêu tả một giác quan khác. Ví dụ, dùng từ của xúc giác để tả âm thanh: tiếng hát ngọt, giọng ấm. Hoặc dùng từ của thị giác để tả
+    âm thanh: tiếng đàn ánh lên. Trong Mùa xuân nho nhỏ, cụm từ giọt long lanh rơi là một ẩn dụ chuyển đổi cảm giác hai chiều: chiều thứ nhất là từ thính giác sang thị giác — tiếng chim hót được hình dung
+    như một vật có thể nhìn thấy, long lanh; chiều thứ hai là từ thính giác sang xúc giác — vật ấy có thể rơi và có thể hứng được. Nhờ hai chiều chuyển đổi này, một thứ vô hình như âm thanh trở thành một
+    thứ hữu hình có thể chạm được. Đó là giá trị thẩm mĩ mà đề hỏi. Công cụ thứ hai là phân tích động từ. Động từ hứng không chỉ diễn tả hành động; nó diễn tả thái độ. Hứng là đón lấy một cách trân trọng,
+    nhẹ nhàng, như khi ta hứng một giọt nước mắt hay một giọt nắng. Chọn hứng thay vì bắt, thay vì giữ, thay vì nắm — đó là một lựa chọn từ ngữ có chủ đích, và chính lựa chọn ấy là phần lớn giá trị thẩm
+    mĩ của câu thơ.'
+  card:
+    display: 'Ba tầng: hình – nghĩa – cảm'
+    lead: 'Ẩn dụ chuyển đổi cảm giác: tiếng hót thành giọt nhìn thấy được, chạm được.'
+    kicker: CÂU 7 · 02 · KIẾN THỨC NỀN
+  beats:
+  - label: TẦNG HÌNH
+    title: Cái ta thấy
+    body: Giọt long lanh — vật thể tròn, sáng, đang rơi.
+  - label: TẦNG NGHĨA
+    title: Cái ta hiểu
+    body: Đó là âm thanh — tiếng chim chiền chiện.
+  - label: TẦNG CẢM
+    title: Cái ta cảm
+    body: Nâng niu, trân trọng — thái độ của “hứng”.
+- say: 'Đọc kỹ khổ thơ liên quan. Ba dòng cuối của khổ một: Từng giọt long lanh rơi, tôi đưa tay tôi hứng. Chúng ta đọc từng chữ. Từng — một từ chỉ số lượng, gợi sự chia nhỏ. Giọt — một danh từ chỉ đơn
+    vị nhỏ nhất của chất lỏng. Long lanh — một tính từ chỉ ánh sáng phản chiếu, thường dùng cho nước, cho ngọc, cho mắt. Rơi — một động từ chỉ sự chuyển động từ cao xuống thấp. Tôi đưa tay — một hành động
+    cụ thể. Tôi hứng — một hành động tinh tế hơn, chỉ sự đón nhận. Chúng ta chú ý một điều: ba chữ từng, giọt, rơi đều gợi đến nước. Nhưng ba dòng ngay trước đó nói về chim hót, về âm thanh. Vậy giọt ở
+    đây là giọt gì? Đó chính là câu hỏi then chốt của câu bảy. Có ba cách hiểu, và cách hiểu nào cũng có lí. Cách một: giọt sương — có thể, vì bài thơ viết về mùa xuân buổi sớm. Cách hai: giọt nắng — cũng
+    có thể, vì long lanh gợi ánh sáng. Cách ba: giọt âm thanh — tiếng chim hót rơi xuống như giọt nước. Cách hiểu thứ ba là cách hay nhất, vì nó giải thích được vì sao tác giả dùng long lanh và rơi cho
+    một âm thanh. Nhưng điểm quan trọng nhất không phải là chọn đúng cách nào. Điểm quan trọng là: ba cách hiểu cùng tồn tại, và chính sự đa nghĩa ấy tạo nên giá trị thẩm mĩ. Nếu chỉ có một cách hiểu, câu
+    thơ sẽ là một câu miêu tả. Có ba cách hiểu, câu thơ trở thành một câu thơ thật.'
+  card:
+    display: Giọt gì? Ba cách hiểu
+    lead: Sương · nắng · âm thanh. Chính sự đa nghĩa ấy tạo nên giá trị thẩm mĩ.
+    kicker: CÂU 7 · 03 · ĐỌC KỸ VĂN BẢN
+  beats:
+  - label: CÁCH 1
+    title: Giọt sương
+    body: Mùa xuân buổi sớm — hiểu theo nghĩa tả thực.
+  - label: CÁCH 2
+    title: Giọt nắng
+    body: “Long lanh” gợi ánh sáng.
+  - label: CÁCH 3
+    title: Giọt âm thanh
+    body: Tiếng chim rơi như giọt nước — hay nhất, giải thích được cả ba chữ.
+- say: 'Kỹ thuật làm bài. Câu phân tích giá trị thẩm mĩ cần một cấu trúc bốn bước rất chặt. Bước một: chỉ ra chi tiết cần phân tích và gọi tên biện pháp. Bước hai: phân tích tầng hình — chi tiết ấy hiện
+    lên như thế nào. Bước ba: phân tích tầng nghĩa — chi tiết ấy gợi ra điều gì. Bước bốn: phân tích tầng cảm — chi tiết ấy tạo ra cảm xúc gì nơi người đọc, và điều đó nói lên gì về tác giả. Với câu bảy,
+    các em có thể chia thành hai nửa: nửa đầu cho hình ảnh giọt long lanh rơi, nửa sau cho động từ hứng. Mỗi nửa đi đủ bốn bước. Một điểm kỹ thuật rất quan trọng: khi đề hỏi hai đối tượng — hình ảnh và
+    động từ — các em phải phân tích cả hai. Nhiều học sinh chỉ phân tích hình ảnh vì nó đẹp hơn, rồi bỏ qua động từ. Nhưng động từ thường là nơi chứa đựng thái độ của tác giả, và thái độ mới là phần sâu
+    nhất của giá trị thẩm mĩ. Nếu em phải chọn giữa phân tích một hình ảnh đẹp và phân tích một động từ chính xác, hãy chọn động từ, vì động từ nói lên con người. Một mẹo nữa: hãy dùng chữ vì sao trong
+    đoạn phân tích. Mỗi khi em viết một nhận xét, thêm vì sao phía sau. Ví dụ: hình ảnh ấy đẹp vì nó biến âm thanh thành vật thể hữu hình. Có vì sao, nhận xét thành phân tích.'
+  card:
+    display: Bốn bước, hai nửa
+    lead: Chi tiết → hình → nghĩa → cảm. Mỗi lần nhận xét, hỏi tiếp “vì sao”.
+    kicker: CÂU 7 · 04 · KỸ THUẬT LÀM BÀI
+  beats:
+  - label: BƯỚC 1
+    title: Chi tiết + tên biện pháp
+    body: “Giọt long lanh rơi” — ẩn dụ chuyển đổi cảm giác.
+  - label: BƯỚC 2
+    title: Tầng hình
+    body: Vật thể tròn, sáng, rơi xuống từ trên cao.
+  - label: BƯỚC 3
+    title: Tầng nghĩa
+    body: Đó là âm thanh — tiếng chim mùa xuân.
+  - label: BƯỚC 4
+    title: Tầng cảm + vì sao
+    body: “Đẹp vì…” — biến nhận xét thành phân tích.
+- say: 'Workshop: bài làm mẫu. Hình ảnh giọt long lanh rơi là một ẩn dụ chuyển đổi cảm giác độc đáo. Về tầng hình, giọt là một vật thể nhỏ, tròn, có ánh sáng phản chiếu và đang chuyển động rơi; về tầng
+    nghĩa, đây không phải giọt nước mà là hình ảnh của âm thanh — tiếng chim chiền chiện vừa cất lên. Nhà thơ đã dùng thị giác để miêu tả thính giác, và dùng xúc giác để nắm lấy âm thanh. Nhờ vậy, một thứ
+    vô hình như tiếng hót bỗng trở nên hữu hình, có thể nhìn thấy, có thể đưa tay đón lấy. Về tầng cảm, hình ảnh ấy tạo ra cảm giác mùa xuân đang ở rất gần, gần đến mức có thể chạm vào. Động từ hứng tiếp
+    tục nâng cảm xúc lên một tầng mới. Đây không chỉ là một hành động của bàn tay mà là một thái độ của tâm hồn: thi nhân đón nhận mùa xuân một cách trân trọng, nhẹ nhàng, như người hứng một giọt nước mắt.
+    Nếu tác giả chọn bắt, chọn giữ, hay chọn nắm, câu thơ sẽ mất đi sự tinh tế; chính chữ hứng cho thấy sự nâng niu. Từ đó, hình ảnh và động từ cùng nói một điều: mùa xuân của cuộc đời đẹp và quý giá đến
+    mức con người phải đưa tay ra nâng niu từng chút một. Các em thấy cấu trúc không? Đoạn đầu phân tích hình ảnh theo ba tầng, đoạn sau phân tích động từ theo thái độ, rồi một câu khép lại nối cả hai đối
+    tượng. Khoảng một trăm tám mươi chữ. Với nửa điểm, đây là bài làm dài hơn mức cần thiết một chút, nhưng ở câu Hiểu, độ sâu được chấm nhiều hơn độ dài — và độ sâu thì cần chữ để diễn đạt.'
+  card:
+    display: Bài làm mẫu, đọc chậm
+    lead: Hình ảnh theo ba tầng · động từ theo thái độ · một câu khép nối cả hai.
+    kicker: 'CÂU 7 · 05 · WORKSHOP: BÀI LÀM MẪU'
+  beats:
+  - label: TẦNG HÌNH
+    title: Vật thể nhỏ, sáng, rơi
+    body: Thị giác nắm lấy một thứ vô hình.
+  - label: TẦNG CẢM
+    title: Mùa xuân gần đến mức chạm được
+    body: Hình ảnh tạo ra khoảng cách gần.
+  - label: ĐỘNG TỪ
+    title: “Hứng” chứ không “bắt”
+    body: Nâng niu — thái độ của tâm hồn, không chỉ của bàn tay.
+- say: 'Nhận xét của giám khảo. Ở câu Hiểu, giám khảo đọc chậm hơn các câu trước, vì câu trả lời dài hơn và có nhiều khả năng sai cấu trúc. Có bốn điều giám khảo tìm. Thứ nhất: học sinh có gọi tên đúng
+    biện pháp không? Với câu này, biện pháp là ẩn dụ chuyển đổi cảm giác. Nếu học sinh chỉ gọi là so sánh, hoặc chỉ gọi là nhân hoá, giám khảo trừ một phần điểm vì không nhận diện đúng công cụ. Thứ hai:
+    học sinh có phân tích cả hai đối tượng không? Hình ảnh và động từ. Nếu chỉ có một, giám khảo cho nửa điểm. Thứ ba: học sinh có nói được vì sao không? Những câu trả lời như hình ảnh rất đẹp, câu thơ
+    rất hay không có điểm phân tích. Thứ tư: học sinh có nối được chi tiết với chủ đề của bài thơ không? Đây là phần cộng cho học sinh giỏi: từ giọt long lanh và hứng, nói được về thái độ nâng niu sự sống
+    — và thái độ ấy chính là chủ đề của cả bài thơ. Bây giờ hãy xét một bài làm sai điển hình. Học sinh viết: Hình ảnh giọt long lanh rơi cho thấy mùa xuân rất đẹp. Giám khảo cho rất ít điểm, vì câu ấy
+    không phân tích giá trị thẩm mĩ — nó chỉ kể lại cảm nhận. Muốn có điểm, phải chỉ ra cơ chế: vì sao đẹp, bằng công cụ nào, tạo ra hiệu quả gì. Đó là khác biệt giữa người cảm và người phân tích, và câu
+    bảy là câu đầu tiên trong đề yêu cầu em làm người phân tích.'
+  card:
+    display: Bốn điều giám khảo tìm
+    lead: Tên biện pháp · cả hai đối tượng · cơ chế vì sao · nối với chủ đề.
+    kicker: CÂU 7 · 06 · NGHE – NHẬN XÉT
+  beats:
+  - label: TÌM 1
+    title: Ẩn dụ chuyển đổi cảm giác
+    body: Không phải so sánh, không phải nhân hoá.
+  - label: TÌM 2
+    title: Cả hình ảnh và động từ
+    body: Chỉ một trong hai = nửa điểm.
+  - label: TÌM 3
+    title: Cơ chế “vì sao”
+    body: “Rất đẹp” không phải phân tích.
+  - label: TÌM 4
+    title: Nối với chủ đề
+    body: Nâng niu sự sống — chủ đề của cả bài.
+- say: 'So sánh liên văn bản. Thủ pháp chuyển đổi cảm giác là một trong những dấu hiệu của thơ ca hiện đại Việt Nam, và các em có thể tìm thấy nó ở nhiều bài trong Bài 2. Trong Đây thôn Vĩ Dạ, Hàn Mặc Tử
+    viết: Vườn ai mướt quá xanh như ngọc — ở đây là so sánh, nhưng cũng có một chút chuyển đổi: màu xanh được cảm nhận bằng độ mướt, tức bằng xúc giác. Trong Tây Tiến, Quang Dũng viết: Nghe nhạc về trời
+    — âm nhạc được hình dung như một vật chuyển động trong không gian; đó là một ẩn dụ chuyển đổi cảm giác tinh tế. Trong Đồng chí, Chính Hữu viết: Đầu súng trăng treo — trăng được miêu tả như một vật treo
+    trên đầu súng, một hình ảnh vừa thị giác vừa xúc giác. Còn Mùa xuân nho nhỏ có giọt long lanh rơi — có lẽ là ví dụ hoàn chỉnh nhất trong bốn bài, vì nó chuyển đổi hai chiều và kèm theo một hành động
+    của con người. Khi các em so sánh, các em sẽ thấy một quy luật: thơ hiện đại thích làm mờ ranh giới giữa các giác quan, vì đời sống con người không được cảm nhận bằng từng giác quan riêng lẻ. Khi ta
+    nhớ một buổi sáng mùa xuân, ta nhớ cùng lúc màu sông, tiếng chim và hơi ẩm. Chuyển đổi cảm giác chính là cách thơ bắt chước trí nhớ. Hiểu điều ấy, câu trả lời của em về giọt long lanh sẽ có thêm một
+    tầng: không chỉ là một biện pháp tu từ, mà là một cách tái tạo trải nghiệm.'
+  card:
+    display: Chuyển đổi cảm giác — cách thơ bắt chước trí nhớ
+    lead: Ta nhớ cùng lúc màu, tiếng, hơi. Thơ làm mờ ranh giới giác quan để giống ký ức.
+    kicker: CÂU 7 · 07 · SO SÁNH LIÊN VĂN BẢN
+  beats:
+  - label: VĨ DẠ
+    title: “Xanh như ngọc”
+    body: Màu sắc cảm bằng độ mướt — xúc giác.
+  - label: TÂY TIẾN
+    title: “Nghe nhạc về trời”
+    body: Âm nhạc thành vật chuyển động trong không gian.
+  - label: ĐỒNG CHÍ
+    title: “Đầu súng trăng treo”
+    body: Thị giác + xúc giác trong một hình ảnh.
+  - label: MÙA XUÂN
+    title: “Giọt long lanh rơi”
+    body: Hai chiều chuyển đổi, kèm hành động con người.
+- say: 'Bẫy nâng cao và biến thể. Dạng câu hỏi này có thể hỏi: Phân tích hiệu quả nghệ thuật của phép ẩn dụ chuyển đổi cảm giác trong khổ thơ thứ nhất. — câu này hẹp hơn, chỉ tập trung vào biện pháp. Hoặc:
+    Vì sao tác giả không viết “từng giọt âm thanh rơi” mà viết “từng giọt long lanh rơi”? — câu này là một câu hỏi rất hay, kiểm tra khả năng so sánh phương án. Hoặc: Cảm nhận của em về hai câu thơ. — câu
+    này mở, và học sinh dễ viết lan man; muốn được điểm, vẫn phải bám vào cấu trúc bốn bước. Bẫy thứ nhất: phân tích hình ảnh mà bỏ động từ. Bẫy thứ hai: gọi sai tên biện pháp. Bẫy thứ ba: chỉ khen đẹp
+    mà không chỉ ra cơ chế. Bẫy thứ tư: thoát li khỏi văn bản, viết về mùa xuân nói chung, về quê hương nói chung. Giám khảo gọi lỗi này là lạc sang bài khác. Bẫy thứ năm, và cũng là bẫy tinh vi nhất: dùng
+    lại đúng những câu trong sách tham khảo. Giám khảo đọc hàng trăm bài mỗi ngày và nhận ra ngay giọng văn của sách mẫu. Một bài làm hay phải là một bài làm có giọng của người viết. Vì vậy, hãy học cấu
+    trúc, đừng học câu chữ.'
+  card:
+    display: Năm bẫy, một nguyên tắc
+    lead: Bám văn bản, giữ cấu trúc bốn bước, viết bằng giọng của mình.
+    kicker: CÂU 7 · 08 · BẪY NÂNG CAO
+  beats:
+  - label: BẪY 1
+    title: Bỏ động từ
+    body: Đề hỏi hai đối tượng — phải phân tích cả hai.
+  - label: BẪY 2
+    title: Gọi sai biện pháp
+    body: Không phải so sánh, không phải nhân hoá.
+  - label: BẪY 3
+    title: Chỉ khen đẹp
+    body: Không có cơ chế = không có điểm.
+  - label: BẪY 4
+    title: Lạc sang bài khác
+    body: Viết về mùa xuân nói chung là lạc đề.
+  - label: BẪY 5
+    title: Chép sách tham khảo
+    body: Giám khảo nhận ra giọng văn mẫu ngay.
+- say: 'Đề luyện tập tự viết. Bốn bài, mỗi bài năm phút. Bài một: Viết lại bài làm mẫu bằng lời của em, giữ nguyên cấu trúc bốn bước và hai nửa. Bài hai: Thay chữ hứng bằng bắt và viết một đoạn giải thích
+    sự khác biệt về thái độ. Bài ba: Tìm trong bài thơ một hình ảnh khác cũng dùng chuyển đổi cảm giác, rồi phân tích theo cấu trúc bốn bước. Bài bốn: Viết một đoạn trả lời cho câu hỏi vì sao tác giả không
+    viết từng giọt âm thanh rơi. Bốn bài này luyện bốn kỹ năng khác nhau: tái tạo, thay thế, chuyển giao, và so sánh phương án. Bài thứ tư đặc biệt hữu ích, vì nó dạy em một nguyên tắc của mọi phân tích
+    văn học: muốn hiểu vì sao tác giả chọn cách viết này, hãy thử tưởng tượng cách viết khác. Phương án bị loại thường nói lên nhiều điều về phương án được chọn. Đây là cách đọc chủ động, và cũng là cách
+    viết phân tích có chiều sâu. Nếu em làm đủ bốn bài này, em không chỉ biết trả lời câu bảy — em biết cách phân tích bất kỳ hình ảnh nào trong bài.'
+  card:
+    display: Tái tạo · thay thế · chuyển giao · so sánh phương án
+    lead: Muốn hiểu vì sao tác giả chọn cách này, hãy tưởng tượng cách khác.
+    kicker: CÂU 7 · 09 · ĐỀ LUYỆN TẬP
+  beats:
+  - label: BÀI 1
+    title: Viết lại bằng lời mình
+    body: Giữ cấu trúc bốn bước, hai nửa.
+  - label: BÀI 2
+    title: “Hứng” thay bằng “bắt”
+    body: Thái độ thay đổi thế nào?
+  - label: BÀI 3
+    title: Hình ảnh khác
+    body: Tìm và phân tích theo cùng cấu trúc.
+  - label: BÀI 4
+    title: Phương án bị loại
+    body: Vì sao không viết “giọt âm thanh”?
+- say: 'Tổng kết câu hỏi số bảy. Một hình ảnh, một động từ, nửa điểm — và cả một phương pháp. Giọt long lanh rơi là ẩn dụ chuyển đổi cảm giác hai chiều; chữ hứng là thái độ nâng niu. Cùng nhau, chúng nói
+    rằng mùa xuân của cuộc đời đẹp và quý đến mức con người phải đưa tay đón lấy từng chút một. Nhưng phương pháp các em học được mới là thứ theo em lâu hơn: cấu trúc bốn bước — chi tiết, hình, nghĩa, cảm;
+    thói quen hỏi vì sao sau mỗi nhận xét; nguyên tắc phân tích cả hai đối tượng khi đề hỏi hai; và kỹ thuật so sánh phương án để hiểu lựa chọn của tác giả. Đó là bộ công cụ cho toàn bộ nửa sau của bài
+    thi. Hẹn gặp các em ở câu hỏi số tám, nơi chúng ta lí giải tình cảm qua hai khổ thơ quan trọng nhất của bài — hai khổ nói về khát vọng dâng hiến, và cũng là hai khổ chứa đựng con người Thanh Hải rõ
+    nhất.'
+  card:
+    display: Một hình ảnh, một động từ, một phương pháp
+    lead: Chi tiết – hình – nghĩa – cảm. Hỏi “vì sao” sau mỗi nhận xét.
+    kicker: CÂU 7 · 10 · TỔNG KẾT CÂU HỎI
