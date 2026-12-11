@@ -16,7 +16,7 @@ CHAPTERS.append(("PHẦN I · ĐỌC HIỂU", "03 · Sáu câu đọc hiểu · 
           "Với mỗi câu, mình sẽ làm bốn việc: thứ nhất, đọc nguyên văn câu hỏi và để các em tự trả lời; thứ hai, đưa hướng dẫn chấm của giáo viên; "
           "thứ ba, phân tích sâu những gì cần hiểu đằng sau câu trả lời; thứ tư, đưa đáp án tham khảo và bài luyện tập. "
           "Các em hãy chuẩn bị giấy, và thật sự viết cho từng câu. Sáu câu này chiếm sáu điểm, tức là sáu mươi phần trăm bài thi.",
-          layout="section", section_no="III", kicker="PHẦN III · ĐỌC HIỂU",
+          layout="section", section_no="III", kicker="PHẦN I · SÁU CÂU HỎI",
           title="SÁU CÂU HỎI",
           subtitle="Từ nhận biết đến vận dụng · 6,0 điểm",
           body="Mỗi câu: câu hỏi nguyên văn → hướng dẫn chấm → phân tích sâu → đáp án tham khảo → luyện tập. Tổng cộng bốn mươi hai slide giảng.",

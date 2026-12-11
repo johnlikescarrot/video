@@ -16,7 +16,7 @@ CHAPTERS.append(("PHẦN II · VIẾT", "04 · Viết · Mở đầu", [
           "Chúng ta đến phần hai của đề, phần viết, bốn điểm, chiếm bốn mươi phần trăm bài thi. Đây là phần dễ mất điểm nhất, "
           "và cũng là phần có thể luyện nhanh nhất nếu các em biết cấu trúc. Trong ba mươi phút tới, mình sẽ cùng các em đi từ đề bài đến một bài văn hoàn chỉnh: "
           "chọn vấn đề, lập dàn ý, viết từng đoạn, chọn giọng điệu, và tự chấm. Cuối phần này, các em sẽ viết một bài đầy đủ trong thời gian thật.",
-          layout="section", section_no="IV", kicker="PHẦN IV · VIẾT",
+          layout="section", section_no="III", kicker="PHẦN II · VIẾT",
           title="BÀI VĂN THUYẾT PHỤC",
           subtitle="Nghị luận xã hội · 4,0 điểm · ~35 phút",
           body="Yêu cầu của đề: thuyết phục người khác từ bỏ một thói quen hay một quan niệm chưa phù hợp trong đời sống giới trẻ.",
@@ -135,7 +135,7 @@ CHAPTERS.append(("KỸ NĂNG VIẾT", "04 · Kỹ năng viết", [
           "Bây giờ chúng ta vào phần kỹ năng. Có năm kỹ năng tạo nên một bài thuyết phục bốn điểm: dựng mở bài, dựng thân bài, chọn lí lẽ, chọn bằng chứng, "
           "và chọn giọng điệu. Mình sẽ dạy từng kỹ năng bằng cách đọc một ví dụ, rồi phân tích vì sao ví dụ ấy hiệu quả. "
           "Các em hãy viết theo, từng đoạn một, và đừng cố viết cả bài trong một lần.",
-          layout="section", section_no="IV", kicker="PHẦN IV · KỸ NĂNG",
+          layout="section", section_no="III", kicker="PHẦN II · KỸ NĂNG",
           title="NĂM KỸ NĂNG",
           subtitle="Mở bài · Thân bài · Lí lẽ · Bằng chứng · Giọng điệu",
           body="Mỗi kỹ năng có một công thức và một ví dụ mẫu. Học công thức, rồi viết lại bằng lời của mình.",
@@ -295,7 +295,7 @@ CHAPTERS.append(("TỰ CHẤM & LUYỆN", "04 · Tự chấm & luyện viết", 
           "Đây là phần cuối của chặng viết, và là phần quan trọng nhất: các em sẽ tự chấm bài của mình, rồi viết một bài hoàn chỉnh trong thời gian thật. "
           "Tự chấm là kỹ năng của người học giỏi. Khi biết thang điểm, các em sẽ biết mình đang thiếu gì. Chúng ta sẽ đi qua bảng tiêu chí, "
           "sau đó là ba phiếu luyện: một dàn ý, một đoạn thân bài, và một bài đầy đủ.",
-          layout="section", section_no="IV", kicker="PHẦN IV · TỰ CHẤM",
+          layout="section", section_no="III", kicker="PHẦN II · TỰ CHẤM",
           title="TỰ CHẤM & LUYỆN",
           subtitle="Bảng tiêu chí · Ba phiếu luyện · Bài đầy đủ",
           body="Mục tiêu: viết được một bài 4,0 điểm trong 35 phút, có giọng điệu và bằng chứng.",
@@ -314,23 +314,23 @@ CHAPTERS.append(("TỰ CHẤM & LUYỆN", "04 · Tự chấm & luyện viết", 
                  {"label": "6", "text": "Bằng chứng gần gũi, xác thực", "color": "#C9705A"},
                  {"label": "7", "text": "Cách từ bỏ cụ thể, khả thi", "color": "#C9705A"},
                  {"label": "8", "text": "Giọng đồng cảm, có người nghe", "color": "#C9705A"}]),
-    practice(10, "Lập **dàn ý đầy đủ** cho một trong năm vấn đề đã học (hoặc vấn đề của em). Ghi rõ mở bài, ba luận điểm, kết bài.",
+    practice(8, "Lập **dàn ý đầy đủ** cho một trong năm vấn đề đã học (hoặc vấn đề của em). Ghi rõ mở bài, ba luận điểm, kết bài.",
              ["Mở bài đủ bốn bước.", "Ba luận điểm: biểu hiện – lí do – cách bỏ.",
               "Mỗi luận điểm có một bằng chứng dự kiến.", "Kết bài có lời mời gọi."],
              narration="Phiếu thứ nhất: mười phút để các em lập một dàn ý đầy đủ. Đừng viết thành văn, chỉ ghi ý. "
                        "Mục tiêu là có một bộ xương chắc, rồi mới viết thịt. Hãy bấm giờ và làm thật.",
              kicker="PHIẾU 1 · DÀN Ý"),
-    practice(12, "Viết **đoạn thân bài số 2** (lí do cần từ bỏ) cho dàn ý vừa lập. Đoạn 8–12 câu, có ba lí lẽ và ít nhất một bằng chứng.",
+    practice(10, "Viết **đoạn thân bài số 2** (lí do cần từ bỏ) cho dàn ý vừa lập. Đoạn 8–12 câu, có ba lí lẽ và ít nhất một bằng chứng.",
              ["Câu chủ đề nêu rõ lí do cần bỏ.", "Ba lí lẽ khác nhau, không trùng.",
               "Một bằng chứng cụ thể, gần gũi.", "Câu kết đoạn định hướng sang phần cách bỏ."],
              narration="Phiếu thứ hai: mười hai phút cho một đoạn thân bài. Đây là đoạn quan trọng nhất của bài, vì nó chứng minh vì sao phải thay đổi. "
                        "Hãy viết chậm, kiểm tra từng lí lẽ xem có phần giải thích chưa.",
              kicker="PHIẾU 2 · ĐOẠN THÂN BÀI"),
-    practice(35, "Viết **trọn bài văn** (mở bài, thân bài, kết bài) cho đề chính thức, trong 35 phút — đúng thời gian thi.",
+    practice(30, "Viết **trọn bài văn** (mở bài, thân bài, kết bài) cho đề chính thức, trong 30 phút — sát thời gian thi.",
              ["Mở bài bốn bước.", "Ba luận điểm, mỗi luận điểm một đoạn.",
               "Bằng chứng cụ thể, tích cực.", "Giọng điệu đồng cảm, có đại từ.",
               "Kết bài khích lệ, mời gọi."],
-             narration="Và đây là phiếu cuối cùng: ba mươi lăm phút để viết trọn một bài văn, đúng thời gian thi. "
+             narration="Và đây là phiếu cuối cùng: ba mươi phút để viết trọn một bài văn, sát thời gian thi. "
                        "Mình sẽ để đồng hồ chạy và im lặng. Các em hãy viết như đang trong phòng thi thật. "
                        "Khi hết giờ, hãy tự chấm bằng bảng tám dòng. Hẹn gặp lại các em ở phần ôn nhanh sau khi viết xong.",
              kicker="PHIẾU 3 · BÀI ĐẦY ĐỦ"),

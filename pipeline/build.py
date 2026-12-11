@@ -1,9 +1,14 @@
-"""End-to-end build: TTS -> slides -> segments -> stitched film -> docs."""
+"""End-to-end build: TTS -> slides -> segments -> stitched film -> stats.
+
+Practice scenes carry a `hold` (seconds). A hold scene is rendered as a
+multi-frame sequence with a live countdown: still A (instruction) -> still B
+(empty checklist) -> countdown frames every 5 s, encoded as one segment with
+the spoken instruction followed by silence.
+"""
 import argparse
 import json
 import os
 import subprocess
-import sys
 import time
 from multiprocessing import Pool
 
@@ -11,25 +16,11 @@ from content import script_builder
 
 from . import tts as tts_mod
 from .ffmpeg_util import ff, probe_duration
-from .render import concat_segments, make_segment, render_still
+from .render import concat_segments, make_segment, render_still, render_hold_segment
 
 
 def log(msg):
     print(f"[build {time.strftime('%H:%M:%S')}] {msg}", flush=True)
-
-
-def synthesize(timeline, audio_root):
-    jobs = []
-    for ch in timeline:
-        for sc in ch["scenes"]:
-            jobs.append(sc)
-    results = {}
-    for i, sc in enumerate(jobs, 1):
-        dur = tts_mod.synth(sc["narration"], sc["audio"], voice=sc.get("voice_id") or sc.get("voice", tts_mod.VOICE_FEMALE))
-        results[sc["id"]] = dur
-        if i % 10 == 0 or i == len(jobs):
-            log(f"tts {i}/{len(jobs)}")
-    return results
 
 
 def build_timeline_with_audio(audio_root, force=False):
@@ -47,6 +38,8 @@ def build_timeline_with_audio(audio_root, force=False):
             if force or not (os.path.exists(audio_path) and os.path.getsize(audio_path) > 2000):
                 tts_mod.synth(scene["narration"], audio_path, voice=voice)
             dur = tts_mod.duration(audio_path)
+            hold = float(scene.get("hold") or 0)
+            total = (dur + 0.9 + hold + 0.6) if hold else (dur + 0.45 + 1.05)
             scene = dict(scene)
             scene.update({
                 "id": scene_id,
@@ -55,7 +48,8 @@ def build_timeline_with_audio(audio_root, force=False):
                 "audio": audio_path,
                 "audio_dur": round(dur, 3),
                 "start_pad": 0.45,
-                "duration": round(dur + 0.45 + 1.05, 3),
+                "hold_start": round(dur + 0.9, 3) if hold else None,
+                "duration": round(total, 3),
                 "words": len(scene["narration"].split()),
                 "chapter_no": ch_i,
                 "chapter_name": chapter_name,
@@ -70,21 +64,28 @@ def build_timeline_with_audio(audio_root, force=False):
 
 def summarize(timeline):
     scenes = [s for ch in timeline for s in ch["scenes"]]
+    total = sum(s["duration"] for s in scenes)
     return {
         "chapters": len(timeline),
         "scenes": len(scenes),
         "narration_seconds": round(sum(s["audio_dur"] for s in scenes), 1),
-        "total_seconds": round(sum(s["duration"] for s in scenes), 1),
-        "total_minutes": round(sum(s["duration"] for s in scenes) / 60, 2),
-        "total_hhmmss": time.strftime("%H:%M:%S", time.gmtime(sum(s["duration"] for s in scenes))),
+        "practice_seconds": round(sum(s.get("hold") or 0 for s in scenes), 1),
+        "total_seconds": round(total, 1),
+        "total_minutes": round(total / 60, 2),
+        "total_hhmmss": time.strftime("%H:%M:%S", time.gmtime(total)),
         "words": sum(s["words"] for s in scenes),
+        "questions_covered": 6,
+        "writing_prompts": 1,
     }
 
 
 def render_one(job):
-    scene, still, seg, crf, preset = job
+    scene, still, seg, crf, preset, still_root = job
     t0 = time.time()
-    make_segment(scene, still, seg, crf=crf, preset=preset)
+    if scene.get("hold"):
+        render_hold_segment(scene, still_root, seg, crf=crf, preset=preset)
+    else:
+        make_segment(scene, still, seg, crf=crf, preset=preset)
     return scene["id"], round(time.time() - t0, 1)
 
 
@@ -94,8 +95,8 @@ def main():
     ap.add_argument("--crf", type=int, default=28)
     ap.add_argument("--preset", default="ultrafast")
     ap.add_argument("--workers", type=int, default=4)
-    ap.add_argument("--limit", type=int, default=0, help="render only first N scenes (smoke test)")
-    ap.add_argument("--skip-tts", action="store_true")
+    ap.add_argument("--limit", type=int, default=0)
+    ap.add_argument("--only", default="", help="comma separated scene ids")
     args = ap.parse_args()
 
     os.makedirs(args.out, exist_ok=True)
@@ -109,30 +110,31 @@ def main():
     log("synthesizing narration")
     timeline = build_timeline_with_audio(audio_root)
     stats = summarize(timeline)
-    log(f"narration done: {stats['narration_seconds']}s of speech, "
-        f"{stats['total_minutes']} min total")
+    log(f"speech {stats['narration_seconds']}s + practice {stats['practice_seconds']}s "
+        f"= {stats['total_hhmmss']}")
     with open(os.path.join(args.out, "timeline.json"), "w", encoding="utf-8") as fh:
         json.dump({"stats": stats, "chapters": timeline}, fh, ensure_ascii=False, indent=1)
 
     scenes = [s for ch in timeline for s in ch["scenes"]]
     if args.limit:
         scenes = scenes[: args.limit]
+    if args.only:
+        keep = set(args.only.split(","))
+        scenes = [s for s in scenes if s["id"] in keep]
 
     log("rendering slides")
     progress_total = sum(s["duration"] for ch in timeline for s in ch["scenes"])
     acc = 0.0
-    stills = []
+    stills = {}
     for sc in scenes:
-        stills.append(render_still(sc, acc / progress_total, still_root,
-                                   f'{sc["chapter_no"]:02d} · {sc["chapter_name"]}'))
+        stills[sc["id"]] = render_still(sc, acc / progress_total, still_root,
+                                        f'{sc["chapter_no"]:02d} · {sc["chapter_name"]}')
         acc += sc["duration"]
     log(f"slides rendered: {len(stills)}")
 
     log("encoding segments")
-    jobs = []
-    for sc, still in zip(scenes, stills):
-        seg = os.path.join(seg_root, sc["id"] + ".mp4")
-        jobs.append((sc, still, seg, args.crf, args.preset))
+    jobs = [(sc, stills[sc["id"]], os.path.join(seg_root, sc["id"] + ".mp4"),
+             args.crf, args.preset, still_root) for sc in scenes]
     done = 0
     with Pool(args.workers) as pool:
         for sid, secs in pool.imap_unordered(render_one, jobs):

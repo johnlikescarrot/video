@@ -20,3 +20,5 @@ def optional_parts():
         if hasattr(mod, "CHAPTERS") and mod.CHAPTERS:
             parts.append(mod)
     return parts
+
+PART_MODULES += ["content.part7_literature", "content.part8_faq"]

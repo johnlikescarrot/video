@@ -360,15 +360,19 @@ def practice(meta, beats, progress):
     total = max(1, meta.get("hold", 1))
     elapsed = min(total, meta.get("elapsed", 0))
     remain = max(0, total - elapsed)
-    cx, cy, r = W - 240, 700, 104
+    cx, cy, r = W - 250, 690, 110
     frac = remain / total
+    d.ellipse([cx - r - 4, cy - r - 4, cx + r + 4, cy + r + 4], fill=(12, 20, 33))
     d.arc([cx - r, cy - r, cx + r, cy + r], start=-90, end=270, fill=(255, 255, 255, 26), width=12)
     d.arc([cx - r, cy - r, cx + r, cy + r], start=-90,
           end=-90 + int(360 * frac), fill=GOLD, width=12)
-    txt = f"{remain // 60:02d}:{remain % 60:02d}"
-    f = font("sans-bold", 44)
-    d.text((cx - f.getlength(txt) / 2, cy - 26), txt, font=f, fill=CREAM)
-    d.text((cx - 52, cy + 60), "còn lại", font=font("sans", 22), fill=MUTED)
+    if not meta.get("no_digits"):
+        txt = f"{remain // 60:02d}:{remain % 60:02d}"
+        f = font("sans-bold", 46)
+        d.text((cx - f.getlength(txt) / 2, cy - 34), txt, font=f, fill=CREAM)
+    lbl = "còn lại"
+    d.text((cx - font("sans", 21).getlength(lbl) / 2, cy + 40), lbl,
+           font=font("sans", 21), fill=MUTED)
     return img
 
 
