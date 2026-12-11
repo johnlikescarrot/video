@@ -14,9 +14,13 @@ from typing import Any, Mapping, Sequence
 
 LOG = logging.getLogger("assemble")
 
-FFMPEG = shutil.which("ffmpeg") or "ffmpeg"
+FFMPEG = (
+    "/usr/bin/ffmpeg"
+    if Path("/usr/bin/ffmpeg").exists()
+    else (shutil.which("ffmpeg") or "ffmpeg")
+)
 
-FPS = 25
+FPS = 24
 CRF = 18
 PRESET = "veryfast"
 
@@ -39,18 +43,23 @@ def _run(command: Sequence[str], *, quiet: bool = False) -> subprocess.Completed
 
 def make_segment(
     slide_png: Path,
-    audio_wav: Path,
     output_mp4: Path,
     duration: float,
     *,
     index: int,
     total: int,
+    audio_wav: Path | None = None,
     fps: int = FPS,
     crf: int = CRF,
     preset: str = PRESET,
+    timed: bool = False,
 ) -> Path:
-    """Encode one still image + one narration track into a video segment."""
+    """Encode one still image (and optional narration) into a video segment."""
     filters = ["format=yuv420p"]
+    if timed:
+        filters.append(
+            f"drawbox=x=0:y=ih-6:w='iw*t/{duration:.3f}':h=6:color=0xF2B45C@0.85:t=fill"
+        )
     if index == 1:
         filters.append("fade=t=in:st=0:d=0.7")
     if index == total:
@@ -59,7 +68,7 @@ def make_segment(
     vf = ",".join(filters)
 
     audio_filters = ["highpass=f=70"]
-    if duration > 0.25:
+    if audio_wav is not None and duration > 0.25:
         audio_filters.append("afade=t=in:st=0:d=0.02")
         audio_filters.append(f"afade=t=out:st={max(0.0, duration - 0.08):.3f}:d=0.08")
     af = ",".join(audio_filters)
@@ -77,12 +86,14 @@ def make_segment(
         str(fps),
         "-i",
         str(slide_png),
-        "-i",
-        str(audio_wav),
+    ]
+    if audio_wav is not None:
+        command += ["-i", str(audio_wav)]
+    else:
+        command += ["-f", "lavfi", "-i", "anullsrc=r=48000:cl=stereo"]
+    command += [
         "-vf",
         vf,
-        "-af",
-        af,
         "-c:v",
         "libx264",
         "-preset",

@@ -1,219 +1,165 @@
-"""The exam as structured data: every question, verbatim, plus the marking guide
-and analysis material used to build the film script."""
+"""Exam paper: "Đề kiểm tra cuối học kỳ I môn Ngữ văn lớp 10 (2026–2027)".
 
-EXAM_TITLE = "ĐỀ KIỂM TRA CUỐI HỌC KỲ I – MÔN NGỮ VĂN LỚP 10"
+Built strictly on the matrix/specification document shipped in the repo
+(`MA TRẬN CUỐI HKI NGỮ VĂN 10 NĂM 2026-2027.docx`):
+
+  Đọc hiểu – thơ trữ tình hiện đại
+    6 câu Nhận biết (0,5 điểm/câu = 3,0)
+    3 câu Thông hiểu (0,5 + 0,5 + 1,0 = 2,0)
+    1 câu Vận dụng (1,0)
+  Viết – nghị luận thuyết phục từ bỏ một thói quen / quan niệm (4,0)
+
+The document specifies the blueprint only; the poem, the questions and the
+marking guidance below were written for this film, following that blueprint.
+"""
+
+TITLE = "ĐỀ KIỂM TRA CUỐI HỌC KÌ I"
+SUBJECT = "MÔN NGỮ VĂN — LỚP 10"
 YEAR = "Năm học 2026–2027"
+DURATION = "Thời gian làm bài: 90 phút (Hình thức: Tự luận 100%)"
 
-POEM = [
-    ("Trong làn nắng ửng: khói mơ tan,", 1),
-    ("Đôi mái nhà tranh lấm tấm vàng.", 1),
-    ("Sột soạt gió trêu tà áo biếc,", 1),
-    ("Trên giàn thiên lý – bóng xuân sang.", 1),
-    ("Sóng cỏ xanh tươi gợn tới trời.", 2),
-    ("Bao cô thôn nữ hát trên đồi.", 2),
-    ("– Ngày mai trong đám xuân xanh ấy,", 2),
-    ("Có kẻ theo chồng, bỏ cuộc chơi.", 2),
-    ("Tiếng ca vắt vẻo lưng chừng núi,", 3),
-    ("Hổn hển như lời của nước mây,", 3),
-    ("Thầm thì với ai ngồi dưới trúc", 3),
-    ("Nghe ra ý vị và thơ ngây.", 3),
-    ("Khách xa, gặp lúc mùa xuân chín,", 4),
-    ("Lòng trí bâng khuâng sực nhớ làng:", 4),
-    ("“– Chị ấy, năm nay còn gánh thóc", 4),
-    ("Dọc bờ sông trắng nắng chang chang?”", 4),
-]
-
-QUESTIONS = [
-    {
-        "num": "Câu 1", "points": "0,5 điểm", "tag": "Biết",
-        "text": "Xác định thể thơ của bài thơ trên.",
-        "answer": "Bài thơ **Mùa xuân chín** (ngữ liệu trong đề gồm bốn khổ) được viết theo thể **thơ bảy chữ** (thất ngôn), mỗi khổ bốn dòng.",
-        "key_points": [
-            "Gọi đúng tên thể thơ: thơ bảy chữ / thất ngôn (có thể ghi thơ mới bảy chữ).",
-            "Nêu được dấu hiệu: mỗi dòng bảy chữ, ngắt nhịp 4/3, vần chân gieo ở cuối dòng.",
-            "Trình bày gọn trong 1–2 câu, không lan sang phân tích nội dung.",
-        ],
-        "analysis": [
-            ("Xác định thể thơ là câu hỏi mở màn, kiểm tra năng lực nhận diện hình thức văn bản.",
-             "Đáp án chỉ cần một cụm từ: thơ bảy chữ. Nhưng điểm tối đa thường dành cho người biết nêu **dấu hiệu nhận biết** đi kèm: bảy chữ mỗi dòng, ngắt nhịp 4/3, vần chân."),
-            ("Vì sao là bảy chữ và vì sao gọi là thơ mới?",
-             "Hàn Mặc Tử vẫn giữ cái nền bảy chữ của thơ Đường luật nhưng phá vỡ niêm luật: số khổ tự do, vần gieo linh hoạt, nhịp thơ co duỗi theo cảm xúc. Vì vậy đây là thơ mới bảy chữ, không phải thơ Đường luật."),
-            ("Cách trình bày an toàn trong phòng thi:",
-             "Viết một câu khẳng định thể thơ, một câu nêu dấu hiệu. Không cần viết đoạn. Câu 0,5 điểm chỉ nên chiếm khoảng hai phút."),
-        ],
-        "traps": "Nhầm sang thể **lục bát** vì thấy âm điệu êm; hoặc ghi **thơ tự do** vì số câu mỗi khổ không đều — cả hai đều mất điểm, vì mọi dòng đều đúng bảy chữ.",
-        "compare": "Thơ bảy chữ xuất hiện nhiều trong chương trình: **Vội vàng** (Xuân Diệu) cũng bảy chữ nhưng nhịp nhanh, gấp gáp; **Mùa xuân chín** nhịp chậm, ngân dài như hơi thở mùa xuân.",
-        "quiz": [
-            ("Bài thơ Mùa xuân chín được viết theo thể thơ nào?", "Thơ bảy chữ (thất ngôn)."),
-            ("Mỗi khổ thơ có bao nhiêu dòng?", "Bốn dòng."),
-            ("Cách ngắt nhịp quen thuộc của bài thơ là gì?", "Nhịp 4/3."),
-            ("Vì sao có thể gọi đây là thơ mới bảy chữ?", "Vì phá vỡ niêm luật Đường thi, số khổ và cách gieo vần tự do hơn."),
-            ("Câu hỏi này thuộc mức độ nhận thức nào?", "Mức độ Biết, 0,5 điểm."),
-        ],
-    },
-    {
-        "num": "Câu 2", "points": "0,5 điểm", "tag": "Biết",
-        "text": "Chỉ ra những từ ngữ, hình ảnh tiêu biểu miêu tả thiên nhiên trong khổ thơ thứ nhất.",
-        "answer": "Những từ ngữ, hình ảnh tiêu biểu: **làn nắng ửng**, **khói mơ tan**, **đôi mái nhà tranh lấm tấm vàng**, **gió trêu tà áo biếc**, **giàn thiên lý**, **bóng xuân sang**.",
-        "key_points": [
-            "Trích đúng các từ ngữ, hình ảnh miêu tả thiên nhiên trong khổ 1.",
-            "Không kể lể, không phân tích dài; chỉ ra hình ảnh cụ thể là đủ điểm.",
-            "Có thể nhóm thành hai nhóm: ánh nắng – khói – mái tranh; gió – áo biếc – giàn thiên lý.",
-        ],
-        "analysis": [
-            ("Khổ thơ thứ nhất là một bức tranh được vẽ bằng ánh sáng.",
-             "Chữ **ửng** gợi cái hồng lên của nắng sớm, chữ **mơ** làm khói mỏng đi thành một chất liệu mộng. Chỉ hai chữ mà cả buổi sớm đã hiện ra."),
-            ("Mái nhà tranh lấm tấm vàng là hình ảnh rất riêng của làng quê Việt.",
-             "Vàng ở đây không phải màu sơn mà là nắng đậu lên rơm rạ. Một chữ **lấm tấm** khiến người đọc như nhìn thấy từng hạt nắng nhỏ."),
-            ("Giàn thiên lý và bóng xuân sang đóng lại khổ thơ bằng một động thái.",
-             "Xuân không đứng yên mà **sang** – mùa xuân bước đi như một vị khách. Chính động từ này mở ra mạch vận động cho toàn bài."),
-        ],
-        "traps": "Kể cả hình ảnh con người (**cô thôn nữ**) vào câu trả lời cho thiên nhiên; hoặc chép nguyên khổ thơ mà không **chỉ ra** hình ảnh cụ thể nào.",
-        "compare": "Trong **Vội vàng**, Xuân Diệu cũng mở đầu bằng nắng và sắc màu, nhưng ông nói bằng giọng gấp gáp; Hàn Mặc Tử lại thì thầm như sợ làm kinh động buổi sớm.",
-        "quiz": [
-            ("Hai chữ nào gợi màu nắng sớm trong khổ 1?", "“nắng ửng”."),
-            ("“Khói mơ tan” gợi không gian như thế nào?", "Mờ ảo, mỏng manh, như còn ngái ngủ."),
-            ("Từ láy nào tả nắng đậu trên mái tranh?", "“lấm tấm”."),
-            ("Động từ nào cho thấy mùa xuân đang bước vào?", "“sang” trong “bóng xuân sang”."),
-            ("Hình ảnh nào thuộc về con người, không thuộc thiên nhiên?", "Cô thôn nữ (xuất hiện từ khổ 2)."),
-        ],
-    },
-    {
-        "num": "Câu 3", "points": "1,0 điểm", "tag": "Hiểu",
-        "text": "Phân tích tác dụng của biện pháp tu từ nhân hoá trong hai câu thơ: “Sột soạt gió trêu tà áo biếc, / Trên giàn thiên lý – bóng xuân sang.”",
-        "answer": "Biện pháp **nhân hoá**: gió **trêu** tà áo biếc, bóng xuân **sang** như một người khách. Tác dụng: làm thiên nhiên sống động, có tình ý; gợi sự tinh nghịch, duyên dáng của gió xuân và sự chuyển mình êm ái của mùa xuân.",
-        "key_points": [
-            "Gọi tên biện pháp: nhân hoá (kèm từ ngữ thể hiện: “trêu”, “sang”).",
-            "Phân tích cách nhân hoá: gán hành động, tính cách người cho gió và mùa xuân.",
-            "Nêu tác dụng: bức tranh có hồn, có sức gợi; thể hiện tình yêu thiên nhiên.",
-            "Đánh giá ngắn: góp phần tạo giọng điệu tươi đẹp mà vẫn tinh tế của bài thơ.",
-        ],
-        "analysis": [
-            ("Trước hết phải gọi đúng tên biện pháp tu từ.",
-             "Sai lầm phổ biến là gọi **ẩn dụ** chỉ vì thấy hình ảnh đẹp. Ở đây gió biết trêu, mùa xuân biết sang – đó là nhân hoá, dù có pha chút ẩn dụ."),
-            ("Phân tích phải bám vào từ ngữ để thấy cách nhân hoá vận hành.",
-             "Chữ **trêu** biến gió thành một đứa trẻ tinh nghịch; chữ **sang** biến mùa xuân thành người khách lịch thiệp. Hai chữ đặt cạnh nhau làm bức tranh vừa động vừa duyên."),
-            ("Tác dụng phải nêu được hai lớp: lớp hình ảnh và lớp tình cảm.",
-             "Lớp hình ảnh: thiên nhiên có hồn, sinh động. Lớp tình cảm: người viết say mê, nâng niu vẻ đẹp của làng quê. Thiếu lớp thứ hai thường khó đạt điểm tối đa."),
-        ],
-        "traps": "Chỉ nói “làm câu thơ sinh động” mà không chỉ ra **từ ngữ** nào thực hiện nhân hoá; hoặc gọi sai thành so sánh vì thấy chữ “như” ở câu sau.",
-        "compare": "Cùng là nhân hoá, nhưng trong **Tây Tiến**, Quang Dũng cho “dòng sông Mã gầm lên”; Hàn Mặc Tử chọn cách nhân hoá nhẹ nhàng, đáng yêu hơn.",
-        "quiz": [
-            ("Từ ngữ nào trực tiếp thể hiện nhân hoá?", "“trêu” và “sang”."),
-            ("Nhân hoá ở đây gán cho gió tính cách gì?", "Tinh nghịch, trẻ trung."),
-            ("“Bóng xuân sang” khiến mùa xuân giống ai?", "Giống một vị khách bước vào sân."),
-            ("Nêu một tác dụng về mặt tình cảm của biện pháp này.", "Thể hiện tình yêu tha thiết với thiên nhiên, làng quê."),
-            ("Nếu ghi “ẩn dụ” thay vì “nhân hoá” thì có hợp lí không?", "Không trọn vẹn, vì hành động “trêu”, “sang” là của người."),
-        ],
-    },
-    {
-        "num": "Câu 4", "points": "1,0 điểm", "tag": "Hiểu",
-        "text": "Nêu cảm hứng chủ đạo của bài thơ. Vì sao có thể nói bài thơ là một bức tranh mùa xuân vừa tươi sáng vừa man mác?",
-        "answer": "Cảm hứng chủ đạo: **tình yêu thiên nhiên, làng quê** hòa với **nỗi nhớ quê** của kẻ xa xứ. Bài thơ vừa tươi sáng vì bức tranh xuân rực rỡ, vừa man mác vì ẩn chứa nỗi buồn chia ly (“có kẻ theo chồng, bỏ cuộc chơi”) và nỗi nhớ làng của “khách xa”.",
-        "key_points": [
-            "Gọi đúng cảm hứng: tình yêu thiên nhiên, làng quê, nỗi nhớ quê.",
-            "Lí giải hai vẻ: tươi sáng (màu sắc, âm thanh, con người) – man mác (chia ly, xa xứ).",
-            "Chứng minh bằng hình ảnh thơ cụ thể ở khổ 1, khổ 2 và khổ 4.",
-            "Kết lại bằng một câu đánh giá về sự hòa quyện của hai vẻ.",
-        ],
-        "analysis": [
-            ("Cảm hứng chủ đạo không chỉ là “tình yêu thiên nhiên”.",
-             "Nếu chỉ nói tình yêu thiên nhiên thì chưa đủ. Mạch thơ đi từ tranh xuân sang lời tiễn biệt, rồi dừng lại ở người khách xa nhớ làng. Vì vậy cảm hứng là tình yêu thiên nhiên hòa trong nỗi nhớ quê."),
-            ("Vẻ tươi sáng nằm ở lớp hình ảnh và âm thanh.",
-             "Nắng ửng, khói mơ, mái tranh vàng, sóng cỏ tới trời, tiếng hát vắt vẻo. Mỗi hình ảnh đều mở ra, không đóng lại. Đọc khổ 1 và khổ 2, người ta thấy mùa xuân đang căng lên."),
-            ("Vẻ man mác nằm ở những chữ trữ tình ẩn phía sau.",
-             "Cái “ngày mai” xuất hiện như một lời tiên tri: trong đám xuân xanh ấy sẽ có kẻ theo chồng, bỏ cuộc chơi. “Bỏ cuộc chơi” nghe nhẹ mà xót. Rồi đến khách xa, mùa xuân chín lại thành nỗi nhớ làng."),
-        ],
-        "traps": "Chỉ nêu cảm hứng mà không chứng minh; hoặc lấy dẫn chứng ngoài bài thơ. Đề cho biết cảm hứng và hỏi **vì sao**, nên bắt buộc phải lí giải.",
-        "compare": "**Mùa xuân nho nhỏ** của Thanh Hải tươi sáng trọn vẹn; **Mùa xuân chín** tươi sáng mà vẫn buồn. So sánh này cho thấy mỗi nhà thơ có một sắc xuân riêng.",
-        "quiz": [
-            ("Hai mạch cảm xúc chính của bài thơ là gì?", "Yêu thiên nhiên và nhớ quê."),
-            ("Câu thơ nào báo trước một cuộc chia ly?", "“Có kẻ theo chồng, bỏ cuộc chơi.”"),
-            ("Ai là người bộc lộ nỗi nhớ làng?", "Nhân vật trữ tình “khách xa”."),
-            ("Hình ảnh nào cho thấy sức xuân đang lan rộng?", "“Sóng cỏ xanh tươi gợn tới trời.”"),
-            ("Vì sao gọi là “mùa xuân chín” mà không phải “mùa xuân tới”?", "Vì xuân đã đạt độ đầy, độ ngọt, sắp chuyển sang trạng thái khác."),
-        ],
-    },
-    {
-        "num": "Câu 5", "points": "1,0 điểm", "tag": "Hiểu",
-        "text": "Chỉ ra và phân tích hiệu quả của cách sử dụng dấu gạch đầu dòng, dấu ngoặc kép trong khổ thơ cuối.",
-        "answer": "Dấu **gạch đầu dòng** đánh dấu lời trích dẫn của nhân vật trữ tình (lời tự vấn của “khách xa”); **dấu ngoặc kép** bao trọn câu hỏi tu từ về người chị. Hiệu quả: tạo lời thoại nội tâm sinh động, khiến nỗi nhớ hiện lên cụ thể như đang nghe thấy, đồng thời nhấn mạnh khoảng cách không gian – thời gian giữa người đi và làng quê.",
-        "key_points": [
-            "Chỉ ra đúng hai dấu câu và vị trí của chúng trong khổ cuối.",
-            "Phân tích hiệu quả: tạo lời thoại nội tâm, chuyển mạch từ tả sang kể - hỏi.",
-            "Nêu mối liên hệ với nỗi nhớ quê của nhân vật trữ tình.",
-            "Đánh giá ngắn về sự tinh tế trong cách tổ chức lời thơ.",
-        ],
-        "analysis": [
-            ("Dấu câu ở đây là một phương tiện nghệ thuật, không chỉ là hình thức.",
-             "Cái gạch ngang biến lời thơ thành lời nói. Cặp ngoặc kép làm cho câu hỏi vang lên như một giọng người, có địa chỉ: chị ấy."),
-            ("Hiệu quả thứ nhất: câu thơ có thêm một tầng giọng.",
-             "Suốt bài, người kể chuyện tả cảnh. Đến khổ cuối, một giọng khác xuất hiện: giọng của người đang nhớ, đang tự hỏi. Dấu câu là cầu nối hai tầng giọng ấy."),
-            ("Hiệu quả thứ hai: nỗi nhớ trở nên cụ thể, có hình.",
-             "Nhớ không phải là một trạng thái trừu tượng mà là một câu hỏi cụ thể: “Chị ấy, năm nay còn gánh thóc / Dọc bờ sông trắng nắng chang chang?”. Hình ảnh bờ sông trắng nắng làm cho nỗi nhớ có màu."),
-        ],
-        "traps": "Phân tích dấu câu chung chung (“tạo nhịp điệu”) mà không gắn với lời thoại; hoặc nói đây là dấu trích dẫn từ tác phẩm khác — sai bản chất.",
-        "compare": "Trong thơ mới, dấu câu hay đi cùng độc thoại: **Tràng giang** dùng dấu ba chấm để bỏ lửng; **Mùa xuân chín** dùng gạch ngang và ngoặc kép để dựng lời.",
-        "quiz": [
-            ("Dấu gạch đầu dòng trong khổ cuối đánh dấu điều gì?", "Lời nói, lời tự vấn của nhân vật trữ tình."),
-            ("Dấu ngoặc kép bao quanh câu nào?", "Câu hỏi về người chị gánh thóc bên bờ sông."),
-            ("Hiệu quả chung của hai dấu câu là gì?", "Tạo lời thoại nội tâm, làm nỗi nhớ cụ thể và sinh động."),
-            ("Hình ảnh nào trong câu hỏi làm nỗi nhớ có màu?", "“Bờ sông trắng nắng chang chang”."),
-            ("Vì sao câu hỏi cuối bài lại là câu hỏi tu từ?", "Vì không cần câu trả lời, nó chỉ bộc lộ nỗi nhớ."),
-        ],
-    },
-    {
-        "num": "Câu 6", "points": "1,0 điểm", "tag": "Vận dụng",
-        "text": "Từ bài thơ, hãy rút ra một bài học về cách sống, cách ứng xử có ý nghĩa với bản thân em. Trình bày trong khoảng 5–7 câu.",
-        "answer": "Bài học gợi ý: biết **nâng niu khoảnh khắc** của tuổi trẻ và biết **nhớ ơn, hướng về cội nguồn**. Bài thơ cho thấy mùa xuân đẹp nhất khi ta biết nhìn kỹ từng giây của nó, và con người ta chỉ thực sự giàu có khi còn giữ được nỗi nhớ với làng quê, gia đình.",
-        "key_points": [
-            "Nêu một bài học cụ thể, gắn với nội dung bài thơ (không chung chung).",
-            "Trình bày trong 5–7 câu, có lí lẽ và một liên hệ thực tế.",
-            "Bộc lộ được suy nghĩ riêng, tránh hô khẩu hiệu.",
-        ],
-        "analysis": [
-            ("Bài học phải mọc ra từ bài thơ, không treo lơ lửng trên nó.",
-             "Nếu chỉ nói “phải yêu thiên nhiên” thì không cần bài thơ. Cần chỉ ra: bài thơ dạy ta cách nhìn thấy vẻ đẹp của một buổi sáng bình thường, và cách giữ nỗi nhớ như một phần của con người."),
-            ("Một bài học hay có hai lớp: nhận thức và hành động.",
-             "Nhận thức: hiểu rằng thời gian trôi, mùa xuân chín là đang chuyển. Hành động: hôm nay, mình có thể gọi cho bà, viết lại một kỷ niệm, ngắm một buổi sáng bằng con mắt khác."),
-            ("Cách viết 5–7 câu trong phòng thi:",
-             "Một câu nêu bài học, hai câu giải thích vì sao bài thơ gợi điều đó, một câu liên hệ bản thân, một câu khép lại. Đếm số câu, tránh lan man."),
-        ],
-        "traps": "Kể lể một câu chuyện cá nhân dài không liên quan; hoặc viết bài học rồi không gắn với hình ảnh nào của bài thơ.",
-        "compare": "Bài học này cộng hưởng với **Đây thôn Vĩ Dạ** trong cùng chương trình: cả hai đều dạy cách yêu một miền quê bằng ký ức.",
-        "quiz": [
-            ("Bài học rút ra cần gắn với yếu tố nào của văn bản?", "Nội dung, hình ảnh, cảm xúc của bài thơ."),
-            ("Đoạn văn cần bao nhiêu câu theo yêu cầu?", "Khoảng 5 đến 7 câu."),
-            ("Hai lớp của một bài học hay là gì?", "Nhận thức và hành động."),
-            ("Vì sao nên tránh hô khẩu hiệu?", "Vì làm mất chất suy nghĩ riêng, dễ sáo rỗng."),
-            ("Có thể liên hệ bài thơ với tác phẩm nào khác?", "Đây thôn Vĩ Dạ, Vội vàng, Mùa xuân nho nhỏ…"),
-        ],
-    },
-]
-
-WRITING_TASK = {
-    "num": "Câu 1", "points": "4,0 điểm", "tag": "Vận dụng",
-    "text": "Viết bài văn nghị luận thuyết phục người khác từ bỏ một thói quen hay một quan niệm chưa phù hợp trong đời sống giới trẻ hiện nay.",
-    "answer": "Bài văn cần: (1) xác định đúng thói quen/quan niệm cần từ bỏ; (2) triển khai hệ thống luận điểm: biểu hiện – lí do cần từ bỏ – cách từ bỏ; (3) kết hợp lí lẽ và bằng chứng gần gũi; (4) giọng điệu cảm thông, tôn trọng, không áp đặt.",
-    "key_points": [
-        "Mở bài: nêu vấn đề, đối tượng cần thuyết phục, mục đích.",
-        "Thân bài: 3 luận điểm (biểu hiện, lí do, cách từ bỏ) có dẫn chứng.",
-        "Kết bài: khẳng định lại, lời kêu gọi có tính khích lệ.",
-        "Đảm bảo cấu trúc 3 phần, diễn đạt chuẩn, giọng điệu phù hợp.",
-    ],
-    "analysis": [
-        ("Đề bài thuộc kiểu bài thuyết phục, không phải nghị luận phân tích văn học.",
-         "Vì vậy người viết phải **nói với** người đọc, không chỉ nói về vấn đề. Đại từ nhân xưng, giọng điệu, cách đặt câu hỏi đều quan trọng như luận điểm."),
-        ("Cách lập luận theo bản đặc tả: Biết – Hiểu – Vận dụng.",
-         "Biết: xác định đúng vấn đề. Hiểu: hệ thống luận điểm mạch lạc. Vận dụng: chọn giọng điệu, bằng chứng khích lệ, hóa giải tâm lí e ngại."),
-    ],
-    "traps": "Chọn vấn đề quá lớn (nghiện mạng xã hội nói chung chung) mà không có biểu hiện cụ thể; giọng điệu hô hào, lên gân.",
-    "compare": "Cùng kỹ năng thuyết phục: văn bản nghị luận xã hội lớp 10 luôn đòi hỏi lí lẽ và bằng chứng, nhưng khác văn nghị luận văn học ở đối tượng hướng tới.",
-    "quiz": [
-        ("Kiểu bài của Phần II là gì?", "Nghị luận thuyết phục từ bỏ một thói quen / quan niệm."),
-        ("Ba phần bắt buộc của bài văn là gì?", "Mở bài, thân bài, kết bài."),
-        ("Ba luận điểm chính của thân bài?", "Biểu hiện – lí do cần từ bỏ – cách từ bỏ."),
-        ("Giọng điệu cần tránh là gì?", "Hô hào chung chung, áp đặt."),
-        ("Một bằng chứng tốt cần thỏa mãn điều gì?", "Xác thực, tiêu biểu, gần gũi với tuổi trẻ."),
+POEM = {
+    "title": "MÙA XUÂN NHO NHỎ",
+    "author": "Thanh Hải · 1980",
+    "stanzas": [
+        ["Mọc giữa dòng sông xanh",
+         "Một bông hoa tím biếc",
+         "Ơi con chim chiền chiện",
+         "Hót chi mà vang trời",
+         "Từng giọt long lanh rơi",
+         "Tôi đưa tay tôi hứng"],
+        ["Mùa xuân người cầm súng",
+         "Lộc giắt đầy trên lưng",
+         "Mùa xuân người ra đồng",
+         "Lộc trải dài nương mạ",
+         "Tất cả như hối hả",
+         "Tất cả như xôn xao"],
+        ["Đất nước bốn ngàn năm",
+         "Vất vả và gian lao",
+         "Đất nước như vì sao",
+         "Cứ đi lên phía trước"],
+        ["Ta làm con chim hót",
+         "Ta làm một cành hoa",
+         "Ta nhập vào hoà ca",
+         "Một nốt trầm xao xuyến",
+         "Một mùa xuân nho nhỏ",
+         "Lặng lẽ dâng cho đời",
+         "Dù là tuổi hai mươi",
+         "Dù là khi tóc bạc"],
+        ["Mùa xuân ta xin hát",
+         "Câu Nam ai, Nam bình",
+         "Nước non ngàn dặm mình",
+         "Nước non ngàn dặm tình",
+         "Nhịp phách tiền đất Huế"],
     ],
 }
+
+# ---------------------------------------------------------------- questions
+# level: NB (Nhận biết) · TH (Thông hiểu) · VD (Vận dụng)
+QUESTIONS = [
+    {
+        "no": 1, "level": "NB", "points": 0.5, "minutes": 4,
+        "prompt": "Xác định thể thơ và bố cục của bài thơ _Mùa xuân nho nhỏ_. "
+                  "Nêu căn cứ để xác định thể thơ.",
+        "note": "Trả lời hai ý: thể thơ (kèm căn cứ) và bố cục (các phần, giới hạn từng phần).",
+        "focus": "Đếm số chữ mỗi dòng, xem cách gieo vần",
+    },
+    {
+        "no": 2, "level": "NB", "points": 0.5, "minutes": 4,
+        "prompt": "Xác định nhân vật trữ tình và đối tượng trữ tình trong bài thơ.",
+        "note": "Phân biệt người đang bộc lộ cảm xúc (nhân vật trữ tình) với cái được hướng tới.",
+        "focus": "Ai đang nói? Nói với ai, về điều gì?",
+    },
+    {
+        "no": 3, "level": "NB", "points": 0.5, "minutes": 4,
+        "prompt": "Chỉ ra ba hình ảnh thiên nhiên được tác giả sử dụng trong khổ thơ đầu "
+                  "và cho biết chúng được cảm nhận bằng những giác quan nào.",
+        "note": "Nêu đúng hình ảnh nguyên văn; ghi rõ thị giác, thính giác hay xúc giác.",
+        "focus": "Đọc kĩ khổ thơ đầu, gạch chân danh từ chỉ sự vật",
+    },
+    {
+        "no": 4, "level": "NB", "points": 0.5, "minutes": 4,
+        "prompt": "Chỉ ra một biện pháp tu từ được sử dụng trong hai câu thơ "
+                  "_“Ta làm con chim hót / Ta làm một cành hoa”_ và nêu dấu hiệu nhận biết.",
+        "note": "Gọi tên biện pháp tu từ bằng thuật ngữ; chỉ ra từ ngữ làm dấu hiệu.",
+        "focus": "Quan sát cấu trúc lặp lại của hai dòng thơ",
+    },
+    {
+        "no": 5, "level": "NB", "points": 0.5, "minutes": 4,
+        "prompt": "Chỉ ra những biểu hiện trực tiếp của tình cảm, cảm xúc và giọng điệu "
+                  "của nhân vật trữ tình trong bài thơ.",
+        "note": "Tìm từ ngữ chỉ cảm xúc, từ cảm thán, lời tự nhủ, lời nguyện; nhận xét giọng điệu.",
+        "focus": "Chú ý các từ “Ơi”, “chi mà”, “xin”, “lặng lẽ”",
+    },
+    {
+        "no": 6, "level": "NB", "points": 0.5, "minutes": 4,
+        "prompt": "Chỉ ra phép đối và cách ngắt nhịp trong hai khổ thơ: "
+                  "_“Mùa xuân người cầm súng… Tất cả như xôn xao”_ và "
+                  "_“Dù là tuổi hai mươi / Dù là khi tóc bạc”._",
+        "note": "Nêu cặp đối (sự vật – sự vật) và nhịp thơ (2/3 hay 3/2), kèm tác dụng ngắn.",
+        "focus": "Đọc thành tiếng để nghe nhịp",
+    },
+    {
+        "no": 7, "level": "TH", "points": 0.5, "minutes": 5,
+        "prompt": "Phân tích tác dụng của hình ảnh _“Từng giọt long lanh rơi / "
+                  "Tôi đưa tay tôi hứng”_ trong việc thể hiện cảm xúc của nhân vật trữ tình.",
+        "note": "Chỉ ra biện pháp chuyển đổi cảm giác, rồi phân tích hiệu quả biểu đạt và thái độ của chủ thể.",
+        "focus": "Một hình ảnh – hai câu thơ – ba tầng nghĩa",
+    },
+    {
+        "no": 8, "level": "TH", "points": 0.5, "minutes": 5,
+        "prompt": "Hình ảnh “lộc” và hai kiểu người _“người cầm súng”, “người ra đồng”_ "
+                  "gợi cho em hiểu gì về mùa xuân của đất nước?",
+        "note": "Lí giải ý nghĩa ẩn dụ của “lộc”, mối quan hệ giữa người bảo vệ và người xây dựng.",
+        "focus": "Ẩn dụ “lộc” nối chiến đấu với lao động",
+    },
+    {
+        "no": 9, "level": "TH", "points": 1.0, "minutes": 6,
+        "prompt": "Nêu cảm hứng chủ đạo và thông điệp của bài thơ. "
+                  "Lí giải bằng ít nhất hai chi tiết cụ thể trong văn bản.",
+        "note": "Trả lời theo ba bước: gọi tên cảm hứng – phát biểu thông điệp – chứng minh bằng chi tiết.",
+        "focus": "Cảm hứng gắn với mùa xuân và lẽ sống dâng hiến",
+    },
+    {
+        "no": 10, "level": "VD", "points": 1.0, "minutes": 7,
+        "prompt": "Từ lời nguyện _“Một mùa xuân nho nhỏ / Lặng lẽ dâng cho đời”_, "
+                  "hãy rút ra một bài học có ý nghĩa với em và liên hệ với một tác phẩm thơ "
+                  "đã học trong Bài 2 — Vẻ đẹp của thơ ca.",
+        "note": "Trình bày 5–7 câu: bài học – lí giải – liên hệ tác phẩm – liên hệ bản thân.",
+        "focus": "Bài học phải cụ thể, tránh hô hào chung chung",
+    },
+]
+
+WRITING = {
+    "no": 11, "level": "VD", "points": 4.0, "minutes": 35,
+    "prompt": "Viết bài văn nghị luận (khoảng 500–600 chữ) thuyết phục một người bạn "
+              "từ bỏ thói quen trì hoãn việc học.",
+    "note": "Bài viết cần: nêu biểu hiện – phân tích nguyên nhân – chỉ ra hệ quả – "
+            "đề xuất cách thay đổi; kết hợp lí lẽ và dẫn chứng; thể hiện sự cảm thông, tôn trọng.",
+    "focus": "Thuyết phục bằng sự thấu hiểu, không áp đặt",
+}
+
+EXAM_MINUTES = 90
+READING_MINUTES = 8  # first 8 minutes reserved for reading the poem
+
+# Exam-sitting plan: (segment label, minutes, scene kind).
+# The order follows the paper; the minutes are derived from each question so the
+# film clock, the question metadata and the plan can never disagree:
+#   8 min reading + 44 min of reading questions + 35 min writing + 3 min check = 90
+SITTING_PLAN = [
+    ("Đọc ngữ liệu", READING_MINUTES, "passage"),
+    *[(f"Câu {q['no']}", q["minutes"], "question") for q in QUESTIONS],
+    *[(f"Câu {WRITING['no']} — Viết", WRITING["minutes"], "question")],
+]
+# 8 (read) + 24 (Q1-6) + 16 (Q7-9) + 7 (Q10) + 35 (writing, incl. 5-min review) = 90
+SITTING_MINUTES = sum(m for _, m, _ in SITTING_PLAN)
+assert SITTING_MINUTES == EXAM_MINUTES, (
+    f"sitting plan is {SITTING_MINUTES} minutes, must be {EXAM_MINUTES}")
+CHECK_MINUTES = 5   # the self-review lives inside the writing block
+
+MARKING = [
+    {"band": "0 – 0,25", "desc": "Chưa nhận diện được thể thơ hoặc nêu sai căn cứ; bố cục chưa rõ.",
+     "points": "0–0,25"},
+    {"band": "0,25 – 0,5", "desc": "Đúng thể thơ, căn cứ hợp lí; bố cục có thể còn thiếu một phần.",
+     "points": "0,25–0,5"},
+]

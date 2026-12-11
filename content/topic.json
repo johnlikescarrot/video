@@ -55,7 +55,7 @@
     "question": 11,
     "minutes": 40,
     "label": "Tự viết bài",
-    "hint": "Đề bài ở khung trái. Đồng hồ đếm ngược 40 phút — hãy viết trước, đối chiếu bài mẫu ở cảnh 17."
+    "hint": "Đề bài ở khung trái, đồng hồ 40 phút bên phải. Hãy viết trước, rồi đối chiếu với bài mẫu ở cảnh 17."
   },
   "rubric": [
     {"label": "Mở bài", "points": "0,5", "note": "Dẫn vấn đề, nêu đúng thói quen cần từ bỏ và mục đích thuyết phục."},

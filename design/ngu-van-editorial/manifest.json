@@ -1,0 +1,46 @@
+{
+  "schemaVersion": "od-design-system-project/v1",
+  "id": "ngu-van-editorial",
+  "name": "Ngữ văn Editorial",
+  "category": "Education & Reference",
+  "description": "Warm-paper editorial system for a 90-minute Vietnamese Grade 10 Literature exam-commentary film: Lora display serif, Be Vietnam Pro body, burnt-sienna accent, forest-green structure spine.",
+  "source": {
+    "type": "bundled",
+    "origin": "Adapted from nexu-io/open-design design-systems/editorial (Apache-2.0) plus craft rules typography-hierarchy-editorial, animation-discipline, anti-ai-slop",
+    "upstream": "https://github.com/nexu-io/open-design"
+  },
+  "files": {
+    "design": "DESIGN.md",
+    "tokens": "tokens.css"
+  },
+  "importMode": "normalized",
+  "craft": {
+    "applies": [
+      "typography-hierarchy-editorial",
+      "animation-discipline",
+      "anti-ai-slop",
+      "accessibility-baseline"
+    ],
+    "suggested": [
+      "color",
+      "typography"
+    ],
+    "exemptions": []
+  },
+  "fonts": {
+    "display": "assets/fonts/Lora-Variable.ttf",
+    "body": "assets/fonts/BeVietnamPro-Regular.ttf",
+    "bodyVariants": [
+      "assets/fonts/BeVietnamPro-Light.ttf",
+      "assets/fonts/BeVietnamPro-Medium.ttf",
+      "assets/fonts/BeVietnamPro-SemiBold.ttf",
+      "assets/fonts/BeVietnamPro-Bold.ttf",
+      "assets/fonts/BeVietnamPro-ExtraBold.ttf",
+      "assets/fonts/BeVietnamPro-Italic.ttf"
+    ],
+    "displayVariants": [
+      "assets/fonts/Lora-Italic-Variable.ttf"
+    ],
+    "license": "SIL Open Font License 1.1 (Lora, Be Vietnam Pro)"
+  }
+}

@@ -1,5 +1,8 @@
 build/
 dist/
+.cache/
+*.tmp
+*.log
 __pycache__/
 *.pyc
 *.mp3

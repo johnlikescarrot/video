@@ -60,7 +60,7 @@ def synthesize_slide(
                 normalize_audio=True,
                 volume=1.0,
             )
-            voice.synthesize_wav(part, wav, syn_config=config)
+            voice.synthesize_wav(part, wav, syn_config=config, set_wav_format=False)
         silence(tail)
     LOG.info("Synthesized %s (%.1fs)", output_path.name, duration_seconds(output_path))
     return output_path

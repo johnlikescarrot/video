@@ -7,6 +7,9 @@ PART_MODULES = [
     "content.part4_writing",
     "content.part5_practice",
     "content.part6_recap",
+    "content.part7_literature",
+    "content.part8_faq",
+    "content.part9_readings",
 ]
 
 
