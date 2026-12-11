@@ -30,3 +30,7 @@ venv/
 Thumbs.db
 .vscode/
 .idea/
+
+# Lecture film: keep font fixtures, ignore render scratch
+/build/work/
+/build/tts-cache/
