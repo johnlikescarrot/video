@@ -47,8 +47,11 @@ class ExamBlueprintTests(unittest.TestCase):
 
     def test_exam_sitting_is_ninety_minutes(self):
         self.assertEqual(EXAM.EXAM_MINUTES, 90)
+        self.assertEqual(EXAM.SITTING_MINUTES, 90)
         self.assertEqual(sum(m for _, m, _ in EXAM.SITTING_PLAN), 90)
         self.assertEqual(EXAM.SITTING_PLAN[0][1], 8)  # reading time
+        kinds = [k for _, _, k in EXAM.SITTING_PLAN]
+        self.assertEqual(kinds.count("question"), 11)   # all 11 questions appear
 
     def test_every_question_has_prompt_and_guidance(self):
         for q in EXAM.QUESTIONS:

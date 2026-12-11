@@ -120,9 +120,15 @@ class Narrator:
         self.rate = rate
         self.mode = "pending"
         self.fallback_ambience = fallback_ambience
+        self.fast_fail = True
 
-    def probe(self) -> str:
-        """Decide once which backend works, and cache the decision."""
+    def probe(self, fast_fail: bool = True) -> str:
+        """Decide once which backend works, and cache the decision.
+
+        With `fast_fail`, a backend that cannot even be reached once is never
+        retried (network egress in CI runners is usually all-or-nothing), which
+        keeps a 100-scene plan from spending minutes on dead sockets.
+        """
         tmp = Path("/tmp/_tts_probe.mp3")
         if synth_edge("Xin chào các em học sinh lớp mười.", tmp, self.voice, self.rate):
             self.mode = "edge"
@@ -131,6 +137,7 @@ class Narrator:
         else:
             self.mode = "ambience"
         tmp.unlink(missing_ok=True)
+        self.fast_fail = fast_fail
         return self.mode
 
     def speak(self, text: str, out: Path, min_seconds: float = 2.0) -> tuple[float, str]:
@@ -140,14 +147,22 @@ class Narrator:
         if self.mode == "edge":
             if synth_edge(text, out, self.voice, self.rate):
                 return ffprobe_duration(out), "edge"
-            # one retry with the secondary voice, then slow down
-            for v in VOICE_PREFERENCE[1:]:
-                if synth_edge(text, out, v, self.rate):
-                    self.voice = v
+            if self.fast_fail:
+                # the probe succeeded; this is a per-utterance failure, so try
+                # the secondary voice once before degrading
+                for v in VOICE_PREFERENCE[1:]:
+                    if synth_edge(text, out, v, self.rate):
+                        self.voice = v
+                        return ffprobe_duration(out), "edge"
+                self.mode = "gtts" if synth_gtts("Xin chào.", Path("/tmp/_g.mp3")) else "ambience"
+            else:
+                for v in VOICE_PREFERENCE[1:]:
+                    if synth_edge(text, out, v, self.rate):
+                        self.voice = v
+                        return ffprobe_duration(out), "edge"
+                if synth_edge(text, out, VOICE_PREFERENCE[0], "-18%"):
                     return ffprobe_duration(out), "edge"
-            if synth_edge(text, out, VOICE_PREFERENCE[0], "-18%"):
-                return ffprobe_duration(out), "edge"
-            self.mode = "gtts" if synth_gtts("Xin chào.", Path("/tmp/_g.mp3")) else "ambience"
+                self.mode = "gtts" if synth_gtts("Xin chào.", Path("/tmp/_g.mp3")) else "ambience"
         if self.mode == "gtts":
             if synth_gtts(text, out):
                 return ffprobe_duration(out), "gtts"

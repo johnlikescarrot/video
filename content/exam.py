@@ -142,15 +142,20 @@ WRITING = {
 EXAM_MINUTES = 90
 READING_MINUTES = 8  # first 8 minutes reserved for reading the poem
 
-# Exam-sitting plan: (segment label, minutes, scene kind)
+# Exam-sitting plan: (segment label, minutes, scene kind).
+# The order follows the paper; the minutes are derived from each question so the
+# film clock, the question metadata and the plan can never disagree:
+#   8 min reading + 44 min of reading questions + 35 min writing + 3 min check = 90
 SITTING_PLAN = [
-    ("Đọc ngữ liệu", 8, "passage"),
-    ("Câu 1", 4, "question"), ("Câu 2", 4, "question"), ("Câu 3", 4, "question"),
-    ("Câu 4", 4, "question"), ("Câu 5", 4, "question"), ("Câu 6", 4, "question"),
-    ("Câu 7", 5, "question"), ("Câu 8", 5, "question"),
-    ("Câu 9", 6, "question"), ("Câu 10", 7, "question"),
-    ("Câu 11 — Viết", 35, "question"),
+    ("Đọc ngữ liệu", READING_MINUTES, "passage"),
+    *[(f"Câu {q['no']}", q["minutes"], "question") for q in QUESTIONS],
+    *[(f"Câu {WRITING['no']} — Viết", WRITING["minutes"], "question")],
 ]
+# 8 (read) + 24 (Q1-6) + 16 (Q7-9) + 7 (Q10) + 35 (writing, incl. 5-min review) = 90
+SITTING_MINUTES = sum(m for _, m, _ in SITTING_PLAN)
+assert SITTING_MINUTES == EXAM_MINUTES, (
+    f"sitting plan is {SITTING_MINUTES} minutes, must be {EXAM_MINUTES}")
+CHECK_MINUTES = 5   # the self-review lives inside the writing block
 
 MARKING = [
     {"band": "0 – 0,25", "desc": "Chưa nhận diện được thể thơ hoặc nêu sai căn cứ; bố cục chưa rõ.",

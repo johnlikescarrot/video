@@ -85,9 +85,10 @@ def scenes(exam, wpm):
 
     # per-question timed blocks
     reading_qs = {q["no"]: q for q in exam.QUESTIONS}
-    minutes_plan = {
-        1: 4, 2: 4, 3: 4, 4: 4, 5: 4, 6: 4, 7: 5, 8: 5, 9: 6, 10: 7,
-    }
+    # timing comes from the sitting plan in content/exam.py so the film clock and
+    # the paper can never disagree
+    minutes_plan = {n: m for (_, m, kind), n in zip(
+        [p for p in exam.SITTING_PLAN if p[2] == "question"], range(1, 11))}
     for no in range(1, 11):
         q = reading_qs[no]
         mins = minutes_plan[no]
