@@ -1,7 +1,12 @@
-# Build products — never committed
-build/
-output/
+# Generated media and render intermediates
+/dist/
+/build/
+/render/
+/render-output/
+/out/
+/output/
 *.mp4
+*.part
 *.wav
 *.mp3
 *.m4a
@@ -10,9 +15,15 @@ output/
 __pycache__/
 *.py[cod]
 .venv/
+venv/
 .pytest_cache/
 .ruff_cache/
 .mypy_cache/
+
+# Local research cache and scratch
+.cache/
+*.tmp
+*.log
 
 # OS / editors
 .DS_Store

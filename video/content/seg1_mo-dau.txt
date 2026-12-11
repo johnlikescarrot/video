@@ -1,0 +1,103 @@
+# SEG 1 — MỞ ĐẦU & TOÀN CẢNH ĐỀ KIỂM TRA CUỐI HK I — NGỮ VĂN 10 (2026–2027)
+# Mỗi block là một cảnh; "say" là lời giảng (TTS tiếng Việt); pause mặc định 1,05s.
+
+=== cover
+title: Ngữ văn 10 · Kiểm tra cuối Học kỳ I
+subtitle: Năm học 2026 – 2027 · Ôn tập & chinh phục trọn bộ 13 câu hỏi
+label: BÀI GIẢNG TỔNG ÔN · 90+ PHÚT
+say: |
+  Xin chào các em học sinh lớp 10 thân mến! Chào mừng các em đến với bài giảng tổng ôn dành riêng cho đề kiểm tra cuối học kỳ một môn Ngữ văn, năm học hai nghìn hai mươi sáu đến hai nghìn hai mươi bảy.
+  Đây không phải một video sơ lược. Đây là hành trình dài, đi qua từng câu hỏi, từng mức độ tư duy, từ mức Biết đến mức Hiểu và Vận dụng, để các em bước vào phòng thi với tâm thế của người đã làm chủ hoàn toàn cấu trúc đề.
+
+=== section
+title: Phần thứ nhất · Toàn cảnh đề thi
+subtitle: Chúng ta sẽ đi đâu trong chín mươi phút làm bài?
+label: KHỞI ĐỘNG
+say: |
+  Trước khi chạm vào từng câu hỏi, chúng ta cần một tấm bản đồ. Biết đề thi được cấu trúc như thế nào, điểm số phân bố ra sao, thời gian được chia cắt theo mốc nào, thì mỗi phút làm bài của các em mới không bị lãng phí.
+  Trong phần thứ nhất này, chúng ta sẽ cùng nhau dựng lên bức tranh toàn cảnh về đề kiểm tra cuối học kỳ.
+
+=== bullets
+title: Thông tin cần nắm ngay
+label: THÔNG SỐ ĐỀ THI
+bullet: Môn Ngữ văn – Lớp 10 · Năm học 2026 – 2027
+bullet: Thời gian làm bài: 90 phút
+bullet: Hình thức: Tự luận một trăm phần trăm
+bullet: Tổng điểm: 10,0 điểm
+bullet: Hai phần thi: Đọc hiểu và Viết
+say: |
+  Những con số này các em phải thuộc lòng trước khi vào phòng thi. Môn Ngữ văn lớp 10, thời gian làm bài chín mươi phút, hình thức tự luận hoàn toàn, không có phần trắc nghiệm.
+  Tổng điểm là mười điểm, chia thành hai phần thi rõ rệt: phần Đọc hiểu và phần Viết. Hãy ghi nhớ con số chín mươi phút, vì toàn bộ chiến lược làm bài của chúng ta sẽ xoay quanh nó.
+
+=== bullets
+title: Cấu trúc hai phần thi
+label: 60% – 40%
+bullet: Phần I — Đọc hiểu: 6,0 điểm (60%)
+bullet: Phần II — Viết: 4,0 điểm (40%)
+bullet: Đọc hiểu: văn bản thơ trữ tình hiện đại
+bullet: Viết: thuyết phục người khác từ bỏ một thói quen hay một quan niệm
+say: |
+  Phần Đọc hiểu chiếm sáu điểm, tức sáu mươi phần trăm tổng điểm, với ngữ liệu là một văn bản thơ trữ tình hiện đại. Phần Viết chiếm bốn điểm, bốn mươi phần trăm, yêu cầu em viết bài văn nghị luận mang tính thuyết phục, nhằm giúp người khác từ bỏ một thói quen hay một quan niệm chưa phù hợp.
+  Tỉ lệ sáu mươi và bốn mươi này chính là kim chỉ nam phân bổ thời gian: khoảng năm mươi bốn phút cho Đọc hiểu, khoảng ba mươi sáu phút cho Viết, tất nhiên có thể linh hoạt đôi chút theo thế mạnh của từng em.
+
+=== table
+title: Ma trận điểm theo mức độ nhận thức
+label: CHUẨN 40 – 30 – 30
+row: | Mức độ | Biết | Hiểu | Vận dụng | Tổng
+row: | Tỉ lệ điểm | 4,0 điểm · 40% | 3,0 điểm · 30% | 3,0 điểm · 30% | 10,0 điểm
+row: | Phần Đọc hiểu | 3,0 điểm | 2,0 điểm | 1,0 điểm | 6,0 điểm
+row: | Phần Viết | 1,0 điểm | 1,0 điểm | 2,0 điểm | 4,0 điểm
+say: |
+  Đây là bảng quan trọng nhất của buổi học hôm nay: ma trận điểm theo bốn cột mà em vừa thấy. Bốn mươi phần trăm điểm dành cho mức Biết, ba mươi phần trăm cho mức Hiểu, và ba mươi phần trăm cho mức Vận dụng.
+  Hãy nhìn kỹ dòng cuối. Chỉ riêng bốn điểm Viết thôi, đã có đến hai điểm nằm ở mức Vận dụng. Điều đó có nghĩa là bài văn của em không thể chỉ kể lại kiến thức suông; nó phải chứng minh được tư duy, giọng điệu và cá tính của người viết.
+
+=== bullets
+title: Bộ câu hỏi của đề thi
+label: 13 CÂU HỎI — KHÔNG BỎ SÓT CÂU NÀO
+bullet: Phần I — Đọc hiểu: 10 câu (Câu 1 → Câu 10)
+bullet: Trong đó: 6 câu Biết · 3 câu Hiểu · 1 câu Vận dụng
+bullet: Phần II — Viết: 3 câu tích hợp (Câu 11 → Câu 13)
+bullet: Ba câu Viết đánh dấu 1 sao, tích hợp cả ba mức độ
+bullet: Mỗi câu đều có lời giải chi tiết trong video này
+say: |
+  Toàn bộ đề thi gồm mười ba câu hỏi. Phần Đọc hiểu có mười câu, đánh số từ câu một đến câu mười, phân bổ sáu câu mức Biết, ba câu mức Hiểu và một câu mức Vận dụng. Phần Viết có ba câu tích hợp, đánh số từ câu mười một đến câu mười ba, thường được kí hiệu một sao vì mỗi câu đều gộp cả ba mức độ nhận thức trong một yêu cầu.
+  Video này cam kết đi qua đủ mười ba câu hỏi đó, không bỏ sót câu nào, mỗi câu đều có phần đọc đề, phân tích yêu cầu, phương pháp làm bài và gợi ý đáp án sát ma trận.
+
+=== steps
+title: Năm nguyên tắc làm bài vàng
+label: KIM CHỈ NAM
+step: Đọc kĩ yêu cầu từng câu, gạch chân từ khóa của mức độ nhận thức
+step: Trả lời đúng trọng tâm, không viết lan man sang phần điểm khác
+step: Luôn có ví dụ minh hoạ cụ thể, tên tác giả, tên tác phẩm rõ ràng
+step: Trình bày sạch sẽ, chia gạch đầu dòng hoặc đánh số khi cần
+step: Kiểm tra lại chính tả, dùng từ, ngữ pháp trước khi nộp bài
+say: |
+  Trước khi vào chi tiết, các em hãy thuộc nằm lòng năm nguyên tắc này. Thứ nhất, đọc kĩ yêu cầu từng câu và gạch chân từ khóa của mức độ nhận thức, vì mỗi mức độ đòi hỏi một kiểu trả lời khác nhau.
+  Thứ hai, trả lời đúng trọng tâm, đừng viết lan man sang phần điểm khác, giám khảo chấm theo ý, không chấm theo số lượng chữ. Thứ ba, luôn có ví dụ minh hoạ cụ thể, kèm tên tác giả và tên tác phẩm thật rõ ràng. Thứ tư, trình bày sạch sẽ, chia gạch đầu dòng khi câu hỏi có nhiều ý. Và thứ năm, dành vài phút cuối để kiểm tra chính tả, dùng từ và ngữ pháp.
+
+=== tip
+title: Chia thời gian 90 phút
+label: BẢN ĐỒ THỜI GIAN
+text: 0–5 phút: đọc lướt toàn đề · 5–35 phút: Đọc hiểu · 35–70 phút: Viết · 70–80 phút: hoàn thiện bài Viết · 80–90 phút: soát lỗi & trình bày
+say: |
+  Và đây là cách em có thể chia chín mươi phút của mình. Năm phút đầu để đọc lướt toàn bộ đề, hình dung dung lượng cần viết. Ba mươi phút tiếp theo dành cho phần Đọc hiểu, tương ứng sáu điểm.
+  Ba mươi lăm phút sau đó dành cho phần Viết, và mười phút cuối cùng để soát lỗi, hoàn thiện trình bày. Tất nhiên đây là khung gợi ý; nếu em viết nhanh, hãy bơm thêm thời gian cho phần Viết, vì phần này có tới hai điểm Vận dụng.
+
+=== bullets
+title: Cách tận dụng video này
+label: HỌC ĐÚNG CÁCH
+bullet: Xem trọn bộ để nắm hệ thống, ngắt nghỉ mỗi phần để ghi chú
+bullet: Tua lại các câu hỏi em còn yếu, làm lại theo lời giải
+bullet: Che đáp án trên màn hình, tự trả lời trước khi nghe chữa
+bullet: Ghi lại dàn ý mẫu và ví dụ mẫu vào vở ôn tập
+say: |
+  Cuối cùng, vài lời về cách học. Hãy xem trọn bộ video để nắm hệ thống, nhưng đừng ngồi liền một mạch quá lâu; hãy ngắt nghỉ sau mỗi phần lớn để ghi chú.
+  Với những câu hỏi em còn yếu, tua lại và làm lại theo lời giải. Thậm chí, hãy che phần đáp án trên màn hình, tự trả lời trước khi nghe chữa, đó là cách học chủ động hiệu quả nhất. Và đừng quên ghi lại dàn ý cùng ví dụ mẫu vào vở ôn tập của em.
+
+=== section
+title: Sẵn sàng chưa nào?
+subtitle: Tiếp theo: nền tảng thơ trữ tình hiện đại và sáu câu hỏi mức Biết
+label: CHUYỂN PHẦN
+say: |
+  Bức tranh toàn cảnh đã hoàn tất. Các em đã biết cấu trúc đề, ma trận điểm, cách chia thời gian và bộ mười ba câu hỏi đang chờ phía trước.
+  Ngay bây giờ, chúng ta sẽ bước vào phần Đọc hiểu, bắt đầu từ việc củng cố nền tảng về thơ trữ tình hiện đại, trước khi chinh phục sáu câu hỏi đầu tiên ở mức Biết. Cùng đi nào!
