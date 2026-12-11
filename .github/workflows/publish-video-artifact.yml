@@ -1,0 +1,88 @@
+name: Publish video artifact to branch
+
+# Downloads the MP4 + stats artifacts of a completed build run and commits
+# them to a dedicated delivery branch (default: video-artifact), so the file
+# can be fetched over plain git (github.com) without the Azure blob endpoint.
+on:
+  workflow_dispatch:
+    inputs:
+      artifact_run_id:
+        description: "Run ID whose artifacts should be published"
+        required: true
+      target_branch:
+        description: "Delivery branch"
+        required: false
+        default: "video-artifact"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: publish-video-artifact
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Download artifacts from the build run
+        env:
+          GH_TOKEN: ${{ github.token }}
+          RUN_ID: ${{ github.event.inputs.artifact_run_id }}
+        run: |
+          set -euo pipefail
+          mkdir -p /tmp/pub
+          for name in de-kiem-tra-cuoi-hki-ngu-van-10-2026-2027 video-build-stats; do
+            echo "downloading artifact: $name"
+            curl -fsSL -H "Accept: application/vnd.github+json" \
+              -H "Authorization: Bearer ${GH_TOKEN}" \
+              "https://api.github.com/repos/${GITHUB_REPOSITORY}/actions/artifacts?name=${name}&run_id=${RUN_ID}" \
+              -o /tmp/artifacts.json
+            id=$(python3 -c "import json,sys;d=json.load(open('/tmp/artifacts.json'));a=[x for x in d['artifacts'] if x['name']=='${name}' and not x['expired']];assert a, 'artifact not found: ${name}';print(a[0]['id'])")
+            curl -fsSL -L -H "Accept: application/vnd.github+json" \
+              -H "Authorization: Bearer ${GH_TOKEN}" \
+              "https://api.github.com/repos/${GITHUB_REPOSITORY}/actions/artifacts/${id}/zip" \
+              -o "/tmp/pub/${name}.zip"
+            unzip -o "/tmp/pub/${name}.zip" -d "/tmp/pub/${name}" >/dev/null
+          done
+          find /tmp/pub -type f | sort
+          echo "MP4_BYTES=$(find /tmp/pub -name '*.mp4' -printf '%s\n' | head -1)" >> "$GITHUB_ENV"
+
+      - name: Publish to delivery branch
+        env:
+          RUN_ID: ${{ github.event.inputs.artifact_run_id }}
+          BRANCH: ${{ github.event.inputs.target_branch }}
+        run: |
+          set -euo pipefail
+          test -n "${MP4_BYTES}" || { echo "no mp4 found"; exit 1; }
+          if [ "${MP4_BYTES}" -gt 95000000 ]; then
+            echo "mp4 is ${MP4_BYTES} bytes - must split below 100 MB git limit"
+            exit 1
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          if git rev-parse --verify "origin/${BRANCH}" >/dev/null 2>&1; then
+            git checkout -B "${BRANCH}" "origin/${BRANCH}"
+          else
+            git checkout --orphan "${BRANCH}"
+          fi
+          find . -mindepth 1 -maxdepth 1 ! -name '.git' -exec rm -rf {} +
+          MP4=$(find /tmp/pub/de-kiem-tra-cuoi-hki-ngu-van-10-2026-2027 -name '*.mp4' | head -1)
+          cp "$MP4" ./De-kiem-tra-cuoi-HKI-Ngu-van-10-2026-2027.mp4
+          cp /tmp/pub/video-build-stats/stats.json ./stats.json 2>/dev/null || true
+          sha256sum De-kiem-tra-cuoi-HKI-Ngu-van-10-2026-2027.mp4 > SHA256SUMS.txt
+          {
+            echo "source_run=${RUN_ID}"
+            echo "bytes=${MP4_BYTES}"
+            echo "published_at=$(date -u +%FT%TZ)"
+          } > PUBLISH_INFO.txt
+          git add -A
+          git commit -m "publish: video from build run ${RUN_ID} (${MP4_BYTES} bytes)"
+          git push origin "HEAD:${BRANCH}"
+          echo "published to branch ${BRANCH}"

@@ -1,0 +1,86 @@
+{
+  "segments": [
+    {
+      "id": "matrix-section",
+      "kind": "section",
+      "kicker": "PHẦN 1",
+      "title": "Ma trận đề kiểm tra",
+      "bullets": [
+        "Mục I của tài liệu chính thức",
+        "Cấu trúc · Phân bổ điểm · Tỉ lệ nhận thức"
+      ],
+      "narration": "Phần một: Ma trận đề kiểm tra. Ma trận đề là bảng tổng hợp cho biết đề có bao nhiêu câu, mỗi câu thuộc kỹ năng nào, ở mức độ nhận thức nào, và ăn bao nhiêu điểm. Hiểu ma trận đề, các em sẽ biết mình nên đầu tư thời gian vào đâu. Hãy lắng nghe thật kỹ phần này, vì nó trả lời cho câu hỏi: đề thi lấy điểm từ đâu?",
+      "min_seconds": 26
+    },
+    {
+      "id": "matrix-overview",
+      "kind": "content",
+      "kicker": "MA TRẬN ĐỀ · TỔNG QUAN",
+      "title": "2 kỹ năng · 3 mức độ · 10,0 điểm",
+      "bullets": [
+        "Kỹ năng 1 — Đọc hiểu: 6,0 điểm (60%)",
+        "Kỹ năng 2 — Viết: 4,0 điểm (40%)",
+        "Mức Biết: 40% (4,0 điểm)",
+        "Mức Hiểu: 30% (3,0 điểm)",
+        "Mức Vận dụng: 30% (3,0 điểm)"
+      ],
+      "narration": "Bước vào bảng ma trận, các em thấy ngay ba con số cần nhớ. Thứ nhất, hai kỹ năng: đọc hiểu và viết. Thứ hai, ba mức độ nhận thức: Biết, Hiểu, Vận dụng. Thứ ba, tổng điểm mười. Cụ thể, tỉ lệ phân bổ ba mức độ như sau: mức Biết chiếm bốn mươi phần trăm, tương ứng bốn điểm; mức Hiểu chiếm ba mươi phần trăm, tương ứng ba điểm; mức Vận dụng chiếm ba mươi phần trăm, tương ứng ba điểm. Cộng lại đúng một trăm phần trăm, mười điểm tròn. Một điều đáng chú ý: mức Biết chiếm nhiều điểm nhất, tới bốn điểm, nghĩa là các em tuyệt đối không được bỏ qua phần nhận biết cơ bản: thể thơ, hình ảnh, biện pháp tu từ, cấu trúc bài văn. Đó là những điểm dễ lấy nhất trong cả đề thi.",
+      "min_seconds": 44
+    },
+    {
+      "id": "matrix-skill1",
+      "kind": "content",
+      "kicker": "KỸ NĂNG 1 · ĐỌC HIỂU",
+      "title": "Thơ trữ tình hiện đại — 6,0 điểm",
+      "bullets": [
+        "Mức Biết: 6 câu × 0,5đ = 3,0 điểm",
+        "Mức Hiểu: 3 câu (0,5 + 0,5 + 1,0) = 2,0 điểm",
+        "Mức Vận dụng: 1 câu × 1,0đ = 1,0 điểm",
+        "Tổng: 10 câu đọc hiểu = 6,0 điểm (60%)"
+      ],
+      "narration": "Kỹ năng đọc hiểu, với nội dung là một văn bản thơ trữ tình hiện đại, được phân bổ như sau. Ở mức Biết, có sáu câu, mỗi câu nửa điểm, tổng cộng ba điểm. Đây là sáu câu hỏi dạng nhận biết: thể thơ, bố cục, từ ngữ, hình ảnh, vần, nhịp, biện pháp tu từ, nhân vật trữ tình. Ở mức Hiểu, có ba câu, điểm phân biệt rõ ràng: câu đầu nửa điểm, câu thứ hai nửa điểm, câu thứ ba một điểm, tổng cộng hai điểm. Ở mức Vận dụng, chỉ có một câu duy nhất nhưng đáng giá một điểm: câu yêu cầu rút bài học và liên hệ với tác phẩm đã học. Cộng lại, mười câu đọc hiểu tạo thành sáu điểm. Tỉ lệ này cho thấy phần đọc hiểu chiếm hơn một nửa bài thi, nên các em phải làm chắc phần này trước, rồi mới chuyển sang phần viết.",
+      "min_seconds": 48
+    },
+    {
+      "id": "matrix-skill2",
+      "kind": "content",
+      "kicker": "KỸ NĂNG 2 · VIẾT",
+      "title": "Nghị luận thuyết phục — 4,0 điểm",
+      "bullets": [
+        "Câu 1* — tích hợp 3 mức, không tách riêng",
+        "Mức Biết: 1,0 điểm · Mức Hiểu: 1,0 điểm",
+        "Mức Vận dụng: 2,0 điểm",
+        "Đề bài: thuyết phục từ bỏ một thói quen hay một quan niệm"
+      ],
+      "narration": "Kỹ năng thứ hai là viết, với đề bài cụ thể: viết bài văn nghị luận thuyết phục người khác từ bỏ một thói quen hay một quan niệm. Khác với phần đọc hiểu, phần viết thể hiện bằng một câu duy nhất, đánh dấu bằng ký hiệu sao, tức là một asterisk, mà trong tài liệu gọi là câu một sao. Câu một sao nghĩa là gì? Nghĩa là một câu hỏi tự luận duy nhất nhưng được chấm tích hợp cả ba mức độ nhận thức: mức Biết được một điểm, mức Hiểu được một điểm, và mức Vận dụng được hai điểm, cộng lại đúng bốn điểm. Như vậy, các em thấy sự thú vị của cấu trúc đề: bài viết bốn điểm nhưng trong đó hai điểm nằm ở mức Vận dụng cao nhất, đòi hỏi các em phải thể hiện được tiếng nói riêng, góc nhìn sáng tạo, chứ không chỉ học thuộc.",
+      "min_seconds": 50
+    },
+    {
+      "id": "matrix-ratio",
+      "kind": "content",
+      "kicker": "TỈ LỆ NHẬN THỨC",
+      "title": "40% Biết — 30% Hiểu — 30% Vận dụng",
+      "bullets": [
+        "Biết: 4,0 điểm — nhận biết, xác định, phân loại",
+        "Hiểu: 3,0 điểm — phân tích, lí giải, nêu chủ đề",
+        "Vận dụng: 3,0 điểm — rút bài học, liên hệ, sáng tạo",
+        "Mục tiêu: chinh phục 7 điểm mức Biết và Hiểu trước"
+      ],
+      "narration": "Bây giờ hãy nhìn vào dòng tổng tỉ lệ phần trăm ở cuối bảng ma trận. Mức Biết bốn mươi phần trăm, bốn điểm. Mức Hiểu ba mươi phần trăm, ba điểm. Mức Vận dụng ba mươi phần trăm, ba điểm. Chiến lược ngay lập tức hiện ra: bảy điểm đầu tiên, tức là toàn bộ mức Biết cộng mức Hiểu, đều là những câu có câu trả lời relatively rõ ràng, dựa trên kiến thức đã học trong sách giáo khoa. Các em cần chắc chắn giành đủ bảy điểm này. Ba điểm còn lại của mức Vận dụng là điểm phân hạng: câu vận dụng đọc hiểu một điểm và phần điểm vận dụng trong bài viết hai điểm. Hãy nhớ nguyên tắc vàng: lấy điểm chắc trước, lấy điểm khó sau. Đừng vì một câu vận dụng khó mà bỏ quên sáu câu Biết dễ ăn điểm.",
+      "min_seconds": 48
+    },
+    {
+      "id": "matrix-hold",
+      "kind": "hold",
+      "kicker": "GHI NHỚ",
+      "title": "Chép bảng ma trận vào vở",
+      "bullets": [
+        "6 + 3 + 1 câu đọc hiểu · 1 câu viết",
+        "4,0 Biết · 3,0 Hiểu · 3,0 Vận dụng",
+        "Mục tiêu tối thiểu: 7 điểm mức Biết + Hiểu"
+      ],
+      "narration": "Một phút pause dành cho các em: hãy chép bảng ma trận vào vở, hoặc chụp lại màn hình slide này. Cấu trúc cần nhớ: sáu câu Biết, ba câu Hiểu, một câu Vận dụng ở phần đọc hiểu, và một câu viết tích hợp ba mức. Mức điểm: bốn điểm Biết, ba điểm Hiểu, ba điểm Vận dụng. Khi nào chép xong, hãy bấm tiếp tục để đến với phần bản đặc tả đề.",
+      "min_seconds": 40
+    }
+  ]
+}

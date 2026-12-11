@@ -1,0 +1,189 @@
+name: Build Video
+
+on:
+  push:
+    branches: ["arena/**"]
+    paths:
+      - "content/**"
+      - "pipelines/**"
+      - "scripts/**"
+      - "design/**"
+      - "assets/**"
+      - "bin/**"
+      - "requirements.txt"
+      - "build.py"
+      - ".github/workflows/build.yml"
+  pull_request:
+    branches: [main]
+    paths:
+      - "content/**"
+      - "pipelines/**"
+      - "scripts/**"
+      - "build.py"
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: "render mode"
+        type: choice
+        options: [full, preview]
+        default: full
+      publish_release:
+        description: "publish the MP4 as a GitHub Release asset"
+        type: boolean
+        default: true
+
+permissions:
+  contents: write
+  pull-requests: write
+
+concurrency:
+  group: build-${{ github.ref }}
+  cancel-in-progress: true
+
+env:
+  PYTHONUNBUFFERED: "1"
+  INK_LUA_FPS: "25"
+  TTS_VOICE: "vi-VN-HoaiMyNeural"
+  TTS_RATE: "+5%"
+  TTS_WORKERS: "3"
+
+jobs:
+  build:
+    name: Render film
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+          cache-dependency-path: requirements.txt
+
+      - name: System dependencies
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq ffmpeg fonts-dejavu-core > /dev/null
+          ffmpeg -version | head -1
+
+      - name: Python dependencies
+        run: |
+          python -m pip install --upgrade pip
+          pip install -r requirements.txt
+
+      - name: Subset + instance fonts
+        run: python3 pipelines/tools/subset_fonts.py
+
+      - name: Validate corpus
+        run: python3 validate.py --report validation.json
+
+      - name: Expand content
+        run: |
+          python3 scripts/expand_exam.py --force
+          python3 scripts/expand_deep.py --force
+
+      - name: Build plan
+        run: python3 pipelines/build_scenes.py | tee plan-summary.json
+
+      - name: Restore content-hashed caches
+        uses: actions/cache@v4
+        with:
+          path: |
+            .cache/stills
+            output/audio
+            .cache/audio_meta.json
+          key: ink-lua-${{ hashFiles('content/**', 'pipelines/**', 'assets/fonts/*.ttf') }}
+          restore-keys: |
+            ink-lua-
+
+      - name: Render stills
+        run: python3 pipelines/render_stills.py --jobs 4
+
+      - name: TTS probe
+        continue-on-error: true
+        run: python3 pipelines/tts.py --probe-only --voice "$TTS_VOICE" --rate "$TTS_RATE"
+
+      - name: Synthesize narration
+        run: python3 pipelines/tts.py --voice "$TTS_VOICE" --rate "$TTS_RATE"
+
+      - name: Persist narration cache
+        uses: actions/cache/save@v4
+        if: always()
+        with:
+          path: |
+            .cache/stills
+            output/audio
+            .cache/audio_meta.json
+          key: ink-lua-${{ hashFiles('content/**', 'pipelines/**', 'assets/fonts/*.ttf') }}
+
+      - name: Assemble chapters
+        run: python3 pipelines/assemble.py
+
+      - name: Verify duration
+        run: |
+          python3 - <<'PY'
+          import json, subprocess, sys
+          out = subprocess.run(["ffprobe","-v","error","-show_entries","format=duration",
+                                "-of","json","output/final.mp4"],capture_output=True,text=True,check=True)
+          secs = float(json.loads(out.stdout)["format"]["duration"])
+          print(f"final duration: {secs/60:.2f} min ({secs:.1f}s)")
+          print(f"file size: {__import__('os').path.getsize('output/final.mp4')/1e6:.1f} MB")
+          assert secs > 90*60, f"FAIL: {secs/60:.2f} min is not longer than 90 minutes"
+          json.dump({"duration_seconds": secs, "minutes": round(secs/60,2),
+                     "bytes": __import__('os').path.getsize('output/final.mp4')},
+                    open("output/manifest.json","w"), indent=1)
+          print("PASS: longer than 90 minutes")
+          PY
+
+      - name: Upload MP4 artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: ngu-van-10-hki-final
+          path: |
+            output/final.mp4
+            output/manifest.json
+          retention-days: 90
+
+      - name: Upload build reports
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: build-reports
+          path: |
+            validation.json
+            plan-summary.json
+          if-no-files-found: warn
+
+      - name: Write release notes
+        run: |
+          python3 - <<'PY'
+          import json, os
+          m = json.load(open("output/manifest.json"))
+          sha = os.environ["GITHUB_SHA"][:7]
+          notes = f"""Bản dựng tự động từ commit `{sha}`.
+
+          **Thời lượng: {m['minutes']} phút** · 1920×1080 · 25 fps · H.264/AAC
+          **Dung lượng:** {m['bytes']/1e6:.1f} MB
+
+          Toàn bộ 11 câu hỏi của đề kiểm tra cuối học kì I môn Ngữ văn lớp 10 (2026–2027),
+          theo Ma trận và Bản đặc tả: 10 câu Đọc hiểu (trắc nghiệm nhận biết – hiểu – vận dụng)
+          và 1 câu Viết (nghị luận thuyết phục, 4,0 điểm).
+
+          Tải xuống: `final.mp4` bên dưới."""
+          open("output/release_notes.md", "w", encoding="utf-8").write(notes)
+          print(notes)
+          PY
+
+      - name: Publish release
+        if: github.event_name != 'pull_request'
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          set -euo pipefail
+          MINS=$(python3 -c "import json;print(json.load(open('output/manifest.json'))['minutes'])")
+          TAG="hki-2026-2027-${GITHUB_SHA::7}"
+          gh release create "$TAG" output/final.mp4 output/manifest.json \
+            --title "Ngữ văn 10 · HKI 2026–2027 · ${MINS} phút" \
+            --notes-file output/release_notes.md \
+            || gh release upload "$TAG" output/final.mp4 --clobber

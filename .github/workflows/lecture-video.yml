@@ -1,0 +1,160 @@
+name: Lecture film · Ngữ văn 10 cuối HKI
+
+# Builds the >90 minute narrated revision film and publishes it as a
+# GitHub Release asset (plus an Actions artifact for quick previews).
+
+on:
+  workflow_dispatch:
+    inputs:
+      preview:
+        description: "Short smoke render instead of the full film"
+        type: boolean
+        default: false
+      publish:
+        description: "Attach the MP4 to the lecture-vN Release"
+        type: boolean
+        default: true
+  pull_request:
+    branches: [main]
+    paths:
+      - "lecture/**"
+      - "content/script_full_vi.md"
+      - "content/topic.json"
+      - "tests/test_lecture.py"
+      - "fixtures/corpus/**"
+      - ".github/workflows/lecture-video.yml"
+
+concurrency:
+  group: lecture-film-${{ github.ref }}
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+env:
+  PYTHONUNBUFFERED: "1"
+  NARRATION_WPM: "146"
+
+jobs:
+  film:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 350
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - name: Install ffmpeg + Vietnamese fonts
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq ffmpeg
+          ffmpeg -version | head -1
+
+      - name: Install Python deps
+        run: |
+          python -m pip install --upgrade pip
+          pip install -r requirements.txt pytest
+
+      - name: Design + content tests
+        run: python -m pytest tests/test_lecture.py -q
+
+      - name: Probe narration providers
+        id: tts
+        run: |
+          python - <<'EOF'
+          import asyncio, edge_tts
+          async def main():
+              com = edge_tts.Communicate("Xin chào các em.", "vi-VN-HoaiMyNeural")
+              await com.save("probe.mp3")
+          try:
+              asyncio.run(main())
+              print("edge-tts available")
+          except Exception as exc:
+              print(f"edge-tts unavailable: {exc}")
+              raise SystemExit(1)
+          EOF
+        continue-on-error: true
+
+      - name: Render film
+        env:
+          IS_PREVIEW: ${{ (inputs.preview || github.event_name == 'pull_request') && '1' || '' }}
+          TTS_FLAG: ${{ steps.tts.outcome == 'success' && '' || '--no-tts' }}
+        run: |
+          set -euo pipefail
+          PREVIEW=""
+          if [ -n "$IS_PREVIEW" ]; then PREVIEW="--preview"; fi
+          python -m lecture.render $PREVIEW $TTS_FLAG \
+            --output dist/ngu-van-10-cuoi-hki-2026-2027.mp4
+          python - <<'EOF'
+          import json, os
+          info = json.load(open("dist/manifest.json"))
+          minutes = info["duration_minutes"]
+          narrated = sum(1 for s in info["scenes"] if s["narrated"])
+          print(f"duration={minutes:.2f} min · narrated scenes={narrated}/{len(info['scenes'])}")
+          with open("dist/DURATION.txt", "w") as fh:
+              fh.write(f"{minutes:.2f} minutes\n")
+          if not os.environ.get("IS_PREVIEW"):
+              assert minutes >= 90, f"film is only {minutes:.1f} minutes"
+              assert narrated > 0, "no narration produced"
+          EOF
+
+      - name: Poster sheet
+        run: |
+          python - <<'EOF'
+          import json
+          from pathlib import Path
+          from PIL import Image, ImageDraw
+          from lecture.slides import load_topic, render_scene
+          from lecture.parse_script import parse
+          topic = load_topic("content/topic.json")
+          scenes, _ = parse("content/script_full_vi.md")
+          thumbs = []
+          for i, scene in enumerate(scenes):
+              im = render_scene(scene, topic, f"{i+1:02d} / {len(scenes)}").resize((480, 270))
+              thumbs.append(im)
+          cols, rows = 4, (len(thumbs) + 3) // 4
+          sheet = Image.new("RGB", (cols * 480, rows * 270 + 60), "#101418")
+          for i, im in enumerate(thumbs):
+              sheet.paste(im, ((i % cols) * 480, (i // cols) * 270))
+          ImageDraw.Draw(sheet).text((24, rows * 270 + 18),
+              f"Ngữ văn 10 · cuối HKI 2026–2027 · {len(scenes)} scenes · 1920x1080", fill="#F2EDE3")
+          Path("dist").mkdir(exist_ok=True)
+          sheet.save("dist/posters.jpg", quality=86)
+          EOF
+
+      - name: Verify with ffprobe
+        run: |
+          set -euo pipefail
+          ffprobe -v error -show_entries format=duration,size -of default=nw=1 \
+            dist/ngu-van-10-cuoi-hki-2026-2027.mp4 | tee dist/ffprobe.txt
+          ffprobe -v error -select_streams v:0 \
+            -show_entries stream=width,height,r_frame_rate,nb_frames \
+            -of default=nw=1 dist/ngu-van-10-cuoi-hki-2026-2027.mp4 | tee -a dist/ffprobe.txt
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: lecture-film
+          path: |
+            dist/ngu-van-10-cuoi-hki-2026-2027.mp4
+            dist/manifest.json
+            dist/DURATION.txt
+            dist/posters.jpg
+            dist/ffprobe.txt
+          retention-days: 30
+
+      - name: Publish release asset
+        if: github.event_name != 'pull_request' && inputs.publish != false
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          minutes=$(cat dist/DURATION.txt)
+          tag=lecture-film
+          gh release view "$tag" >/dev/null 2>&1 || \
+            gh release create "$tag" --title "Ngữ văn 10 · Cuối HKI 2026–2027 (film)" \
+              --notes "Bài giảng chữa đề 11 câu, thời lượng $minutes, 1920x1080."
+          gh release upload "$tag" dist/ngu-van-10-cuoi-hki-2026-2027.mp4 \
+            dist/manifest.json dist/posters.jpg --clobber

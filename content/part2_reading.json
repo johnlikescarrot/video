@@ -1,0 +1,333 @@
+[
+  {
+    "kind": "section",
+    "kicker": "Phần I · Câu 1 – 6",
+    "title": "Mức độ Biết — 3,0 điểm",
+    "subtitle": "6 câu hỏi nhận biết, mỗi câu 0,5 điểm — trả lời ngắn gọn, đúng thuật ngữ, có dẫn chứng",
+    "items": [
+      {"t": "Câu 1: Nhận biết thể thơ"},
+      {"t": "Câu 2: Nhận biết bố cục bài thơ"},
+      {"t": "Câu 3: Từ ngữ, hình ảnh tiêu biểu"},
+      {"t": "Câu 4: Gieo vần, ngắt nhịp, đối, biện pháp tu từ"},
+      {"t": "Câu 5: Nhân vật và đối tượng trữ tình"},
+      {"t": "Câu 6: Biểu hiện trực tiếp tình cảm, giọng điệu"}
+    ],
+    "min_seconds": 140
+  },
+  {
+    "kind": "question",
+    "n": 1,
+    "level": "Biết",
+    "points": "0,5",
+    "title": "Nhận biết thể thơ",
+    "question": "Quan sát bài thơ trữ tình hiện đại được in trong đề, xác định thể thơ của bài thơ và nêu căn cứ nhận biết.",
+    "requirements": [
+      "Xác định đúng tên thể thơ: lục bát, bảy chữ, năm chữ, bốn chữ, song thất lục, điệp lục…",
+      "Nêu ít nhất hai căn cứ: số chữ trong câu, quy luật vần, cách ngắt nhịp",
+      "Trả lời ngắn gọn, dùng đúng thuật ngữ"
+    ],
+    "guide": [
+      "Bước 1 — Đếm số chữ từng câu: lục bát xen kẽ 6 và 7 chữ; bảy chữ đều 7 chữ; năm chữ đều 5 chữ; điệp lục thì6 chữ nhưng vần bằng phẳng, không xoắn",
+      "Bước 2 — Quan sát quy luật vần: lục bát có vần xoắn (câu 6 vần với câu 4, câu 7 vần với câu 5); thơ bảy chữ thường vần cặp AABB hoặc ABAB",
+      "Bước 3 — Kiểm tra nhịp điệu: thơ hiện đại thường đi theo nhịp 4/4, 4/3, 3/4; ngắt theo vế để cảm nhận",
+      "Bước 4 — Đối chiếu với các bài thơ đã học để so sánh đặc điểm rồi chốt đáp án"
+    ],
+    "answer": [
+      "Mẫu trả lời: “Bài thơ được viết theo thể lục bát — thể thơ truyền thống được dùng trong thơ trữ tình hiện đại. Căn cứ nhận biết: thứ nhất, các câu lẻ đủ 6 chữ, câu chẵn đủ 7 chữ, xen kẽ đều đặn; thứ hai, vần xoắn đặc trưng — câu 6 vần với câu 4, câu 7 vần với câu 5, tạo thành cặp vần lục bát; thứ ba, nhịp điệu mềm mại, có xen kẽ các cặp từ láy tạo nhạc tính.”",
+      "Nếu bài thơ là thể bảy chữ: “Các câu đều đủ 7 chữ, vần thường sắp theo cặp AABB hoặc ABAB, có sử dụng cặp từ láy, nhịp chủ đạo 4/3 hoặc 3/4.”",
+      "Nếu bài thơ là thể năm chữ: “Mỗi câu đủ 5 chữ, kết cấu gọn gàng như lời tâm tình, nhịp 2/3 hoặc 3/2, vần bằng tạo âm hưởng nhẹ nhàng.”",
+      "Chỉ cần nêu đúng tên thể thơ và 1 – 2 căn cứ chính xác là được đủ 0,5 điểm; phần phân tích sâu là yêu cầu của các câu mức Hiểu."
+    ],
+    "notes": [
+      "Lỗi thường gặp: nhầm lục bát với bảy chữ vì đọc trôi — cách chắc nhất là đếm chữ từng câu và đánh dấu vị trí vần",
+      "Không viết đoạn văn dài — trả lời dạng2 – 3 câu ngắn gọn",
+      "Nên viết tên thể thơ trước, căn cứ sau để người chấm thấy ngay đáp án"
+    ]
+  },
+  {
+    "kind": "question",
+    "n": 2,
+    "level": "Biết",
+    "points": "0,5",
+    "title": "Nhận biết bố cục bài thơ",
+    "question": "Xác định bố cục của bài thơ trữ tình hiện đại được in trong đề và nêu ý chính của từng phần.",
+    "requirements": [
+      "Chia bài thơ thành 3 – 4 phần theo mốc nội dung hoặc theo sự chuyển biến tình cảm",
+      "Nêu ngắn gọn ý chính của mỗi phần (mỗi phần một câu)",
+      "Có từ nối chỉ vị trí: mở đầu, tiếp theo, kết thúc…"
+    ],
+    "guide": [
+      "Bước 1 — Đọc toàn bài một lượt, đánh dấu nơi thay đổi về đối tượng, không gian, thời gian hoặc mạch tình cảm",
+      "Bước 2 — Gồm ba phần thông dụng: phần mở (khởi nguồn cảm xúc), phần phát triển (khai triển cảm xúc), phần kết (đọng lại, nâng cao)",
+      "Một số bài chia 4 phần nếu có sự chuyển đoạn rõ rệt về không gian hoặc thời gian",
+      "Bước 3 — Tóm tắt ý chính mỗi phần trong một câu, dùng từ nối để nối các phần"
+    ],
+    "answer": [
+      "Mẫu: “Bài thơ có bố cục ba phần. Phần mở, các câu đầu: giới thiệu không gian, khơi gợi nỗi nhớ. Phần phát triển, các câu giữa: khai triển nỗi nhớ qua những hình ảnh quen thuộc của quê hương. Phần kết, các câu cuối: cảm xúc dâng trào rồi đọng lại trong một hình ảnh giàu sức gợi, để lại dư âm.”",
+      "Cách chia khác cũng được: “Phần I nói về kí ức; phần II chuyển sang hiện tại với nỗi nhớ; phần III gửi gắm lời hẹn ước trở về.”",
+      "Quan trọng là mỗi phần phải có CĂN CỨ: vị trí trong bài và thay đổi về nội dung, tình cảm."
+    ],
+    "notes": [
+      "Không trùng lặp ý giữa các phần — mỗi phần một nhiệm vụ rõ ràng",
+      "Số phần tùy bài: 3 hoặc 4 phần đều chấp nhận được, miễn là dựa trên căn cứ nội dung",
+      "Không chia theo cảm tính theo số câu đều nhau — phải chia theo nội dung"
+    ]
+  },
+  {
+    "kind": "question",
+    "n": 3,
+    "level": "Biết",
+    "points": "0,5",
+    "title": "Từ ngữ, hình ảnh tiêu biểu",
+    "question": "Chỉ ra những từ ngữ và hình ảnh tiêu biểu được sử dụng trong bài thơ trữ tình hiện đại của đề.",
+    "requirements": [
+      "Trích dẫn đúng từ ngữ, hình ảnh tiêu biểu có trong bài, ít nhất 3 – 4 cụm",
+      "Phân loại rõ: từ ngữ tiêu biểu và hình ảnh tiêu biểu",
+      "Trả lời đúng yêu cầu “nhận biết”, không cần phân tích sâu"
+    ],
+    "guide": [
+      "Bước 1 — Quét bài thơ tìm từ khóa lặp lại, từ láy, từ có sức gợi mạnh, từ biểu cảm",
+      "Bước 2 — Tìm hình ảnh: hình ảnh thiên nhiên, con người, đồ vật, chi tiết đời thường",
+      "Bước 3 — Liệt kê theo mẫu: “Từ ngữ tiêu biểu: … ; Hình ảnh tiêu biểu: …”",
+      "Ưu tiên từ ngữ và hình ảnh LẶP LẠI nhiều lần hoặc xuất hiện ở vị trí đắt (đầu/cuối bài)"
+    ],
+    "answer": [
+      "Mẫu: “Từ ngữ tiêu biểu: các từ láy (nhớ nhung, lặng lẽ, bơ vơ), từ chỉ không gian quen thuộc (sông, núi, con đường), từ biểu cảm (thương, mong, gọi). Hình ảnh tiêu biểu: hình ảnh đêm trăng, con đường quê, ngọn lửa, bóng mẹ — những chi tiết gợi cuộc sống và kỉ niệm.”",
+      "Thay chi tiết cụ thể bằng đúng những gì bài thơ trong đề sử dụng; câu trả lời chỉ đạt điểm khi trích ĐÚNG theo văn bản.",
+      "Với hình ảnh, có thể ghi theo cụm: “hình ảnh A (dòng X)” để người chấm dễ thấy."
+    ],
+    "notes": [
+      "Trích sai, thêm bớt từ sẽ bị trừ điểm — giữ nguyên văn bản khi trích dẫn",
+      "Không trộn lẫn hình ảnh với biện pháp tu từ: hình ảnh là CẢNH, biện pháp là CÁCH DIỄN ĐẠT",
+      "Liệt kê đủ3 – 4 mục là đạt; thiếu trích dẫn thì không được điểm"
+    ]
+  },
+  {
+    "kind": "question",
+    "n": 4,
+    "level": "Biết",
+    "points": "0,5",
+    "title": "Gieo vần, ngắt nhịp, đối, biện pháp tu từ",
+    "question": "Nhận biết cách gieo vần, ngắt nhịp, nghệ thuật đối và các biện pháp tu từ được sử dụng trong bài thơ.",
+    "requirements": [
+      "Nêu được kiểu vần (vần bằng, vần lẻ, vần xoắn) và vị trí gieo vần",
+      "Nêu được nhịp điệu chủ đạo và cách ngắt",
+      "Chỉ ra ít nhất 1 – 2 biện pháp tu từ kèm ví dụ trích dẫn"
+    ],
+    "guide": [
+      "Gieo vần — xác định các câu có vần, vần bằng hay vần lẻ; lục bát thì ghi rõ “vần xoắn”",
+      "Ngắt nhịp — đọc ngắt theo vế, đếm cụm từ để xác định nhịp chủ đạo 4/4, 4/3 hoặc 3/4",
+      "Đối — tìm cặp từ hoặc cặp câu đối lập, tương phản: đối ngữ, đối cảnh, đối nhân (lúa thơm – gươm súng)",
+      "Biện pháp tu từ — so sánh, nhân hóa, ẩn dụ, hoán dụ, trùng điệp, tu từ đối… mỗi cái kèm một ví dụ"
+    ],
+    "answer": [
+      "Mẫu: “Bài thơ gieo vần bằng ở các câu lẻ, tạo âm hưởng êm dịu, trầm lắng; ngắt nhịp chủ đạo 4/3 khiến lời thơ vừa đều đặn vừa giàu cảm xúc. Có nghệ thuật đối: thiên nhiên – con người, quá khứ – hiện tại đối chiếu nhau. Các biện pháp tu từ tiêu biểu: nhân hóa (cây đa gọi tên người đi), so sánh (nhớ như gió về), trùng điệp (lặp từ láy nhấn nỗi nhớ).”",
+      "Mỗi phương tiện nêu kèm ví dụ trích dẫn cụ thể thì mới được điểm đầy đủ; chỉ nêu tên gọi suông không được phân.",
+      "Nếu bài không có đối thì ghi “bài thơ không sử dụng nghệ thuật đối” — trung thực vẫn được điểm."
+    ],
+    "notes": [
+      "Phương tiện nào không có trong bài thì không được bịa — bỏ qua hoặc ghi rõ không có",
+      "Nhân hóa và so sánh là hai biện pháp thường gặp nhất trong thơ trữ tình hiện đại",
+      "Trình bày theo mẫu: tên phương tiện → ví dụ → (nếu có) tác dụng ngắn"
+    ]
+  },
+  {
+    "kind": "question",
+    "n": 5,
+    "level": "Biết",
+    "points": "0,5",
+    "title": "Nhân vật và đối tượng trữ tình",
+    "question": "Xác định nhân vật trữ tình (chủ thể trữ tình) và đối tượng trữ tình trong bài thơ.",
+    "requirements": [
+      "Nêu rõ chủ thể trữ tình là ai: tôi, ta, người lính, người con…",
+      "Nêu rõ đối tượng trữ tình: mẹ, quê hương, người yêu, nỗi nhớ…",
+      "Dựa trên đại từ, lời thơ và chi tiết để chứng minh"
+    ],
+    "guide": [
+      "Chủ thể trữ tình — người thấy, người cảm: xuất hiện qua đại từ “tôi”, “ta”, hoặc qua lời kể, hành động, suy nghĩ",
+      "Đối tượng trữ tình — người hoặc vật được chủ thể hướng tình cảm tới: xác định qua lời gọi, nỗi nhớ, chi tiết miêu tả",
+      "Cách làm chắc chắn: trích một câu thơ làm bằng chứng cho mỗi bên",
+      "Một bài có thể có nhiều đối tượng — nêu đối tượng chính trước, phụ sau"
+    ],
+    "answer": [
+      "Mẫu: “Nhân vật trữ tình là người lính trẻ mang nỗi nhớ quê hương. Đối tượng trữ tình trước hết là quê hương, đất nước; đồng thời là hình ảnh người mẹ và những kỉ niệm tuổi thơ. Bằng chứng: các đại từ tôi, ta xuất hiện cùng lời nhớ thương như “nhớ mẹ, nhớ đồng xanh, nhớ con đò ngày nào”.”",
+      "Với bài thơ viết theo giọng nữ hoặc giọng mẹ: “Chủ thể trữ tình là người mẹ; đối tượng là người con đi xa.”",
+      "Trả lời đạt điểm khi phân biệt được hai khái niệm và có dẫn chứng."
+    ],
+    "notes": [
+      "Nhầm chủ thể với đối tượng là lỗi mất điểm nặng nhất của câu này — nhớ: chủ thể là người CẢM, đối tượng là người/được HƯỚNG VỀ",
+      "Không viết thành “nhân vật trong bài” — phải dùng đúng thuật ngữ chủ thể trữ tình",
+      "Có thể ghi một câu cho chủ thể, một câu cho đối tượng, kèm trích dẫn"
+    ]
+  },
+  {
+    "kind": "question",
+    "n": 6,
+    "level": "Biết",
+    "points": "0,5",
+    "title": "Biểu hiện trực tiếp tình cảm, giọng điệu",
+    "question": "Chỉ ra những biểu hiện trực tiếp của tình cảm, cảm xúc, giọng điệu của nhân vật trữ tình trong bài thơ.",
+    "requirements": [
+      "Trích dẫn những câu thơ bộc lộ trực tiếp cảm xúc (có từ ngữ chỉ cảm xúc)",
+      "Nêu được cảm xúc chính và giọng điệu: da diết, ngậm ngùi, hào sảng, xót thương…",
+      "Phân biệt bộc lộ trực tiếp với bộc lộ gián tiếp"
+    ],
+    "guide": [
+      "Tìm từ chỉ cảm xúc: nhớ, thương, nhớ nhung, đau, vui, mong chờ, tiếc nuối…",
+      "Giọng điệu xác định qua cách gọi, từ láy, câu cảm, cường độ biểu cảm mạnh hay nhẹ",
+      "Liệt kê theo mẫu: “Cảm xúc: … — Giọng điệu: … — Ví dụ: …”",
+      "Bộc lộ trực tiếp = nói thẳng ra cảm xúc; gián tiếp = qua cảnh, qua việc"
+    ],
+    "answer": [
+      "Mẫu: “Cảm xúc chủ đạo của nhân vật trữ tình là nỗi nhớ da diết hướng về quê hương. Biểu hiện trực tiếp: các từ “nhớ”, “thương”, “mong” xuất hiện ở nhiều câu, ví dụ “nhớ bao nhiêu là nhớ”. Giọng điệu chất chứa, có lúc dâng trào ở câu cảm, có lúc trầm xuống như lời thì thầm tâm tình.”",
+      "Nếu bài có nhiều giọng điệu: ghi theo phần — “giọng điệu phần mở nhẹ nhàng, phần kết da diết, xúc động” — sẽ được điểm đầy đủ.",
+      "Nhớ trích dẫn kèm — không trích thì chỉ được nửa điểm."
+    ],
+    "notes": [
+      "Phải trích dẫn, không được chỉ nêu cảm xúc chung chung kiểu “bài thơ thể hiện nỗi nhớ”",
+      "Giọng điệu phải gắn với từ ngữ cụ thể trong bài, không cảm tính",
+      "Câu này1 phút rưỡi là làm xong — viết gọn để dành thời gian cho câu Hiểu"
+    ]
+  },
+  {
+    "kind": "section",
+    "kicker": "Phần I · Câu 7 – 9",
+    "title": "Mức độ Hiểu — 2,0 điểm",
+    "subtitle": "3 câu hỏi phân tích, lí giải — mức điểm 0,5 + 0,5 + 1,0 — viết thành đoạn, có trích dẫn",
+    "items": [
+      {"t": "Câu 7 (0,5 điểm): Phân tích giá trị thẩm mĩ, tác dụng biểu đạt của yếu tố nghệ thuật"},
+      {"t": "Câu 8 (0,5 điểm): Lí giải tình cảm, cảm xúc, tâm trạng qua ngôn từ, hình ảnh"},
+      {"t": "Câu 9 (1,0 điểm): Cảm hứng chủ đạo, chủ đề, tư tưởng, thông điệp"}
+    ],
+    "min_seconds": 140
+  },
+  {
+    "kind": "question",
+    "n": 7,
+    "level": "Hiểu",
+    "points": "0,5",
+    "title": "Phân tích giá trị thẩm mĩ",
+    "question": "Phân tích và đánh giá giá trị thẩm mĩ, tác dụng biểu đạt của một số yếu tố nghệ thuật đặc sắc trong bài thơ (từ ngữ, hình ảnh, vần, nhịp, đối, biện pháp tu từ).",
+    "requirements": [
+      "Chọn 1 – 2 yếu tố nghệ thuật ĐẶC SẮC nhất của bài",
+      "Trích dẫn tiêu biểu → phân tích giá trị → liên hệ tình cảm",
+      "Kết luận được tác dụng biểu đạt của yếu tố đó"
+    ],
+    "guide": [
+      "Mô hình 3 bước cho mỗi yếu tố: (1) Trích dẫn; (2) Phân tích nghệ thuật — vì sao đặc sắc: từ ngữ chọn lọc, hình ảnh mới mẻ, so sánh bất ngờ, nhạc tính của vần…; (3) Liên hệ tình cảm của nhân vật trữ tình để nêu tác dụng biểu đạt",
+      "Ví dụ hình ảnh: hình ảnh “con đường về” vừa thực vừa tượng trưng cho hành trình trở về với kí ức",
+      "Ví dụ từ ngữ: cặp từ láy tạo nhạc tính và kéo dài nỗi nhớ",
+      "Chọn cái nổi bật nhất — thà phân tích sâu một yếu tố còn hơn liệt kê năm yếu tố hời hợt"
+    ],
+    "answer": [
+      "Mẫu: “Hình ảnh nổi bật nhất trong bài là […]. Tác giả đã dùng […], khiến hình ảnh vừa gần gũi vừa giàu sức gợi. Qua đó, nỗi nhớ quê hương của nhân vật trữ tình được biểu đạt sinh động, vừa da diết vừa thiết tha. Hình ảnh không chỉ tả cảnh mà còn là tình — nỗi nhớ được hóa thân vào cảnh vật.”",
+      "Mẫu với biện pháp tu từ: “Biện pháp nhân hóa ở câu […], gọi tên sự vật như gọi người, tạo cảm giác thân thuộc. Nhờ đó tình cảm yêu thương quê nhà bộc lộ một cách tự nhiên, ấm áp.”",
+      "Cách chấm tham khảo: trích dẫn đúng 0,25 điểm; phân tích nghệ thuật 0,25 điểm; liên hệ tình cảm và kết luận hoàn thiện thêm điểm thưởng."
+    ],
+    "notes": [
+      "Không liệt kê hết mọi yếu tố nghệ thuật — chọn cái nổi bật nhất và phân tích tới nơi",
+      "Luôn quay về tình cảm của nhân vật trữ tình khi kết luận — đó là “tác dụng biểu đạt”",
+      "Trích dẫn sai hoặc tách khỏi bài thơ sẽ không được điểm"
+    ]
+  },
+  {
+    "kind": "question",
+    "n": 8,
+    "level": "Hiểu",
+    "points": "0,5",
+    "title": "Lí giải tình cảm, cảm xúc, tâm trạng",
+    "question": "Lí giải tình cảm, cảm xúc, tâm trạng của nhân vật trữ tình thể hiện qua ngôn từ, hình ảnh thơ.",
+    "requirements": [
+      "Xác định đúng cảm xúc, tâm trạng chính của nhân vật",
+      "Lí giải bằng bằng chứng từ ngôn từ và hình ảnh thơ",
+      "Giải thích được diễn biến hoặc nguyên nhân của cảm xúc"
+    ],
+    "guide": [
+      "Bước 1 — Nêu cảm xúc: nỗi nhớ, niềm thương, sự khắc khoải, bồi hồi, xao xuyến…",
+      "Bước 2 — Chọn 2 – 3 chi tiết ngôn ngữ “đắt” nhất và lí giải vì sao chi tiết đó thể hiện được cảm xúc",
+      "Bước 3 — Nêu diễn biến nếu có: nhớ → thương → mong → an ủi",
+      "Nhớ: “lí giải” nghĩa là chỉ ra VÌ SAO, không phải chỉ nêu lại cảm xúc"
+    ],
+    "answer": [
+      "Mẫu: “Nhân vật trữ tình mang nỗi nhớ tha thiết. Ngôn từ thể hiện qua cụm từ láy “nhớ nhung, khắc khoải” — âm “nhớ” lặp lại kéo dài như sợi dây nỗi nhớ. Hình ảnh “đèn khuya” gợi sự thức trắng trong thương nhớ. Diễn biến cảm xúc đi từ khắc khoải đến an ủi: khi nhớ thì khắc khoải, khi gặp hình ảnh quê hương thì được an ủi, và nỗi nhớ càng sâu khi kí ức hiện về.”",
+      "Mẫu ngắn gọn cho0,5 điểm: nêu cảm xúc + 1 trích dẫn + 1 lí giải: “Tâm trạng bồi hồi, nhớ thương thể hiện ở cụm “lặng lẽ nhìn trời” — cách nhìn im lặng cho thấy nỗi nhớ dồn nén, không nói thành lời mà hiện qua hành động.”"
+    ],
+    "notes": [
+      "Chỉ nêu cảm xúc mà không lí giải = chưa đạt mức Hiểu, chỉ được điểm mức Biết",
+      "Trích dẫn đi đôi với lí giải, không tách rời",
+      "Không dùng từ chung chung “tác giả rất xúc động” mà không có bằng chứng"
+    ]
+  },
+  {
+    "kind": "question",
+    "n": 9,
+    "level": "Hiểu",
+    "points": "1,0",
+    "title": "Cảm hứng, chủ đề, tư tưởng, thông điệp",
+    "question": "Nêu cảm hứng chủ đạo, chủ đề, tư tưởng và thông điệp mà tác giả muốn gửi gắm qua bài thơ.",
+    "requirements": [
+      "Phân biệt bốn khái niệm: cảm hứng chủ đạo, chủ đề, tư tưởng, thông điệp",
+      "Nêu rõ từng thành phần, mỗi thành phần1 – 2 câu giải thích",
+      "Bảo đảm logic: cảm hứng → chủ đề → tư tưởng → thông điệp"
+    ],
+    "guide": [
+      "Cảm hứng chủ đạo — sôi nổi thiết tha hay trầm lắng nhớ thương? Xác định qua giọng điệu chung của toàn bài",
+      "Chủ đề — nêu bằng công thức: “Bài thơ nói về … và thể hiện …”",
+      "Tư tưởng — quan điểm, góc nhìn của tác giả về vấn đề đó",
+      "Thông điệp — lời nhắn gửi tới người đọc hôm nay, gắn với giá trị hiện đại"
+    ],
+    "answer": [
+      "Mẫu: “Cảm hứng chủ đạo là cảm hứng nhớ thương thiết tha. Chủ đề: bài thơ nói về nỗi nhớ quê hương của người nơi xứ lạ và thể hiện tình cảm tha thiết với quê nhà. Tư tưởng: quê hương là điểm tựa tâm hồn — dù đi xa vẫn hướng về cội nguồn. Thông điệp: hãy trân trọng những kí ức đẹp và giữ gìn tình yêu quê hương trong trái tim mình.”",
+      "Ví dụ khác, bài thơ về thiên nhiên: “Cảm hứng chủ đạo là cảm hứng ngợi ca vẻ đẹp thiên nhiên đất nước. Thông điệp: hãy biết trân trọng và bảo vệ những vẻ đẹp quanh ta trước khi chúng mất đi.”",
+      "Vì câu này1,0 điểm nên viết đủ cả4 thành phần; thiếu một thành phần là mất0,25 điểm."
+    ],
+    "notes": [
+      "Không trộn lẫn chủ đề với đề tài — đề tài là “nói về cái gì”, chủ đề là “nói và thể hiện điều gì”",
+      "Không viết thành “bài thơ tả cảnh đẹp” — phải nêu được quan điểm, tình cảm",
+      "Thông điệp cần gắn với người đọc tuổi teen để chuẩn bị cho Câu 10 và Câu Viết"
+    ]
+  },
+  {
+    "kind": "section",
+    "kicker": "Phần I · Câu 10",
+    "title": "Mức độ Vận dụng — 1,0 điểm",
+    "subtitle": "Một câu tích hợp ba thành phần: bài học · liên hệ tác phẩm đã học · rung động cá nhân",
+    "items": [
+      {"t": "Thành phần 1: Bài học về cách nghĩ, cách ứng xử hoặc thông điệp đối với bản thân"},
+      {"t": "Thành phần 2: Liên hệ, so sánh với một tác phẩm thơ trong Bài 2: Vẻ đẹp của thơ ca"},
+      {"t": "Thành phần 3: Bày tỏ sự rung động, quan điểm cá nhân trước vẻ đẹp thiên nhiên, con người, cuộc sống"}
+    ],
+    "min_seconds": 140
+  },
+  {
+    "kind": "question",
+    "n": 10,
+    "level": "Vận dụng",
+    "points": "1,0",
+    "title": "Bài học, liên hệ và rung động cá nhân",
+    "question": "Rút ra bài học về cách nghĩ, cách ứng xử hoặc thông điệp có ý nghĩa với bản thân; liên hệ, so sánh với một tác phẩm thơ đã học (Bài 2: Vẻ đẹp của thơ ca); bày tỏ rung động, quan điểm cá nhân trước vẻ đẹp thiên nhiên, con người, cuộc sống.",
+    "requirements": [
+      "Thành phần 1 — Bài học rút ra: cách nghĩ, cách ứng xử hoặc thông điệp có ý nghĩa đối với bản thân",
+      "Thành phần 2 — Liên hệ, so sánh với một tác phẩm thơ đã học trong Bài 2: Vẻ đẹp của thơ ca: nêu tên, điểm giống, điểm khác",
+      "Thành phần 3 — Bày tỏ sự rung động, quan điểm cá nhân bằng giọng chân thành"
+    ],
+    "guide": [
+      "Bài học: viết gắn với bản thân — “em”, “chúng ta”, nêu được cách nghĩ hoặc cách làm cụ thể, không chung chung",
+      "Liên hệ: chọn tác phẩm quen thuộc trong Bài 2: Vẻ đẹp của thơ ca — nêu rõ TÊN tác phẩm, rồi so sánh 1 điểm gần gũi về nội dung hoặc1 điểm về cách biểu đạt",
+      "Công thức so sánh: “Cả hai bài đều … nhưng …” — giống1 ý, khác1 ý là đạt",
+      "Rung động cá nhân: viết2 – 4 câu thật, gắn trải nghiệm của mình, tránh sáo mòn",
+      "Thời gian làm câu này khoảng 5 – 7 phút"
+    ],
+    "answer": [
+      "Mẫu: “Bài học em rút ra: dù đi xa, hãy giữ trong tim những gì thân thuộc, vì đó là sức mạnh để ta vững bước trên đường đời.”",
+      "Liên hệ: “Tương tự như bài [tên tác phẩm] trong Bài 2: Vẻ đẹp của thơ ca, cả hai bài đều nói về nỗi nhớ và sự trân trọng vẻ đẹp quê hương; song [tác phẩm] biểu đạt bằng hình ảnh hùng tráng, còn bài thơ trong đề trầm lắng, da diết hơn.”",
+      "Rung động cá nhân: “Em thích cách tác giả lặp từ láy — mỗi lần đọc, em như nghe tiếng lòng của người xa quê. Với em, vẻ đẹp thiên nhiên và con người chỉ thực sự ý nghĩa khi ta biết nhìn bằng trái tim và sống biết trân trọng.”",
+      "Đạt1,0 điểm khi đủ cả3 thành phần, liên hệ đúng tác phẩm đã học và cảm xúc chân thật, cụ thể."
+    ],
+    "notes": [
+      "Bắt buộc phải nêu TÊN tác phẩm liên hệ — thiếu tên sẽ bị trừ điểm nặng",
+      "Không sao chép nguyên văn; viết bằng lời của mình, có thể dùng “em nghĩ”, “em tin”",
+      "Tránh liên hệ với tác phẩm ngoài chương trình quy định của Bài 2"
+    ]
+  }
+]

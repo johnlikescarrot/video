@@ -1,0 +1,264 @@
+id: hki-2026-2027
+title: Đề kiểm tra cuối học kì I — Môn Ngữ văn — Lớp 10
+school_year: 2026–2027
+duration_minutes: 90
+format: Tự luận 100%
+matrix:
+  doc_hieu:
+    questions: 10
+    marks: 6.0
+    tiers:
+      biet: 6
+      hieu: 3
+      van_dung: 1
+  viet:
+    questions: 1
+    marks: 4.0
+  distribution:
+    biet: 40%
+    hieu: 30%
+    van_dung: 30%
+text:
+  title: MÙA XUÂN NHO NHỎ
+  author: Thanh Hải
+  year: 11 – 1980
+  source: Thơ Việt Nam 1945 – 1985
+  form: Thơ năm chữ (ngũ ngôn hiện đại)
+  stanza_count: 6
+  theme: Mùa xuân thiên nhiên · mùa xuân đất nước · khát vọng dâng hiến
+  stanzas:
+  - - Mọc giữa dòng sông xanh
+    - một bông hoa tím biếc
+    - Ơi con chim chiền chiện
+    - Hót chi mà vang trời
+    - Từng giọt long lanh rơi
+    - Tôi đưa tay tôi hứng
+  - - Mùa xuân người cầm súng
+    - Lộc giắt đầy trên lưng
+    - Mùa xuân người ra đồng
+    - Lộc trải dài nương mạ
+    - Tất cả như hối hả
+    - Tất cả như xôn xao…
+  - - Đất nước bốn ngàn năm
+    - Vất vả và gian lao
+    - Đất nước như vì sao
+    - Cứ đi lên phía trước
+  - - Ta làm con chim hót
+    - Ta làm một cành hoa
+    - Ta nhập vào hòa ca
+    - Một nốt trầm xao xuyến
+  - - Một mùa xuân nho nhỏ
+    - Lặng lẽ dâng cho đời
+    - Dù là tuổi hai mươi
+    - Dù là khi tóc bạc
+  - - Mùa xuân — ta xin hát
+    - Câu Nam ai, Nam bình
+    - Nước non ngàn dặm mình
+    - Nước non ngàn dặm tình
+    - Nhịp phách tiền đất Huế.
+questions:
+- qno: 1
+  tier: biet
+  marks: 0,5
+  question: Xác định thể thơ của văn bản trên.
+  answer: 'Văn bản được viết theo thể thơ năm chữ — còn gọi là ngũ ngôn hiện đại. Toàn bộ sáu khổ đều được cấu tạo từ những dòng thơ năm chữ, không bị ràng buộc bởi niêm luật chặt chẽ của Đường luật như
+    thơ ngũ ngôn cổ điển.
+
+    '
+  steps:
+  - 'Đếm số chữ ở dòng đầu: Mọc giữa dòng sông xanh → năm chữ.'
+  - 'Kiểm tra hai khổ tiếp theo: khổ 2 và khổ 3 cũng năm chữ mỗi dòng.'
+  - 'Đối chiếu toàn bài: sáu khổ, ba mươi sáu dòng, tất cả đều năm chữ.'
+  - 'Gọi tên đúng: thơ năm chữ / ngũ ngôn hiện đại. Ghi một trong hai cách đều đủ điểm.'
+  traps:
+  - Thấy sáu dòng mỗi khổ liền gọi là thơ lục bát — lục bát là câu sáu, câu tám.
+  - Thấy có vần liền gọi là thơ Đường luật — Đường luật là bảy chữ, tám câu, bố cục đề-thực-luận-kết.
+  rubric: 'Nêu đúng thể thơ năm chữ: 0,5 điểm. Nêu năm chữ mà không giải thích vẫn đạt điểm tối đa; nêu sai thể thơ: 0 điểm.'
+  link: 'Bài 2 — Vẻ đẹp của thơ ca: các bài thơ năm chữ cùng thời (Đồng chí, Đoàn thuyền đánh cá) giúp so sánh nhịp điệu.'
+- qno: 2
+  tier: biet
+  marks: 0,5
+  question: Chỉ ra nhân vật trữ tình (chủ thể trữ tình) và đối tượng trữ tình trong bài thơ.
+  answer: 'Nhân vật trữ tình — tức chủ thể trữ tình — là nhà thơ Thanh Hải, hiện diện trực tiếp qua đại từ “tôi” ở khổ thứ nhất và “ta” ở các khổ sau. Đối tượng trữ tình là mùa xuân: mùa xuân của thiên
+    nhiên xứ Huế, mùa xuân của đất nước bốn ngàn năm, và cuối cùng là khát vọng dâng hiến một mùa xuân nho nhỏ cho cuộc đời.
+
+    '
+  steps:
+  - 'Tìm đại từ nhân xưng: “tôi đưa tay tôi hứng”, “ta làm con chim hót”, “mùa xuân ta xin hát”.'
+  - 'Xác định cái tôi ấy là ai: Thanh Hải, người con xứ Huế, viết bài thơ trên giường bệnh.'
+  - 'Xác định điều được nói tới: mùa xuân thiên nhiên → đất nước → con người → khát vọng dâng hiến.'
+  - 'Phân biệt hai khái niệm: chủ thể là NGƯỜI NÓI, đối tượng là ĐIỀU ĐƯỢC NÓI TỚI.'
+  traps:
+  - Nhầm đối tượng trữ tình với nhân vật trữ tình — đây là lỗi mất điểm phổ biến nhất.
+  - Chỉ ghi “mùa xuân” mà bỏ hai lớp đất nước và khát vọng dâng hiến.
+  rubric: 'Chỉ đúng nhân vật trữ tình: 0,25 điểm. Chỉ đúng đối tượng trữ tình: 0,25 điểm. Thiếu dẫn chứng có thể bị trừ 0,1–0,2 điểm tùy giám khảo.'
+  link: 'Bài 2 — Vẻ đẹp của thơ ca: so sánh cái tôi trữ tình trong Mùa xuân nho nhỏ với cái tôi trong Đây thôn Vĩ Dạ.'
+- qno: 3
+  tier: biet
+  marks: 0,5
+  question: Tìm những từ ngữ, hình ảnh tiêu biểu miêu tả mùa xuân của thiên nhiên ở khổ thơ thứ nhất.
+  answer: 'Những từ ngữ, hình ảnh tiêu biểu miêu tả mùa xuân thiên nhiên ở khổ thơ thứ nhất là: dòng sông xanh, bông hoa tím biếc, con chim chiền chiện hót vang trời, từng giọt long lanh rơi. Đây là những
+    hình ảnh vừa có màu sắc, vừa có âm thanh, vừa có hình khối — một bức tranh mùa xuân xứ Huế được vẽ bằng cả thị giác, thính giác và xúc giác.'
+  steps:
+  - 'Đọc lại khổ 1 và gạch chân mọi danh từ chỉ sự vật: dòng sông, bông hoa, con chim, giọt.'
+  - 'Gạch chân mọi tính từ chỉ màu sắc và trạng thái: xanh, tím biếc, long lanh, vang.'
+  - 'Nhóm chúng vào ba giác quan: thị giác (xanh, tím biếc, long lanh), thính giác (hót, vang trời), xúc giác (giọt rơi, hứng).'
+  - Chốt lại bằng một câu nêu danh sách hình ảnh, không cần phân tích sâu.
+  traps:
+  - Lấy cả hình ảnh ở khổ 2 hoặc khổ 3 — đề giới hạn rõ ở khổ thứ nhất.
+  - 'Liệt kê quá nhiều mà quên nêu đặc điểm chung: bức tranh mùa xuân xứ Huế đa giác quan.'
+  rubric: 'Kể đúng 3–4 hình ảnh tiêu biểu: 0,5 điểm. Kể đúng 2 hình ảnh: 0,25 điểm. Kể hình ảnh ngoài khổ 1: không tính điểm.'
+  link: 'Bài 2 — Vẻ đẹp của thơ ca: so sánh bức tranh xuân trong Mùa xuân nho nhỏ với bức tranh thu trong Đây thôn Vĩ Dạ — cả hai đều đặc sắc ở màu sắc và nhịp điệu.'
+- qno: 4
+  tier: biet
+  marks: 0,5
+  question: 'Xác định cách gieo vần và ngắt nhịp của hai dòng thơ: “Mọc giữa dòng sông xanh / một bông hoa tím biếc”.'
+  answer: 'Về vần: hai dòng thơ gieo vần chân, vần “anh – iếc” là một cặp vần không trùng âm hoàn toàn mà là vần thông (vần hỗn hợp) — sông xanh / tím biếc. Về nhịp: mỗi dòng được ngắt nhịp 2/3, tức hai
+    chữ đầu ngắt thành một nhịp rồi ba chữ sau: “Mọc giữa / dòng sông xanh”, “một bông / hoa tím biếc”. Nhịp 2/3 tạo cảm giác khoan thai, như hơi thở của mùa xuân đang lan ra rất chậm.'
+  steps:
+  - Chép hai dòng thơ ra giấy, đánh dấu các chữ có âm cuối giống nhau ở vị trí cuối dòng.
+  - 'Xác định vị trí gieo vần: cuối câu thứ nhất với cuối câu thứ hai → vần chân.'
+  - Đọc thành tiếng và ngắt theo hơi thở tự nhiên, đếm số chữ mỗi nhịp.
+  - 'Chốt: vần chân thông (anh – iếc); nhịp 2/3.'
+  traps:
+  - Gọi đây là vần chính (vần trùng hoàn toàn) — “anh” và “iếc” không cùng âm, chỉ là vần thông.
+  - Ngắt nhịp 3/2 và định nghĩa sai — hãy đọc to để nghe hơi thở tự nhiên của câu thơ.
+  rubric: 'Xác định đúng cách gieo vần: 0,25 điểm. Xác định đúng cách ngắt nhịp: 0,25 điểm.'
+  link: 'Bài 2 — Vẻ đẹp của thơ ca: nhịp 2/3 là nhịp phổ biến của thơ năm chữ hiện đại, gặp lại trong Đồng chí và Đoàn thuyền đánh cá.'
+- qno: 5
+  tier: biet
+  marks: 0,5
+  question: 'Chỉ ra và gọi tên một biện pháp tu từ được sử dụng trong hai dòng thơ: “Đất nước như vì sao / Cứ đi lên phía trước”.'
+  answer: 'Hai dòng thơ sử dụng biện pháp tu từ so sánh: “Đất nước như vì sao”. Từ so sánh là “như”, vế được so sánh là “Đất nước”, vế so sánh là “vì sao”. Ngoài ra có thể kể thêm biện pháp nhân hoá ở động
+    từ “đi lên” — đất nước được hình dung như một con người đang bước tới phía trước. Học sinh chỉ cần nêu đúng một biện pháp và chỉ ra dấu hiệu là đủ điểm.'
+  steps:
+  - 'Tìm từ so sánh trong hai dòng: “như” — dấu hiệu không thể nhầm lẫn.'
+  - 'Xác định hai vế: Đất nước (vế A) — vì sao (vế B).'
+  - 'Gọi tên biện pháp: so sánh tu từ.'
+  - Nếu còn chỗ, thêm một biện pháp thứ hai (nhân hoá) để ghi điểm cộng, nhưng không bắt buộc.
+  traps:
+  - Gọi là biện pháp “ẩn dụ” khi có từ “như” — có từ so sánh là so sánh, không phải ẩn dụ.
+  - Nêu tên biện pháp mà không chỉ ra dấu hiệu — giám khảo cần bằng chứng.
+  rubric: 'Gọi đúng tên biện pháp so sánh: 0,25 điểm. Chỉ đúng từ so sánh “như” và hai vế: 0,25 điểm.'
+  link: 'Bài 2 — Vẻ đẹp của thơ ca: hình ảnh “vì sao” cũng xuất hiện trong các bài thơ cùng chương trình như một biểu tượng của ánh sáng bền bỉ.'
+- qno: 6
+  tier: biet
+  marks: 0,5
+  question: Nhận diện giọng điệu của nhân vật trữ tình trong khổ thơ cuối và cho biết những biểu hiện trực tiếp của cảm xúc ở đó.
+  answer: 'Giọng điệu của nhân vật trữ tình trong khổ cuối là giọng điệu thiết tha, tự hào, mang âm hưởng dân ca xứ Huế. Những biểu hiện trực tiếp của cảm xúc là: lời nguyện “ta xin hát”, việc chọn hai
+    làn điệu “Nam ai, Nam bình”, và cách láy lại cấu trúc “nước non ngàn dặm mình / nước non ngàn dặm tình”. Đó là những dấu hiệu ngôn từ trực tiếp cho thấy tình yêu quê hương và niềm tự hào văn hoá Huế.'
+  steps:
+  - Đọc to khổ cuối và xác định tốc độ, cường độ giọng đọc.
+  - 'Tìm các từ ngữ cảm thán, nguyện ước: “ta xin hát”.'
+  - 'Tìm yếu tố văn hoá đặc trưng: “Nam ai, Nam bình”, “nhịp phách tiền đất Huế”.'
+  - 'Kết luận giọng điệu: thiết tha, tự hào, đậm chất Huế.'
+  traps:
+  - Gọi giọng điệu là “buồn bã, tiếc nuối” — khổ cuối là khổ dâng hiến, không phải khổ than vãn.
+  - Chỉ nêu cảm xúc chung chung mà không chỉ ra biểu hiện ngôn từ cụ thể.
+  rubric: 'Nhận diện đúng giọng điệu thiết tha, tự hào: 0,25 điểm. Chỉ ra được biểu hiện trực tiếp (ta xin hát, Nam ai Nam bình, điệp cấu trúc): 0,25 điểm.'
+  link: 'Bài 2 — Vẻ đẹp của thơ ca: âm hưởng dân ca là sợi dây nối Mùa xuân nho nhỏ với các bài thơ cùng thời viết về quê hương.'
+- qno: 7
+  tier: hieu
+  marks: 0,5
+  question: Phân tích giá trị thẩm mĩ của hình ảnh “giọt long lanh rơi” và động từ “hứng” trong khổ thơ thứ nhất.
+  answer: 'Hình ảnh “giọt long lanh rơi” là một ẩn dụ chuyển đổi cảm giác đặc sắc: giọt ấy có thể là giọt sương buổi sớm, giọt nắng xuân, hay chính giọt âm thanh của tiếng chim chiền chiện vừa rơi xuống
+    từ trời cao. Cách nói ấy hữu hình hoá cái vô hình — biến âm thanh thành một vật thể có thể nhìn thấy, chạm được. Động từ “hứng” nâng cảm xúc lên một tầng mới: thi nhân không chỉ nghe, không chỉ ngắm
+    mà đưa tay đón lấy, như đón lấy sự sống. Hành động “hứng” biến người đọc thành người đồng cảm — ai cũng từng muốn nâng niu một khoảnh khắc đẹp rồi thấy nó trôi qua khỏi tầm tay.'
+  steps:
+  - 'Xác định đối tượng của “giọt long lanh”: là sương, là nắng, hay là âm thanh? Nêu khả năng và chọn cách hiểu giàu sức gợi nhất.'
+  - 'Gọi tên biện pháp: ẩn dụ chuyển đổi cảm giác (từ thính giác sang thị giác và xúc giác).'
+  - 'Phân tích động từ “hứng”: hành động cụ thể hoá thái độ nâng niu, trân trọng.'
+  - 'Nối hai ý: hình ảnh làm cảm xúc thành hình, động từ làm cảm xúc thành hành động.'
+  - Kết bằng một câu khái quát về vẻ đẹp tâm hồn thi nhân.
+  traps:
+  - Chỉ nói “đẹp” mà không gọi tên biện pháp — mất phần lớn điểm của câu Hiểu.
+  - Bỏ qua động từ “hứng”, chỉ phân tích “giọt long lanh” — đề hỏi cả hai.
+  - Sa vào kể lại nội dung khổ thơ thay vì phân tích giá trị thẩm mĩ.
+  rubric: 'Phân tích được giá trị của hình ảnh “giọt long lanh” (ẩn dụ chuyển đổi cảm giác): 0,25 điểm. Phân tích được động từ “hứng” (nâng niu, đón nhận sự sống): 0,25 điểm.'
+  link: 'Bài 2 — Vẻ đẹp của thơ ca: thủ pháp chuyển đổi cảm giác cũng xuất hiện trong Đây thôn Vĩ Dạ (“Vườn ai mướt quá xanh như ngọc”) — so sánh cách hai nhà thơ hữu hình hoá cái vô hình.'
+- qno: 8
+  tier: hieu
+  marks: 0,5
+  question: 'Lí giải tình cảm, tâm trạng của nhân vật trữ tình thể hiện qua hai khổ thơ: “Ta làm con chim hót…” và “Một mùa xuân nho nhỏ…”.'
+  answer: 'Hai khổ thơ thể hiện khát vọng dâng hiến khiêm nhường mà mãnh liệt. Ở khổ “Ta làm con chim hót…”, nhân vật trữ tình chọn những hình ảnh nhỏ bé — con chim, cành hoa, nốt trầm — để hoà vào bản
+    hoà ca lớn của cuộc đời. Ở khổ “Một mùa xuân nho nhỏ…”, khát vọng ấy được nói thành lời nguyện: lặng lẽ dâng cho đời, bất kể tuổi hai mươi hay khi tóc bạc. Tâm trạng ở đây là sự bình thản của một người
+    đã hiểu rằng cống hiến không cần lớn lao, chỉ cần chân thành và bền bỉ. Điệp từ “ta làm”, “dù là” cho thấy một quyết tâm không đổi thay theo thời gian.'
+  steps:
+  - 'Xác định từ ngữ chỉ hành động và ước nguyện: “ta làm”, “ta nhập”, “lặng lẽ dâng”.'
+  - 'Chú ý các tính từ chỉ mức độ: “nho nhỏ”, “lặng lẽ”, “một nốt trầm” — tất cả đều thu nhỏ.'
+  - 'Đối chiếu với cái lớn: “hòa ca”, “cho đời”, “nước non ngàn dặm”.'
+  - 'Lí giải: nhỏ bé về hình thức, lớn lao về ý nghĩa — đó là tâm trạng khiêm nhường mà kiên định.'
+  - Kết luận bằng một câu về quan niệm sống của tác giả.
+  traps:
+  - Cho rằng tác giả khiêm tốn vì tự ti — thực chất đó là sự tự nguyện, không phải mặc cảm.
+  - Không đối chiếu cái nhỏ với cái lớn, nên bỏ mất tầng nghĩa sâu nhất của hai khổ thơ.
+  rubric: 'Lí giải được tâm trạng khiêm nhường (hình ảnh nhỏ bé): 0,25 điểm. Lí giải được khát vọng dâng hiến bền bỉ (lặng lẽ, dù là…): 0,25 điểm.'
+  link: 'Bài 2 — Vẻ đẹp của thơ ca: so sánh quan niệm cống hiến trong Mùa xuân nho nhỏ với quan niệm sống trong Đồng chí — cùng một thế hệ, hai cách nói.'
+- qno: 9
+  tier: hieu
+  marks: 1,0
+  question: Nêu cảm hứng chủ đạo, chủ đề và thông điệp mà tác giả gửi gắm qua bài thơ.
+  answer: 'Cảm hứng chủ đạo của bài thơ là cảm hứng về mùa xuân và khát vọng dâng hiến — niềm yêu cuộc sống mãnh liệt của một con người đang cận kề cái chết. Chủ đề của bài thơ là vẻ đẹp của mùa xuân thiên
+    nhiên, mùa xuân đất nước và lẽ sống dâng hiến của con người. Thông điệp tác giả gửi gắm là: mỗi người chỉ là một phần nhỏ trong bản hoà ca của cuộc đời, nhưng chính những phần nhỏ ấy làm nên mùa xuân
+    lớn; hãy sống và cống hiến chân thành, lặng lẽ, bền bỉ cho đến cuối đời.'
+  steps:
+  - 'Phân biệt ba khái niệm: cảm hứng là nguồn cảm xúc xuyên suốt; chủ đề là vấn đề bài thơ nói tới; thông điệp là điều tác giả muốn nhắn gửi.'
+  - 'Xác định cảm hứng: mùa xuân + khát vọng dâng hiến, nâng lên thành niềm yêu sống.'
+  - 'Xác định chủ đề: ba tầng mùa xuân và lẽ sống của con người.'
+  - 'Rút thông điệp bằng một câu cầu khiến: hãy sống và cống hiến.'
+  - Trình bày thành ba đoạn ngắn, mỗi đoạn một khái niệm — đúng cấu trúc giám khảo mong đợi.
+  traps:
+  - Đồng nhất ba khái niệm thành một — đây là lỗi khiến học sinh mất nửa điểm dù viết rất dài.
+  - Nêu chủ đề chung chung “ca ngợi mùa xuân” mà bỏ tầng đất nước và tầng dâng hiến.
+  - Đưa thông điệp của một bài thơ khác vào (ví dụ Đồng chí) vì không phân biệt được thông điệp với liên hệ.
+  rubric: 'Nêu đúng cảm hứng chủ đạo: 0,25 điểm. Nêu đúng chủ đề: 0,25 điểm. Nêu đúng thông điệp: 0,5 điểm. Thiếu một trong ba: mất phần điểm tương ứng.'
+  link: 'Bài 2 — Vẻ đẹp của thơ ca: cách xác định cảm hứng – chủ đề – thông điệp áp dụng được cho mọi bài thơ trong chương trình.'
+- qno: 10
+  tier: van_dung
+  marks: 1,0
+  question: 'Từ nội dung bài thơ, em hãy rút ra bài học về cách nghĩ, cách ứng xử có ý nghĩa đối với bản thân; liên hệ với một tác phẩm thơ đã học trong Bài 2: Vẻ đẹp của thơ ca và bày tỏ quan điểm cá nhân
+    về vẻ đẹp của thiên nhiên, con người, cuộc sống được gợi ra từ tác phẩm.'
+  answer: 'Bài học rút ra từ bài thơ là: mỗi người không cần làm điều gì lớn lao để trở nên có ích, chỉ cần làm tốt phần việc nhỏ của mình với một thái độ chân thành và bền bỉ. Liên hệ với bài thơ Đồng
+    chí của Chính Hữu — cũng đã học trong Bài 2: Vẻ đẹp của thơ ca — ta thấy cùng một thế hệ nhà thơ, cùng một niềm tin: vẻ đẹp của con người không nằm ở sự phô trương mà ở sự tận tụy thầm lặng. Quan điểm
+    cá nhân của em: vẻ đẹp của cuộc sống được gợi ra từ bài thơ chính là vẻ đẹp của những điều bình dị — một bông hoa, một tiếng chim, một nốt trầm — bởi chính những điều bình dị ấy, khi được yêu thương,
+    sẽ trở thành mùa xuân của cả một đời người.'
+  steps:
+  - 'Rút ra bài học ở dạng một câu khẳng định: nêu rõ bài học là gì và áp dụng trong tình huống nào.'
+  - Chọn một tác phẩm trong Bài 2 để liên hệ — tốt nhất là bài cùng thế hệ, cùng đề tài (Đồng chí).
+  - 'Chỉ ra điểm gần gũi: nội dung (tình yêu đất nước) hoặc cách biểu đạt (hình ảnh giản dị, giàu sức gợi).'
+  - Bày tỏ quan điểm cá nhân bằng một đoạn ngắn, có lí lẽ và ít nhất một dẫn chứng từ văn bản.
+  - Kết lại bằng một câu khái quát về giá trị của bài thơ đối với chính mình.
+  traps:
+  - Liên hệ với một bài thơ không nằm trong Bài 2 — đề giới hạn rõ phạm vi liên hệ.
+  - Bày tỏ quan điểm cá nhân bằng cách kể lại cảm xúc mà không có lí lẽ, không có dẫn chứng.
+  - Viết quá dài nhưng thiếu ý kiến độc lập — câu Vận dụng chấm vào chất lượng lập luận, không vào độ dài.
+  rubric: 'Rút ra bài học có ý nghĩa cá nhân: 0,4 điểm. Liên hệ đúng tác phẩm trong Bài 2 và chỉ ra điểm gần gũi: 0,3 điểm. Bày tỏ quan điểm cá nhân có lí lẽ, dẫn chứng: 0,3 điểm. Kết hợp hiệu quả các yếu
+    tố biểu cảm, miêu tả, tự sự: cộng tối đa 0,1 điểm thưởng trong phần Vận dụng.'
+  link: 'Bài 2 — Vẻ đẹp của thơ ca: đây chính là yêu cầu bắt buộc của bản đặc tả — liên hệ, so sánh điểm gần gũi giữa bài thơ trong đề với một tác phẩm đã học trong Bài 2.'
+- qno: 11
+  tier: viet
+  marks: 4,0
+  question: Anh/Chị hãy viết một bài văn nghị luận thuyết phục người khác từ bỏ một thói quen hoặc một quan niệm chưa phù hợp trong đời sống của giới trẻ hiện nay.
+  answer: 'Bài văn cần đạt bốn điểm theo ba mức độ. Về mức Biết: xác định đúng vấn đề nghị luận (một thói quen hoặc quan niệm chưa phù hợp của giới trẻ — ví dụ thói quen lướt điện thoại trước giờ ngủ, tâm
+    lí học đối phó, quan niệm phải có mặt khắp nơi mới là sống); xác định rõ mục đích thuyết phục và đối tượng hướng tới; đảm bảo cấu trúc ba phần Mở bài – Thân bài – Kết bài. Về mức Hiểu: triển khai vấn
+    đề thành hệ thống luận điểm rõ ràng theo trình tự: biểu hiện — lí do cần từ bỏ — cách từ bỏ; kết hợp lí lẽ sắc bén với bằng chứng thực tiễn tiêu biểu, gần gũi với đời sống tuổi trẻ; bảo đảm mạch lạc,
+    liên kết và chuẩn chính tả, ngữ pháp. Về mức Vận dụng: lựa chọn giọng điệu thuyết phục phù hợp — cảm thông, hiểu biết nguyên nhân, tôn trọng người nghe, tránh hô hào chung chung hay áp đặt; nêu bằng
+    chứng tích cực mang tính khích lệ; dự đoán và hoá giải tâm lí e ngại của người nghe; vận dụng linh hoạt yếu tố biểu cảm, miêu tả, tự sự và các biện pháp tu từ để tăng sức hấp dẫn; thể hiện suy nghĩ
+    độc lập, góc nhìn sáng tạo, cá tính của người viết.'
+  steps:
+  - 'Bước 1 — Chọn vấn đề: một thói quen hoặc quan niệm cụ thể, có thật trong đời sống giới trẻ, đủ hẹp để nghị luận sâu.'
+  - 'Bước 2 — Xác định đối tượng và mục đích: thuyết phục ai, để họ từ bỏ cái gì, hướng tới điều gì.'
+  - 'Bước 3 — Lập hệ thống luận điểm ba tầng: biểu hiện của thói quen (kèm số liệu hoặc tình huống cụ thể) — lí do cần từ bỏ (tác hại với bản thân, với người xung quanh, với tương lai) — cách từ bỏ (giải
+    pháp khả thi, chia nhỏ, có thay thế tích cực).'
+  - 'Bước 4 — Chọn giọng điệu: mở bằng sự cảm thông (tôi hiểu vì sao bạn làm thế), thân bài bằng lí lẽ và bằng chứng, kết bài bằng lời mời chứ không phải lời ra lệnh.'
+  - Bước 5 — Viết mở bài theo hướng dẫn dắt từ trải nghiệm chung, không dùng lại câu mẫu; kết bài bằng một hành động cụ thể người đọc có thể làm ngay hôm nay.
+  - 'Bước 6 — Đọc lại và kiểm ba thứ: chính tả, liên kết đoạn, và mức độ thuyết phục thật sự của lời kết.'
+  traps:
+  - Viết thành bài nghị luận về tác hại chung chung — đây là kiểu bài thuyết phục, phải có người nghe cụ thể.
+  - Dùng giọng lên lớp, dạy bảo, hô hào — giọng điệu là một phần điểm của mức Vận dụng.
+  - Nêu bằng chứng không kiểm chứng được (số liệu bịa) — bằng chứng phải xác thực và gần gũi.
+  - Quên dự đoán tâm lí e ngại của người nghe — bản đặc tả yêu cầu rõ điểm này.
+  - Không thể hiện ý kiến độc lập, góc nhìn cá nhân — bài văn đúng khuôn nhưng thiếu cá tính sẽ khó đạt điểm tối đa.
+  rubric: 'Mức Biết (1,0 điểm): đúng vấn đề, đúng mục đích, đúng cấu trúc ba phần. Mức Hiểu (1,0 điểm): hệ thống luận điểm mạch lạc; lí lẽ và bằng chứng thực tiễn; liên kết, chính tả, ngữ pháp. Mức Vận
+    dụng (2,0 điểm): giọng điệu thuyết phục phù hợp; bằng chứng khích lệ; hoá giải tâm lí e ngại; yếu tố biểu cảm, miêu tả, tự sự; suy nghĩ độc lập, sáng tạo.'
+  link: 'Bài 2 — Vẻ đẹp của thơ ca cung cấp chất liệu cảm xúc: có thể dẫn một câu thơ để mở bài hoặc kết bài, miễn là dẫn đúng và không lạm dụng.'

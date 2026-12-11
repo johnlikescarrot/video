@@ -1,0 +1,36 @@
+{
+  "schemaVersion": "od-design-system-project/v1",
+  "id": "ngu-van-10",
+  "name": "Ngữ văn 10 — Ôn tập HKI",
+  "category": "Education",
+  "description": "Editorial classroom language for Vietnamese literature revision videos: warm paper surfaces, serif poetry type, terracotta accent, calm motion and exam-ready hierarchy.",
+  "source": {
+    "type": "bundled",
+    "origin": "Adapted from OpenDesign design-system v1 contract (nexu-io/open-design, Apache-2.0) for the video repo's Pillow renderer"
+  },
+  "files": {
+    "design": "DESIGN.md",
+    "tokens": "tokens.css",
+    "designTokens": "design-tokens.json"
+  },
+  "usage": "USAGE.md",
+  "importMode": "normalized",
+  "craft": {
+    "applies": [],
+    "suggested": [
+      "color",
+      "accessibility-baseline"
+    ],
+    "exemptions": []
+  },
+  "preview": {
+    "dir": "preview",
+    "pages": [
+      {
+        "path": "preview/tokens.html",
+        "role": "colors",
+        "title": "Ngu van 10 tokens"
+      }
+    ]
+  }
+}

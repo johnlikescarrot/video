@@ -1,0 +1,203 @@
+id: d04-cau-2-sau
+kind: question
+question_no: 2
+tier: BIẾT
+marks: 0,5 điểm
+eyebrow: ÔN SÂU · CÂU 2 · BIẾT
+footer: Ôn sâu · Câu 2 · Thanh Hải — Mùa Xuân Nho Nhỏ
+date: sâu 02
+question: Chỉ ra nhân vật trữ tình (chủ thể trữ tình) và đối tượng trữ tình trong bài thơ.
+blocks:
+- say: 'Vì sao câu hỏi về nhân vật trữ tình lại quan trọng đến thế? Bởi vì nó là câu hỏi đầu tiên buộc học sinh phải phân biệt hai khái niệm gần giống nhau, và sự phân biệt ấy là nền tảng cho toàn bộ phần
+    đọc hiểu thơ. Trong bất kỳ bài thơ trữ tình nào, luôn có hai thứ: người đang nói, và điều được nói tới. Người đang nói là nhân vật trữ tình. Điều được nói tới là đối tượng trữ tình. Nếu em nhầm hai
+    thứ này, mọi câu hỏi phân tích phía sau sẽ sai dây chuyền: câu hỏi về tâm trạng, câu hỏi về cảm hứng, câu hỏi về thông điệp — tất cả đều dựa trên việc em biết ai đang nói và nói về ai. Đó là lý do vì
+    sao câu hỏi nửa điểm này được xem là câu hỏi nền của cả phần Đọc hiểu. Hơn nữa, đây là dạng câu hỏi mà giám khảo dùng để kiểm tra xem học sinh có đọc kỹ văn bản hay chỉ học thuộc bài giảng. Một học
+    sinh học thuộc có thể nói nhân vật trữ tình là tác giả. Nhưng chỉ học sinh đọc kỹ mới chỉ ra được đại từ tôi ở khổ một và ta ở khổ bốn là bằng chứng cho câu trả lời ấy. Bằng chứng chính là thứ phân
+    biệt người hiểu bài với người nhớ bài.'
+  card:
+    display: Ai nói — nói về ai
+    lead: 'Câu hỏi nền: sai ở đây thì mọi câu phân tích sau đều sai dây chuyền.'
+    kicker: CÂU 2 · 01 · VÌ SAO CÂU HỎI NÀY TỒN TẠI
+  beats:
+  - label: NHÂN VẬT
+    title: Người đang nói
+    body: Chủ thể trữ tình — cái tôi cất tiếng trong bài thơ.
+  - label: ĐỐI TƯỢNG
+    title: Điều được nói tới
+    body: Nội dung của cảm xúc — mùa xuân, đất nước, cuộc đời.
+- say: 'Kiến thức nền. Thơ trữ tình là thể loại lấy cảm xúc của chủ thể làm đối tượng biểu đạt trực tiếp. Chủ thể trữ tình không nhất thiết là tác giả theo nghĩa tiểu sử, nhưng trong phần lớn bài thơ trữ
+    tình trung đại và hiện đại Việt Nam, hai thứ này gần như trùng nhau. Có bốn cách nhận diện nhân vật trữ tình. Cách một: tìm đại từ nhân xưng — tôi, ta, mình, em, anh. Cách hai: tìm các từ chỉ cảm xúc
+    trực tiếp — yêu, nhớ, thương, xót, mong. Cách ba: tìm các câu hỏi tu từ, câu cảm thán — dấu hiệu của một chủ thể đang bộc lộ. Cách bốn: xem cách xưng hô với đối tượng — em, người, ai. Đối tượng trữ
+    tình thì ngược lại: đó là cái mà cảm xúc hướng tới. Trong một bài thơ có thể có nhiều đối tượng trữ tình, xếp thành lớp. Ví dụ trong Mùa xuân nho nhỏ, đối tượng lớp một là mùa xuân thiên nhiên, lớp
+    hai là đất nước, lớp ba là cuộc đời và khát vọng dâng hiến. Các em lưu ý phân biệt ba khái niệm dễ nhầm: chủ thể trữ tình là người nói; tác giả là người viết; nhân vật trong tác phẩm tự sự là người
+    hành động. Thơ trữ tình không có nhân vật theo nghĩa thứ ba, chỉ có chủ thể. Đây là điểm mà học sinh từng học kỹ truyện ngắn rất dễ nhầm khi chuyển sang thơ.'
+  card:
+    display: Bốn cách nhận diện chủ thể
+    lead: Đại từ · từ cảm xúc · câu hỏi tu từ · cách xưng hô với đối tượng.
+    kicker: CÂU 2 · 02 · KIẾN THỨC NỀN
+  beats:
+  - label: CÁCH 1
+    title: Đại từ nhân xưng
+    body: Tôi · ta · mình · em · anh.
+  - label: CÁCH 2
+    title: Từ chỉ cảm xúc
+    body: Yêu · nhớ · thương · xót · mong.
+  - label: CÁCH 3
+    title: Câu hỏi, cảm thán
+    body: Dấu hiệu chủ thể đang bộc lộ.
+  - label: CÁCH 4
+    title: Cách xưng hô
+    body: Chủ thể gọi đối tượng là gì?
+- say: 'Đọc kỹ văn bản. Chúng ta tìm nhân vật trữ tình bằng chính văn bản, không bằng trí nhớ. Khổ thứ nhất: Từng giọt long lanh rơi, tôi đưa tay tôi hứng. Đại từ tôi xuất hiện hai lần, và đây là lần duy
+    nhất trong bài. Khổ thứ tư: Ta làm con chim hót, ta làm một cành hoa, ta nhập vào hòa ca. Đại từ ta xuất hiện ba lần. Khổ thứ năm: Một mùa xuân nho nhỏ, lặng lẽ dâng cho đời. Không có đại từ, nhưng
+    có hành động dâng — chủ thể ẩn. Khổ thứ sáu: Mùa xuân ta xin hát. Đại từ ta lại xuất hiện, lần này gắn với hành động hát. Như vậy, chủ thể trữ tình hiện diện khắp bài thơ, chỉ khác nhau ở đại từ. Các
+    em hãy chú ý sự chuyển đổi từ tôi sang ta. Tôi ở khổ một là cái tôi riêng tư của một con người đang hứng từng giọt mùa xuân. Ta ở khổ bốn và khổ sáu là cái ta rộng hơn — cái ta của cộng đồng, của thế
+    hệ, của dân tộc. Sự chuyển đổi ấy là một thủ pháp nghệ thuật có chủ đích: nó nói rằng khát vọng dâng hiến không phải chuyện riêng của một người, mà là chuyện chung của cả một thế hệ. Và cũng chính vì
+    thế, khi trả lời câu hỏi nhân vật trữ tình, các em nên chỉ ra cả hai đại từ — tôi và ta — chứ không chỉ một trong hai.'
+  card:
+    display: Từ tôi đến ta
+    lead: Tôi ở khổ 1 là cái tôi riêng. Ta ở khổ 4 và 6 là cái ta cộng đồng.
+    kicker: CÂU 2 · 03 · ĐỌC KỸ VĂN BẢN
+  beats:
+  - label: KHỔ 1
+    title: Tôi đưa tay tôi hứng
+    body: Cái tôi riêng tư — hứng từng giọt mùa xuân.
+  - label: KHỔ 4
+    title: Ta làm con chim hót
+    body: Cái ta rộng — hòa vào bản hòa ca.
+  - label: KHỔ 6
+    title: Mùa xuân ta xin hát
+    body: Cái ta của cả một thế hệ.
+- say: 'Kỹ thuật làm bài. Với câu hỏi nhân vật trữ tình, các em trả lời theo cấu trúc ba phần ngắn. Phần một: gọi tên nhân vật trữ tình, kèm đại từ dẫn chứng. Ví dụ: Nhân vật trữ tình là nhà thơ Thanh Hải,
+    thể hiện qua đại từ tôi ở khổ thứ nhất và ta ở các khổ thứ tư, thứ sáu. Phần hai: gọi tên đối tượng trữ tình, kèm danh sách lớp nghĩa. Ví dụ: Đối tượng trữ tình là mùa xuân thiên nhiên, mùa xuân đất
+    nước và khát vọng dâng hiến. Phần ba: viết một câu tổng kết về mối quan hệ giữa hai thứ. Ví dụ: Sự chuyển đổi từ tôi sang ta cho thấy khát vọng dâng hiến cá nhân đã hòa vào khát vọng chung của cả thế
+    hệ. Ba phần, khoảng năm mươi chữ, đủ nửa điểm. Các em hãy lưu ý một điều rất thực tế: giám khảo chấm câu nửa điểm thường đọc rất nhanh, trong khoảng năm giây. Nếu em viết năm mươi chữ mà câu đầu tiên
+    nêu rõ kết luận, giám khảo đã thấy điểm. Nếu em viết một đoạn dài có kết luận ở cuối, giám khảo có thể đã chuyển sang bài khác. Vì vậy, hãy đưa kết luận lên đầu — sau đó mới giải thích, dẫn chứng, tổng
+    kết.'
+  card:
+    display: Ba phần, năm mươi chữ
+    lead: Tên + đại từ · đối tượng + các lớp · một câu về mối quan hệ.
+    kicker: CÂU 2 · 04 · KỸ THUẬT LÀM BÀI
+  beats:
+  - label: PHẦN 1
+    title: Gọi tên + đại từ
+    body: “Thanh Hải, qua tôi và ta.”
+  - label: PHẦN 2
+    title: Đối tượng + lớp nghĩa
+    body: “Mùa xuân thiên nhiên, đất nước, khát vọng dâng hiến.”
+  - label: PHẦN 3
+    title: Câu tổng kết
+    body: “Từ tôi sang ta — cá nhân hòa vào thế hệ.”
+- say: 'Workshop: bài làm mẫu. Các em nghe một bài làm trọn vẹn. Mở: Trong bài thơ Mùa xuân nho nhỏ, nhân vật trữ tình là nhà thơ Thanh Hải — một con người đang nằm trên giường bệnh và viết về mùa xuân.
+    Thân: Chủ thể trữ tình hiện diện trực tiếp qua đại từ tôi ở khổ thứ nhất, khi thi nhân hứng từng giọt mùa xuân, và qua đại từ ta ở khổ thứ tư và thứ sáu, khi thi nhân nguyện hóa thân thành con chim,
+    cành hoa, nốt trầm. Đối tượng trữ tình mà cái tôi ấy hướng tới có ba tầng: tầng thứ nhất là mùa xuân của thiên nhiên xứ Huế, tầng thứ hai là mùa xuân của đất nước bốn ngàn năm vất vả gian lao, tầng
+    thứ ba — và cũng là tầng sâu nhất — là cuộc đời và khát vọng dâng hiến một mùa xuân nho nhỏ. Kết: Sự chuyển đổi từ tôi sang ta trong bài thơ chính là dấu hiệu cho thấy khát vọng dâng hiến của một con
+    người đã hòa vào khát vọng chung của cả một thế hệ. Các em thấy không? Bài làm mẫu này dài hơn năm mươi chữ một chút, nhưng cấu trúc ba phần rất rõ ràng. Điều quan trọng nhất là mỗi luận điểm đều có
+    dẫn chứng văn bản đi kèm. Không có dẫn chứng, câu trả lời là cảm tính. Có dẫn chứng, câu trả lời mới là văn học.'
+  card:
+    display: Bài làm mẫu, đọc chậm
+    lead: Mở — Thân (ba tầng đối tượng) — Kết. Mọi ý đều có dẫn chứng.
+    kicker: 'CÂU 2 · 05 · WORKSHOP: BÀI LÀM MẪU'
+  beats:
+  - label: MỞ
+    title: Thanh Hải — người đang bệnh
+    body: Viết về mùa xuân từ giường bệnh.
+  - label: THÂN
+    title: Tôi · ta · ba tầng đối tượng
+    body: Thiên nhiên → đất nước → cuộc đời.
+  - label: KẾT
+    title: Cá nhân hòa vào thế hệ
+    body: Tôi → ta là một thủ pháp có chủ đích.
+- say: 'Nghe nhận xét của giám khảo. Khi đọc bài làm mẫu, giám khảo sẽ chấm theo ba điểm dừng. Điểm dừng một: có nêu đúng nhân vật trữ tình không? Nếu chỉ nêu Thanh Hải mà không có đại từ, giám khảo cho
+    điểm nhưng ghi nhận thiếu dẫn chứng. Điểm dừng hai: có nêu đủ các lớp đối tượng không? Nếu nêu mùa xuân mà bỏ đất nước và khát vọng dâng hiến, giám khảo trừ một phần tư đến một phần hai điểm nhỏ. Điểm
+    dừng ba: có câu tổng kết về quan hệ giữa nhân vật và đối tượng không? Đây là phần cộng thêm mà học sinh giỏi thường có và học sinh trung bình thường thiếu. Bây giờ hãy xét một bài làm yếu, để các em
+    nhận diện. Bài làm yếu viết: Nhân vật trữ tình là mùa xuân. Giám khảo đọc câu này sẽ dừng lại hai giây, vì đây là lỗi nhầm hoàn toàn hai khái niệm. Mùa xuân là đối tượng trữ tình, không phải nhân vật
+    trữ tình. Với lỗi này, câu trả lời mất toàn bộ nửa điểm, dù bài văn phía sau có hay đến đâu. Đây là lý do vì sao câu hỏi nhỏ nhất trong đề lại có thể gây mất điểm lớn nhất: nó là câu hỏi của khái niệm,
+    và khái niệm thì không thể đúng một nửa.'
+  card:
+    display: Ba điểm dừng của giám khảo
+    lead: Đúng nhân vật · đủ các lớp đối tượng · có câu tổng kết.
+    kicker: CÂU 2 · 06 · NGHE – NHẬN XÉT
+  beats:
+  - label: DỪNG 1
+    title: Nhân vật trữ tình?
+    body: Thanh Hải — nhưng phải kèm đại từ.
+  - label: DỪNG 2
+    title: Đối tượng đủ lớp?
+    body: Thiên nhiên · đất nước · khát vọng dâng hiến.
+  - label: DỪNG 3
+    title: Câu tổng kết?
+    body: Quan hệ giữa hai thứ — phần cộng của học sinh giỏi.
+- say: 'So sánh liên văn bản. Trong Bài 2, các em gặp nhiều kiểu nhân vật trữ tình khác nhau. Ở Đồng chí của Chính Hữu, nhân vật trữ tình là người lính — không có đại từ tôi, chỉ có những câu thơ tả hai
+    người lính và một cái nhìn cộng đồng: Đồng chí. Chủ thể trữ tình ở đây đứng giữa các nhân vật, quan sát và cảm nhận. Ở Tây Tiến của Quang Dũng, chủ thể là người lính đã rời đơn vị, viết trong nỗi nhớ:
+    Nhớ về rừng núi nhớ chơi vơi. Chủ thể ở đây là người kể chuyện đồng thời là người trong cuộc. Ở Đây thôn Vĩ Dạ của Hàn Mặc Tử, chủ thể là một cái tôi mộng mị, phân thân thành hai giọng: lời mời của
+    người khác và lời đáp của chính mình. Còn Mùa xuân nho nhỏ có chủ thể rõ ràng nhất trong bốn bài: tôi và ta, nói trực tiếp, không cần suy đoán. Khi các em so sánh bốn bài thơ, các em sẽ thấy một quy
+    luật: bài nào càng gần với dâng hiến, chủ thể càng hiện rõ; bài nào càng gần với nỗi nhớ, chủ thể càng ẩn vào cảnh. Đó là cách thơ trữ tình vận động — cái tôi không phải lúc nào cũng đứng ở phía trước,
+    có khi nó nấp trong ánh sáng, trong bóng núi, trong màu mận, màu đào. Nhận ra điều ấy, các em sẽ đọc thơ chủ động hơn nhiều so với việc lí giải từng câu hỏi riêng lẻ.'
+  card:
+    display: Bốn kiểu chủ thể trong Bài 2
+    lead: Càng gần dâng hiến, chủ thể càng hiện rõ. Càng gần nỗi nhớ, chủ thể càng ẩn.
+    kicker: CÂU 2 · 07 · SO SÁNH LIÊN VĂN BẢN
+  beats:
+  - label: ĐỒNG CHÍ
+    title: Chủ thể ẩn giữa cặp lính
+    body: Không có “tôi” — chỉ có cái nhìn cộng đồng.
+  - label: TÂY TIẾN
+    title: Người đi — người nhớ
+    body: “Nhớ về rừng núi nhớ chơi vơi” — chủ thể trong cuộc.
+  - label: ĐÂY THÔN VĨ DẠ
+    title: Cái tôi phân thân
+    body: Lời mời và lời đáp trong cùng một giọng.
+  - label: MÙA XUÂN NHO NHỎ
+    title: Tôi và ta hiện rõ
+    body: Chủ thể trực tiếp nhất trong bốn bài.
+- say: 'Bẫy nâng cao và biến thể. Dạng câu hỏi này có thể xuất hiện dưới bốn hình thức. Hình thức một: Xác định chủ thể trữ tình. Hình thức hai: Ai là người nói trong bài thơ? Hình thức ba: Nhân vật trữ
+    tình đã bộc lộ tình cảm gì? — hình thức này hỏi cả nhân vật và tình cảm, nên câu trả lời phải có hai phần. Hình thức bốn: Đối tượng trữ tình của bài thơ là gì? — nhiều học sinh nhầm câu này với hình
+    thức một. Bẫy thứ nhất: nhầm nhân vật trữ tình với tác giả. Trong phần lớn trường hợp hai thứ trùng nhau, nhưng khi đề hỏi chủ thể trữ tình chứ không phải tác giả, giám khảo muốn em nêu đại từ và cách
+    xưng hô, không chỉ nêu tên người viết. Bẫy thứ hai: nhầm nhân vật trữ tình với nhân vật trong tác phẩm tự sự. Thơ trữ tình không kể chuyện, nên không có nhân vật theo nghĩa hành động. Bẫy thứ ba: chỉ
+    nêu một đại từ khi bài thơ dùng cả tôi và ta. Bẫy thứ tư: bỏ qua tầng đối tượng sâu nhất là khát vọng dâng hiến, vì tầng ấy trừu tượng và không có hình ảnh cụ thể trong bài.'
+  card:
+    display: Bốn biến thể, bốn bẫy
+    lead: Chủ thể ≠ tác giả. Không có nhân vật tự sự trong thơ. Đừng bỏ “ta”.
+    kicker: CÂU 2 · 08 · BẪY NÂNG CAO
+  beats:
+  - label: BẪY 1
+    title: Chủ thể = tác giả?
+    body: Phải có đại từ, không chỉ có tên.
+  - label: BẪY 2
+    title: Nhân vật tự sự?
+    body: Thơ trữ tình không có nhân vật hành động.
+  - label: BẪY 3
+    title: Chỉ nêu “tôi”
+    body: Bỏ sót “ta” ở khổ 4 và khổ 6.
+  - label: BẪY 4
+    title: Bỏ tầng trừu tượng
+    body: Khát vọng dâng hiến không có hình ảnh cụ thể.
+- say: 'Đề luyện tập tự viết. Ba bài tập, mỗi bài bốn phút. Bài một: Viết một đoạn năm câu trả lời câu hỏi xác định nhân vật trữ tình và đối tượng trữ tình trong một bài thơ em tự chọn trong Bài 2. Bài
+    hai: Đọc lại khổ thứ tư và khổ thứ năm của Mùa xuân nho nhỏ, tìm hai chỗ chủ thể trữ tình ẩn đi hoàn toàn, và giải thích vì sao tác giả lại chọn ẩn chủ thể ở đúng những chỗ ấy. Bài ba: Viết một câu
+    mở cho bài phân tích về sự chuyển đổi từ tôi sang ta, biết rằng câu mở phải nêu được luận điểm và phải có dẫn chứng. Ba bài tập này luyện ba thao tác: nhận diện, lí giải sự vắng mặt, và viết luận điểm.
+    Thao tác thứ hai là thao tác khó nhất, vì học sinh thường chỉ tìm cái gì có chứ không tìm cái gì không có. Nhưng trong văn học, sự vắng mặt cũng là một cách nói. Khi chủ thể ẩn đi ở hai khổ thơ giữa,
+    tác giả đang nói: đây không còn là chuyện của riêng tôi. Đó là một cách viết tinh tế, và là cách đọc mà đề thi mong đợi ở mức độ Hiểu và Vận dụng.'
+  card:
+    display: Ba bài tập, mười hai phút
+    lead: Nhận diện · lí giải sự vắng mặt · viết luận điểm.
+    kicker: CÂU 2 · 09 · ĐỀ LUYỆN TẬP
+  beats:
+  - label: BÀI 1
+    title: Năm câu, bài thơ tự chọn
+    body: Áp dụng vào một bài khác trong Bài 2.
+  - label: BÀI 2
+    title: Hai chỗ chủ thể ẩn
+    body: Vì sao tác giả chọn ẩn ở đúng đó?
+  - label: BÀI 3
+    title: Viết câu mở luận điểm
+    body: Luận điểm + dẫn chứng trong một câu.
+- say: 'Tổng kết câu hỏi số hai. Chúng ta đã học một cặp khái niệm mà phần lớn học sinh nhầm lẫn: nhân vật trữ tình và đối tượng trữ tình. Nhân vật trữ tình là người nói — trong bài thơ này là Thanh Hải,
+    hiện qua tôi và ta. Đối tượng trữ tình là điều được nói tới — ba tầng mùa xuân: thiên nhiên, đất nước, khát vọng dâng hiến. Chúng ta cũng đã học ba thứ sâu hơn câu trả lời. Thứ nhất, sự chuyển đổi từ
+    tôi sang ta là một thủ pháp có chủ đích, không phải ngẫu nhiên. Thứ hai, chủ thể trữ tình có thể ẩn đi, và sự ẩn đi ấy cũng là một cách biểu đạt. Thứ ba, trong thơ trữ tình không có nhân vật theo nghĩa
+    tự sự, chỉ có chủ thể — một điểm phân biệt quan trọng giữa thơ và truyện. Khi thi, các em chỉ cần năm mươi chữ. Nhưng năm mươi chữ ấy sẽ rất khác nhau, tùy vào việc các em có nhìn ra tôi và ta hay không.
+    Hẹn gặp các em ở câu hỏi số ba, nơi chúng ta học cách đọc một bức tranh mùa xuân bằng ba giác quan.'
+  card:
+    display: Người nói — điều được nói tới
+    lead: Tôi·ta · ba tầng đối tượng · sự ẩn đi cũng là một cách nói.
+    kicker: CÂU 2 · 10 · TỔNG KẾT CÂU HỎI
