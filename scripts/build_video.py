@@ -28,6 +28,7 @@ from dataclasses import dataclass
 from pathlib import Path
 
 import numpy as np
+from PIL import Image
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "scripts"))
@@ -40,7 +41,7 @@ SEG_DIR = OUT / "segments"
 AUDIO_DIR = OUT / "audio"
 SLIDE_DIR = OUT / "slides"
 
-FPS = 25
+FPS = int(os.environ.get("VIDEO_FPS", "20"))
 W, H = 1920, 1080
 SS = 2  # renderer supersample factor
 
@@ -228,8 +229,11 @@ def encode_segment(seg: Segment, out: Path, total_pages: int, tmp: Path, crf: in
     picture and makes a 95-minute film practical in CI.
     """
     img = render_page(seg.page, seg.page_no, total_pages)
-    still = tmp / f"p_{seg.page_no:04d}.png"
-    img.save(still, optimize=False, compress_level=1)
+    # Pre-scale once in Pillow so ffmpeg does not run a scaler per frame; the
+    # only per-frame filter left is a crop, which is what makes ultrafast fast.
+    img = img.resize((W + 19, H + 10), Image.LANCZOS)
+    still = tmp / f"p_{seg.page_no:04d}.jpeg"
+    img.save(still, format="JPEG", quality=95, subsampling=0)
 
     frames = max(1, int(round(seg.seconds * FPS)))
     fade_in = min(XFADE, frames // 6)
@@ -237,11 +241,7 @@ def encode_segment(seg: Segment, out: Path, total_pages: int, tmp: Path, crf: in
 
     # 0.4% scale drift gives long static pages a little life without animating
     # type (design system: motion signals movement, not decoration).
-    dw, dh = W + 19, H + 10
-    drift = (
-        f"scale={dw}:{dh}:flags=lanczos,"
-        f"crop={W}:{H}:(iw-ow)*t/{max(seg.seconds, 0.1):.3f}:(ih-oh)/2"
-    )
+    drift = f"crop={W}:{H}:(iw-ow)*t/{max(seg.seconds, 0.1):.3f}:(ih-oh)/2"
     fade = (
         f"fade=t=in:st=0:d={fade_in / FPS:.2f},"
         f"fade=t=out:st={max(0, seg.seconds - fade_out / FPS):.2f}:d={fade_out / FPS:.2f}"
@@ -258,7 +258,7 @@ def encode_segment(seg: Segment, out: Path, total_pages: int, tmp: Path, crf: in
         "-af", "aresample=48000,apad",
         "-map", "0:v:0", "-map", "1:a:0",
         "-c:v", "libx264", "-preset", preset, "-crf", str(crf),
-        "-tune", "stillimage", "-pix_fmt", "yuv420p",
+        "-pix_fmt", "yuv420p",
         "-g", str(FPS * 4), "-keyint_min", str(FPS * 2), "-sc_threshold", "0",
         "-c:a", "aac", "-b:a", "128k", "-ac", "1",
         "-movflags", "+faststart", str(out),
@@ -280,9 +280,15 @@ def main() -> int:
     ap.add_argument("--hold", type=float, default=6.5, help="silent hold seconds per page")
     ap.add_argument("--limit-pages", type=int, default=0, help="debug: render only N pages")
     ap.add_argument("--no-music", action="store_true")
+    ap.add_argument("--fps", type=int, default=None,
+                    help="override frames per second (default 20: identical viewing "
+                         "experience for static pages, 20%% less encode time)")
     ap.add_argument("--report", default=str(OUT / "build_report.json"))
     args = ap.parse_args()
 
+    global FPS
+    if args.fps:
+        FPS = args.fps
     for d in (SEG_DIR, OUT / "slides", OUT):
         d.mkdir(parents=True, exist_ok=True)
     for stale in SEG_DIR.glob("*"):
