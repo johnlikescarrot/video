@@ -1,0 +1,217 @@
+id: d10-cau-8-sau
+kind: question
+question_no: 8
+tier: HIỂU
+marks: 0,5 điểm
+eyebrow: ÔN SÂU · CÂU 8 · HIỂU
+footer: Ôn sâu · Câu 8 · Thanh Hải — Mùa Xuân Nho Nhỏ
+date: sâu 08
+question: 'Lí giải tình cảm, tâm trạng của nhân vật trữ tình thể hiện qua hai khổ thơ: “Ta làm con chim hót…” và “Một mùa xuân nho nhỏ…”.'
+blocks:
+- say: 'Vì sao câu hỏi này lại chọn đúng hai khổ thơ ấy? Hai khổ Ta làm con chim hót và Một mùa xuân nho nhỏ là trái tim của bài thơ. Khổ một tả mùa xuân, khổ hai tả mùa xuân của người cầm súng và người
+    ra đồng, khổ ba nói về đất nước bốn ngàn năm — cả ba khổ ấy đều hướng ra ngoài. Đến khổ bốn và khổ năm, bài thơ quay vào trong: nhà thơ nói về chính mình, về điều mình muốn làm, về cách mình muốn sống.
+    Đó là lúc bài thơ thôi miêu tả và bắt đầu bộc lộ. Và chính lúc ấy, đề hỏi em lí giải tình cảm, tâm trạng. Câu hỏi rất chính xác về mặt cấu trúc: muốn hiểu tâm trạng, phải đọc đúng hai khổ nói về tâm
+    trạng. Nếu đề hỏi ở khổ một, câu trả lời sẽ là cảm xúc trước thiên nhiên — dễ. Nếu đề hỏi ở khổ ba, câu trả lời sẽ là niềm tin vào đất nước — cũng khá dễ. Nhưng hỏi ở khổ bốn và khổ năm, câu trả lời
+    là cả một quan niệm sống — khó hơn nhiều, và cũng sâu hơn nhiều. Đó là lý do câu này thuộc mức độ Hiểu, chiếm nửa điểm, và là câu hỏi mà học sinh khá dễ nhầm sang phân tích nghệ thuật. Đề hỏi tình cảm
+    và tâm trạng, không hỏi biện pháp tu từ. Phân biệt được hai điều ấy là bước đầu tiên để trả lời đúng.'
+  card:
+    display: Hai khổ quay vào trong
+    lead: Khổ 1–3 hướng ra ngoài. Khổ 4–5 nhà thơ nói về chính mình.
+    kicker: CÂU 8 · 01 · VÌ SAO CÂU HỎI NÀY TỒN TẠI
+  beats:
+  - label: KHỔ 1–3
+    title: Hướng ngoại
+    body: Mùa xuân thiên nhiên, người cầm súng, đất nước.
+  - label: KHỔ 4–5
+    title: Hướng nội
+    body: Ta làm… · Một mùa xuân nho nhỏ…
+- say: 'Kiến thức nền về khát vọng dâng hiến trong thơ ca cách mạng Việt Nam. Đây là một chủ đề lớn, xuất hiện từ những năm kháng chiến chống Pháp và kéo dài đến sau 1975. Có ba dạng thức chính mà các em
+    cần phân biệt. Dạng thứ nhất: dâng hiến bằng hy sinh, thường gặp trong thơ thời chiến — nhà thơ sẵn sàng cho đi mạng sống. Ví dụ trong Tây Tiến, Quang Dũng viết về những người lính Áo bào thay chiếu
+    anh về đất. Dạng thứ hai: dâng hiến bằng lao động, gặp trong thơ xây dựng chủ nghĩa xã hội — nhà thơ hóa thân vào công việc. Ví dụ trong Đoàn thuyền đánh cá của Huy Cận. Dạng thứ ba: dâng hiến bằng
+    sự hiện diện khiêm nhường, và đây chính là dạng của Mùa xuân nho nhỏ. Nhà thơ không hứa hy sinh, không hứa lao động lớn; nhà thơ chỉ xin được làm một nốt trầm trong bản hòa ca. Ba dạng này cho thấy
+    khát vọng dâng hiến có nhiều cường độ: từ mãnh liệt nhất đến lặng lẽ nhất. Mùa xuân nho nhỏ chọn cường độ lặng lẽ, và chính sự lựa chọn ấy làm nên nét riêng của bài thơ. Bây giờ là một kiến thức thứ
+    hai các em cần: tâm trạng của người sắp từ giã cuộc đời. Thanh Hải viết bài thơ này khi đang bệnh nặng, vài tuần trước khi mất. Người sắp mất thường có hai tâm trạng: tiếc nuối, và bình thản. Bài thơ
+    này không có tiếc nuối. Nó có sự bình thản của một người đã sống trọn vẹn, và chỉ còn một điều muốn nói: hãy để tôi dâng nốt phần còn lại.'
+  card:
+    display: Ba dạng dâng hiến
+    lead: Hy sinh · lao động · hiện diện khiêm nhường. Bài thơ chọn dạng thứ ba.
+    kicker: CÂU 8 · 02 · KIẾN THỨC NỀN
+  beats:
+  - label: DẠNG 1
+    title: Dâng bằng hy sinh
+    body: “Áo bào thay chiếu anh về đất” — Tây Tiến.
+  - label: DẠNG 2
+    title: Dâng bằng lao động
+    body: Hóa thân vào công việc — Đoàn thuyền đánh cá.
+  - label: DẠNG 3
+    title: Dâng bằng hiện diện nhỏ
+    body: Một nốt trầm trong bản hòa ca.
+- say: 'Đọc kỹ hai khổ thơ. Khổ bốn: Ta làm con chim hót, ta làm một cành hoa, ta nhập vào hòa ca, một nốt trầm xao xuyến. Khổ năm: Một mùa xuân nho nhỏ, lặng lẽ dâng cho đời, dù là tuổi hai mươi, dù là
+    khi tóc bạc. Chúng ta chú ý bốn điểm ngôn từ. Thứ nhất, cấu trúc ta làm lặp ba lần. Đây là cấu trúc của một lời nguyện, không phải của một lời kể. Người kể sẽ nói tôi là con chim; người nguyện sẽ nói
+    ta làm con chim. Động từ làm chứa đựng ý chủ động, ý lựa chọn, ý tự nguyện. Thứ hai, ba hình ảnh được chọn: con chim, cành hoa, nốt trầm. Cả ba đều nhỏ. Con chim nhỏ hơn bầu trời; cành hoa nhỏ hơn khu
+    vườn; nốt trầm là nốt thấp nhất trong bản nhạc. Nhưng cả ba đều cần thiết: thiếu chim thì mùa xuân im lặng, thiếu hoa thì khu vườn vô sắc, thiếu nốt trầm thì bản nhạc mất chiều sâu. Thứ ba, chữ nhập
+    trong ta nhập vào hòa ca. Đây là một động từ rất hay: nhập là hòa vào, không phải đứng cạnh, không phải nổi bật. Nó nói rằng sự dâng hiến không phải là xuất hiện, mà là hòa đi. Thứ tư, hai từ chỉ mức
+    độ khiêm nhường: nho nhỏ và lặng lẽ. Nho nhỏ là nhỏ về kích thước; lặng lẽ là nhỏ về âm lượng. Hai từ ấy nói cùng một điều: tôi không muốn làm lớn, tôi chỉ muốn làm đủ. Và cuối cùng, hai cụm dù là,
+    dù là — một cấu trúc nhượng bộ, nói rằng điều này không phụ thuộc vào tuổi tác. Bốn điểm ngôn từ, một tâm trạng: khiêm nhường, tự nguyện, bền bỉ.'
+  card:
+    display: Bốn điểm ngôn từ
+    lead: “ta làm” ×3 · hình ảnh nhỏ · “nhập” · “nho nhỏ / lặng lẽ” · “dù là” ×2.
+    kicker: CÂU 8 · 03 · ĐỌC KỸ VĂN BẢN
+  beats:
+  - label: '1'
+    title: “Ta làm” — lời nguyện
+    body: Chủ động, tự nguyện, không phải kể lể.
+  - label: '2'
+    title: Ba hình ảnh nhỏ
+    body: Chim · hoa · nốt trầm — nhỏ nhưng cần thiết.
+  - label: '3'
+    title: “Nhập” — hòa đi
+    body: Không đứng cạnh, không nổi bật — hòa vào.
+  - label: '4'
+    title: “Dù là” ×2
+    body: Không phụ thuộc tuổi tác — bền bỉ.
+- say: 'Kỹ thuật làm bài. Câu hỏi lí giải tình cảm, tâm trạng có mẫu trả lời ba lớp. Lớp một: gọi tên tâm trạng bằng một cụm từ có hai tính từ đối lập hoặc bổ sung cho nhau. Với câu này, cụm ấy là khiêm
+    nhường mà mãnh liệt. Hai tính từ đối lập không phải mâu thuẫn; chúng mô tả hai mặt của cùng một tâm trạng. Lớp hai: chỉ ra biểu hiện ngôn từ. Mỗi biểu hiện phải là một từ hoặc một cấu trúc cụ thể trong
+    đúng hai khổ thơ. Lớp ba: lí giải vì sao tâm trạng ấy lại xuất hiện ở đây, trong bài thơ này, ở con người này. Lớp ba là lớp khó nhất và cũng là lớp quyết định điểm. Các em có thể lí giải bằng hai cách.
+    Cách thứ nhất: lí giải từ bên trong văn bản — vì tác giả đã đi qua ba khổ hướng ngoại, nên đến khổ bốn, ông quay về với chính mình. Cách thứ hai: lí giải từ bên ngoài văn bản — vì tác giả đang bệnh
+    nặng, nên khát vọng dâng hiến trở thành điều duy nhất còn lại. Cả hai cách đều đúng, và một bài làm hay thường kết hợp cả hai. Chú ý: đừng kể tiểu sử quá dài. Giám khảo chỉ cần một câu: bài thơ viết
+    khi tác giả đang bệnh nặng. Một câu là đủ để mở ra cả tầng nghĩa. Nhiều hơn một câu là lan man.'
+  card:
+    display: 'Ba lớp: tâm trạng – biểu hiện – lí giải'
+    lead: Khiêm nhường mà mãnh liệt. Lí giải từ trong văn bản và từ ngoài văn bản.
+    kicker: CÂU 8 · 04 · KỸ THUẬT LÀM BÀI
+  beats:
+  - label: LỚP 1
+    title: Gọi tên tâm trạng
+    body: 'Hai tính từ bổ sung: khiêm nhường / mãnh liệt.'
+  - label: LỚP 2
+    title: Biểu hiện ngôn từ
+    body: Chỉ từ và cấu trúc trong đúng hai khổ.
+  - label: LỚP 3
+    title: Lí giải
+    body: Cấu trúc bài thơ + hoàn cảnh sáng tác, mỗi thứ một câu.
+- say: 'Workshop: bài làm mẫu. Hai khổ thơ thể hiện một tâm trạng có vẻ mâu thuẫn nhưng thực ra rất thống nhất: khiêm nhường mà mãnh liệt. Sự khiêm nhường hiện ra trước hết ở những hình ảnh được chọn. Nhà
+    thơ không xin làm mặt trời, làm ngọn núi, làm dòng sông lớn; nhà thơ xin làm con chim hót, một cành hoa, một nốt trầm. Cả ba đều là những thứ nhỏ bé, và mỗi thứ đều được đặt trong một chỉnh thể lớn
+    hơn: con chim trong bầu trời, cành hoa trong khu vườn, nốt trầm trong bản hòa ca. Sự mãnh liệt nằm ở chỗ khác: ở động từ ta làm lặp lại ba lần như một lời thề, ở chữ nhập cho thấy sự tự nguyện hòa đi,
+    và ở cấu trúc dù là tuổi hai mươi, dù là khi tóc bạc — một lời hứa không giới hạn thời gian. Hai từ nho nhỏ và lặng lẽ không làm yếu đi khát vọng; chúng định hình phong cách của khát vọng ấy: không
+    ồn ào, không đòi hỏi, nhưng không bao giờ dừng. Tâm trạng này được lí giải bởi hai điều. Thứ nhất, về cấu trúc bài thơ: sau ba khổ hướng ra ngoài, nhà thơ quay vào trong, và cái quay vào ấy chính là
+    lúc con người tự hỏi mình đã làm được gì cho mùa xuân chung. Thứ hai, về hoàn cảnh: bài thơ viết khi tác giả đang bệnh nặng, nên khát vọng dâng hiến trở thành lời tổng kết của một đời người. Các em
+    thấy cấu trúc ba lớp không? Lớp một nêu tâm trạng. Lớp hai chỉ biểu hiện. Lớp ba lí giải. Đoạn văn này dài khoảng hai trăm hai mươi chữ, và đó là độ dài hợp lí cho một câu Hiểu nửa điểm nếu em muốn
+    đạt điểm tối đa. Nếu phải rút, hãy rút phần ví dụ về bầu trời và khu vườn, giữ lại phần phân tích động từ.'
+  card:
+    display: Khiêm nhường mà mãnh liệt
+    lead: 'Ba lớp: tâm trạng · biểu hiện · lí giải. Rút ví dụ trước, giữ động từ.'
+    kicker: 'CÂU 8 · 05 · WORKSHOP: BÀI LÀM MẪU'
+  beats:
+  - label: LỚP 1
+    title: Tâm trạng
+    body: Khiêm nhường mà mãnh liệt.
+  - label: LỚP 2
+    title: Biểu hiện
+    body: Hình ảnh nhỏ · “ta làm” ×3 · “nhập” · “dù là” ×2.
+  - label: LỚP 3
+    title: Lí giải
+    body: Cấu trúc bài thơ + hoàn cảnh sáng tác.
+- say: 'Nhận xét của giám khảo. Đây là câu hỏi mà học sinh hay viết cảm xúc lắm mà điểm lại thấp, vì một lí do rất đơn giản: giám khảo chấm lí giải, không chấm cảm xúc. Cụm từ em rất xúc động, em thấy bài
+    thơ thật đẹp không đem lại điểm nào. Điều đem lại điểm là ba lớp các em vừa học. Giám khảo thường chấm theo ba bước. Bước một: có gọi tên được tâm trạng không? Nếu chỉ nói tác giả yêu quê hương, giám
+    khảo ghi là chưa gọi được tâm trạng — vì yêu quê hương là tình cảm, không phải tâm trạng. Bước hai: có chỉ ra biểu hiện ngôn từ không? Nếu không, giám khảo cho một phần ba điểm. Bước ba: có lí giải
+    được vì sao không? Nếu không, giám khảo cho hai phần ba. Nghĩa là, phần lí giải chiếm tới một phần ba số điểm, và nó thường bị bỏ qua nhất. Thêm một lưu ý về cách dùng từ. Ở câu này, nếu em dùng từ
+    hi sinh, giám khảo có thể hiểu sai ý em — vì bài thơ không nói về hi sinh, mà nói về dâng hiến. Hi sinh hàm ý mất mát; dâng hiến hàm ý cho đi một cách tự nguyện và vui vẻ. Hai từ gần nhau nhưng khác
+    sắc thái. Chọn đúng từ là một phần của việc học văn. Và ở câu hỏi về tâm trạng, sắc thái từ chính là điểm.'
+  card:
+    display: Chấm lí giải, không chấm cảm xúc
+    lead: 'Ba bước: gọi tên · biểu hiện · lí giải. “Hi sinh” khác “dâng hiến”.'
+    kicker: CÂU 8 · 06 · NGHE – NHẬN XÉT
+  beats:
+  - label: BƯỚC 1
+    title: Gọi tên tâm trạng
+    body: “Yêu quê hương” là tình cảm, chưa phải tâm trạng.
+  - label: BƯỚC 2
+    title: Biểu hiện ngôn từ
+    body: Không có = mất một phần ba điểm.
+  - label: BƯỚC 3
+    title: Lí giải
+    body: Một phần ba điểm — và hay bị bỏ qua nhất.
+  - label: TỪ NGỮ
+    title: Dâng hiến ≠ hi sinh
+    body: Cho đi tự nguyện, vui vẻ — khác với mất mát.
+- say: 'So sánh liên văn bản. Khát vọng dâng hiến trong Mùa xuân nho nhỏ có thể đặt cạnh nhiều bài thơ khác. Trong Đồng chí, Chính Hữu không nói về dâng hiến; ông nói về sự gắn bó — Đồng chí, một từ vừa
+    là tên bài, vừa là câu trả lời cho mọi câu hỏi. Khát vọng ở đây là khát vọng được ở bên nhau. Trong Tây Tiến, Quang Dũng nói về dâng hiến bằng sự ra đi: Rải rác biên cương mồ viễn xứ. Khát vọng ở đây
+    là khát vọng được thuộc về một nơi chốn, kể cả khi đã mất. Trong Đây thôn Vĩ Dạ, Hàn Mặc Tử không nói về dâng hiến; ông nói về khao khát được trở về, được sống lại một lần — và đó cũng là một dạng dâng
+    hiến ngược, dâng hiến bằng ước muốn. Còn Mùa xuân nho nhỏ có dạng dâng hiến thuần khiết nhất: không ra đi, không trở về, chỉ ở lại và hòa vào. Khi các em so sánh, các em sẽ thấy rằng mỗi thế hệ có một
+    cách nói về sự cho đi. Thế hệ chống Pháp cho đi bằng máu; thế hệ xây dựng cho đi bằng mồ hôi; còn Thanh Hải, ở cuối đời, cho đi bằng một nốt trầm. Ba cách cho đi, ba cường độ, nhưng cùng một tinh thần.
+    Đó là điều làm nên sự liên tục của thơ ca cách mạng Việt Nam — và cũng là điều làm cho việc học Bài 2 trở nên có ý nghĩa: các em đang đọc một dòng chảy, không phải bốn bài rời.'
+  card:
+    display: Bốn thế hệ, bốn cách cho đi
+    lead: Chống Pháp cho bằng máu. Xây dựng cho bằng mồ hôi. Thanh Hải cho bằng một nốt trầm.
+    kicker: CÂU 8 · 07 · SO SÁNH LIÊN VĂN BẢN
+  beats:
+  - label: ĐỒNG CHÍ
+    title: Khát vọng ở bên nhau
+    body: Dâng hiến = gắn bó, không phải ra đi.
+  - label: TÂY TIẾN
+    title: Dâng bằng ra đi
+    body: “Rải rác biên cương mồ viễn xứ.”
+  - label: VĨ DẠ
+    title: Dâng bằng ước muốn
+    body: Khao khát được trở về, sống lại một lần.
+  - label: MÙA XUÂN
+    title: Dâng bằng hòa vào
+    body: Không đi, không về — ở lại và nhập vào.
+- say: 'Bẫy nâng cao và biến thể. Dạng câu hỏi này có thể thành: Phân tích quan niệm sống của tác giả thể hiện qua hai khổ thơ. — câu này rộng hơn, và câu trả lời phải đi từ tâm trạng lên quan niệm. Hoặc:
+    Vì sao tác giả chọn hình ảnh nốt trầm mà không chọn nốt cao? — câu này là một câu hỏi rất hay, kiểm tra khả năng so sánh lựa chọn nghệ thuật. Hoặc: Em có đồng ý với quan niệm sống ấy không? Vì sao?
+    — câu này đã lên mức Vận dụng, và câu trả lời phải có lập trường cá nhân. Bẫy thứ nhất: nhầm tình cảm với tâm trạng. Bẫy thứ hai: phân tích biện pháp tu từ khi đề hỏi tâm trạng. Bẫy thứ ba: kể tiểu
+    sử quá dài, biến câu trả lời thành một đoạn tiểu sử. Bẫy thứ tư: dùng từ hi sinh thay vì dâng hiến. Bẫy thứ năm, và đây là bẫy đáng chú ý nhất: viết rằng tác giả khiêm tốn vì tự ti. Đây là một cách
+    hiểu sai về mặt tâm lí. Thanh Hải không tự ti; ông là một nhà thơ có vị trí trong nền văn học, và bài thơ này là một trong những bài hay nhất của ông. Sự khiêm nhường ở đây là một lựa chọn thẩm mĩ và
+    đạo đức, không phải một mặc cảm. Phân biệt hai điều ấy là phân biệt giữa đọc văn và phán đoán con người. Giám khảo rất nhạy với lỗi này, vì nó cho thấy học sinh chưa hiểu tinh thần của cả bài thơ.'
+  card:
+    display: Khiêm nhường ≠ tự ti
+    lead: Đó là lựa chọn thẩm mĩ và đạo đức, không phải mặc cảm.
+    kicker: CÂU 8 · 08 · BẪY NÂNG CAO
+  beats:
+  - label: BẪY 1
+    title: Tình cảm / tâm trạng
+    body: Yêu quê hương là tình cảm, không phải tâm trạng.
+  - label: BẪY 2
+    title: Phân tích tu từ
+    body: Đề hỏi tâm trạng, không hỏi biện pháp.
+  - label: BẪY 3
+    title: Tiểu sử quá dài
+    body: Một câu đủ — nhiều hơn là lan man.
+  - label: BẪY 4
+    title: “Hi sinh”
+    body: Sai sắc thái — dùng “dâng hiến”.
+  - label: BẪY 5
+    title: “Khiêm tốn vì tự ti”
+    body: Hiểu sai con người tác giả.
+- say: 'Đề luyện tập tự viết. Bốn bài, mỗi bài năm phút. Bài một: Viết lại bài làm mẫu bằng lời của em, giữ nguyên ba lớp. Bài hai: Trả lời câu hỏi vì sao tác giả chọn nốt trầm mà không chọn nốt cao, trong
+    bốn câu. Bài ba: Viết một đoạn nêu quan niệm sống của tác giả, dựa trên hai khổ thơ, không quá một trăm hai mươi chữ. Bài bốn: Trả lời câu hỏi em có đồng ý với quan niệm sống ấy không, trong năm câu,
+    có một dẫn chứng từ đời sống của em. Bốn bài này đi từ tái tạo lên sáng tạo, và bài bốn chính là bước chuẩn bị cho câu mười và câu mười một của đề — hai câu Vận dụng và Viết. Đó là một đặc điểm của
+    đề thi này: mỗi câu sau dùng lại kỹ năng của câu trước. Nếu em làm tốt câu tám, câu mười và câu mười một sẽ dễ hơn nhiều. Đây cũng là lời khuyên chung cho mọi bài thi Ngữ văn: đừng học từng câu rời
+    rạc. Hãy nhìn cả đề như một đường đi, và ở mỗi bước, chuẩn bị cho bước tiếp theo. Khi em nhìn được đường đi, em không còn sợ đề dài. Em chỉ cần đi đúng bước.'
+  card:
+    display: Từ tái tạo lên sáng tạo
+    lead: Mỗi câu sau dùng lại kỹ năng của câu trước. Nhìn cả đề như một đường đi.
+    kicker: CÂU 8 · 09 · ĐỀ LUYỆN TẬP
+  beats:
+  - label: BÀI 1
+    title: Viết lại ba lớp
+    body: Giữ cấu trúc, đổi lời.
+  - label: BÀI 2
+    title: Vì sao “nốt trầm”
+    body: Bốn câu so sánh lựa chọn nghệ thuật.
+  - label: BÀI 3
+    title: Quan niệm sống
+    body: Từ tâm trạng lên quan niệm — 120 chữ.
+  - label: BÀI 4
+    title: Đồng ý không?
+    body: Năm câu, có dẫn chứng từ đời sống của em.
+- say: 'Tổng kết câu hỏi số tám. Tâm trạng của hai khổ thơ là khiêm nhường mà mãnh liệt: khiêm nhường ở hình ảnh, ở từ nho nhỏ, ở chữ lặng lẽ; mãnh liệt ở cấu trúc ta làm lặp ba lần, ở chữ nhập, ở dù là
+    tuổi hai mươi, dù là khi tóc bạc. Lí giải của tâm trạng ấy nằm ở hai nơi: ở cấu trúc bài thơ — sau ba khổ hướng ngoại, nhà thơ quay vào trong — và ở hoàn cảnh — nhà thơ viết khi đang bệnh nặng, vài
+    tuần trước khi mất. Nhưng điều các em mang theo là một phương pháp đọc tâm trạng: gọi tên bằng hai tính từ bổ sung, chỉ ra biểu hiện ngôn từ, và lí giải từ cả trong lẫn ngoài văn bản. Phương pháp ấy
+    áp dụng cho mọi câu hỏi về tình cảm trong mọi bài thơ. Và các em cũng học được một điều về cách dùng từ: dâng hiến không phải hi sinh, khiêm nhường không phải tự ti. Hai cặp từ ấy giống nhau đến mức
+    dễ nhầm, nhưng khác nhau ở đúng chỗ mà câu hỏi cần. Hẹn gặp các em ở câu hỏi số chín — câu Hiểu cuối cùng, trị giá một điểm, nơi chúng ta phải phân biệt ba khái niệm: cảm hứng, chủ đề, thông điệp.'
+  card:
+    display: Khiêm nhường mà mãnh liệt
+    lead: Gọi tên · biểu hiện · lí giải. Dâng hiến ≠ hi sinh. Khiêm nhường ≠ tự ti.
+    kicker: CÂU 8 · 10 · TỔNG KẾT CÂU HỎI
