@@ -122,7 +122,7 @@ def _page_num(scene: dict) -> str:
 def _furniture(d: ImageDraw.ImageDraw, scene: dict, dark: bool, progress: float) -> None:
     header(None, d, scene.get("header_left", "Ngữ văn 10 · HKI 2026–2027"),
            scene.get("header_right", ""), dark=dark)
-    footer(None, d, _page_num(scene), scene.get("note", ""), dark=dark,
+    footer(None, d, _page_num(scene), scene.get("footer_note", ""), dark=dark,
            progress=progress)
 
 
