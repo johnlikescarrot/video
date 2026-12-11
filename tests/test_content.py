@@ -1,5 +1,6 @@
 """Content contract tests: the exam must stay aligned with the blueprint."""
 import json
+import os
 import re
 import sys
 import tempfile
@@ -126,7 +127,12 @@ class ConcatListTests(unittest.TestCase):
             clip.write_bytes(b"x")
             lst = root / "dist" / "concat.txt"
             # simulate the CI layout: CWD is the repo root, list sits in dist/
-            write_concat_list(lst, [Path("dist/segments/seg-0000.mp4")])
+            prev_cwd = Path.cwd()
+            os.chdir(root)
+            try:
+                write_concat_list(lst, [Path("dist/segments/seg-0000.mp4")])
+            finally:
+                os.chdir(prev_cwd)
             entry = lst.read_text(encoding="utf-8").strip()
             self.assertTrue(entry.startswith("file '"), entry)
             path = entry[len("file '"):-1]
