@@ -1,8 +1,8 @@
 name: Build exam lecture video
 
-# The video is assembled from content/*.json by the Python pipeline in src/.
-# This workflow is intentionally workflow_dispatch-only while the content is
-# being authored; the final PR adds the push trigger for main.
+# Renders the timed exam video from content/*.json. Each slide carries a
+# `duration` (seconds); the build encodes one still image per slide and
+# concatenates the segments. The final PR adds the push trigger for main.
 
 on:
   workflow_dispatch:
@@ -12,17 +12,12 @@ on:
         type: number
         default: 0
       length_scale:
-        description: "Piper length scale (1.0 = normal, 1.05 = slower)"
+        description: "Piper length scale for narrated mode (1.0 = normal)"
         type: number
         default: 1.0
-      check_only:
-        description: "Only render slides and report overflow; do not build the video"
-        type: boolean
-        default: false
 
 permissions:
   contents: read
-  pull-requests: write
 
 concurrency:
   group: build-video-${{ github.ref }}
@@ -31,7 +26,7 @@ concurrency:
 jobs:
   build:
     runs-on: ubuntu-latest
-    timeout-minutes: 240
+    timeout-minutes: 300
     env:
       MAX_SLIDES: ${{ inputs.max_slides }}
       LENGTH_SCALE: ${{ inputs.length_scale }}
@@ -50,107 +45,37 @@ jobs:
           python -m pip install --no-cache-dir piper-tts playwright
           python -m playwright install --with-deps chromium
 
-      - name: Download Vietnamese voice model
-        run: |
-          mkdir -p models
-          curl -L --fail --retry 3 --retry-delay 2 \
-            -o models/vi_VN-vais1000-medium.onnx \
-            https://github.com/quangminh1212/MythLab/releases/download/piper-models/vi_VN-vais1000-medium.onnx
-          curl -L --fail --retry 3 --retry-delay 2 \
-            -o models/vi_VN-vais1000-medium.onnx.json \
-            https://github.com/quangminh1212/MythLab/releases/download/piper-models/vi_VN-vais1000-medium.onnx.json
+      - name: Install FFmpeg
+        run: sudo apt-get install -y ffmpeg
 
       - name: Smoke test Chromium renderer
         run: python scripts/smoke_render.py
 
-      - name: Smoke test Piper voice
-        run: |
-          python scripts/smoke_voice.py \
-            --model models/vi_VN-vais1000-medium.onnx \
-            --config models/vi_VN-vais1000-medium.onnx.json
-
       - name: Smoke test FFmpeg
         run: |
-          sudo apt-get install -y ffmpeg
           command -v ffmpeg
           ffmpeg -version | head -1
-          python -c "import shutil; print('python which:', shutil.which('ffmpeg'))"
-
-      - name: Measure TTS rate
-        run: |
-          mkdir -p build
-          python scripts/measure_tts.py \
-            --model models/vi_VN-vais1000-medium.onnx \
-            --config models/vi_VN-vais1000-medium.onnx.json > build/tts-rate.log 2>&1 || true
-          cat build/tts-rate.log
-
-      - name: Report measurement
-        if: always()
-        uses: actions/github-script@v7
-        with:
-          script: |
-            const fs = require('fs');
-            if (fs.existsSync('build/tts-rate.log')) {
-              await github.rest.issues.createComment({
-                owner: context.repo.owner, repo: context.repo.repo, issue_number: 5,
-                body: '### TTS rate\n```\n' + fs.readFileSync('build/tts-rate.log', 'utf8') + '\n```'
-              });
-            }
 
       - name: Validate content model
         run: |
           python -c "import sys; sys.path.insert(0, 'src'); from build import load_content; m, s, sl = load_content(); print(f'content OK: {len(sl)} slides, {len(s)} sections')"
 
-      - name: Debug render
-        run: |
-          mkdir -p build
-          python scripts/debug_render.py > build/debug.log 2>&1 || true
-          cat build/debug.log
-
-      - name: Render check
-        run: |
-          mkdir -p build
-          python scripts/render_check.py > build/render-check.log 2>&1
-
-      - name: Build video
-        if: inputs.check_only != true
+      - name: Build timed video
         env:
           MAX_SLIDES_ARG: ${{ inputs.max_slides }}
         run: |
           set -euo pipefail
           mkdir -p build
-          args=(--voice-model models/vi_VN-vais1000-medium.onnx
-                --voice-config models/vi_VN-vais1000-medium.onnx.json
-                --length-scale "$LENGTH_SCALE"
-                --no-strict)
+          args=(--mode timed)
           if [ "${MAX_SLIDES_ARG:-0}" != "0" ]; then
             args+=(--max-slides "${MAX_SLIDES_ARG}")
           fi
           python src/build.py "${args[@]}" 2>&1 | tee build/build.log
 
-      - name: Report build failure
-        if: failure()
-        uses: actions/github-script@v7
-        with:
-          script: |
-            const fs = require('fs');
-            let body = '';
-            for (const f of ['build/build.log', 'build/render-check.log', 'build/debug.log']) {
-              if (fs.existsSync(f)) body += '\n### ' + f + '\n' + fs.readFileSync(f, 'utf8').slice(0, 50000);
-            }
-            if (body) {
-              await github.rest.issues.createComment({
-                owner: context.repo.owner,
-                repo: context.repo.repo,
-                issue_number: 5,
-                body: body.slice(0, 60000),
-              });
-            }
-
       - name: Upload video package
         uses: actions/upload-artifact@v4
         with:
-          name: ngu-van-10-video
+          name: ngu-van-10-de-thi-thu
           path: dist/
           if-no-files-found: error
           compression-level: 0
