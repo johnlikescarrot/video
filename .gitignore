@@ -1,0 +1,11 @@
+# rendered media & caches
+/dist/
+/output/
+*.mp4
+*.mp3
+*.wav
+.cache/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+work/
