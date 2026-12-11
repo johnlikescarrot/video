@@ -1,0 +1,90 @@
+name: Build Ngữ văn 10 HKI exam video (long)
+
+# Builds the full 90+ minute Ngữ văn 10 cuối HKI video from content/*.json:
+# slides (PIL) -> narration (edge-tts / espeak-ng) -> ffmpeg segments -> concat.
+on:
+  workflow_dispatch:
+    inputs:
+      min_total_seconds:
+        description: "Hard floor for total video duration in seconds (default 18000 = 5 h)"
+        required: false
+        default: "18000"
+
+concurrency:
+  group: build-video
+  cancel-in-progress: false
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 300
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+          cache: pip
+
+      - name: Install system dependencies
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y --no-install-recommends ffmpeg espeak-ng
+
+      - name: Install Python dependencies
+        run: pip install -r requirements.txt
+
+      - name: Build video (deck → slides → TTS → encode → concat)
+        env:
+          MIN_TOTAL_SECONDS: ${{ github.event.inputs.min_total_seconds || '18000' }}
+        run: python scripts/build_exam_video.py --min-total "${MIN_TOTAL_SECONDS}"
+
+      - name: Verify duration ≥ 90 minutes and report
+        run: |
+          python - <<'PY'
+          import json, glob, os, subprocess, sys
+          vids = glob.glob("dist/*.mp4")
+          assert vids, "no video produced"
+          vid = vids[0]
+          r = subprocess.run(
+              ["ffprobe", "-v", "error", "-show_entries", "format=duration",
+               "-of", "csv=p=0", vid],
+              capture_output=True, text=True, check=True)
+          dur = float(r.stdout.strip())
+          stats = json.load(open("build/stats.json", encoding="utf-8"))
+          size_mb = os.path.getsize(vid) / 1e6
+          print(f"duration = {dur:.1f}s ({dur/3600:.2f} h), size = {size_mb:.1f} MB")
+          assert dur >= 5400, f"duration {dur:.0f}s is shorter than 90 minutes"
+          summary = (
+              f"## Video built\n"
+              f"- File: `{os.path.basename(vid)}`\n"
+              f"- Duration: **{int(dur//3600)}h {int((dur%3600)//60)}m {int(dur%60)}s** "
+              f"({dur/3600:.2f} h — requirement: > 90 min)\n"
+              f"- Size: {size_mb:.1f} MB\n"
+              f"- Slides: {stats['slides']}\n"
+              f"- TTS backends: {stats['tts_backends']}\n"
+          )
+          with open(os.environ["GITHUB_STEP_SUMMARY"], "a", encoding="utf-8") as f:
+              f.write(summary)
+          PY
+
+      - name: Upload video artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: de-kiem-tra-cuoi-hki-ngu-van-10-2026-2027
+          path: dist/*.mp4
+          if-no-files-found: error
+          retention-days: 30
+
+      - name: Upload build stats
+        uses: actions/upload-artifact@v4
+        with:
+          name: video-build-stats
+          path: build/stats.json
+          if-no-files-found: error
+          retention-days: 30
