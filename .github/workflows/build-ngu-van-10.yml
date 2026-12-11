@@ -20,17 +20,17 @@ on:
         default: "true"
         required: false
   push:
-    branches: [main]
+    branches: [main, "arena/b1d9f791-video"]
     paths:
-      - "video/content/**"
       - "video/pipeline/**"
-      - ".github/workflows/build-lecture-video.yml"
+      - "video/content/script/**"
+      - ".github/workflows/build-ngu-van-10.yml"
   pull_request:
     branches: [main]
     paths:
-      - "video/content/**"
       - "video/pipeline/**"
-      - ".github/workflows/build-lecture-video.yml"
+      - "video/content/script/**"
+      - ".github/workflows/build-ngu-van-10.yml"
 
 concurrency:
   group: lecture-video-${{ github.ref }}
