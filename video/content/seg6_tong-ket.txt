@@ -71,6 +71,67 @@ say: |
   Trước khi khép lại, tôi muốn gửi gắm em vài lời. Em không cần phải thông minh xuất chúng để làm bài thi này tốt; em chỉ cần chuẩn bị kĩ càng, và em đã làm điều đó khi ngồi xem đến tận những phút cuối cùng của video.
   Mỗi phút ôn tập hôm nay là một liều tự tin cho ngày thi. Bài làm hay nhất không phải bài viết hoa mỹ nhất, mà là bài viết thành thật nhất với suy nghĩ của em. Và hãy nhớ, môn Văn dạy ta rung động trước cái đẹp, hãy mang chính sự rung động ấy vào từng trang viết.
 
+=== bullets
+title: Thư viện thơ gợi ý ôn tập
+label: MỖI BÀI MỘT ĐIỂM NHỚ
+bullet: Thơ trữ tình hiện đại về quê hương: vẻ đẹp bình dị, kí ức tuổi thơ
+bullet: Thơ về thiên nhiên: hình ảnh mùa xuân, biển, sóng — cảm hứng tươi mới
+bullet: Thơ về tình cảm gia đình: hình ảnh mẹ, mái nhà, bữa cơm sum vầy
+bullet: Thơ về tuổi trẻ: khát vọng, lí tưởng, tình bạn trong sáng
+say: |
+  Trước khi vào phòng thi, hãy cùng tôi điểm qua thư viện thơ gợi ý để ôn tập, mỗi mạch đề tài một điểm nhớ. Thơ trữ tình hiện đại về quê hương, hãy nhớ vẻ đẹp bình dị và kí ức tuổi thơ.
+  Thơ về thiên nhiên, hãy nhớ hình ảnh mùa xuân, biển, sóng và cảm hứng tươi mới. Thơ về tình cảm gia đình, hãy nhớ hình ảnh mẹ, mái nhà, bữa cơm sum vầy. Thơ về tuổi trẻ, hãy nhớ khát vọng, lí tưởng và tình bạn trong sáng. Với mỗi bài thơ, em chỉ cần nhớ ba điều: tác giả, một hình ảnh tiêu biểu, và cảm xúc chủ đạo. Ba điều ấy là đủ để em liên hệ linh hoạt trong câu hỏi thứ mười.
+
+=== steps
+title: Kịch bản 90 phút theo từng mốc
+label: ĐỒNG HỒ CỦA NGƯỜI THÔNG MINH
+step: 0–5 phút: đọc lướt toàn đề, hình dung dung lượng, chọn thơ hay viết trước
+step: 5–10 phút: nháp nhanh bảy trục kiến thức và dàn ý câu 10 ra mép giấy
+step: 10–32 phút: làm 6 câu Biết + 3 câu Hiểu, theo thứ tự từ dễ đến khó
+step: 32–38 phút: làm câu 10 theo ba ý a, b, c tách bạch
+step: 38–73 phút: viết bài văn theo quy trình 35 phút
+step: 73–90 phút: soát toàn bộ, hoàn thiện trình bày, kiểm tra sót câu
+say: |
+  Hãy chi tiết hóa kịch bản chín mươi phút thành sáu mốc rõ ràng để em bám sát trong phòng thi. Năm phút đầu đọc lướt toàn đề, hình dung dung lượng, và quyết định làm phần nào trước, thường thì làm Đọc hiểu trước vì nó khách quan hơn.
+  Năm phút tiếp theo nháp nhanh bảy trục kiến thức và dàn ý câu mười ra mép giấy. Hai mươi hai phút làm sáu câu Biết và ba câu Hiểu, theo thứ tự từ dễ đến khó. Sáu phút cho câu mười, trả lời đủ ba ý a, b, c. Ba mươi lăm phút viết bài văn theo quy trình đã luyện. Và mười bảy phút cuối cùng để soát toàn bộ, hoàn thiện trình bày, kiểm tra xem còn sót câu nào không. Sáu mốc, sáu cột mốc an toàn, chín mươi phút trôi qua trong kiểm soát hoàn toàn.
+
+=== tip
+title: Ngày mai thi thì tối nay làm gì?
+label: ĐÊM TRƯỚC KỲ THI
+text: Xem lại checklist 13 câu · nháp dàn ý trong đầu, không học thuộc · chuẩn bị đồ dùng · ngủ trước 22h30. Não cần nghỉ để phục vụ trí nhớ!
+say: |
+  Và một câu hỏi rất thiết thực: tối nay, trước ngày thi, em nên làm gì. Câu trả lời ngắn gọn: đừng nhồi nhét. Hãy xem lại checklist mười ba câu hỏi một lượt, nháp dàn ý trong đầu thôi, không học thuộc lòng, vì học tủ và nhồi nhét chỉ gây mệt mỏi.
+  Chuẩn bị sẵn đồ dùng, thẻ dự phòng, và quan trọng nhất, ngủ trước mười giờ rưỡi. Não bộ cần được nghỉ ngơi để củng cố trí nhớ. Một giấc ngủ ngon đêm trước đáng giá hơn hai giờ thức khuya học vẹt. Hãy tin tôi, em đã chuẩn bị đủ rồi.
+
+=== checklist
+title: Mười câu hỏi tự kiểm tra cuối cùng
+label: TRẢ LỜI ĐƯỢC LÀ SẴN SÀNG
+item: Đề có mấy phần, thời gian bao lâu, hình thức gì?
+item: Ma trận điểm chia theo tỉ lệ nào?
+item: Bảy trục kiến thức Đọc hiểu là gì?
+item: Công thức bốn bước của câu Hiểu?
+item: Ba yêu cầu của câu 10 gồm những gì?
+item: Ba luận điểm bắt buộc của bài văn thuyết phục?
+item: Giọng điệu thuyết phục cần tránh điều gì?
+item: Ba mốc thời gian lớn của 90 phút?
+item: Nêu hai lỗi thường gặp ở phần Viết?
+item: Tối nay em sẽ ôn lại phần nào đầu tiên?
+say: |
+  Bài kiểm tra cuối cùng, dành cho chính em: mười câu hỏi tự kiểm tra. Nếu em trả lời được cả mười câu mà không cần xem lại, em đã hoàn toàn sẵn sàng cho ngày mai.
+  Một, đề có mấy phần, thời gian bao lâu, hình thức gì. Hai, ma trận điểm chia theo tỉ lệ nào. Ba, bảy trục kiến thức Đọc hiểu là gì. Bốn, công thức bốn bước của câu Hiểu. Năm, ba yêu cầu của câu mười. Sáu, ba luận điểm bắt buộc của bài văn thuyết phục. Bảy, giọng điệu thuyết phục cần tránh điều gì. Tám, ba mốc thời gian lớn của chín mươi phút. Chín, nêu hai lỗi thường gặp ở phần Viết. Và mười, tối nay em sẽ ôn lại phần nào đầu tiên. Trả lời trọn vẹn mười câu này, cánh cửa phòng thi đã mở rộng.
+
+=== steps
+title: Kế hoạch 5 ngày ôn tập cuối
+label: CHIA NHỎ ĐỂ LÀM CHỦ
+step: Ngày 1: đọc lại ma trận & đặc tả — tự tay chép bảng 13 câu hỏi ra giấy
+step: Ngày 2: ôn 7 trục kiến thức + làm lại 6 câu Biết trên bài thơ bất kì
+step: Ngày 3: luyện 3 câu Hiểu theo công thức 4 bước — viết đủ, có dẫn chứng
+step: Ngày 4: luyện câu 10 (a, b, c) + viết 1 bài văn thuyết phục hoàn chỉnh
+step: Ngày 5: rà soát checklist, nghỉ ngơi, ngủ sớm — tin vào sự chuẩn bị
+say: |
+  Cuối cùng, hãy để tôi gợi ý một kế hoạch ôn tập năm ngày cho những ngày sắp tới, áp dụng cho cả khi em còn nhiều thời gian lẫn khi chỉ còn một vài ngày. Chia nhỏ để làm chủ.
+  Ngày thứ nhất, đọc lại ma trận và bản đặc tả, tự tay chép bảng mười ba câu hỏi ra giấy, chép tay giúp trí nhớ lâu hơn. Ngày thứ hai, ôn bảy trục kiến thức và làm lại sáu câu Biết trên bất kỳ bài thơ nào em thích. Ngày thứ ba, luyện ba câu Hiểu theo công thức bốn bước, viết đủ, có dẫn chứng. Ngày thứ tư, luyện câu mười với ba ý a, b, c, và viết trọn vẹn một bài văn thuyết phục. Ngày thứ năm, rà soát checklist, nghỉ ngơi, ngủ sớm, và tin vào sự chuẩn bị của chính mình. Năm ngày, năm bước nhỏ, một kỳ thi lớn trong tầm tay.
+
 === outro
 title: Chúc các em thi tốt!
 subtitle: Ngữ văn 10 · Cuối HK I · 2026 – 2027 · 13/13 câu hỏi

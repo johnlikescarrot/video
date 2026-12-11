@@ -175,7 +175,7 @@ def layout_prose(im, d, seg, deck):
     used = sum(rich_height(d, b, sans(size, "regular"), bold_font, CONTENT_W - 30, leading) + 30 for b in body)
     space = FOOT_RULE - 44 - y
     if body and used < space and not seg.get("two_columns"):
-        y += min(150, (space - used) // 3)
+        y += min(190, int((space - used) * 0.42))
     if seg.get("two_columns") and len(body) == 2:
         colw = (CONTENT_W - 72) // 2
         for i, para in enumerate(body):
@@ -212,8 +212,10 @@ def layout_numbered(im, d, seg, deck):
         d.text((MARGIN + 26, cy), num, font=sans(25, "bold"), fill=PAPER, anchor="mm")
         tx = MARGIN + 78
         if label:
-            d.text((tx, top), label, font=sans(29, "semibold"), fill=INK)
-            draw_paragraph(d, text, (tx, top + 42), sans(27, "regular"), INK_SOFT, CONTENT_W - 110, 1.45, max_lines=2)
+            tight = row_h < 124
+            d.text((tx, top), label, font=sans(29 if not tight else 26, "semibold"), fill=INK)
+            draw_paragraph(d, text, (tx, top + (42 if not tight else 34)), sans(27 if not tight else 24, "regular"),
+                           INK_SOFT, CONTENT_W - 110, 1.42, max_lines=3 if tight else 2)
         else:
             draw_paragraph(d, text, (tx, top), sans(29, "regular"), INK_SOFT, CONTENT_W - 110, 1.45, max_lines=2)
         if i < len(items) - 1:
@@ -265,23 +267,22 @@ def layout_question(im, d, seg, deck):
     for line in wrap(d, q["prompt"], serif(size, 600), tw):
         d.text((x, y), line, font=serif(size, 600), fill=INK)
         y += int(size * 1.24)
-    if q.get("recap"):
-        y += 30
-        hairline(d, x, y, x + 140, ACCENT, 4)
-        y += 30
-        small_caps(d, "CẦN LÀM RÕ", (x, y), sans(20, "semibold"), MUTED, tracking=3)
-        y += 38
-        xx = x
-        for item in q["recap"]:
-            f = sans(25, "medium")
-            w = measure(d, item, f) + 44
-            if xx + w > W - MARGIN:
-                xx = x
-                y += 62
-            d.rounded_rectangle((xx, y, xx + w, y + 52), radius=12, fill=CARD, outline=LINE, width=2)
-            d.text((xx + 22, y + 12), item, font=f, fill=INK_SOFT)
-            xx += w + 14
-        y += 76
+    y += 26
+    hairline(d, x, y, x + 140, ACCENT, 4)
+    y += 34
+    # key ideas panel: fills the QR-ish hole and gives students a scaffold before they write
+    kp = (q.get("recap") or [])[:4]
+    panel_top = max(y, 400)
+    panel_h = 96 + len(kp) * 74
+    if kp and panel_top + panel_h < FOOT_RULE - 30:
+        d.rounded_rectangle((x, panel_top, W - MARGIN, panel_top + panel_h), radius=18, fill=PAPER_DEEP)
+        d.rectangle((x, panel_top + 26, x + 5, panel_top + 60), fill=ACCENT)
+        small_caps(d, "KHI VIẾT, CẦN CÓ", (x + 34, panel_top + 26), sans(19, "semibold"), ACCENT, tracking=3)
+        yy = panel_top + 52
+        for i, point in enumerate(kp):
+            d.text((x + 36, yy), f"{i+1}.", font=serif(34, 600), fill=ACCENT)
+            yy = draw_paragraph(d, point, (x + 84, yy + 2), sans(28, "medium"), INK, 
+                                W - MARGIN - x - 130, 1.45, max_lines=2) + 22
     return im
 
 
@@ -293,21 +294,19 @@ def layout_poem(im, d, seg, deck):
     x = MARGIN
     d.text((x, 146), poem["title"], font=serif(60, 600), fill=INK)
     d.text((x, 216), poem["byline"], font=serif(28, 400, italic=True), fill=MUTED)
-    y = 286
-    col = 0
+    y = 330
     start = x
     for i, stanza in enumerate(poem["stanzas"]):
         if i == 3:
-            col = 1
-            start = x + 860
-            y = 286
+            start = x + 880
+            y = 330
         yy = y
         for line in stanza:
             cl = seg.get("highlight")
             color = ACCENT if cl and cl in line else INK
-            d.text((start, yy), line, font=serif(36, 500), fill=color)
-            yy += 52
-        y = yy + 34
+            d.text((start, yy), line, font=serif(40, 500), fill=color)
+            yy += 58
+        y = yy + 40
     if seg.get("note"):
         ybottom = FOOT_RULE - 110
         card(im, d, (MARGIN, ybottom, W - MARGIN, FOOT_RULE - 26), fill=PAPER_DEEP, radius=16, shadow=False)
@@ -465,5 +464,6 @@ def render(seg: dict, deck: dict, out: Path) -> Path:
     im = fn(None, None, seg, deck)
     im = vignette(im, 18)
     out.parent.mkdir(parents=True, exist_ok=True)
-    im.save(out, optimize=True)
+    # fast compression: the frame is re-encoded to H.264 right after this
+    im.save(out, compress_level=1)
     return out

@@ -1,35 +1,7 @@
-# Generated media and render intermediates
-/dist/
-/build/
-/render/
-/render-output/
-/out/
-/output/
-*.mp4
-*.part
-*.wav
+dist/
 *.mp3
-*.m4a
-
-# Python and local environments
+*.mp4
+*.png
+!assets/**/*.png
 __pycache__/
-*.py[cod]
 .venv/
-venv/
-.pytest_cache/
-.ruff_cache/
-.mypy_cache/
-
-# TTS voice models (downloaded at build time)
-/models/
-
-# Local research cache and scratch
-.cache/
-*.tmp
-*.log
-
-# OS / editors
-.DS_Store
-Thumbs.db
-.vscode/
-.idea/

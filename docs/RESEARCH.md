@@ -122,7 +122,7 @@ Nội dung gồm 2 phần:
 
 | Yếu tố | Quyết định | Lý do |
 |---|---|---|
-| Nguồn câu hỏi | **Toàn bộ 11 câu** từ ma trận/đặc tả, xây thành đề hoàn chỉnh với bài thơ "Sóng" (Xuân Quỳnh) làm ngữ liệu đọc hiểu | Ma trận không nêu bài thơ cụ thể; "Sóng" là thơ trữ tình hiện đại tiêu biểu, so sánh được với "Tiếng thu" (Bài 2: Vẻ đẹp của thơ ca) |
+| Nguồn câu hỏi | **Toàn bộ 11 câu** từ ma trận/đặc tả — đã đối chiếu và thông nhất với `content/de-thi.md` trên `main`: ngữ liệu đọc hiểu = **"Mùa xuân chín" – Hàn Mặc Tử** (thuộc Bài 2 *Vẻ đẹp của thơ ca*, thơ thất ngôn, thuộc phạm vi công cộng), 10 câu Đọc hiểu + 1 câu Viết | Ma trận không nêu bài thơ cụ thể; lựa chọn này do các PR trên `main` ấn định và được release notes, README thống nhất — nhánh này tái sử dụng, không tạo đề trùng |
 | Kiểu render | **Slide PNG (PIL) + audio TTS (edge-tts vi-VN) + FFmpeg** | Giữ tinh thần HyperFrames "render xác định", nhưng bỏ headless-Chrome frame-by-frame để render được >90 phút trong ngân sách CI |
 | Chất lượng | 1920×1080@30fps, CRF 18–20, AAC 128k, font DejaVu (đủ dấu tiếng Việt), theme editorial tối + điểm nhấn vàng | "Chất lượng cao" theo nghĩa chữ sắc nét, giọng đọc tự nhiên, nội dung chuẩn |
 | Thời lượng | Nội dung ~80–90 nghìn ký tự lời bình + giãn trang + cơ chế **bảo đảm thời lượng** (nếu <target thì nới khoảng nghỉ / chậm tốc độ đọc một chút) | Vượt chắc chắn mốc 90 phút, hướng tới "dài nhất có thể" (~100+ phút) |
@@ -135,8 +135,9 @@ Nội dung gồm 2 phần:
 
 - https://github.com/nexu-io/open-design (README đầy đủ, `design-templates/hyperframes/SKILL.md`, `.github/workflows/`)
 - File đính kèm: `MA TRẬN CUỐI HKI NGỮ VĂN 10 NĂM 2026-2027.docx` (trích xuất: `docs/docx-extract.txt`)
-- Ngữ liệu "Sóng" – Xuân Quỳnh (1967, Biển Diêm Điền; in trong *Hoa dọc chiến hào*, 1968):
-  đối chiếu 4+ nguồn (luanhoan.net – Thơ toàn tập; thivien.net; vietjack.me; download.vn; studycare.edu.vn)
+- Ngữ liệu "Mùa xuân chín" – Hàn Mặc Tử (khoảng 1937–1938, phần *Hương thơm* trong tập
+  *Đau thương* / *Thơ Điên*): đối chiếu Wikipedia tiếng Việt, vanvn.net, vietjack.com,
+  tailieumoi.vn (thể thất ngôn 4 khổ × 4 câu, nhịp 4/3; Hàn Mặc Tử 1912–1940)
 - Chương trình GDPT 2018 – sách *Kết nối tri thức với cuộc sống*, Ngữ văn 10 Tập 1:
   Bài 2 "Vẻ đẹp của thơ ca" (Thu hứng, Mùa xuân chín, Tiếng thu…), Bài 3 "Nghệ thuật thuyết
   phục trong văn nghị luận" (Viết bài luận thuyết phục từ bỏ thói quen/quan niệm).
