@@ -26,6 +26,9 @@ def main(argv=None) -> int:
     ap.add_argument("--check", action="store_true", help="parse and report only")
     ap.add_argument("--silent", action="store_true", help="no network: placeholder audio")
     ap.add_argument("--limit", type=int, default=0, help="only the first N slides")
+    ap.add_argument("--slides-only", action="store_true", help="render frames, skip audio/video")
+    ap.add_argument("--forecast", action="store_true",
+                    help="synthesise a few slides and project the full duration")
     ap.add_argument("--min-minutes", type=float, default=90.0,
                     help="hard floor for the final duration")
     ap.add_argument("--out", default=os.path.join(theme.OUTPUT_DIR, "ngu-van-10-cuoi-hki-1.mp4"))
@@ -49,6 +52,30 @@ def main(argv=None) -> int:
             chars = sum(len(s.narration) for s in sec.slides)
             print(f"  - {sec.file:<28} {len(sec.slides):>3} slides "
                   f"{chars:>6} chars  {sec.title}")
+        return 1 if problems else 0
+
+    if args.forecast:
+        sample = slides[: max(3, int(os.environ.get("VIDEO_FORECAST_SLIDES", "4")))]
+        workdir = os.path.join(args.workdir, "forecast")
+        res = speech.synthesise(sample, workdir, silent=args.silent)
+        measured = sum(len(s.narration) for s in sample)
+        cps = measured / max(1e-6, res["total"])
+        total_chars = st["narration_chars"]
+        gaps = len(slides) * 1.2
+        projected = total_chars / max(0.5, cps) + gaps
+        print(f"[forecast] measured {cps:.2f} chars/s on {len(sample)} slides "
+              f"(provider: {res['provider']})")
+        print(f"[forecast] {total_chars} chars -> projected "
+              f"{projected/60:.1f} min ({projected:.0f} s)")
+        if projected < args.min_minutes * 60:
+            print(f"[forecast] ERROR: projected {projected/60:.1f} min is below the "
+                  f"{args.min_minutes} min floor", file=sys.stderr)
+            return 2
+        return 0
+
+    if args.slides_only:
+        build_mod.render_slides(slides, args.workdir)
+        print(f"[slides-only] {len(slides)} frames rendered into {args.workdir}/slides")
         return 1 if problems else 0
 
     os.makedirs(args.workdir, exist_ok=True)

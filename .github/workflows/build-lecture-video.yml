@@ -22,12 +22,14 @@ on:
   push:
     branches: [main]
     paths:
-      - "video/**"
+      - "video/content/**"
+      - "video/pipeline/**"
       - ".github/workflows/build-lecture-video.yml"
   pull_request:
     branches: [main]
     paths:
-      - "video/**"
+      - "video/content/**"
+      - "video/pipeline/**"
       - ".github/workflows/build-lecture-video.yml"
 
 concurrency:
@@ -72,7 +74,21 @@ jobs:
         run: |
           python -m pipeline.main --check | tee /tmp/content-check.txt
 
-      - name: "Smoke test: 3 slides with real narration"
+      - name: "Preview check: render all 91 frames"
+        working-directory: video
+        run: |
+          python -m pipeline.main --slides-only --workdir "$VIDEO_OUTPUT_DIR/preview-work"
+
+      - name: "Preview check: measure narration speed and project duration"
+        if: ${{ github.event.inputs.skip_smoke != 'true' }}
+        working-directory: video
+        env:
+          MIN_MINUTES: ${{ github.event.inputs.min_minutes || '90' }}
+        run: |
+          python -m pipeline.main --forecast --min-minutes "$MIN_MINUTES" \
+            --workdir "$VIDEO_OUTPUT_DIR/forecast-work" | tee /tmp/forecast.txt
+
+      - name: "Smoke test: 3 slides end to end"
         if: ${{ github.event.inputs.skip_smoke != 'true' }}
         working-directory: video
         run: |
@@ -81,6 +97,7 @@ jobs:
             --workdir "$VIDEO_OUTPUT_DIR/smoke-work" | tee /tmp/smoke.txt
 
       - name: Build the film
+        if: ${{ github.event_name != 'pull_request' }}
         working-directory: video
         env:
           MIN_MINUTES: ${{ github.event.inputs.min_minutes || '90' }}
@@ -89,6 +106,7 @@ jobs:
           python -m pipeline.main --min-minutes "$MIN_MINUTES" 2>&1 | tee /tmp/build.log
 
       - name: Verify duration and coverage
+        if: ${{ github.event_name != 'pull_request' }}
         working-directory: video
         run: |
           python - <<'PY'
@@ -115,6 +133,7 @@ jobs:
           PY
 
       - name: Upload film artifact
+        if: ${{ github.event_name != 'pull_request' }}
         uses: actions/upload-artifact@v4
         with:
           name: ngu-van-10-lecture-film
