@@ -24,8 +24,9 @@ REEL_MODULES = [
     ("r14_writing1", "writing1", "Viết · Mở đề, thuyết phục", 14),
     ("r15_writing2", "writing2", "Viết · Dàn ý bài mẫu", 15),
     ("r16_writing3", "writing3", "Viết · Bài mẫu & lỗi thường gặp", 16),
-    ("r17_synthesis", "synthesis", "Tổng hợp · Kĩ năng & chiến lược", 17),
-    ("r18_closing", "closing", "Kết · Tự rà soát & lời nhắn", 18),
+    ("r18_deep", "deep", "Đọc sâu · Năm khổ thơ", 18),
+    ("r17_synthesis", "synthesis", "Tổng hợp · Kĩ năng & chiến lược", 20),
+    ("r19_closing", "closing", "Kết · Tự rà soát & lời nhắn", 21),
 ]
 
 REELS = []

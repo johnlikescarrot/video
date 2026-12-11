@@ -240,8 +240,8 @@ def render_divider(scene: dict, cache: dict) -> Image.Image:
     draw_plain(d, scene.get("title", ""), (s(92, 232)), "display", 88, s(1000), CHALK,
                line_h=s(104), weight=900)
     if scene.get("lead"):
-        draw_plain(d, scene["lead"], (s(96, 470)), "sans_light", 31, s(980),
-                   (*CHALK, 205), line_h=s(48))
+        draw_rich(d, parse_rich(scene["lead"]), (s(96, 470)), "sans_light", 31, s(980),
+                  (*CHALK, 205), line_h=s(48))
 
     items = scene.get("items", [])
     x = s(1180)
@@ -285,6 +285,10 @@ def render_poem(scene: dict, cache: dict) -> Image.Image:
     size = scene.get("size", 32)
     line_gap = s(scene.get("line_gap", size * 1.62))
     stanza_gap = s(scene.get("stanza_gap", 38))
+    if scene.get("center") and n == 1:
+        # single-stanza plates read better optically centred in the body area
+        block_h = len(stanzas[0]) * line_gap
+        y0 = s(342) + max(0, (s(880) - s(342) - block_h) / 2)
     for ci in range(cols):
         block = stanzas[ci * per:(ci + 1) * per]
         y = y0

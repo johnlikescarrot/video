@@ -3,9 +3,9 @@ from __future__ import annotations
 
 from .common import Reel, compare, divider, explain, hero, question, quote, S, steps, table
 
-REEL = Reel("synthesis", "Tổng hợp · Kĩ năng", 17, [
+REEL = Reel("synthesis", "Tổng hợp · Kĩ năng", 20, [
     divider(
-        "17", "Tổng hợp kĩ năng",
+        "20", "Tổng hợp kĩ năng",
         "Đến đây em đã đi hết 11 câu. Chặng này gom lại thành một bản đồ: câu nào cần gì, dùng thuật ngữ nào, "
         "và những cái bẫy nào đang chờ trong phòng thi.",
         ["Bản đồ 11 câu", "Bảng thuật ngữ", "Chiến lược phòng thi", "Bảy cái bẫy"],
