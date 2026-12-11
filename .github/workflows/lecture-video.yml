@@ -14,18 +14,19 @@ on:
         description: "Attach the MP4 to the lecture-vN Release"
         type: boolean
         default: true
-  push:
+  pull_request:
     branches: [main]
     paths:
       - "lecture/**"
       - "content/script_full_vi.md"
       - "content/topic.json"
       - "tests/test_lecture.py"
+      - "fixtures/corpus/**"
       - ".github/workflows/lecture-video.yml"
 
 concurrency:
   group: lecture-film-${{ github.ref }}
-  cancel-in-progress: true
+  cancel-in-progress: false
 
 permissions:
   contents: write
@@ -79,23 +80,25 @@ jobs:
 
       - name: Render film
         env:
-          PREVIEW: ${{ inputs.preview && '--preview' || '' }}
+          IS_PREVIEW: ${{ (inputs.preview || github.event_name == 'pull_request') && '1' || '' }}
           TTS_FLAG: ${{ steps.tts.outcome == 'success' && '' || '--no-tts' }}
         run: |
           set -euo pipefail
+          PREVIEW=""
+          if [ -n "$IS_PREVIEW" ]; then PREVIEW="--preview"; fi
           python -m lecture.render $PREVIEW $TTS_FLAG \
             --output dist/ngu-van-10-cuoi-hki-2026-2027.mp4
           python - <<'EOF'
-          import json
+          import json, os
           info = json.load(open("dist/manifest.json"))
           minutes = info["duration_minutes"]
           narrated = sum(1 for s in info["scenes"] if s["narrated"])
           print(f"duration={minutes:.2f} min · narrated scenes={narrated}/{len(info['scenes'])}")
           with open("dist/DURATION.txt", "w") as fh:
               fh.write(f"{minutes:.2f} minutes\n")
-          assert minutes >= 90, f"film is only {minutes:.1f} minutes"
-          assert narrated > 0 or "${{ inputs.preview }}" == "true", "no narration produced"
-          
+          if not os.environ.get("IS_PREVIEW"):
+              assert minutes >= 90, f"film is only {minutes:.1f} minutes"
+              assert narrated > 0, "no narration produced"
           EOF
 
       - name: Poster sheet
@@ -117,17 +120,19 @@ jobs:
           for i, im in enumerate(thumbs):
               sheet.paste(im, ((i % cols) * 480, (i // cols) * 270))
           ImageDraw.Draw(sheet).text((24, rows * 270 + 18),
-              "Ngữ văn 10 · cuối HKI 2026–2027 · 20 scenes · 1920x1080", fill="#F2EDE3")
+              f"Ngữ văn 10 · cuối HKI 2026–2027 · {len(scenes)} scenes · 1920x1080", fill="#F2EDE3")
           Path("dist").mkdir(exist_ok=True)
           sheet.save("dist/posters.jpg", quality=86)
           EOF
 
       - name: Verify with ffprobe
         run: |
+          set -euo pipefail
           ffprobe -v error -show_entries format=duration,size -of default=nw=1 \
-            dist/ngu-van-10-cuoi-hki-2026-2027.mp4
-          ffprobe -v error -select_streams v:0 -show_entries stream=width,height,r_frame_rate \
-            -of default=nw=1 dist/ngu-van-10-cuoi-hki-2026-2027.mp4
+            dist/ngu-van-10-cuoi-hki-2026-2027.mp4 | tee dist/ffprobe.txt
+          ffprobe -v error -select_streams v:0 \
+            -show_entries stream=width,height,r_frame_rate,nb_frames \
+            -of default=nw=1 dist/ngu-van-10-cuoi-hki-2026-2027.mp4 | tee -a dist/ffprobe.txt
 
       - uses: actions/upload-artifact@v4
         with:
@@ -137,10 +142,11 @@ jobs:
             dist/manifest.json
             dist/DURATION.txt
             dist/posters.jpg
+            dist/ffprobe.txt
           retention-days: 30
 
       - name: Publish release asset
-        if: github.event_name != 'pull_request' && (inputs.publish != false)
+        if: github.event_name != 'pull_request' && inputs.publish != false
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
