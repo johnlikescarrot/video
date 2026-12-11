@@ -77,3 +77,27 @@ Bên cạnh các pipeline ở trên, repo còn một bộ dựng riêng (nhánh 
 - **Nội dung**: `content/part1_intro.json` · `content/part2_reading.json` · `content/part3_writing.json` — ma trận + bản đặc tả từ DOCX, Câu 1–10 Đọc hiểu (đề bài → hướng dẫn → đáp án mẫu → lưu ý mỗi câu), Câu 11 Viết kèm dàn ý và bài văn mẫu, bảng tổng kết 11 câu.
 - **Pipeline**: `scripts/build_deck.py` → 71 slide specs → `scripts/render_exam_slides.py` (PNG 1920×1080, Be Vietnam Pro) → `scripts/tts_exam_slides.py` (edge-tts `vi-VN-NamMinhNeural` → espeak-ng → silence) → `scripts/build_exam_video.py` (sàn `MIN_TOTAL_SECONDS`, encode 5 fps CRF 21, concat, assert ≥ 5400 s).
 - **Dựng trên Actions**: `gh workflow run build-ngu-van-10-hki-video.yml --ref main -f min_total_seconds=18000`, artifact `de-kiem-tra-cuoi-hki-ngu-van-10-2026-2027` (MP4 + `stats.json`, giữ 30 ngày).
+
+## Pipeline timed: đề thi thử 99 phút (`src/` + `build-video.yml`)
+
+Bổ sung bởi nhánh `arena/18bf5ec0-video`: một pipeline dựng video **mô phỏng đúng
+thời lượng làm bài** (chế độ *timed*) cho đề luyện tập theo ma trận — 6 câu đọc
+hiểu (3,0 điểm) trên một bài thơ trữ tình biên soạn và 1 bài văn nghị luận
+4,0 điểm, tổng cộng **99,2 phút** (90 phút làm bài + phần hướng dẫn, chia đề
+và rà soát).
+
+- **Nội dung**: `content/00-timed-front.json` … `content/03-timed-review.json`
+  → 14 slide, mỗi slide mang trường `duration` (giây).
+- **Pipeline**: `src/build.py` → PNG 1920×1080 bằng Playwright/Chromium
+  (`src/render.py`, layout trong `src/layouts.py`, thiết kế trong `src/styles.css`)
+  → một segment FFmpeg cho mỗi slide (`src/assemble.py`: libx264 CRF 18, 24 fps,
+  AAC 160 kb/s, thanh tiến độ `drawbox`) → ghép + `manifest.json` /
+  `chapters.ffmetadata`.
+- **Cổng kiểm thử**: `scripts/render_check.py` render toàn bộ slide với
+  `strict=True` (tràn box làm CI đỏ); `scripts/validate_content.py` kiểm tra
+  tổng thời lượng và cảnh báo nếu dưới 90 phút.
+- **Chạy**: workflow **Build exam lecture video** (`.github/workflows/build-video.yml`),
+  nhánh làm việc, với `max_slides=0` để dựng toàn bộ; artifact
+  `ngu-van-10-de-thi-thu`.
+- Chế độ `narrated` (Piper TTS, `--mode narrated`) vẫn khả dụng cho các video
+  có lời đọc; chế độ `timed` là chế độ dùng cho video đề thi này.

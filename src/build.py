@@ -70,7 +70,14 @@ def load_content() -> tuple[dict[str, Any], list[dict[str, Any]], list[dict[str,
         if path.name == "meta.json":
             continue
         data = json.loads(path.read_text(encoding="utf-8"))
-        for raw_section in data.get("sections", []):
+        raw_sections = data.get("sections") if isinstance(data, dict) else None
+        if not raw_sections:
+            LOG.debug("Skipping %s: no sections array", path.name)
+            continue
+        for raw_section in raw_sections:
+            if not raw_section.get("slides"):
+                LOG.debug("Skipping empty section in %s", path.name)
+                continue
             section = dict(raw_section)
             section.setdefault("id", path.stem)
             section.setdefault("label", section["id"])
@@ -271,7 +278,7 @@ def assemble(
 
 def parse_args(argv: Sequence[str] | None = None) -> argparse.Namespace:
     parser = argparse.ArgumentParser(description="Build the Ngữ văn 10 lecture video")
-    parser.add_argument("--voice-model", required=True, help="Path to the Piper .onnx model")
+    parser.add_argument("--voice-model", default=None, help="Path to the Piper .onnx model (narrated mode)")
     parser.add_argument("--voice-config", help="Path to the Piper .onnx.json config")
     parser.add_argument("--length-scale", type=float, default=1.0, help="Piper length scale (>1 slower)")
     parser.add_argument("--max-slides", type=int, default=0, help="Render only the first N slides (0 = all)")
@@ -322,6 +329,8 @@ def main(argv: Sequence[str] | None = None) -> int:
         return 0
 
     if not args.skip_audio:
+        if not args.voice_model:
+            raise SystemExit("--voice-model is required in narrated mode")
         from piper import PiperVoice
 
         model = Path(args.voice_model)

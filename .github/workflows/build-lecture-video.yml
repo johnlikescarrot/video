@@ -13,6 +13,10 @@ on:
         description: "Frame rate"
         default: "25"
         required: false
+      reuse_segments_run_id:
+        description: "Optional: run id whose segment artifacts to reuse (skips rendering)"
+        default: ""
+        required: false
   push:
     branches: [main]
     paths:
@@ -62,6 +66,7 @@ jobs:
   build-segment:
     name: Build segment ${{ matrix.seg }}
     needs: plan
+    if: ${{ github.event.inputs.reuse_segments_run_id == '' }}
     runs-on: ubuntu-24.04
     timeout-minutes: 300
     strategy:
@@ -114,6 +119,7 @@ jobs:
   assemble:
     name: Assemble full video (> 90 min gate)
     needs: build-segment
+    if: ${{ always() && (needs.build-segment.result == 'success' || needs.build-segment.result == 'skipped') }}
     runs-on: ubuntu-24.04
     timeout-minutes: 90
     steps:
@@ -129,13 +135,31 @@ jobs:
           pattern: seg-*
           merge-multiple: true
           path: dist
+          run-id: ${{ github.event.inputs.reuse_segments_run_id || github.run_id }}
+          repository: ${{ github.repository }}
+          github-token: ${{ github.token }}
       - name: Concat segments & verify duration
         run: |
+          set +e
           ls -la dist/
           python3 video/assemble.py \
             --parts dist/seg1.mp4 dist/seg2.mp4 dist/seg3.mp4 dist/seg4.mp4 dist/seg5.mp4 dist/seg6.mp4 \
             --out dist/ngu-van-10-hki-2026-2027-full.mp4 \
             --min-minutes 90
+          code=$?
+          python3 - << 'PY'
+          import json
+          try:
+              r = json.load(open("dist/build-report.json"))
+          except Exception as e:
+              print(f"::error title=assemble::no build-report.json: {e}")
+              raise SystemExit(0)
+          for s in r["segments"]:
+              print(f"::notice title=duration::{s['file']} = {s['minutes']:.2f} min, {s['size_mb']:.0f} MB")
+          level = "error" if not r["pass"] else "notice"
+          print(f"::{level} title=TOTAL::total {r['total_minutes']:.2f} min ({r['size_mb']:.0f} MB) — need > 90 min")
+          PY
+          exit $code
       - name: Summary
         run: |
           python3 - << 'PY'

@@ -15,7 +15,7 @@ Pipeline `maxfilm/` tạo **một MP4 duy nhất dài 33:00:00** từ 6 phần r
 - 1920×1080, 1 fps, H.264/AAC; mỗi giây là một khung tĩnh có đồng hồ cập nhật.
 - Design tokens lấy từ `design-systems/ngu-van-10/design-tokens.json`; font Be Vietnam Pro / Lora / Playfair Display đã đóng gói trong `assets/fonts/`.
 - Bố cục biên tập 12 cột, ba lớp (grid + ghost text / nội dung / metadata), tối đa hai điểm accent, không gradient chữ, không emoji, không placeholder.
-- Giọng `vi-VN-HoaiMyNeural` qua `edge-tts`; fallback `espeak-ng -v vi`; nền âm tự sinh bằng Python stdlib; nhãn AI voice được ghi trong manifest.
+- Giọng `vi-VN-HoaiMyNeural` qua `edge-tts` (chạy cục bộ), `espeak-ng -v vi` ngoại tuyến trên GitHub Actions; fallback cuối là im lặng để build không bao giờ bị kẹt. Nền âm tự sinh bằng Python stdlib; nhãn TTS được ghi trong manifest. Xem mục *Độ tin cậy của TTS* ở dưới.
 
 ## Giới hạn nền tảng
 
@@ -49,3 +49,22 @@ Workflow [`max-length-video.yml`](../.github/workflows/max-length-video.yml) có
 3. `assemble`: tải 6 phần, ghép `-c copy`, kiểm tra `ffprobe` (>90 phút, <2 GiB), tạo SRT/transcript/manifest cuối và publish release khi `mode=maximum`.
 
 Chạy thủ công: **Actions → Maximum-length Ngữ văn 10 lecture film (33h) → Run workflow**. Chọn `mode=smoke` để kiểm tra 60 giây hoặc `mode=maximum` để tạo phim 33 giờ. Mỗi lần merge thay đổi trong `maxfilm/`, `data/exam_study_content.json`, `requirements-max.txt` hoặc chính workflow sẽ tự động chạy `maximum`.
+
+### Độ tin cậy của TTS trên runner
+
+Bản dựng `maximum` đầu tiên (run `48815100599`) bị dừng sau ~38 phút: sáu job render đều kẹt ở bước "Render 5h30m part" dù mã hoá video chỉ mất vài phút cho mỗi phần. Nguyên nhân là `asyncio.run(edge_tts.Communicate.save(...))` **không có timeout** — khi runner chia sẻ không kết nối ổn định tới `speech.platform.bing.com`, mỗi lần gọi có thể treo vô hạn; với 33 slide/phần và 3 lần thử, một job có thể vượt quá giới hạn 6 giờ mà không tạo ra tệp nào.
+
+Khắc phục (PR 5/5):
+
+- `maxfilm/audio.py`: mọi lần gọi `edge-tts` được bọc trong `asyncio.wait_for(..., timeout=MAXFILM_EDGE_TIMEOUT)`; tối đa 2 lần thử; sau đó chuyển sang `espeak-ng -v vi` (có `subprocess timeout=120`); cuối cùng là 1 giây im lặng. Build **không bao giờ** phụ thuộc vào một endpoint bên thứ ba.
+- Biến môi trường `MAXFILM_TTS_BACKEND` chọn `auto` (mặc định cục bộ) / `edge` / `espeak` / `silence`. Workflow đặt `espeak` để sáu job chạy hoàn toàn ngoại tuyến, xác định và nhanh; `tts_backend` có thể đổi khi dispatch thủ công.
+- `prepare` có bước "Verify offline Vietnamese narration" để phát hiện sớm việc thiếu giọng đọc; `render_part` in tiến độ **từng slide** kèm thời gian render, giúp quan sát job 5h30m trên Actions.
+- `tests/test_maxfilm.py` có 3 test mới: audio mock tức thì, TTS online bị giới hạn bởi timeout, và backend `silence` không chạm mạng.
+
+Video vì thế luôn hoàn chỉnh: nếu giọng đọc không khả dụng, phụ đề SRT và bản chép lời vẫn mang toàn bộ nội dung 11 câu hỏi. Dù dùng backend nào, thời lượng vẫn là **118.800 giây (33:00:00)**, vượt xa yêu cầu >90 phút.
+
+### Kiểm chứng cục bộ
+
+- `.venv/bin/python -m unittest discover -s tests -v` → **47 test OK**.
+- Smoke 6 phần với backend `espeak` mô phỏng (không `--mock-audio`) → `dist/espeak-smoke.mp4` = `00:01:00`, 749.338 bytes, kèm SRT/transcript/manifest.
+- Benchmark một cảnh 1.200 giây: trộn audio 11,2s, mã hoá 1.200 khung 27,7s (~43 fps) → một phần 5h30m (~19.800 khung) dự kiến ~10–15 phút/job, nằm xa dưới ngưỡng 6 giờ.

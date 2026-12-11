@@ -1,6 +1,7 @@
 from __future__ import annotations
 import asyncio
 import math
+import os
 import struct
 import subprocess
 import wave
@@ -9,6 +10,22 @@ from .util import find_ffmpeg, run
 
 VOICE = "vi-VN-HoaiMyNeural"
 RATE = "-8%"
+
+# The online neural voice can stall indefinitely on shared GitHub runners. Every
+# network synthesis is therefore bounded by a hard timeout, and an offline
+# Vietnamese voice (espeak-ng, installed by the workflow) is always available as
+# a deterministic fallback. Silence is the last resort: a full build must never
+# hang on a third-party speech endpoint.
+def _env_timeout() -> float:
+    try:
+        return max(1.0, float(os.environ.get("MAXFILM_EDGE_TIMEOUT", "60")))
+    except ValueError:
+        return 60.0
+
+
+EDGE_TIMEOUT = _env_timeout()
+TTS_BACKEND = os.environ.get("MAXFILM_TTS_BACKEND", "auto").strip().lower()
+_BACKENDS = ("auto", "edge", "espeak", "silence")
 
 
 def _write_silence(path: Path, seconds: float = 1.0) -> None:
@@ -24,38 +41,60 @@ def _espeak(text: str, path: Path) -> bool:
     text_file = path.with_suffix(".txt")
     text_file.write_text(text, encoding="utf-8")
     try:
-        run([exe, "-v", "vi", "-s", "135", "-f", str(text_file), "-w", str(path)])
+        run([exe, "-v", "vi", "-s", "135", "-f", str(text_file), "-w", str(path)], timeout=120)
         return path.exists() and path.stat().st_size > 1000
-    except Exception:
+    except Exception as exc:
+        print(f"[audio] espeak-ng failed: {exc}", flush=True)
         return False
 
 
+async def _edge_save(text: str, voice: str, rate: str, mp3: Path, timeout: float) -> None:
+    import edge_tts
+    communicate = edge_tts.Communicate(text, voice, rate=rate)
+    # wait_for guarantees a stalled websocket cannot hold a 6-hour render job.
+    await asyncio.wait_for(communicate.save(str(mp3)), timeout=timeout)
+
+
 def synthesize(text: str, out_path: Path, *, mock: bool = False, voice: str = VOICE, rate: str = RATE) -> str:
-    """Return the narration file actually produced (mp3/wav)."""
+    """Return the narration file actually produced (mp3/wav).
+
+    Backend selection via MAXFILM_TTS_BACKEND:
+      auto    -> bounded edge-tts, then espeak-ng, then silence (local default)
+      edge    -> bounded edge-tts, then espeak-ng, then silence
+      espeak  -> offline espeak-ng only, then silence (used by GitHub Actions)
+      silence -> 1s of silence (validation / emergency)
+    """
     out_path.parent.mkdir(parents=True, exist_ok=True)
     if mock or not text.strip():
         wav = out_path.with_suffix(".wav")
         _write_silence(wav, 1.0)
         return str(wav)
-    mp3 = out_path.with_suffix(".mp3")
 
-    async def edge() -> None:
-        import edge_tts
-        communicate = edge_tts.Communicate(text, voice, rate=rate)
-        await communicate.save(str(mp3))
+    backend = TTS_BACKEND if TTS_BACKEND in _BACKENDS else "auto"
 
-    for attempt in range(3):
-        try:
-            asyncio.run(edge())
-            if mp3.exists() and mp3.stat().st_size > 1000:
-                return str(mp3)
-        except Exception as exc:
-            print(f"[audio] edge-tts attempt {attempt + 1} failed: {exc}", flush=True)
-    wav = out_path.with_suffix(".wav")
-    if _espeak(text, wav):
-        print("[audio] using espeak-ng Vietnamese fallback", flush=True)
-        return str(wav)
+    if backend in ("auto", "edge"):
+        mp3 = out_path.with_suffix(".mp3")
+        attempts = 2 if backend == "auto" else 1
+        for attempt in range(attempts):
+            try:
+                asyncio.run(_edge_save(text, voice, rate, mp3, EDGE_TIMEOUT))
+                if mp3.exists() and mp3.stat().st_size > 1000:
+                    return str(mp3)
+            except Exception as exc:
+                print(
+                    f"[audio] edge-tts attempt {attempt + 1} failed or exceeded "
+                    f"{EDGE_TIMEOUT:g}s: {exc}",
+                    flush=True,
+                )
+
+    if backend != "silence":
+        wav = out_path.with_suffix(".wav")
+        if _espeak(text, wav):
+            print("[audio] using offline espeak-ng Vietnamese voice", flush=True)
+            return str(wav)
+
     print("[audio] WARNING: no TTS backend; using silence", flush=True)
+    wav = out_path.with_suffix(".wav")
     _write_silence(wav, 1.0)
     return str(wav)
 

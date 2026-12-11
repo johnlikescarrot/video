@@ -18,8 +18,8 @@ def find_ffmpeg() -> str:
         raise RuntimeError("Không tìm thấy FFmpeg. Cài ffmpeg hoặc imageio-ffmpeg.") from exc
 
 
-def run(cmd: list[str], *, capture: bool = False) -> subprocess.CompletedProcess:
-    return subprocess.run(cmd, check=True, text=True, capture_output=capture)
+def run(cmd: list[str], *, capture: bool = False, timeout: float | None = None) -> subprocess.CompletedProcess:
+    return subprocess.run(cmd, check=True, text=True, capture_output=capture, timeout=timeout)
 
 
 def probe_duration(path: Path, ffmpeg: str | None = None) -> float:

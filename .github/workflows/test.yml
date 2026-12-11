@@ -35,7 +35,19 @@ jobs:
         run: python -m compileall -q renderer tests
 
       - name: Script validation (every SCENE block renders)
-        run: python -m renderer.merge_scripts
+        run: |
+          set -x
+          python -V
+          git rev-parse --short HEAD
+          python -c "import renderer, sys; print('renderer from', renderer.__file__)"
+          out=$(python -m renderer.merge_scripts 2>&1); rc=$?
+          echo "::group::merge_scripts output"; echo "$out"; echo "::endgroup::"
+          echo "MERGE_RC=$rc"
+          if [ $rc -ne 0 ]; then
+            msg=$(echo "$out" | tail -8 | tr '\n' ' ' | tr '%' ' ')
+            echo "::error title=merge_scripts failed::rc=$rc :: $msg"
+          fi
+          exit $rc
 
       - name: Pre-flight duration estimate
         run: python -m renderer estimate | tee estimate.json
