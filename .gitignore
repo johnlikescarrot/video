@@ -1,0 +1,17 @@
+# build artefacts
+build/
+dist/
+out/
+*.mp4
+*.mkv
+*.webm
+*.ass
+*.vtt
+*.srt
+# python
+__pycache__/
+*.py[cod]
+.venv/
+# local tooling
+.DS_Store
+node_modules/
