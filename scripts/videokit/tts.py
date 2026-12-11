@@ -100,13 +100,12 @@ async def synth_all(jobs: list[tuple[str, str]], cache_dir: str) -> list[str]:
         else:
             failed.append((text, out))
 
-    done = 0
     for i in range(0, len(pending), 24):
         batch = pending[i:i + 24]
         await asyncio.gather(*(run(t, o) for t, o in batch))
-        done = min(i + 24, len(pending))
-        print(f"  {done}/{len(pending)} attempted · {len(failed)} failed · "
-              f"{time.time() - t0:.0f}s", flush=True)
+        ok = sum(1 for _, o in pending[:i + 24] if os.path.exists(o))
+        print(f"STATUS ok={ok}/{len(pending)} failed={len(failed)} "
+              f"elapsed={time.time() - t0:.0f}s", flush=True)
 
     # slow, sequential rescue rounds for whatever is left
     stalled = [j for j in failed]

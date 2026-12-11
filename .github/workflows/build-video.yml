@@ -18,6 +18,14 @@ on:
         description: 'Attach the MP4 to a GitHub Release'
         type: boolean
         default: true
+      narration_run_id:
+        description: 'Reuse the narration artifact from this run id (empty = synthesise here)'
+        required: false
+        default: ''
+      skip_audio:
+        description: 'Skip the TTS step entirely (requires a narration artifact)'
+        type: boolean
+        default: false
 
 permissions:
   contents: write
@@ -39,6 +47,7 @@ jobs:
       VIDEO_PRESET: veryfast
       VIDEO_CRF: '21'
       LIMIT_SLIDES: ${{ github.event.inputs.limit_slides || '0' }}
+      NARRATION_RUN_ID: ${{ github.event.inputs.narration_run_id || '' }}
     steps:
       - uses: actions/checkout@v4
 
@@ -73,11 +82,22 @@ jobs:
           restore-keys: |
             narration-
 
+      - name: Fetch narration artifact (if requested)
+        if: github.event.inputs.narration_run_id != ''
+        uses: actions/download-artifact@v4
+        with:
+          name: narration-audio
+          path: work/audio
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          run-id: ${{ github.event.inputs.narration_run_id }}
+
       - name: Synthesise Vietnamese narration
+        if: github.event.inputs.skip_audio != 'true'
         timeout-minutes: 120
         run: python scripts/build.py --stage audio
 
       - name: Save narration cache
+        if: github.event.inputs.skip_audio != 'true'
         uses: actions/cache/save@v4
         with:
           path: |
