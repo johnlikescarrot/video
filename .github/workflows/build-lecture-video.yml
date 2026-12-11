@@ -13,6 +13,10 @@ on:
         description: "Frame rate"
         default: "25"
         required: false
+      reuse_segments_run_id:
+        description: "Optional: run id whose segment artifacts to reuse (skips rendering)"
+        default: ""
+        required: false
   push:
     branches: [main]
     paths:
@@ -62,6 +66,7 @@ jobs:
   build-segment:
     name: Build segment ${{ matrix.seg }}
     needs: plan
+    if: ${{ github.event.inputs.reuse_segments_run_id == '' }}
     runs-on: ubuntu-24.04
     timeout-minutes: 300
     strategy:
@@ -114,6 +119,7 @@ jobs:
   assemble:
     name: Assemble full video (> 90 min gate)
     needs: build-segment
+    if: ${{ always() && (needs.build-segment.result == 'success' || needs.build-segment.result == 'skipped') }}
     runs-on: ubuntu-24.04
     timeout-minutes: 90
     steps:
@@ -129,6 +135,9 @@ jobs:
           pattern: seg-*
           merge-multiple: true
           path: dist
+          run-id: ${{ github.event.inputs.reuse_segments_run_id || github.run_id }}
+          repository: ${{ github.repository }}
+          github-token: ${{ github.token }}
       - name: Concat segments & verify duration
         run: |
           ls -la dist/
