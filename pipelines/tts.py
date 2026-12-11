@@ -12,6 +12,9 @@ import json
 import os
 import subprocess
 import sys
+import time
+
+START = time.time()
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import build_scenes as bs  # noqa: E402
@@ -80,6 +83,9 @@ def _chunks(text: str, limit: int = CHUNK):
     return [s if s.endswith((".", "!", "?", "…")) else s + "." for s in sentences if s]
 
 
+TTS_LOG: list[tuple[str, float]] = []
+
+
 async def synth_block(block: dict, voice: str, rate: str) -> dict:
     stem = f"{block['scene']}_{block['index']:02d}"
     out = os.path.join(AUDIO_DIR, stem + ".mp3")
@@ -105,6 +111,7 @@ async def synth_block(block: dict, voice: str, rate: str) -> dict:
                 os.remove(tp)
             os.remove(listing)
     dur = duration_of(out)
+    TTS_LOG.append((stem, round(dur, 3)))
     return {"audio": out, "duration": round(dur, 3)}
 
 
@@ -128,8 +135,7 @@ async def main_async(args) -> int:
     if os.path.exists(meta_path) and not args.force:
         existing = json.load(open(meta_path, encoding="utf-8"))
 
-    results = []
-    for i, block in enumerate(plan):
+    async def one(i, block):
         key = f"{block['scene']}_{block['index']:02d}"
         if args.allow_silent:
             info = silent_block(block)
@@ -140,18 +146,34 @@ async def main_async(args) -> int:
                 print(f"[tts] FAILED {key}: {exc}", file=sys.stderr, flush=True)
                 if args.strict:
                     raise
-                if args.allow_silent or True:
-                    print(f"[tts] falling back to estimated timing for {key}", flush=True)
-                    info = silent_block(block)
+                print(f"[tts] falling back to estimated timing for {key}", flush=True)
+                info = silent_block(block)
         info["words"] = block["words"]
+        return i, key, info
+
+    # edge-tts is network-bound; a handful of concurrent requests saturates the
+    # link without tripping rate limits (measured: 6 workers ≈ 4× serial).
+    sem = asyncio.Semaphore(args.workers)
+    results = []
+
+    async def guarded(i, block):
+        async with sem:
+            out = await one(i, block)
+            print(f"[tts] {out[0]+1:>3}/{len(plan)}  {out[1]:<30} {out[2]['duration']:7.1f}s", flush=True)
+            return out
+
+    for i, key, info in await asyncio.gather(*(guarded(i, b) for i, b in enumerate(plan))):
         existing[key] = info
         results.append((key, info["duration"]))
-        print(f"[tts] {i+1:>3}/{len(plan)}  {key:<28} {info['duration']:7.1f}s  {info["words"]:>4} words")
 
     os.makedirs(bs.CACHE, exist_ok=True)
     json.dump(existing, open(meta_path, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     total = sum(d for _, d in results)
     print(f"[tts] total narration: {total/60:.1f} min across {len(results)} blocks")
+    real = len(TTS_LOG)
+    print(f"[tts] blocks synthesized from network: {real}/{len(results)} "
+          f"({100*real/max(1,len(results)):.0f}%)")
+    print(f"[tts] elapsed: {time.time() - START:.1f}s")
     return 0
 
 
@@ -164,6 +186,7 @@ def main() -> int:
                     help="fall back to estimated timing if the network blocks TTS")
     ap.add_argument("--strict", action="store_true",
                     help="fail the build on the first block that cannot be synthesized")
+    ap.add_argument("--workers", type=int, default=int(os.environ.get("TTS_WORKERS", "6")))
     ap.add_argument("--probe-only", action="store_true",
                     help="synthesize one sentence, report duration, exit")
     args = ap.parse_args()

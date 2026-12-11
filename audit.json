@@ -1,0 +1,33 @@
+{
+ "blocks": 130,
+ "words": 15801,
+ "avg_words_per_block": 121.5,
+ "sentences": 742,
+ "repeated_sentence_ratio": 0.0863,
+ "deep_units": [
+  1,
+  2,
+  3
+ ],
+ "deep_units_missing": [
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10,
+  11
+ ],
+ "tiers": {
+  "biet": 6,
+  "hieu": 3,
+  "van_dung": 1,
+  "viet": 1
+ },
+ "errors": [],
+ "warnings": [
+  "sentence repetition 8.6% (23 repeated lines)"
+ ],
+ "warning_count": 1
+}

@@ -45,6 +45,7 @@ env:
   INK_LUA_FPS: "25"
   TTS_VOICE: "vi-VN-HoaiMyNeural"
   TTS_RATE: "+5%"
+  TTS_WORKERS: "3"
 
 jobs:
   build:

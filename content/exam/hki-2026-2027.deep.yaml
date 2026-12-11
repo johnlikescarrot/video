@@ -566,3 +566,286 @@ questions:
         card:
           display: "Người nói — điều được nói tới"
           lead: "Tôi·ta · ba tầng đối tượng · sự ẩn đi cũng là một cách nói."
+  3:
+    orbit:
+      o1:
+        say: >-
+          Vì sao đề lại hỏi về hình ảnh mùa xuân thiên nhiên? Bởi vì khổ thơ đầu tiên là một
+          phép thử nhỏ của toàn bộ kỹ năng đọc thơ: nó đòi hỏi em phải nhìn, phải nghe, phải
+          cảm nhận, rồi phải kể lại bằng ngôn ngữ của mình. Câu hỏi nghe đơn giản — tìm những
+          từ ngữ, hình ảnh tiêu biểu — nhưng đằng sau nó là một nguyên tắc quan trọng của môn
+          Ngữ văn: nghĩa của bài thơ không nằm đâu đó phía sau chữ, mà nằm ngay trong chữ. Một
+          bông hoa tím biếc không phải cái cớ để nói về tâm hồn nhà thơ; bông hoa ấy đã là tâm
+          hồn nhà thơ. Cho nên khi đề hỏi về hình ảnh, đề đang dạy em cách đọc: trước khi diễn
+          giải, hãy quan sát; trước khi phát biểu cảm xúc, hãy đếm màu sắc và âm thanh. Trong
+          bản đặc tả, đây là câu hỏi thuộc mức độ Biết, nhưng nó cũng là câu hướng dẫn phương
+          pháp. Học sinh nào trả lời tốt câu này thường có khả năng làm tốt cả bài, vì em đã
+          quen với thao tác quan sát. Học sinh nào bỏ qua câu này thường sẽ viết văn lan man ở
+          các câu sau, vì em không có chất liệu cụ thể để bám vào. Chất liệu ấy chính là bông
+          hoa, là tiếng chim, là giọt long lanh.
+        card:
+          display: "Quan sát trước, diễn giải sau"
+          lead: "Nghĩa của bài thơ nằm ngay trong chữ — bắt đầu bằng việc nhìn cho đúng."
+        beats:
+          - label: "NGUYÊN TẮC"
+            title: "Nghĩa nằm trong chữ"
+            body: "Bông hoa tím biếc đã là tâm hồn, không phải cái cớ."
+          - label: "LỢI ÍCH"
+            title: "Câu này định hình cả bài"
+            body: "Quan sát tốt → có chất liệu cho các câu Hiểu và Vận dụng."
+
+      o2:
+        say: >-
+          Kiến thức nền về lý thuyết hình ảnh thơ. Một hình ảnh thơ gồm ba yếu tố: sự vật được
+          gợi tả, chi tiết cảm nhận, và liên tưởng mà nó mở ra. Ví dụ, một bông hoa tím biếc có
+          sự vật là bông hoa, chi tiết cảm nhận là màu tím biếc, và liên tưởng mà nó mở ra là
+          mùa xuân, sự sống, vẻ đẹp giữa dòng sông xanh. Ba yếu tố này tạo nên cái mà ta gọi là
+          sức gợi của hình ảnh. Một hình ảnh gợi tốt khi nó đủ cụ thể để nhìn thấy, đủ gần gũi để
+          cảm được, và đủ mơ hồ để nghĩ tiếp. Ngoài ra các em cần phân biệt hình ảnh thực và hình
+          ảnh tưởng tượng. Hình ảnh thực là thứ nhà thơ nhìn thấy trước mắt: dòng sông, bông hoa,
+          con chim. Hình ảnh tưởng tượng là thứ nhà thơ tạo ra bằng liên tưởng: giọt long lanh
+          rơi — vì giọt ấy có thể là giọt âm thanh, một thứ không rơi được. Trong khổ thơ đầu,
+          hai loại này đan xen rất khéo: ba dòng đầu là hình ảnh thực, ba dòng sau đã chuyển
+          sang hình ảnh tưởng tượng. Các em hãy ghi nhớ điều này, vì câu hỏi số bảy về sau sẽ
+          khai thác sâu đúng cái chỗ chuyển đổi ấy. Ở đây, khi trả lời câu ba, các em chỉ cần nêu
+          hình ảnh thực; nhưng biết có tầng tưởng tượng phía sau sẽ khiến câu trả lời của em có
+          chiều sâu hơn hẳn.
+        card:
+          display: "Ba yếu tố của một hình ảnh thơ"
+          lead: "Sự vật · chi tiết cảm nhận · liên tưởng. Thực và tưởng tượng đan xen."
+        beats:
+          - label: "SỰ VẬT"
+            title: "Bông hoa"
+            body: "Cái nhà thơ nhìn thấy trước mắt."
+          - label: "CHI TIẾT"
+            title: "Tím biếc"
+            body: "Màu sắc — phần cảm nhận của thị giác."
+          - label: "LIÊN TƯỞNG"
+            title: "Mùa xuân, sự sống"
+            body: "Cái hình ảnh mở ra phía sau."
+
+      o3:
+        say: >-
+          Đọc kỹ khổ thơ liên quan. Khổ một, sáu dòng, và chúng ta đọc chậm từng dòng để thu
+          thập hình ảnh. Dòng một: Mọc giữa dòng sông xanh. Hình ảnh: dòng sông, màu xanh. Trạng
+          thái: mọc — một động từ chỉ sự sống đang trồi lên. Dòng hai: một bông hoa tím biếc.
+          Hình ảnh: bông hoa, màu tím biếc. Chú ý sự đối lập màu sắc: xanh của sông và tím của
+          hoa là hai màu lạnh, nhưng đặt cạnh nhau lại tạo ra độ rực rỡ lạ thường. Dòng ba: Ơi
+          con chim chiền chiện. Hình ảnh: con chim chiền chiện, kèm từ cảm thán ơi — dấu hiệu
+          của sự reo vui. Dòng bốn: Hót chi mà vang trời. Hình ảnh âm thanh: tiếng hót vang tới
+          trời. Dòng năm: Từng giọt long lanh rơi. Hình ảnh: giọt long lanh — vừa là ánh sáng,
+          vừa là âm thanh, vừa là xúc giác. Dòng sáu: Tôi đưa tay tôi hứng. Hình ảnh hành động:
+          bàn tay đưa ra đón lấy. Như vậy, chúng ta có tám hình ảnh trong sáu dòng, và điều đáng
+          chú ý là số lượng giác quan tăng dần: từ thị giác sang thính giác, rồi sang xúc giác.
+          Đó là một bức tranh ba chiều, không phải một bức ảnh phẳng. Và chính khả năng tạo ra
+          chiều sâu giác quan ấy là dấu hiệu của một nhà thơ bậc thầy về hình ảnh.
+        card:
+          display: "Sáu dòng — tám hình ảnh"
+          lead: "Thị giác → thính giác → xúc giác. Bức tranh ba chiều, không phải bức ảnh phẳng."
+        beats:
+          - label: "THỊ GIÁC"
+            title: "Sông xanh · hoa tím biếc"
+            body: "Hai màu lạnh đặt cạnh nhau → rực rỡ lạ thường."
+          - label: "THÍNH GIÁC"
+            title: "Chim chiền chiện hót vang trời"
+            body: "Từ “ơi” là dấu hiệu reo vui."
+          - label: "XÚC GIÁC"
+            title: "Giọt long lanh · bàn tay hứng"
+            body: "Hành động đón lấy — chiều sâu thứ ba."
+
+      o4:
+        say: >-
+          Kỹ thuật làm bài. Với câu hỏi tìm hình ảnh, các em làm theo bốn bước. Bước một: giới
+          hạn phạm vi — đề nói khổ thứ nhất, nên chỉ đọc khổ thứ nhất. Bước hai: gạch chân mọi
+          danh từ chỉ sự vật và mọi tính từ chỉ màu sắc, âm thanh, trạng thái. Bước ba: nhóm các
+          từ ấy thành ba nhóm theo giác quan — nhìn, nghe, chạm. Bước bốn: chọn ra ba đến bốn
+          hình ảnh tiêu biểu nhất, không liệt kê tất cả. Tại sao không liệt kê tất cả? Vì đề hỏi
+          hình ảnh tiêu biểu, và tiêu biểu nghĩa là chọn lọc. Nếu em liệt kê tám hình ảnh, giám
+          khảo vẫn có thể cho đủ điểm, nhưng bài làm mất đi tính chọn lọc và trở nên như một bản
+          kê. Ngược lại, nếu em chọn ba hình ảnh và gắn với cảm nhận, bài làm có chất văn. Đây là
+          khác biệt giữa trả lời đúng và trả lời hay. Ngoài ra, các em có thể thêm một câu về đặc
+          điểm chung: bức tranh mùa xuân xứ Huế được vẽ bằng nhiều giác quan, với màu sắc tươi
+          sáng và âm thanh rộn ràng. Câu ấy không bắt buộc, nhưng nó cho thấy em đã tổng hợp
+          được, chứ không chỉ liệt kê.
+        card:
+          display: "Giới hạn – gạch – nhóm – chọn"
+          lead: "Ba đến bốn hình ảnh tiêu biểu, kèm một câu về đặc điểm chung."
+        beats:
+          - label: "1"
+            title: "Giới hạn phạm vi"
+            body: "Đề nói khổ thứ nhất — chỉ đọc khổ thứ nhất."
+          - label: "2"
+            title: "Gạch chân"
+            body: "Danh từ sự vật · tính từ màu sắc, âm thanh."
+          - label: "3"
+            title: "Nhóm theo giác quan"
+            body: "Nhìn · nghe · chạm."
+          - label: "4"
+            title: "Chọn, đừng kê"
+            body: "Tiêu biểu = chọn lọc, có cảm nhận kèm theo."
+
+      o5:
+        say: >-
+          Workshop: bài làm mẫu. Các em nghe một bài làm trọn vẹn. Những từ ngữ và hình ảnh tiêu
+          biểu miêu tả mùa xuân thiên nhiên ở khổ thơ thứ nhất là: dòng sông xanh — gợi một
+          không gian khoáng đạt, tươi mát; bông hoa tím biếc — một điểm sáng nhỏ nổi lên giữa
+          nền xanh, tạo nên sự hài hoà của hai sắc màu; con chim chiền chiện hót vang trời — âm
+          thanh của mùa xuân, rộn ràng và tự do; và từng giọt long lanh rơi — một hình ảnh vừa
+          là ánh sáng, vừa là âm thanh, vừa là hơi ấm của mùa xuân đọng lại. Đặc điểm chung của
+          những hình ảnh này là chúng được cảm nhận bằng nhiều giác quan: thị giác với màu sắc,
+          thính giác với tiếng chim, xúc giác với giọt và bàn tay. Nhờ vậy, bức tranh mùa xuân
+          không phải một phong cảnh tĩnh mà là một không gian sống động, đang cựa mình. Các em
+          thấy cấu trúc không? Câu đầu nêu danh sách có kèm cảm nhận ngắn. Câu sau nêu đặc điểm
+          chung. Tổng cộng khoảng một trăm hai mươi chữ. Một trăm hai mươi chữ cho nửa điểm là
+          rất nhiều, nhưng lợi ích thật sự không nằm ở điểm của câu này — nó nằm ở chỗ em đã có
+          sẵn chất liệu để dùng cho các câu sau, đặc biệt câu bảy về giá trị thẩm mĩ của hình
+          ảnh giọt long lanh.
+        card:
+          display: "Bài làm mẫu, đọc chậm"
+          lead: "Danh sách có cảm nhận + một câu đặc điểm chung = một trăm hai mươi chữ."
+        beats:
+          - label: "MỞ"
+            title: "Bốn hình ảnh, bốn cảm nhận"
+            body: "Sông xanh · hoa tím · chim hót · giọt long lanh."
+          - label: "ĐẶC ĐIỂM"
+            title: "Đa giác quan"
+            body: "Thị giác · thính giác · xúc giác."
+          - label: "GIÁ TRỊ"
+            title: "Chất liệu cho câu 7"
+            body: "Những hình ảnh này sẽ được khai thác tiếp."
+
+      o6:
+        say: >-
+          Nghe nhận xét của giám khảo. Giám khảo đọc bài làm mẫu và dừng ở ba chỗ. Chỗ thứ nhất:
+          học sinh có nêu đúng hình ảnh trong khổ thứ nhất không? Đây là điều kiện tối thiểu. Nếu
+          học sinh lấy hình ảnh ở khổ hai — lộc giắt đầy trên lưng, lộc trải dài nương mạ — thì
+          dù hình ảnh đẹp đến đâu cũng không tính điểm, vì đề giới hạn rõ. Chỗ thứ hai: học sinh
+          có kèm cảm nhận không, hay chỉ liệt kê? Nếu chỉ liệt kê, giám khảo cho điểm nhưng ghi
+          là trả lời khô. Nếu có cảm nhận, giám khảo ghi là có ý thức phân tích. Chỗ thứ ba: học
+          sinh có tổng hợp được đặc điểm chung không? Đây là chỗ phân loại điểm khá với điểm tốt.
+          Bài làm có tổng hợp cho thấy học sinh không chỉ thấy cây mà còn thấy rừng. Bây giờ hãy
+          xét một bài làm sai điển hình: học sinh trả lời bằng cách nêu biện pháp tu từ nhân hoá
+          ở dòng Mọc giữa dòng sông xanh. Nội dung ấy không sai, nhưng nó trả lời một câu hỏi
+          khác — câu hỏi về biện pháp tu từ. Đây là lỗi lệch đề, lỗi phổ biến nhất của phần đọc
+          hiểu: học sinh nói điều mình biết thay vì nói điều đề hỏi. Trước khi viết, các em hãy
+          đọc lại câu hỏi một lần nữa và tự hỏi: mình đang trả lời câu này hay câu khác?
+        card:
+          display: "Ba chỗ giám khảo dừng"
+          lead: "Đúng khổ · có cảm nhận · có tổng hợp. Lỗi hay gặp: trả lời câu khác."
+        beats:
+          - label: "DỪNG 1"
+            title: "Đúng phạm vi khổ 1?"
+            body: "Hình ảnh ở khổ 2 — không tính điểm."
+          - label: "DỪNG 2"
+            title: "Kê hay cảm?"
+            body: "Liệt kê không cảm nhận = điểm nhưng khô."
+          - label: "DỪNG 3"
+            title: "Có tổng hợp?"
+            body: "Đặc điểm chung — ranh giới khá và tốt."
+          - label: "SAI"
+            title: "Lệch đề"
+            body: "Nêu biện pháp tu từ khi đề hỏi hình ảnh."
+
+      o7:
+        say: >-
+          So sánh liên văn bản. Trong Bài 2, mỗi nhà thơ vẽ thiên nhiên theo một cách khác nhau.
+          Hàn Mặc Tử trong Đây thôn Vĩ Dạ vẽ khu vườn bằng màu sắc và ánh sáng: Vườn ai mướt quá
+          xanh như ngọc — một câu thơ nén cả sắc xanh, độ bóng, và ánh phản chiếu. Quang Dũng
+          trong Tây Tiến vẽ thiên nhiên bằng độ cao và sự dữ dội: Dốc lên khúc khuỷu dốc thăm
+          thẳm — ba từ láy cùng vần, tạo ra cảm giác trượt dài. Chính Hữu trong Đồng chí vẽ thiên
+          nhiên bằng sự khắc nghiệt: Đêm nay rừng hoang sương muối — một câu thơ ngắn mà lạnh
+          đến thấu xương. Còn Thanh Hải vẽ thiên nhiên bằng sự sống đang trồi lên: mọc, hót, rơi,
+          hứng — bốn động từ cho bốn hành động của mùa xuân. Điểm chung của bốn nhà thơ là họ
+          đều không tả cảnh vì cảnh. Cảnh trong thơ trữ tình luôn là cảnh đã qua lăng kính cảm
+          xúc. Vườn Vĩ Dạ mướt quá không phải vì khu vườn mướt, mà vì lòng người đang khát một
+          vẻ đẹp nguyên vẹn. Rừng hoang sương muối lạnh không phải vì sương muối lạnh, mà vì
+          người lính đang chịu đựng. Khi các em so sánh như vậy, các em không còn học từng bài
+          rời rạc; các em đang học một nguyên lý của thơ ca.
+        card:
+          display: "Bốn nhà thơ, bốn cách vẽ cảnh"
+          lead: "Ai cũng tả cảnh, nhưng cảnh nào cũng đã qua lăng kính cảm xúc."
+        beats:
+          - label: "VĨ DẠ"
+            title: "Màu và ánh sáng"
+            body: "“Vườn ai mướt quá xanh như ngọc.”"
+          - label: "TÂY TIẾN"
+            title: "Độ cao, độ dốc"
+            body: "“Dốc lên khúc khuỷu dốc thăm thẳm.”"
+          - label: "ĐỒNG CHÍ"
+            title: "Khắc nghiệt"
+            body: "“Đêm nay rừng hoang sương muối.”"
+          - label: "MÙA XUÂN"
+            title: "Sự sống trồi lên"
+            body: "Mọc · hót · rơi · hứng."
+
+      o8:
+        say: >-
+          Bẫy nâng cao và biến thể. Dạng câu hỏi này có thể biến thành: Liệt kê những hình ảnh
+          miêu tả mùa xuân trong khổ thơ đầu và cho biết chúng được cảm nhận bằng những giác quan
+          nào. — biến thể này yêu cầu cả liệt kê lẫn phân loại. Hoặc: Tại sao tác giả lại mở đầu
+          bài thơ bằng một bông hoa nhỏ giữa dòng sông lớn? — biến thể này đã chuyển sang mức
+          độ Hiểu, không còn là câu hỏi nhận biết. Bẫy thứ nhất: lẫn lộn giữa hình ảnh và biện
+          pháp tu từ. Hình ảnh là cái được gợi tả; biện pháp tu từ là cách gợi tả. Đề hỏi hình
+          ảnh thì phải trả lời bằng hình ảnh. Bẫy thứ hai: chỉ kể hình ảnh mà quên trạng thái.
+          Một bông hoa tím biếc chưa đủ; phải là một bông hoa tím biếc đang mọc lên — vì chữ mọc
+          là linh hồn của hình ảnh ấy. Bẫy thứ ba: bỏ qua từ cảm thán ơi, một dấu hiệu cảm xúc
+          trực tiếp của người nói. Bẫy thứ tư: dùng hình ảnh từ một bài thơ khác vì nhớ nhầm —
+          đây là lỗi rất phổ biến khi học sinh ôn nhiều bài cùng lúc.
+        card:
+          display: "Hình ảnh ≠ biện pháp tu từ"
+          lead: "Hình ảnh là cái được gợi tả; biện pháp là cách gợi tả."
+        beats:
+          - label: "BẪY 1"
+            title: "Lẫn hình ảnh / biện pháp"
+            body: "Đề hỏi hình ảnh → trả lời bằng hình ảnh."
+          - label: "BẪY 2"
+            title: "Bỏ trạng thái"
+            body: "“Mọc” là linh hồn của “một bông hoa”."
+          - label: "BẪY 3"
+            title: "Bỏ từ “ơi”"
+            body: "Một dấu hiệu cảm xúc trực tiếp của chủ thể."
+          - label: "BẪY 4"
+            title: "Nhớ nhầm bài"
+            body: "Lấy hình ảnh của bài thơ khác."
+
+      o9:
+        say: >-
+          Đề luyện tập tự viết. Ba bài tập, mỗi bài bốn phút. Bài một: Viết lại bài làm mẫu bằng
+          ngôn ngữ của chính em, giữ nguyên cấu trúc hai phần — danh sách có cảm nhận, rồi đặc
+          điểm chung. Bài hai: Đọc khổ thứ nhất và tìm ba động từ chỉ hành động của mùa xuân.
+          Viết một đoạn ngắn giải thích vì sao tác giả dùng động từ thay vì tính từ. Bài ba: Đọc
+          ba khổ thơ tiếp theo và tìm ba hình ảnh mùa xuân của đất nước, rồi so sánh với hình
+          ảnh mùa xuân thiên nhiên ở khổ một. Ba bài tập này luyện một kỹ năng duy nhất nhưng
+          rất quan trọng trong cảm nhận thơ: chuyển từ thấy sang hiểu. Bài một luyện chọn lọc.
+          Bài hai luyện phân tích từ loại. Bài ba luyện so sánh cấu trúc. Đó cũng chính là ba thao
+          tác mà các câu hỏi số bảy, số tám và số chín trong đề sẽ yêu cầu. Nói cách khác, em
+          đang chuẩn bị cho ba câu hỏi khó hơn bằng cách luyện đúng những kỹ năng chúng cần.
+        card:
+          display: "Thấy → Hiểu"
+          lead: "Chọn lọc · phân tích từ loại · so sánh cấu trúc — ba thao tác cho câu 7–9."
+        beats:
+          - label: "BÀI 1"
+            title: "Viết lại bằng lời mình"
+            body: "Giữ cấu trúc: danh sách + đặc điểm chung."
+          - label: "BÀI 2"
+            title: "Động từ mùa xuân"
+            body: "Vì sao động từ, không phải tính từ?"
+          - label: "BÀI 3"
+            title: "So sánh ba khổ"
+            body: "Hình ảnh mùa xuân đất nước khác mùa xuân thiên nhiên thế nào?"
+
+      o10:
+        say: >-
+          Tổng kết câu hỏi số ba. Một khổ thơ sáu dòng, tám hình ảnh, ba giác quan. Câu trả lời
+          cuối cùng chỉ cần khoảng một trăm chữ, nhưng những gì em học được lớn hơn nhiều: quy
+          tắc giới hạn phạm vi, quy tắc chọn lọc thay vì liệt kê, quy tắc tổng hợp thành đặc điểm
+          chung, và quan trọng nhất là nguyên lý đầu tiên của mọi bài đọc hiểu thơ — đọc cái được
+          viết trước khi đọc cái được gợi. Khi bước vào phòng thi và gặp khổ thơ này, các em đừng
+          đọc nó như một đoạn văn. Hãy đọc như một người vẽ tranh: đếm màu, đếm âm, đếm hướng
+          chuyển động. Rồi hãy trả lời bằng ngôn ngữ của mình, gọn và có chọn lọc. Câu trả lời
+          tốt nhất là câu trả lời khiến người đọc cảm thấy em đã thật sự đứng trong bức tranh ấy.
+          Hẹn gặp các em ở câu hỏi số bốn, nơi chúng ta làm quen với một ngón nghề kỹ thuật rất
+          cụ thể: cách gieo vần và cách ngắt nhịp — công cụ đo nhạc điệu của thơ.
+        card:
+          display: "Đọc cái được viết trước"
+          lead: "Đếm màu, đếm âm, đếm hướng chuyển động — rồi mới diễn giải."

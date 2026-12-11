@@ -8,37 +8,33 @@ footer: Phần I · Đọc hiểu · Thanh Hải — Mùa Xuân Nho Nhỏ
 date: 03 / 11
 question: Tìm những từ ngữ, hình ảnh tiêu biểu miêu tả mùa xuân của thiên nhiên ở khổ thơ thứ nhất.
 blocks:
-- say: 'Câu 3. Tìm những từ ngữ, hình ảnh tiêu biểu miêu tả mùa xuân của thiên nhiên ở khổ thơ thứ nhất. Đây là câu hỏi thuộc mức độ Biết, trị giá 0,5 điểm. Các em hãy dừng video lại, đọc câu hỏi hai lần,
-    gạch chân dưới những từ khóa quan trọng, rồi tự viết câu trả lời của mình ra giấy nháp trong khoảng một phút. Chỉ khi đã viết xong, các em mới nên nghe phần gợi ý tiếp theo. Việc tự trả lời trước khi
-    nghe đáp án là cách duy nhất biến kiến thức của bài giảng thành kiến thức của chính mình. Và câu hỏi này có một điều đặc biệt: nó không khó, nhưng rất nhiều học sinh mất điểm chỉ vì trả lời thiếu ý
-    hoặc thiếu dẫn chứng.'
+- say: 'Đọc to câu 3 một lần nữa: “Tìm những từ ngữ, hình ảnh tiêu biểu miêu tả mùa xuân của thiên nhiên ở khổ thơ thứ nhất.” Đây là câu thuộc mức độ Biết, đáng giá 0,5 điểm. Đây là câu hỏi thuộc mức độ
+    Biết, trị giá 0,5 điểm. Câu trả lời đầu tiên của em chưa cần hoàn hảo; nó chỉ cần tồn tại, để em có thứ so sánh với đáp án.'
   card:
     kicker: CÂU 3 · 01 · ĐỌC ĐỀ
     display: Đọc đề
     lead: Tìm những từ ngữ, hình ảnh tiêu biểu miêu tả mùa xuân của thiên nhiên ở khổ thơ thứ nhất.
-- say: 'Trước khi trả lời câu 3, chúng ta cần bóc tách yêu cầu. Người ra đề không hỏi ngẫu nhiên: mỗi câu hỏi trong bản đặc tả tương ứng với một mức độ nhận thức, và mức độ ấy quyết định cách chấm điểm.
-    Với mức độ Biết, giám khảo không yêu cầu các em phân tích dài dòng. Giám khảo chỉ yêu cầu các em nhận diện đúng và gọi tên chính xác. Vì vậy, câu trả lời tốt nhất không phải câu dài nhất, mà là câu
-    ngắn nhất vẫn chứa đủ thuật ngữ chính xác. Hãy nhớ nguyên tắc này: ở mức Biết, đúng thuật ngữ là đúng điểm; ở mức Hiểu, đúng lí lẽ mới là đúng điểm; ở mức Vận dụng, đúng lập luận và đúng chiều sâu mới
-    là đúng điểm.'
+- say: Câu 3 không hỏi để kiểm tra trí nhớ; nó hỏi để kiểm tra một năng lực cụ thể. Mức Biết hỏi em nhận ra điều gì; nhận ra đúng là đủ điểm, không cần bình luận. Đề không hỏi em biết gì; đề hỏi em làm
+    được gì ở mức độ ấy.
   card:
     kicker: CÂU 3 · 02 · BÓC TÁCH
     display: Giám khảo muốn gì?
-    lead: BIẾT — 0,5 điểm. Nhận diện đúng là trúng điểm.
-- say: 'Đây là đáp án chuẩn cho câu 3. Những từ ngữ, hình ảnh tiêu biểu miêu tả mùa xuân thiên nhiên ở khổ thơ thứ nhất là: dòng sông xanh, bông hoa tím biếc, con chim chiền chiện hót vang trời, từng giọt
-    long lanh rơi. Đây là những hình ảnh vừa có màu sắc, vừa có âm thanh, vừa có hình khối — một bức tranh mùa xuân xứ Huế được vẽ bằng cả thị giác, thính giác và xúc giác. Các em hãy chú ý cách trình bày:
-    một câu mở nêu kết luận, một câu sau nêu dẫn chứng, và nếu cần thì thêm một câu giải thích ngắn. Không cần dài hơn. Đáp án này vừa đủ 0,5 điểm.'
+    lead: BIẾT — 0,5 điểm.
+- say: 'Nếu em chỉ có ba dòng cho câu 3, hãy viết thế này: Những từ ngữ, hình ảnh tiêu biểu miêu tả mùa xuân thiên nhiên ở khổ thơ thứ nhất là: dòng sông xanh, bông hoa tím biếc, con chim chiền chiện hót
+    vang trời, từng giọt long lanh rơi. Đây là những hình ảnh vừa có màu sắc, vừa có âm thanh, vừa có hình khối — một bức tranh mùa xuân xứ Huế được vẽ bằng cả thị giác, thính giác và xúc giác. Nếu em chỉ
+    nhớ được một câu của đáp án này, hãy nhớ câu mở — nó là câu giám khảo đọc đầu tiên.'
   card:
     kicker: CÂU 3 · 03 · ĐÁP ÁN
     display: Đáp án chuẩn
-    lead: 'Những từ ngữ, hình ảnh tiêu biểu miêu tả mùa xuân thiên nhiên ở khổ thơ thứ nhất là: dòng sông xanh, bông hoa tím biếc, con chim chiền chiện hót vang trời, từng giọt long lanh rơi.'
-- say: 'Cách làm từng bước cho câu 3. Bước 1: Đọc lại khổ 1 và gạch chân mọi danh từ chỉ sự vật: dòng sông, bông hoa, con chim, giọt. Bước 2: Gạch chân mọi tính từ chỉ màu sắc và trạng thái: xanh, tím biếc,
-    long lanh, vang. Bước 3: Nhóm chúng vào ba giác quan: thị giác (xanh, tím biếc, long lanh), thính giác (hót, vang trời), xúc giác (giọt rơi, hứng). Bước 4: Chốt lại bằng một câu nêu danh sách hình ảnh,
-    không cần phân tích sâu. Các em lưu ý: thứ tự các bước này chính là thứ tự các thao tác tư duy, không phải thứ tự trình bày. Khi làm bài, các em chỉ cần viết kết quả của bước cuối cùng. Nhưng khi ôn
-    tập, các em phải đi đủ cả bốn bước, vì mỗi bước luyện một kỹ năng khác nhau.'
+    lead: 'Những từ ngữ, hình ảnh tiêu biểu miêu tả mùa xuân thiên nhiên ở khổ thơ thứ nhất là: dòng sông xanh, bông hoa tím biếc, con chim chiền chiện hót vang trời, từng giọt long lanh rơi. Đây là những
+      hình ả'
+- say: 'Ba hoặc bốn bước dưới đây không phải để viết, mà để nghĩ — em chỉ chép kết quả bước cuối. Bước 1: Đọc lại khổ 1 và gạch chân mọi danh từ chỉ sự vật: dòng sông, bông hoa, con chim, giọt. Bước 2:
+    Gạch chân mọi tính từ chỉ màu sắc và trạng thái: xanh, tím biếc, long lanh, vang. Bước 3: Nhóm chúng vào ba giác quan: thị giác (xanh, tím biếc, long lanh), thính giác (hót, vang trời), xúc giác (giọt
+    rơi, hứng). Bước 4: Chốt lại bằng một câu nêu danh sách hình ảnh, không cần phân tích sâu. Luyện quy trình chậm một lần còn hơn làm nhanh mười lần mà sai cấu trúc.'
   card:
     kicker: CÂU 3 · 04 · CÁCH LÀM
-    display: Bốn bước, không tắt bước nào
-    lead: 'Đọc lại khổ 1 và gạch chân mọi danh từ chỉ sự vật: dòng sông, bông hoa, con chim, giọt. Gạch chân mọi tính từ chỉ màu sắc và trạng thái: xanh, tím biếc, long lanh, vang.'
+    display: Các bước
+    lead: 'Đọc lại khổ 1 và gạch chân mọi danh từ chỉ sự vật: dòng sông, bông hoa, con chim, giọt.'
   beats:
   - label: BƯỚC 1
     title: Đọc lại khổ 1 và gạch chân mọi danh từ chỉ sự vật
@@ -52,30 +48,27 @@ blocks:
   - label: BƯỚC 4
     title: Chốt lại bằng một câu nêu danh sách hình ảnh, không cần phân tích sâu.
     body: Chốt lại bằng một câu nêu danh sách hình ảnh, không cần phân tích sâu.
-- say: 'Bây giờ hãy đổi ghế: ngồi vào vị trí giám khảo chấm câu 3. Kể đúng 3–4 hình ảnh tiêu biểu: 0,5 điểm. Kể đúng 2 hình ảnh: 0,25 điểm. Kể hình ảnh ngoài khổ 1: không tính điểm. Các em thấy không, thang
-    điểm được chia rất rõ. Điều này có nghĩa là: chỉ cần một chi tiết đúng, các em đã có điểm; và chỉ cần bỏ một chi tiết, các em đã mất điểm. Khi ôn tập theo thang điểm, các em không còn học theo cảm giác
-    nữa, mà học theo bằng chứng.'
+- say: 'Trích thang chấm câu 3: Kể đúng 3–4 hình ảnh tiêu biểu: 0,5 điểm. Kể đúng 2 hình ảnh: 0,25 điểm. Kể hình ảnh ngoài khổ 1: không tính điểm. Đọc thang điểm theo hướng ngược lại, em sẽ thấy mỗi dấu
+    chấm trong bài đều phải được đặt có chủ đích.'
   card:
     kicker: CÂU 3 · 05 · CHẤM ĐIỂM
     display: Thang điểm
     lead: 'Kể đúng 3–4 hình ảnh tiêu biểu: 0,5 điểm. Kể đúng 2 hình ảnh: 0,25 điểm. Kể hình ảnh ngoài khổ 1: không tính điểm.'
-- say: 'Lỗi thường gặp ở câu 3. Lỗi thứ 1: Lấy cả hình ảnh ở khổ 2 hoặc khổ 3 — đề giới hạn rõ ở khổ thứ nhất. Lỗi thứ 2: Liệt kê quá nhiều mà quên nêu đặc điểm chung: bức tranh mùa xuân xứ Huế đa giác
-    quan. Các em hãy ghi những lỗi này vào một trang riêng, gọi là sổ tay lỗi. Người học giỏi không phải người không bao giờ sai, mà là người biết chính xác mình hay sai ở đâu. Trước khi thi, đọc lại sổ
-    tay lỗi hiệu quả hơn đọc lại cả cuốn sách.'
+- say: 'Kinh nghiệm chấm bài cho thấy câu 3 hay hỏng ở đúng mấy chỗ này: Lỗi thứ 1: Lấy cả hình ảnh ở khổ 2 hoặc khổ 3 — đề giới hạn rõ ở khổ thứ nhất. Lỗi thứ 2: Liệt kê quá nhiều mà quên nêu đặc điểm
+    chung: bức tranh mùa xuân xứ Huế đa giác quan. Ghi lại ba lỗi này vào sổ tay lỗi; trước hôm thi, đọc sổ tay là đủ.'
   card:
     kicker: CÂU 3 · 06 · LỖI
     display: Sổ tay lỗi
     lead: Lấy cả hình ảnh ở khổ 2 hoặc khổ 3 — đề giới hạn rõ ở khổ thứ nhất.
-- say: 'Liên hệ với Bài 2 — Vẻ đẹp của thơ ca. Bài 2 — Vẻ đẹp của thơ ca: so sánh bức tranh xuân trong Mùa xuân nho nhỏ với bức tranh thu trong Đây thôn Vĩ Dạ — cả hai đều đặc sắc ở màu sắc và nhịp điệu.
-    Việc liên hệ này không chỉ để trả lời câu hỏi; nó còn giúp các em hiểu vì sao chương trình lại xếp các bài thơ này cạnh nhau. Mỗi bài thơ là một cách nhìn khác nhau về cùng một câu hỏi lớn: con người
-    sống như thế nào và yêu như thế nào. Khi các em nhìn thấy sợi dây nối giữa các bài thơ, các em không còn học thuộc lòng nữa, mà đang đọc văn học.'
+- say: 'Một sợi dây nối câu 3 với Bài 2 — Vẻ đẹp của thơ ca: Bài 2 — Vẻ đẹp của thơ ca: so sánh bức tranh xuân trong Mùa xuân nho nhỏ với bức tranh thu trong Đây thôn Vĩ Dạ — cả hai đều đặc sắc ở màu sắc
+    và nhịp điệu. Sợi dây này chính là thứ khiến bài văn của em có chiều sâu thay vì chỉ đúng ý.'
   card:
     kicker: CÂU 3 · 07 · LIÊN HỆ
     display: Bài 2 — Vẻ đẹp của thơ ca
     lead: 'Bài 2 — Vẻ đẹp của thơ ca: so sánh bức tranh xuân trong Mùa xuân nho nhỏ với bức tranh thu trong Đây thôn Vĩ Dạ — cả hai đều đặc sắc ở màu sắc và nhịp điệu.'
-- say: 'Tự kiểm tra câu 3. Bây giờ các em hãy gấp tài liệu lại và trả lời ba câu hỏi sau. Một: nếu không đọc lại bài thơ, em có thể nói trong hai mươi giây điều gì? Hai: nếu giám khảo hỏi vì sao, em sẽ
-    dùng câu thơ nào làm dẫn chứng? Ba: nếu đổi đề, câu hỏi này sẽ được hỏi theo cách nào khác? Ba câu hỏi này tương ứng với ba mức độ của bài thi. Ai trả lời được cả ba, người đó đã thật sự hiểu câu 3.'
+- say: 'Gấp sách lại. Ba câu hỏi cho câu 3: Một: gập sách, viết câu trả lời cho câu 3 trong bốn dòng. Hai: đối chiếu với đáp án chuẩn — sai ở đâu? Ba: thử đổi đề thành câu hỏi ngược lại. Đây cũng là ba
+    bậc tư duy của đề: biết, hiểu, vận dụng — đi lên trên cùng một trục.'
   card:
     kicker: CÂU 3 · 08 · KIỂM TRA
     display: Ba câu hỏi tự kiểm tra
-    lead: 'Một: nói trong hai mươi giây. Hai: dẫn chứng nào? Ba: nếu đổi đề thì sao?'
+    lead: Nói trong hai mươi giây · chọn dẫn chứng · tưởng tượng đề đổi.
