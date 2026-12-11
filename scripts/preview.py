@@ -19,5 +19,9 @@ for _, _, scenes in timeline:
         meta["index"] = i
         meta["total"] = n
         meta["chapter_title"] = sc.get("chapter_label", "")
-        slides.render(meta, None, i / n).save(os.path.join(OUT, f"{i:03d}_{sc['kind']}.png"))
+        # preview a read scene mid-passage so a non-first paragraph is lit
+        beats = sc.get("beat_durs")
+        if sc.get("read_blocks") and len(sc["read_blocks"]) > 1:
+            meta["elapsed"] = 1.0
+        slides.render(meta, beats, i / n).save(os.path.join(OUT, f"{i:03d}_{sc['kind']}.png"))
 print(f"wrote {i} slides to {OUT}")

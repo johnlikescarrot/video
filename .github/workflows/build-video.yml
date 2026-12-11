@@ -53,6 +53,10 @@ jobs:
           if dur < 5400:
               print("WARNING: film shorter than 90 minutes")
           PY
+      - name: Fail if under the 90 minute floor
+        run: |
+          DUR=$(cat dist/video/duration.txt)
+          python -c "import sys; d=float('$DUR'); sys.exit(0 if d>=5400 else 1)"
       - name: Upload artifacts
         uses: actions/upload-artifact@v4
         with:

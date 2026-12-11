@@ -377,3 +377,78 @@ def practice(meta, beats, progress):
 
 
 RENDERERS["practice"] = practice
+
+
+def _paced_lines(text, size, max_w, base="serif"):
+    """Lay text out in blocks; dashes between paragraphs separate beats."""
+    out = []
+    for para in text.split("\n\n"):
+        para = para.strip()
+        if not para:
+            out.append(("", True))
+            continue
+        lines = L.layout_text(para, size, max_w, base)
+        for ln in lines:
+            out.append((ln, False))
+    return out
+
+
+def read(meta, beats, progress):
+    """Guided recitation: the paragraph currently narrated is lit; the rest dims.
+
+    `beats` is the measured duration of each paragraph (same length as
+    `read_blocks`). If absent, falls back to the elapsed field.
+    """
+    img = _base(meta, progress)
+    d = ImageDraw.Draw(img)
+    L.kicker_row(img, meta.get("kicker", "ĐỌC CHẬM"))
+    blocks = meta.get("read_blocks") or [meta.get("text", "")]
+    elapsed = meta.get("elapsed", 0.0)
+    active = 0
+    offsets = meta.get("beat_offsets")
+    if offsets:
+        for i, off in enumerate(offsets):
+            if elapsed >= off:
+                active = i
+    elif beats:
+        acc = 0.0
+        for i, b in enumerate(beats):
+            if elapsed < acc + b:
+                active = i
+                break
+            acc += b
+        else:
+            active = len(beats) - 1
+    size = meta.get("size", 40)
+    gap = 26
+    width = 1560
+    top, bottom = 214, H - 150
+    # auto-fit: shrink until the whole passage fits between header and footer
+    for _ in range(14):
+        layouts = []
+        for para in blocks:
+            lines = L.layout_text(para.strip(), size, width)
+            layouts.append((lines, L.measure_height(lines, size, int(size * 1.52))))
+        total = sum(h for _, h in layouts) + gap * (len(blocks) - 1)
+        if total <= bottom - top:
+            break
+        size = max(20, int(size * 0.94))
+    y = max(top, top + (bottom - top - total) / 2)
+    for i, (lines, h) in enumerate(layouts):
+        if i == active:
+            d.rectangle([110, y - 6, 118, y + h + 4], fill=GOLD)
+            L.draw_layout(d, lines, (150, y), size, CREAM, width=width,
+                          line_h=int(size * 1.52))
+        else:
+            dim = 0.32
+            col = (int(CREAM[0] * dim), int(CREAM[1] * dim), int(CREAM[2] * dim))
+            L.draw_layout(d, lines, (150, y), size, col, width=width,
+                          line_h=int(size * 1.52))
+        y += h + gap
+    if meta.get("attribution"):
+        L.text_block(d, meta["attribution"], (164, H - 130), 24, MUTED, max_w=1200,
+                     base="sans")
+    return img
+
+
+RENDERERS["read"] = read

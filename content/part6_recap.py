@@ -83,7 +83,7 @@ CHAPTERS.append(("ÔN NHANH", "06 · Ôn nhanh", [
           layout="advice", kicker="GIAO THỨC NGÀY THI",
           headline="Tổ chức thắng sức lực.",
           body="15 phút trước: uống nước, không mở sách. Trong phòng: đọc đề, ghi giờ cho từng phần, làm câu dễ trước. Năm phút cuối: rà soát. Xong sớm: đọc lại, đừng nộp ngay."),
-    practice(8, "Viết **tờ cheat sheet** của riêng em: một trang giấy, những điều em không được quên khi vào phòng thi.",
+    practice(6, "Viết **tờ cheat sheet** của riêng em: một trang giấy, những điều em không được quên khi vào phòng thi.",
              ["Sáu từ khoá cho sáu câu hỏi.", "Ba luận điểm phần viết.",
               "Ba lỗi cần tránh.", "Khung giờ 90 phút."],
              narration="Mười phút cuối để các em viết tờ cheat sheet của riêng mình, một trang giấy. "

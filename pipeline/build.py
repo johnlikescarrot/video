@@ -23,6 +23,26 @@ def log(msg):
     print(f"[build {time.strftime('%H:%M:%S')}] {msg}", flush=True)
 
 
+def synthesize_segments(scene, scene_id, audio_root, force=False):
+    """Synthesize one audio file per narration beat.
+
+    A plain scene has one beat (the whole narration). A `read_blocks` scene has
+    one beat per block so the film can highlight the exact paragraph being read.
+    Returns (beat_paths, beat_durations).
+    """
+    voice = scene.get("voice", tts_mod.VOICE_FEMALE)
+    rate = scene.get("rate", "-4%")
+    blocks = scene.get("read_blocks") or [scene["narration"]]
+    paths, durs = [], []
+    for i, block in enumerate(blocks):
+        path = os.path.join(audio_root, f"{scene_id}.b{i:02d}.mp3")
+        if force or not (os.path.exists(path) and os.path.getsize(path) > 2000):
+            tts_mod.synth(block, path, voice=voice, rate=rate)
+        paths.append(path)
+        durs.append(round(tts_mod.duration(path), 3))
+    return paths, durs
+
+
 def build_timeline_with_audio(audio_root, force=False):
     chapters = script_builder.build()
     total_scenes = sum(len(sc) for _, _, sc in chapters)
@@ -34,10 +54,13 @@ def build_timeline_with_audio(audio_root, force=False):
             index += 1
             scene_id = f"c{ch_i:02d}s{sc_i:02d}"
             audio_path = os.path.join(audio_root, scene_id + ".mp3")
-            voice = scene.get("voice", tts_mod.VOICE_FEMALE)
-            if force or not (os.path.exists(audio_path) and os.path.getsize(audio_path) > 2000):
-                tts_mod.synth(scene["narration"], audio_path, voice=voice)
-            dur = tts_mod.duration(audio_path)
+            beats, beat_durs = synthesize_segments(scene, scene_id, audio_root, force)
+            if len(beats) == 1:
+                audio_path = beats[0]
+            else:
+                audio_path = " + ".join(beats)
+            gap = 0.35 if len(beats) > 1 else 0.0
+            dur = sum(beat_durs) + gap * (len(beats) - 1)
             hold = float(scene.get("hold") or 0)
             total = (dur + 0.9 + hold + 0.6) if hold else (dur + 0.45 + 1.05)
             scene = dict(scene)
@@ -46,6 +69,10 @@ def build_timeline_with_audio(audio_root, force=False):
                 "index": index,
                 "total": total_scenes,
                 "audio": audio_path,
+                "beats": beats,
+                "beat_durs": beat_durs,
+                "beat_offsets": [round(sum(beat_durs[:i]) + gap * i, 3)
+                                 for i in range(len(beat_durs))],
                 "audio_dur": round(dur, 3),
                 "start_pad": 0.45,
                 "hold_start": round(dur + 0.9, 3) if hold else None,
@@ -79,11 +106,38 @@ def summarize(timeline):
     }
 
 
+def _read_chunks(scene, still_root, step=4.0):
+    """One PNG per highlight change.
+
+    In a `read` scene the only thing that moves is which paragraph is lit, and
+    that changes exactly at a beat offset — so rendering anything between beats
+    would be wasted work.
+    """
+    from renderer import slides
+    total = scene["duration"]
+    offsets = scene.get("beat_offsets") or [0.0]
+    times = sorted(set([0.0] + [round(o, 2) for o in offsets if o < total - 0.1]))
+    paths = []
+    for k, t in enumerate(times):
+        meta = dict(scene)
+        meta["elapsed"] = t
+        meta["chapter_title"] = scene.get("chapter_title") or ""
+        img = slides.render(meta, scene["beat_durs"], scene.get("progress", 0.5))
+        path = os.path.join(still_root, f'{scene["id"]}_r{k:03d}.png')
+        img.save(path)
+        paths.append((t, path))
+    return paths
+
+
 def render_one(job):
     scene, still, seg, crf, preset, still_root = job
     t0 = time.time()
     if scene.get("hold"):
         render_hold_segment(scene, still_root, seg, crf=crf, preset=preset)
+    elif scene.get("read_blocks") and len(scene["read_blocks"]) > 1:
+        from .render import make_read_segment
+        make_read_segment(scene, _read_chunks(scene, still_root), seg,
+                          crf=crf, preset=preset)
     else:
         make_segment(scene, still, seg, crf=crf, preset=preset)
     return scene["id"], round(time.time() - t0, 1)

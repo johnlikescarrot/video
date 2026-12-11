@@ -314,23 +314,23 @@ CHAPTERS.append(("TỰ CHẤM & LUYỆN", "04 · Tự chấm & luyện viết", 
                  {"label": "6", "text": "Bằng chứng gần gũi, xác thực", "color": "#C9705A"},
                  {"label": "7", "text": "Cách từ bỏ cụ thể, khả thi", "color": "#C9705A"},
                  {"label": "8", "text": "Giọng đồng cảm, có người nghe", "color": "#C9705A"}]),
-    practice(8, "Lập **dàn ý đầy đủ** cho một trong năm vấn đề đã học (hoặc vấn đề của em). Ghi rõ mở bài, ba luận điểm, kết bài.",
+    practice(5, "Lập **dàn ý đầy đủ** cho một trong năm vấn đề đã học (hoặc vấn đề của em). Ghi rõ mở bài, ba luận điểm, kết bài.",
              ["Mở bài đủ bốn bước.", "Ba luận điểm: biểu hiện – lí do – cách bỏ.",
               "Mỗi luận điểm có một bằng chứng dự kiến.", "Kết bài có lời mời gọi."],
              narration="Phiếu thứ nhất: mười phút để các em lập một dàn ý đầy đủ. Đừng viết thành văn, chỉ ghi ý. "
                        "Mục tiêu là có một bộ xương chắc, rồi mới viết thịt. Hãy bấm giờ và làm thật.",
              kicker="PHIẾU 1 · DÀN Ý"),
-    practice(10, "Viết **đoạn thân bài số 2** (lí do cần từ bỏ) cho dàn ý vừa lập. Đoạn 8–12 câu, có ba lí lẽ và ít nhất một bằng chứng.",
+    practice(7, "Viết **đoạn thân bài số 2** (lí do cần từ bỏ) cho dàn ý vừa lập. Đoạn 8–12 câu, có ba lí lẽ và ít nhất một bằng chứng.",
              ["Câu chủ đề nêu rõ lí do cần bỏ.", "Ba lí lẽ khác nhau, không trùng.",
               "Một bằng chứng cụ thể, gần gũi.", "Câu kết đoạn định hướng sang phần cách bỏ."],
              narration="Phiếu thứ hai: mười hai phút cho một đoạn thân bài. Đây là đoạn quan trọng nhất của bài, vì nó chứng minh vì sao phải thay đổi. "
                        "Hãy viết chậm, kiểm tra từng lí lẽ xem có phần giải thích chưa.",
              kicker="PHIẾU 2 · ĐOẠN THÂN BÀI"),
-    practice(30, "Viết **trọn bài văn** (mở bài, thân bài, kết bài) cho đề chính thức, trong 30 phút — sát thời gian thi.",
+    practice(20, "Viết **trọn bài văn** (mở bài, thân bài, kết bài) cho đề chính thức, trong 30 phút — sát thời gian thi.",
              ["Mở bài bốn bước.", "Ba luận điểm, mỗi luận điểm một đoạn.",
               "Bằng chứng cụ thể, tích cực.", "Giọng điệu đồng cảm, có đại từ.",
               "Kết bài khích lệ, mời gọi."],
-             narration="Và đây là phiếu cuối cùng: ba mươi phút để viết trọn một bài văn, sát thời gian thi. "
+             narration="Và đây là phiếu cuối cùng: hai mươi phút để viết trọn một bài văn, theo khung nhanh. "
                        "Mình sẽ để đồng hồ chạy và im lặng. Các em hãy viết như đang trong phòng thi thật. "
                        "Khi hết giờ, hãy tự chấm bằng bảng tám dòng. Hẹn gặp lại các em ở phần ôn nhanh sau khi viết xong.",
              kicker="PHIẾU 3 · BÀI ĐẦY ĐỦ"),

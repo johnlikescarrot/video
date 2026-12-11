@@ -140,7 +140,7 @@ CHAPTERS.append(("NGỮ LIỆU MỞ RỘNG", "07 · Đọc thêm", [
                  {"label": "Vội vàng", "text": "Níu · gấp · tham lam sống · sợ thời gian. Từ khoá: tắt nắng, buộc gió.", "color": "#7FB069"},
                  {"label": "Đây thôn Vĩ Dạ", "text": "Nhớ · man mác · day dứt · lời trách nhẹ. Từ khoá: sao anh không về.", "color": "#8FB3FF"},
                  {"label": "Mùa xuân nho nhỏ", "text": "Hứng · hoà vào cộng đồng · đất nước. Từ khoá: hứng, nho nhỏ, dâng.", "color": "#C9705A"}]),
-    practice(10, "Viết một đoạn **8–10 câu** so sánh Mùa xuân chín với một trong ba bài vừa đọc, làm rõ một điểm giống và một điểm khác.",
+    practice(8, "Viết một đoạn **8–10 câu** so sánh Mùa xuân chín với một trong ba bài vừa đọc, làm rõ một điểm giống và một điểm khác.",
              ["Nêu rõ hai bài được so sánh.", "Một điểm giống, có dẫn chứng ở cả hai bài.",
               "Một điểm khác, có dẫn chứng ở cả hai bài.", "Một câu lí giải nguyên nhân khác nhau."],
              narration="Phiếu luyện tập: mười hai phút để viết một đoạn so sánh. Hãy chọn bài mà em thấy gần gũi nhất, "
