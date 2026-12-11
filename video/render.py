@@ -39,7 +39,7 @@ def render_segment(seg_no, fps=25, out_path=None, limit_frames=None):
     cmd = [ffutil.ffmpeg_exe(), "-y", "-v", "error",
            "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}", "-r", str(fps), "-i", "-",
            "-i", narration,
-           "-c:v", "libx264", "-preset", "medium", "-crf", "22", "-tune", "stillimage",
+           "-c:v", "libx264", "-preset", "medium", "-crf", "20", "-tune", "stillimage",
            "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "160k", "-af", "apad",
            "-t", f"{total_s:.3f}", "-movflags", "+faststart", out_path]
     err_log = out_path + ".ffmpeg.log"

@@ -193,6 +193,29 @@ say: |
   Trước khi rời phần Đọc hiểu, hãy nói về một điều thầm lặng nhưng quan trọng: đạo đức khi trích dẫn. Chỉ trích đúng văn bản, tuyệt đối không bịa câu thơ, không sửa lời thơ cho hợp ý mình. Một câu thơ bịa có thể lọt qua mắt giám khảo dễ dãi, nhưng nó sẽ ăn mòn chính sự trung thực của em.
   Khi dùng số liệu hay dẫn chứng từ khảo sát, báo chí, hãy nêu rõ nguồn nếu nhớ. Khi liên hệ, tên tác giả và tác phẩm phải chính xác, vì sai tên là mất uy tín ngay lập tức. Và quan điểm cá nhân phải thật sự là của em, chân thành, không hùa theo đám đông. Bài thi Văn, trước hết, là bài thi về nhân cách của người viết.
 
+=== bullets
+title: Bẫy cảm xúc trong câu 10
+label: GIỮ CHỪNG MỰC ĐÚNG LÚC
+bullet: Viết quá khứ huyễn hoặc: "ngày xưa mọi thứ đẹp hơn" — thiếu nhìn về hiện tại
+bullet: Lạc sang bình luận xã hội chung chung, quên gốc rễ từ bài thơ
+bullet: Kể lê thê kỉ niệm cá nhân mà không rút ra bài học hay quan điểm
+bullet: Tỏ ra đau khổ giả tạo — giám khảo nhận ra sự không chân thành ngay
+say: |
+  Câu hỏi mở luôn có những cái bẫy cảm xúc mà người viết hay sa vào. Bẫy thứ nhất là viển vông hóa quá khứ, kiểu ngày xưa mọi thứ đẹp hơn bây giờ, một cách nhìn thiếu chiều sâu và không hướng về tương lai.
+  Bẫy thứ hai là lạc sang bình luận xã hội chung chung, quên mất rằng mọi rung động phải bắt rễ từ bài thơ. Bẫy thứ ba là kể lê thê kỉ niệm cá nhân mà không rút ra được bài học hay quan điểm nào. Và bẫy thứ tư nguy hiểm nhất: tỏ ra đau khổ giả tạo, phóng đại cảm xúc để lấy lòng giám khảo. Sự không chân thành luôn bị nhận ra, và nó phá hỏng cả bài viết hay. Hãy rung động thật, viết thật, giữ chừng mực, đó là con đường ngắn nhất đến điểm cao.
+
+=== bullets
+title: Xây dựng kho bài học từ năm chủ đề
+label: SẴN SÀNG CHO MỌI BÀI THƠ
+bullet: Thiên nhiên → bài học về sự tĩnh lặng, chiêm nghiệm, chữa lành
+bullet: Quê hương → bài học về cội nguồn, kí ức, trách nhiệm với nơi chôn rau cắt rốn
+bullet: Tình thân → bài học về biết ơn, nói lời yêu thương khi còn có thể
+bullet: Tuổi trẻ → bài học về khát vọng, bản lĩnh, dám sống trọn vẹn
+bullet: Cái đẹp → bài học về tinh tế, rung động, giữ gìn vẻ đẹp bình dị
+say: |
+  Một cách chuẩn bị thông minh cho câu mười: xây dựng sẵn kho bài học theo năm chủ đề thơ phổ biến. Với thơ thiên nhiên, bài học thường xoay quanh sự tĩnh lặng, chiêm nghiệm và sức chữa lành của thiên nhiên.
+  Với thơ quê hương, đó là bài học về cội nguồn, kí ức và trách nhiệm với nơi chôn rau cắt rốn. Thơ tình thân mang bài học về sự biết ơn và lời yêu thương khi còn có thể. Thơ tuổi trẻ dạy về khát vọng, bản lĩnh và dám sống trọn vẹn. Còn thơ ca ngợi cái đẹp để lại bài học về sự tinh tế, biết rung động và giữ gìn vẻ đẹp bình dị. Kho bài học năm ngăn, em sẽ không bao giờ lúng túng khi gặp một bài thơ mới.
+
 === checklist
 title: Hoàn tất phần Đọc hiểu — kiểm kê điểm
 label: 6,0 ĐIỂM ĐÃ ĐƯỢC PHỦ KÍN

@@ -354,6 +354,51 @@ say: |
   Một checklist ngắn cuối cùng trước khi rời sáu câu Biết. Mỗi câu trả lời có ít nhất một ví dụ trích trực tiếp từ bài thơ. Đủ cả sáu câu, không sót câu nào, không trộn nội dung câu nọ sang câu kia.
   Thuật ngữ chính xác, chính tả sạch sẽ. Và tổng thời gian cho sáu câu không quá mười lăm phút, để dành sức cho những câu hỏi điểm cao phía sau. Đủ bốn điều kiện, ba điểm Biết chắc chắn trong túi.
 
+=== answer
+title: So sánh thơ mới và thơ tự do — hai hình thức, một linh hồn
+label: HIỂU ĐỂ NHẬN BIẾT CHÍNH XÁC
+line: Thơ mới (thế kỉ XX): khổ đều, số chữ cố định (5, 7 chữ), vần cuối dòng quy củ.
+line: Thơ tự do (sau 1945): số chữ linh hoạt, vần nội tại, ngắt dòng theo cảm xúc.
+line: Điểm chung: cùng đề cao cảm xúc cá nhân, hình ảnh hiện đại, nhạc điệu nội tâm.
+line: Mẹo nhận biết: đếm âm tiết từng dòng — đều tăm tắp là thơ mới, linh hoạt là tự do.
+say: |
+  Một so sánh ngắn nhưng quan trọng giúp em nhận biết thể thơ chính xác tuyệt đối. Thơ mới, xuất hiện từ đầu thế kỉ hai mươi, có các khổ đều nhau, số chữ cố định, năm chữ hoặc bảy chữ, vần cuối dòng quy củ, niêm luật phảng phất.
+  Thơ tự do, thịnh hành sau năm bốn mươi lăm, thì số chữ linh hoạt, vần nằm trong nội tại lời thơ, cách ngắt dòng phụ thuộc cảm xúc. Hai hình thức ấy, nhưng cùng một linh hồn: đề cao cảm xúc cá nhân, dùng hình ảnh hiện đại và nhạc điệu nội tâm. Mẹo nhận biết rất đơn giản: hãy đếm âm tiết từng dòng. Nếu các dòng đều tăm tắp, đó là thơ mới; nếu linh hoạt lên xuống, đó là thơ tự do. Mẹo nhỏ, điểm chắc.
+
+=== bullets
+title: Khai thác chi tiết nhỏ — đẳng cấp của người phân tích
+label: CHI TIẾT LÀ VÀNG
+bullet: Chi tiết nhỏ thường mang giá trị lớn: một cánh bướm, một nếp áo, một ánh nhìn
+bullet: Hỏi: vì sao tác giả chọn chi tiết này mà không phải chi tiết khác?
+bullet: Chi tiết lặp lại trong bài thơ thường là chi tiết chủ đạo
+bullet: Chi tiết bất thường, lệch lạ là nơi cất giấu cảm xúc sâu nhất
+say: |
+  Và một bí quyết nâng tầm phân tích: hãy biết khai thác chi tiết nhỏ. Trong thơ, chi tiết nhỏ thường mang giá trị lớn, một cánh bướm vàng, một nếp áo mẹ khâu, một ánh nhìn vội. Người đọc tinh tế sẽ dừng lại ở những chi tiết ấy thay vì chỉ ngắm toàn cảnh.
+  Hãy tự hỏi: vì sao tác giả chọn chi tiết này mà không phải chi tiết khác. Chi tiết nào lặp lại trong bài thơ thường là chi tiết chủ đạo, mang mạch cảm xúc chính. Và đặc biệt, những chi tiết bất thường, lệch lạ, là nơi nhà thơ cất giấu cảm xúc sâu nhất của mình. Tập thói quen soi chi tiết, em sẽ đọc thơ sâu hơn mỗi ngày.
+
+=== quote
+title: Bài tập tự luyện — khổ thơ thứ hai
+label: TỰ LÀM TRƯỚC, ĐỐI CHIẾU SAU
+line: Gió chiều lay động hàng tre trước ngõ
+line: Tiếng gà gọi nhau về chuồng khi nắng
+line: Còn lại một mình, tôi nghe lòng mình
+line: Nhẹ như khói bếp, mỏng như sương chiều
+author: Khổ thơ thứ hai — bài thơ luyện tập "Chiều trên sông"
+say: |
+  Hãy thử sức với khổ thơ thứ hai của bài luyện tập Chiều trên sông, trước khi nghe chữa. Gió chiều lay động hàng tre trước ngõ. Tiếng gà gọi nhau về chuồng khi nắng. Còn lại một mình, tôi nghe lòng mình. Nhẹ như khói bếp, mỏng như sương chiều.
+  Tự trả lời nhanh bốn câu hỏi này trong đầu. Một, khổ thơ có mấy dòng, thể thơ gì. Hai, nêu hai hình ảnh tiêu biểu. Ba, chỉ ra một biện pháp tu từ. Bốn, giọng điệu của khổ thơ là gì. Ba mươi giây suy nghĩ, rồi tôi sẽ chữa ngay sau đây.
+
+=== answer
+title: Chữa bài tập tự luyện — khổ thơ thứ hai
+label: ĐỐI CHIẾU VỚI CÂU TRẢ LỜI CỦA EM
+line: Bố cục: 4 dòng, thơ tự do — mạch chuyển từ ngoại cảnh vào nội tâm.
+line: Hình ảnh: "hàng tre trước ngõ", "tiếng gà gọi nhau" — làng quê quen thuộc; "lòng mình nhẹ như khói bếp" — nội tâm mong manh.
+line: Tu từ: so sánh kép ("như khói bếp", "mỏng như sương chiều"), nhân hóa ("tiếng gà gọi nhau").
+line: Giọng điệu: man mác, cô đơn nhẹ nhàng, khép lại bằng dư âm mơ hồ.
+say: |
+  Cùng chữa bài tập. Bố cục: khổ bốn dòng, thơ tự do, và mạch cảm xúc chuyển rất rõ từ ngoại cảnh vào nội tâm, hai dòng đầu tả cảnh, hai dòng sau nói về lòng mình. Hình ảnh tiêu biểu: hàng tre trước ngõ và tiếng gà gọi nhau, hai hình ảnh làng quê quen thuộc đến mức ai cũng thấy lòng dịu lại; và hình ảnh lòng mình nhẹ như khói bếp, mỏng như sương chiều, nội tâm mong manh đến nao lòng.
+  Biện pháp tu từ: so sánh kép trong hai vế khói bếp và sương chiều, cùng thủ pháp nhân hóa khi tiếng gà được gọi nhau như con người. Giọng điệu: man mác, cô đơn nhẹ nhàng, khép lại bằng một dư âm mơ hồ. Đối chiếu với câu trả lời của em, em được mấy ý? Nếu thiếu ý nào, hãy ghi chú lại, đó chính là phần em cần luyện thêm.
+
 === section
 title: Chuyển sang mức Hiểu
 subtitle: Câu 7 – Câu 8 – Câu 9 · Hai điểm đang chờ

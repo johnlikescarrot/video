@@ -239,6 +239,37 @@ say: |
   Với ba câu Hiểu, mỗi câu chỉ nên chiếm khoảng ba phút, tương đương sáu chín phút cho cả ba câu. Hãy chia ba phút ấy thành ba bước.
   Ba mươi giây đầu để chọn luận điểm và gạch chân từ khóa của câu hỏi. Sáu mươi giây tiếp theo để chốt một đến hai dẫn chứng đắt nhất, đừng ôm đồm. Chín mươi giây cuối để viết trọn vẹn bốn bước: luận điểm, dẫn chứng, phân tích, nhận xét. Ba phút gọn gàng, một câu trả lời tròn trịa. Luyện quy trình này vài lần ở nhà, em sẽ làm được trong phòng thi như một bản năng.
 
+=== bullets
+title: Biểu tượng quen thuộc trong thơ trữ tình
+label: KHO TÀNG LIÊN TƯỞNG
+bullet: Hoa, cỏ cây: vẻ đẹp mong manh, tuổi trẻ, sự sống đổi mới
+bullet: Trăng, sao, ánh sáng: khát vọng, niềm tin, thế giới nội tâm
+bullet: Sông, biển, sóng: thời gian, kí ức, sức sống mãnh liệt
+bullet: Bóng mẹ, mái nhà, con đò: quê hương, tình thân, sự đợi chờ
+say: |
+  Thơ trữ tình có một kho tàng biểu tượng quen thuộc mà khi nắm được, em sẽ liên tưởng nhanh và sâu hơn hẳn. Hoa và cỏ cây thường gợi vẻ đẹp mong manh, tuổi trẻ và sự sống đổi mới. Trăng, sao, ánh sáng hướng đến khát vọng, niềm tin và thế giới nội tâm của con người.
+  Sông, biển, sóng là biểu tượng của thời gian, kí ức và sức sống mãnh liệt. Còn bóng mẹ, mái nhà, con đò thì gắn với quê hương, tình thân và sự đợi chờ. Tất nhiên, biểu tượng chỉ là điểm khởi đầu, giá trị thật nằm ở cách nhà thơ thổi hồn riêng vào nó. Nhưng có sẵn kho liên tưởng này trong đầu, em sẽ không bao giờ lúng túng trước một bài thơ lạ.
+
+=== answer
+title: Chiều sâu biểu tượng qua bài thơ luyện tập
+label: ÁP DỤNG KHO LIÊN TƯỞNG
+line: "Con đò cập bến mà người chưa về" — đò là hành trình, bến là quê nhà; "chưa về" là khắc khoải.
+line: "Đôi mắt mẹ buồn như chiều tháng Mười" — mắt mẹ là tình thân, chiều tháng Mười là nỗi man mác.
+line: Hai biểu tượng cộng hưởng: tình thân + thời gian = nỗi nhớ được nhân đôi.
+say: |
+  Hãy áp dụng kho liên tưởng vào bài thơ luyện tập Chiều trên sông. Hình ảnh con đò cập bến mà người chưa về: con đò là biểu tượng của hành trình, bến sông là quê nhà, và cụm từ chưa về là nỗi khắc khoải, đợi chờ. Đò đã về mà người chưa về, một cặp đối lập đầy day dứt.
+  Hình ảnh đôi mắt mẹ buồn như chiều tháng Mười: đôi mắt mẹ là biểu tượng của tình thân, còn chiều tháng Mười gợi nỗi man mác, se sắt của tiết hanh khô. Hai biểu tượng ấy cộng hưởng vào nhau, tình thân cộng thời gian, khiến nỗi nhớ được nhân đôi. Em thấy không, chỉ hai chi tiết nhỏ, nhưng khi soi bằng lăng kính biểu tượng, chúng mở ra cả một thế giới ý nghĩa.
+
+=== steps
+title: Ba bước liên hệ trong câu 9 và câu 10
+label: LIÊN HỆ KHÔNG LẠC ĐỀ
+step: Gốc: phân tích trọn vẹn bài thơ trong đề trước, đừng vội liên hệ
+step: Cầu: tìm điểm giao thoa thật sự — cùng cảm xúc hoặc cùng cách biểu đạt
+step: Đỉnh: so sánh ngắn gọn, rồi trở lại bài thơ trong đề để khép ý
+say: |
+  Nhiều em liên hệ rất hay nhưng vẫn bị trừ điểm, vì liên hệ xong thì lạc đề, không quay lại bài thơ gốc. Hãy nhớ công thức ba bước: gốc, cầu, đỉnh.
+  Gốc là phân tích trọn vẹn bài thơ trong đề trước, nền tảng phải vững. Cầu là tìm điểm giao thoa thật sự giữa hai bài thơ, cùng cảm xúc hoặc cùng cách biểu đạt, tuyệt đối không gượng ép. Đỉnh là so sánh ngắn gọn, và sau đó bắt buộc phải quay lại bài thơ trong đề để khép ý, như cách tôi vẫn làm trong các bài mẫu. Ba bước ấy giữ cho phần liên hệ của em vừa phong phú, vừa không bao giờ lạc đề.
+
 === section
 title: Câu 10 · Cánh cửa Vận dụng
 subtitle: Một điểm, ba yêu cầu, một cơ hội tỏa sáng

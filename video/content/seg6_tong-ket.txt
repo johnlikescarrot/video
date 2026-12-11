@@ -132,6 +132,29 @@ say: |
   Cuối cùng, hãy để tôi gợi ý một kế hoạch ôn tập năm ngày cho những ngày sắp tới, áp dụng cho cả khi em còn nhiều thời gian lẫn khi chỉ còn một vài ngày. Chia nhỏ để làm chủ.
   Ngày thứ nhất, đọc lại ma trận và bản đặc tả, tự tay chép bảng mười ba câu hỏi ra giấy, chép tay giúp trí nhớ lâu hơn. Ngày thứ hai, ôn bảy trục kiến thức và làm lại sáu câu Biết trên bất kỳ bài thơ nào em thích. Ngày thứ ba, luyện ba câu Hiểu theo công thức bốn bước, viết đủ, có dẫn chứng. Ngày thứ tư, luyện câu mười với ba ý a, b, c, và viết trọn vẹn một bài văn thuyết phục. Ngày thứ năm, rà soát checklist, nghỉ ngơi, ngủ sớm, và tin vào sự chuẩn bị của chính mình. Năm ngày, năm bước nhỏ, một kỳ thi lớn trong tầm tay.
 
+=== checklist
+title: Năm nguyên tắc vàng mang vào phòng thi
+label: GHI LẠI TRÊN MARGIN GIẤY LÀM BÀI
+item: 1 · Đọc kĩ yêu cầu — trả lời đúng trọng tâm từng câu
+item: 2 · Mọi nhận định đều có dẫn chứng từ văn bản hoặc đời sống
+item: 3 · Trình bày khoa học: a, b, c; gạch đầu dòng; chữ sạch
+item: 4 · Giọng điệu: phân tích sắc sảo, thuyết phục cảm thông
+item: 5 · Kiểm tra 5 phút cuối — không sót câu, không lỗi chính tả
+say: |
+  Trước khi chia tay, hãy ghi lại năm nguyên tắc vàng này, thậm chí ngay trên margin của giấy làm bài, như một lời nhắc thầm lặng cho chính em. Một, đọc kĩ yêu cầu và trả lời đúng trọng tâm từng câu.
+  Hai, mọi nhận định đều phải có dẫn chứng, từ văn bản trong phần Đọc hiểu và từ đời sống trong phần Viết. Ba, trình bày khoa học, đánh dấu a b c, gạch đầu dòng, chữ viết sạch sẽ. Bốn, giữ giọng điệu phù hợp, sắc sảo khi phân tích, cảm thông khi thuyết phục. Và năm, dành năm phút cuối để kiểm tra, không sót câu nào, không lỗi chính tả nào. Năm nguyên tắc, mười điểm trong tầm tay.
+
+=== bullets
+title: Lời cảm ơn và một lời hứa nhỏ
+label: TRƯỚC KHI CHIA TAY
+bullet: Cảm ơn em đã kiên trì đi hết hành trình hơn một trăm phút này
+bullet: Kiến thức là của em rồi — hãy chia sẻ cho bạn bè cùng ôn tập
+bullet: Mỗi ngày một chút, Văn sẽ không còn là nỗi sợ mà là niềm vui
+bullet: Hẹn gặp lại em ở những bài giảng tiếp theo
+say: |
+  Trước khi chia tay, cho tôi gửi lời cảm ơn chân thành nhất. Cảm ơn em đã kiên trì đi hết hành trình hơn một trăm phút này, một sự kiên trì đáng ngưỡng mộ và cũng là minh chứng rằng em đang nghiêm túc với kỳ thi của mình.
+  Kiến thức giờ đã là của em rồi, hãy chia sẻ cho bạn bè cùng ôn tập, vì khi dạy lại cho người khác, chính em sẽ hiểu sâu hơn. Mỗi ngày một chút, Văn sẽ không còn là nỗi sợ mà là niềm vui, như chính bài thơ đầu tiên đã dạy chúng ta rung động. Hẹn gặp lại em ở những bài giảng tiếp theo, và chúc em luôn giữ được ngọn lửa yêu chữ nghĩa trong tim.
+
 === outro
 title: Chúc các em thi tốt!
 subtitle: Ngữ văn 10 · Cuối HK I · 2026 – 2027 · 13/13 câu hỏi

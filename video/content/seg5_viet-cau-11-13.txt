@@ -339,6 +339,36 @@ say: |
   Và cuối cùng, một lời khuyên cho hành trình dài: hãy luyện giọng văn mỗi ngày chỉ mười phút. Viết nhật ký ngắn, năm câu về một điều em quan sát được trong ngày. Đọc to bài viết của chính em, chỗ nào vấp váp là chỗ đó cần sửa.
   Mỗi ngày, hãy học thuộc một câu văn hay và ghi vào sổ tay. Sau khoảng hai tuần, em sẽ bất ngờ với ngòi bút của chính mình. Kỹ năng viết không phải bẩm sinh, nó là kết quả của sự luyện tập đều đặn, và em đã bắt đầu rồi đấy.
 
+=== answer
+title: Đọc trọn bài văn minh hoạ (1) — Mở bài & Luận điểm 1
+label: NGHE MỘT BÀI VIẾT HOÀN CHỈNH
+line: "Chiếc nam châm trong túi bạn. Mỗi ngày nó hút đi của bạn bốn giờ tuổi trẻ, mà bạn chẳng hề hay. Đã bao giờ bạn thử ngồi im, không màn hình, chỉ năm phút thôi, và nhận ra mình không làm được điều đó?"
+line: "Hãy nhìn quanh: trong giờ ra chơi, mười hai trên mười lăm người bạn của tôi đang cúi mặt vào màn hình. Trung bình một bạn trẻ dành hơn bốn giờ mỗi ngày cho điện thoại — bốn giờ lặng lẽ lấy đi giấc ngủ, ánh mắt và cả những cuộc trò chuyện thật."
+say: |
+  Giờ thì hãy lắng nghe trọn một bài văn minh hoạ, để thấy các nguyên tắc được kết hợp thành một tác phẩm hoàn chỉnh thế nào. Đây là phần một, mở bài và luận điểm đầu tiên.
+  Chiếc nam châm trong túi bạn. Mỗi ngày nó hút đi của bạn bốn giờ tuổi trẻ, mà bạn chẳng hề hay. Đã bao giờ bạn thử ngồi im, không màn hình, chỉ năm phút thôi, và nhận ra mình không làm được điều đó. Hãy nhìn quanh: trong giờ ra chơi, mười hai trên mười lăm người bạn của tôi đang cúi mặt vào màn hình. Trung bình một bạn trẻ dành hơn bốn giờ mỗi ngày cho điện thoại, bốn giờ lặng lẽ lấy đi giấc ngủ, ánh mắt và cả những cuộc trò chuyện thật.
+  Chú ý kỹ thuật: mở bài bằng ẩn dụ chiếc nam châm, kèm một câu hỏi tu từ đánh thẳng vào người đọc. Luận điểm một bắt đầu bằng một quan sát có số liệu cụ thể, gần gũi đến mức không ai chối cãi được.
+
+=== answer
+title: Đọc trọn bài văn minh hoạ (2) — Luận điểm 2 & 3
+label: TÁC HẠI, GIẢI PHÁP VÀ NIỀM TIN
+line: "Bốn giờ ấy đổi lấy gì? Đôi mắt mỏi mòn sau lớp kính cận, những đêm ngủ muộn, và một khoảng lặng đáng sợ trên bàn ăn gia đình. Nhưng tin vui là ta không cần bỏ chiếc điện thoại, chỉ cần giành lại quyền làm chủ: ba mươi phút mỗi ngày để máy ra xa, thay bằng mười trang sách hay một vòng chạy bộ."
+line: "Đêm nay, hãy thử thách chính mình: ba mươi phút không màn hình. Thế giới rộng lớn và một thế hệ trẻ rực rỡ vẫn đang chờ ta ở phía sau chiếc điện thoại ấy."
+say: |
+  Phần hai, luận điểm hai và ba, cùng lời kết. Bốn giờ ấy đổi lấy gì. Đôi mắt mỏi mòn sau lớp kính cận, những đêm ngủ muộn, và một khoảng lặng đáng sợ trên bàn ăn gia đình. Nhưng tin vui là ta không cần bỏ chiếc điện thoại, chỉ cần giành lại quyền làm chủ: ba mươi phút mỗi ngày để máy ra xa, thay bằng mười trang sách hay một vòng chạy bộ.
+  Và lời kết. Đêm nay, hãy thử thách chính mình, ba mươi phút không màn hình. Thế giới rộng lớn và một thế hệ trẻ rực rỡ vẫn đang chờ ta ở phía sau chiếc điện thoại ấy. Nhìn lại toàn bài: một ẩn dụ mở đầu, một số liệu cụ thể, một câu hỏi tu từ, một giải pháp khả thi, một lời kêu gọi có thời hạn rõ ràng. Khoảng sáu trăm chữ, ba mươi lăm phút viết, và một bài văn thuyết phục trọn vẹn.
+
+=== answer
+title: Bài tập sửa lỗi — đoạn văn cần hoàn thiện
+label: TÌM 3 LỖI VÀ SỬA LẠI
+line: Đoạn văn: "Các bạn phải bỏ điện thoại ngay lập tức vì nó rất có hại. Ai dùng điện thoại nhiều đều hư hết. Mình thấy bạn nào cũng dùng, thật là chán."
+line: Lỗi 1 — giọng áp đặt: "phải bỏ ngay lập tức", "đều hư hết" → đổi thành cảm thông, có điều kiện.
+line: Lỗi 2 — khái quát quá đà, thiếu bằng chứng → thêm ví dụ, số liệu cụ thể.
+line: Lỗi 3 — "thật là chán" là phán xét cảm tính → thay bằng câu hỏi tu từ lay động.
+say: |
+  Một bài tập nhỏ để luyện con mắt biên tập: đoạn văn sau có ba lỗi điển hình, hãy tìm và sửa. Đoạn văn thế này: các bạn phải bỏ điện thoại ngay lập tức vì nó rất có hại. Ai dùng điện thoại nhiều đều hư hết. Mình thấy bạn nào cũng dùng, thật là chán.
+  Lỗi thứ nhất, giọng điệu áp đặt: những cụm từ phải bỏ ngay lập tức, đều hư hết khiến người đọc phản kháng. Hãy đổi thành giọng cảm thông và có điều kiện. Lỗi thứ hai, khái quát quá đà mà thiếu bằng chứng: cần thêm ví dụ hoặc số liệu cụ thể thay cho lời kết luận suông. Lỗi thứ ba, cụm từ thật là chán chỉ là phán xét cảm tính: hãy thay bằng một câu hỏi tu từ đánh động lương tri người đọc. Sửa xong ba lỗi ấy, đoạn văn sẽ lột xác hoàn toàn. Đó là lý do chúng ta cần dành vài phút soát bài trước khi nộp.
+
 === section
 title: Còn một chặng cuối
 subtitle: Tổng ôn, bảng điểm và tâm thế phòng thi
