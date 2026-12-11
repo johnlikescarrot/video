@@ -207,7 +207,6 @@ def scenes(exam, wpm):
                     "lạ, cách gọi tên cái đẹp, cách nói điều mình tin bằng giọng của một người bạn. "
                     "Những kĩ năng ấy sẽ còn ở lại với em lâu hơn mọi kì thi.",
             "sign": "Chúc em bình tĩnh, tự tin và viết được bài văn của chính mình.",
-            "no_chrome": False,
             "right": "CẢM ƠN EM ĐÃ ĐỒNG HÀNH",
         },
         narration=(
