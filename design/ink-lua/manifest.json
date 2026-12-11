@@ -1,0 +1,18 @@
+{
+  "schemaVersion": "od-design-system-project/v1",
+  "id": "ink-lua",
+  "name": "Ink & Lụa — Vietnamese Editorial Study",
+  "category": "Education & Publishing",
+  "description": "A Vietnamese editorial study system pairing the warmth of hand-printed ink with the calm of raw silk. Built for long-form literature review: high legibility over hours, generous margins, and a restrained vermilion accent.",
+  "source": {
+    "type": "bundled",
+    "origin": "Derived from nexu-io/open-design design-systems conventions (manifest.json + DESIGN.md + tokens.css)"
+  },
+  "files": { "design": "DESIGN.md", "tokens": "tokens.css" },
+  "fonts": {
+    "display": "Lora (variable, Vietnamese + Latin Extended)",
+    "body": "Be Vietnam Pro (Light 300 – Black 900, Vietnamese)",
+    "numeric": "Be Vietnam Pro tabular-nums"
+  },
+  "license": "Apache-2.0 (system) · SIL OFL 1.1 (fonts)"
+}

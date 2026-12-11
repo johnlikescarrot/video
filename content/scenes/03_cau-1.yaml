@@ -1,0 +1,79 @@
+id: c03-cau-1
+kind: question
+question_no: 1
+tier: BIẾT
+marks: 0,5 điểm
+eyebrow: PHẦN I · ĐỌC HIỂU · CÂU 1 · BIẾT
+footer: Phần I · Đọc hiểu · Thanh Hải — Mùa Xuân Nho Nhỏ
+date: 01 / 11
+question: Xác định thể thơ của văn bản trên.
+blocks:
+- say: 'Câu 1. Xác định thể thơ của văn bản trên. Đây là câu hỏi thuộc mức độ Biết, trị giá 0,5 điểm. Các em hãy dừng video lại, đọc câu hỏi hai lần, gạch chân dưới những từ khóa quan trọng, rồi tự viết
+    câu trả lời của mình ra giấy nháp trong khoảng một phút. Chỉ khi đã viết xong, các em mới nên nghe phần gợi ý tiếp theo. Việc tự trả lời trước khi nghe đáp án là cách duy nhất biến kiến thức của bài
+    giảng thành kiến thức của chính mình. Và câu hỏi này có một điều đặc biệt: nó không khó, nhưng rất nhiều học sinh mất điểm chỉ vì trả lời thiếu ý hoặc thiếu dẫn chứng.'
+  card:
+    kicker: CÂU 1 · 01 · ĐỌC ĐỀ
+    display: Đọc đề
+    lead: Xác định thể thơ của văn bản trên.
+- say: 'Trước khi trả lời câu 1, chúng ta cần bóc tách yêu cầu. Người ra đề không hỏi ngẫu nhiên: mỗi câu hỏi trong bản đặc tả tương ứng với một mức độ nhận thức, và mức độ ấy quyết định cách chấm điểm.
+    Với mức độ Biết, giám khảo không yêu cầu các em phân tích dài dòng. Giám khảo chỉ yêu cầu các em nhận diện đúng và gọi tên chính xác. Vì vậy, câu trả lời tốt nhất không phải câu dài nhất, mà là câu
+    ngắn nhất vẫn chứa đủ thuật ngữ chính xác. Hãy nhớ nguyên tắc này: ở mức Biết, đúng thuật ngữ là đúng điểm; ở mức Hiểu, đúng lí lẽ mới là đúng điểm; ở mức Vận dụng, đúng lập luận và đúng chiều sâu mới
+    là đúng điểm.'
+  card:
+    kicker: CÂU 1 · 02 · BÓC TÁCH
+    display: Giám khảo muốn gì?
+    lead: BIẾT — 0,5 điểm. Nhận diện đúng là trúng điểm.
+- say: "Đây là đáp án chuẩn cho câu 1. Văn bản được viết theo thể thơ năm chữ — còn gọi là ngũ ngôn hiện đại. Toàn bộ sáu khổ đều được cấu tạo từ những dòng thơ năm chữ, không bị ràng buộc bởi niêm luật\
+    \ chặt chẽ của Đường luật như thơ ngũ ngôn cổ điển.\n Các em hãy chú ý cách trình bày: một câu mở nêu kết luận, một câu sau nêu dẫn chứng, và nếu cần thì thêm một câu giải thích ngắn. Không cần dài\
+    \ hơn. Đáp án này vừa đủ 0,5 điểm."
+  card:
+    kicker: CÂU 1 · 03 · ĐÁP ÁN
+    display: Đáp án chuẩn
+    lead: Văn bản được viết theo thể thơ năm chữ — còn gọi là ngũ ngôn hiện đại. Toàn bộ sáu khổ đều được cấu tạo từ những dòng thơ năm chữ, không bị ràng buộc bởi niêm luật chặt chẽ của Đườ
+- say: 'Cách làm từng bước cho câu 1. Bước 1: Đếm số chữ ở dòng đầu: Mọc giữa dòng sông xanh → năm chữ. Bước 2: Kiểm tra hai khổ tiếp theo: khổ 2 và khổ 3 cũng năm chữ mỗi dòng. Bước 3: Đối chiếu toàn bài:
+    sáu khổ, ba mươi sáu dòng, tất cả đều năm chữ. Bước 4: Gọi tên đúng: thơ năm chữ / ngũ ngôn hiện đại. Ghi một trong hai cách đều đủ điểm. Các em lưu ý: thứ tự các bước này chính là thứ tự các thao tác
+    tư duy, không phải thứ tự trình bày. Khi làm bài, các em chỉ cần viết kết quả của bước cuối cùng. Nhưng khi ôn tập, các em phải đi đủ cả bốn bước, vì mỗi bước luyện một kỹ năng khác nhau.'
+  card:
+    kicker: CÂU 1 · 04 · CÁCH LÀM
+    display: Bốn bước, không tắt bước nào
+    lead: 'Đếm số chữ ở dòng đầu: Mọc giữa dòng sông xanh → năm chữ. Kiểm tra hai khổ tiếp theo: khổ 2 và khổ 3 cũng năm chữ mỗi dòng.'
+  beats:
+  - label: BƯỚC 1
+    title: Đếm số chữ ở dòng đầu
+    body: 'Đếm số chữ ở dòng đầu: Mọc giữa dòng sông xanh → năm chữ.'
+  - label: BƯỚC 2
+    title: Kiểm tra hai khổ tiếp theo
+    body: 'Kiểm tra hai khổ tiếp theo: khổ 2 và khổ 3 cũng năm chữ mỗi dòng.'
+  - label: BƯỚC 3
+    title: Đối chiếu toàn bài
+    body: 'Đối chiếu toàn bài: sáu khổ, ba mươi sáu dòng, tất cả đều năm chữ.'
+  - label: BƯỚC 4
+    title: Gọi tên đúng
+    body: 'Gọi tên đúng: thơ năm chữ / ngũ ngôn hiện đại. Ghi một trong hai cách đều đủ điểm.'
+- say: 'Bây giờ hãy đổi ghế: ngồi vào vị trí giám khảo chấm câu 1. Nêu đúng thể thơ năm chữ: 0,5 điểm. Nêu năm chữ mà không giải thích vẫn đạt điểm tối đa; nêu sai thể thơ: 0 điểm. Các em thấy không, thang
+    điểm được chia rất rõ. Điều này có nghĩa là: chỉ cần một chi tiết đúng, các em đã có điểm; và chỉ cần bỏ một chi tiết, các em đã mất điểm. Khi ôn tập theo thang điểm, các em không còn học theo cảm giác
+    nữa, mà học theo bằng chứng.'
+  card:
+    kicker: CÂU 1 · 05 · CHẤM ĐIỂM
+    display: Thang điểm
+    lead: 'Nêu đúng thể thơ năm chữ: 0,5 điểm. Nêu năm chữ mà không giải thích vẫn đạt điểm tối đa; nêu sai thể thơ: 0 điểm.'
+- say: 'Lỗi thường gặp ở câu 1. Lỗi thứ 1: Thấy sáu dòng mỗi khổ liền gọi là thơ lục bát — lục bát là câu sáu, câu tám. Lỗi thứ 2: Thấy có vần liền gọi là thơ Đường luật — Đường luật là bảy chữ, tám câu,
+    bố cục đề-thực-luận-kết. Các em hãy ghi những lỗi này vào một trang riêng, gọi là sổ tay lỗi. Người học giỏi không phải người không bao giờ sai, mà là người biết chính xác mình hay sai ở đâu. Trước
+    khi thi, đọc lại sổ tay lỗi hiệu quả hơn đọc lại cả cuốn sách.'
+  card:
+    kicker: CÂU 1 · 06 · LỖI
+    display: Sổ tay lỗi
+    lead: Thấy sáu dòng mỗi khổ liền gọi là thơ lục bát — lục bát là câu sáu, câu tám.
+- say: 'Liên hệ với Bài 2 — Vẻ đẹp của thơ ca. Bài 2 — Vẻ đẹp của thơ ca: các bài thơ năm chữ cùng thời (Đồng chí, Đoàn thuyền đánh cá) giúp so sánh nhịp điệu. Việc liên hệ này không chỉ để trả lời câu
+    hỏi; nó còn giúp các em hiểu vì sao chương trình lại xếp các bài thơ này cạnh nhau. Mỗi bài thơ là một cách nhìn khác nhau về cùng một câu hỏi lớn: con người sống như thế nào và yêu như thế nào. Khi
+    các em nhìn thấy sợi dây nối giữa các bài thơ, các em không còn học thuộc lòng nữa, mà đang đọc văn học.'
+  card:
+    kicker: CÂU 1 · 07 · LIÊN HỆ
+    display: Bài 2 — Vẻ đẹp của thơ ca
+    lead: 'Bài 2 — Vẻ đẹp của thơ ca: các bài thơ năm chữ cùng thời (Đồng chí, Đoàn thuyền đánh cá) giúp so sánh nhịp điệu.'
+- say: 'Tự kiểm tra câu 1. Bây giờ các em hãy gấp tài liệu lại và trả lời ba câu hỏi sau. Một: nếu không đọc lại bài thơ, em có thể nói trong hai mươi giây điều gì? Hai: nếu giám khảo hỏi vì sao, em sẽ
+    dùng câu thơ nào làm dẫn chứng? Ba: nếu đổi đề, câu hỏi này sẽ được hỏi theo cách nào khác? Ba câu hỏi này tương ứng với ba mức độ của bài thi. Ai trả lời được cả ba, người đó đã thật sự hiểu câu 1.'
+  card:
+    kicker: CÂU 1 · 08 · KIỂM TRA
+    display: Ba câu hỏi tự kiểm tra
+    lead: 'Một: nói trong hai mươi giây. Hai: dẫn chứng nào? Ba: nếu đổi đề thì sao?'

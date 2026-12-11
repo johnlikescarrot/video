@@ -1,17 +1,23 @@
-# Generated media and render intermediates
+# Generated media and render intermediates — never committed
 /dist/
 /build/
 /render/
 /render-output/
 /out/
+/output/
 *.mp4
 *.part
+*.m4a
+*.mp3
+*.wav
 
 # Python
 __pycache__/
 *.py[cod]
 .venv/
+.venv-*/
 venv/
+*.egg-info/
 .pytest_cache/
 .ruff_cache/
 
@@ -23,5 +29,8 @@ venv/
 *.tmp
 *.log
 
-# OS/editor
+# OS / editor
 .DS_Store
+Thumbs.db
+.vscode/
+.idea/

@@ -1,2 +1,10 @@
-Pillow==11.3.0
+# Runtime — pinned for reproducible Actions builds
+# Canonical 120-minute renderer
+Pillow>=11.3.0
 imageio-ffmpeg==0.6.0
+# Narration and auxiliary pipelines merged from sibling PRs
+edge-tts>=7.0.2
+PyYAML==6.0.2
+fonttools==4.59.0
+mutagen==1.47.0
+numpy==2.2.6
