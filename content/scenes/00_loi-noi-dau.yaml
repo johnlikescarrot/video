@@ -1,0 +1,47 @@
+id: c00-loi-noi-dau
+kind: chapter
+title: "Lời nói đầu"
+eyebrow: "NGỮ VĂN 10 · ÔN TẬP CUỐI HỌC KÌ I · 2026–2027"
+tier: ""
+footer: "Ink & Lụa · design/ink-lua · bài giảng điện ảnh"
+date: "00"
+blocks:
+  - say: >-
+      Kính chào quý thầy cô và các em học sinh lớp Mười. Các em đang mở một cuốn sách nói —
+      một bài giảng dài, được dựng như một bộ phim tài liệu nhỏ — để cùng ôn tập và giải trọn vẹn
+      đề kiểm tra cuối học kì Một môn Ngữ văn, năm học hai nghìn không trăm hai mươi sáu đến hai
+      nghìn không trăm hai mươi bảy.
+    card:
+      kicker: "LỜI NÓI ĐẦU · 01"
+      display: "Mở cuốn sách nói"
+      lead: "Một bài giảng điện ảnh về thơ trữ tình hiện đại Việt Nam, dựng theo Ma trận và Bản đặc tả đề kiểm tra cuối học kì I."
+
+  - say: >-
+      Vì sao lại là một bài giảng dài? Bởi vì Ngữ văn không phải môn học của những đáp án ngắn.
+      Một câu thơ hay không thể bị ép vào ba dòng gạch đầu dòng. Bài giảng này chọn đi chậm:
+      đọc từng câu hỏi, phân tích từng ý trong Bản đặc tả, mổ xẻ từng luận điểm, và chỉ cho các em
+      thấy cách một giám khảo chấm điểm — chứ không chỉ cách một học sinh trả lời.
+    card:
+      kicker: "LỜI NÓI ĐẦU · 02"
+      display: "Đi chậm, hiểu sâu"
+      lead: "Đọc từng câu hỏi · bám từng mức độ nhận thức · học cách giám khảo cho điểm."
+
+  - say: >-
+      Cấu trúc của bài giảng gồm năm phần lớn. Phần một: mở đề — đọc trọn văn bản thơ và nhận diện
+      toàn bộ mười câu hỏi phần Đọc hiểu. Phần hai: giải chi tiết sáu câu nhận biết, tức mức độ Biết,
+      chiếm ba điểm. Phần ba: ba câu Hiểu, chiếm hai điểm. Phần bốn: câu Vận dụng một điểm và câu Viết
+      bốn điểm. Phần năm: tổng kết, lỗi thường gặp, và chiến lược phòng thi chín mươi phút.
+    card:
+      kicker: "LỜI NÓI ĐẦU · 03"
+      display: "Năm phần lớn"
+      lead: "Mở đề · Sáu câu Biết · Ba câu Hiểu · Vận dụng và Viết · Tổng kết và chiến lược phòng thi."
+
+  - say: >-
+      Trước khi bước vào câu hỏi đầu tiên, chúng ta cần một lời hẹn về cách học. Các em hãy chuẩn bị
+      bút, giấy nháp, và một tâm thế chậm rãi. Khi nghe một câu hỏi, hãy dừng video, tự trả lời trong
+      đầu trước, rồi mới nghe phần gợi ý. Đó là cách duy nhất để một bài giảng nghe trở thành
+      kiến thức của chính mình. Bài giảng này không vội. Nó dài, và sự dài ấy là một phần của phương pháp.
+    card:
+      kicker: "LỜI NÓI ĐẦU · 04"
+      display: "Lời hẹn trước khi bắt đầu"
+      lead: "Bút, giấy nháp, và một tâm thế chậm rãi. Tự trả lời trước, nghe gợi ý sau."

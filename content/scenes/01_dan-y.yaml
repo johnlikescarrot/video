@@ -1,0 +1,34 @@
+id: c01-dan-y
+kind: chapter
+title: "Dàn ý toàn bài"
+eyebrow: "NGỮ VĂN 10 · ÔN TẬP CUỐI HỌC KÌ I · 2026–2027"
+footer: "Ink & Lụa · design/ink-lua · bài giảng điện ảnh"
+date: "01"
+blocks:
+  - say: >-
+      Dàn ý toàn bài, gọn trong năm dòng. Thứ nhất, mở đề: đọc bài thơ Mùa xuân nho nhỏ của Thanh Hải
+      và nắm cấu trúc mười câu hỏi Đọc hiểu cộng một câu Viết. Thứ hai, chinh phục mức độ Biết:
+      sáu câu hỏi nhỏ, mỗi câu nửa điểm, tổng ba điểm. Thứ ba, chinh phục mức độ Hiểu: ba câu,
+      hai điểm. Thứ tư, mức độ Vận dụng: câu mười một điểm và bài văn nghị luận bốn điểm. Thứ năm,
+      tổng kết và chiến lược phòng thi.
+    card:
+      kicker: "DÀN Ý TOÀN BÀI · 01"
+      display: "Năm chặng đường"
+      lead: "Mở đề · Biết · Hiểu · Vận dụng & Viết · Tổng kết."
+  - say: >-
+      Các em hãy để ý một con số: bốn mươi phần trăm số điểm thuộc về mức độ Biết, ba mươi phần trăm
+      thuộc về Hiểu, ba mươi phần trăm còn lại thuộc về Vận dụng. Nghĩa là, chỉ cần nắm chắc phần nhận diện
+      — thể thơ, nhân vật trữ tình, hình ảnh, vần, nhịp, biện pháp tu từ — các em đã có bốn điểm.
+      Đây là điểm dễ nhất trong toàn bài, và cũng là điểm dễ mất nhất vì học sinh thường học qua loa.
+    card:
+      kicker: "DÀN Ý TOÀN BÀI · 02"
+      display: "40 · 30 · 30"
+      lead: "Bốn điểm nhận biết là điểm dễ nhất — và dễ mất nhất. Học kỹ phần nhận diện."
+  - say: >-
+      Chúng ta sẽ đi theo đúng thứ tự đề bài, không nhảy cóc. Lý do rất thực tế: khi vào phòng thi,
+      các em cũng phải đi theo thứ tự ấy. Nếu bài giảng dạy theo thứ tự khác, trí nhớ của các em sẽ
+      phải sắp xếp lại một lần nữa dưới áp lực thời gian. Học như lúc thi, thi như lúc học.
+    card:
+      kicker: "DÀN Ý TOÀN BÀI · 03"
+      display: "Học như lúc thi"
+      lead: "Đi đúng thứ tự đề bài để trí nhớ không phải sắp xếp lại trong phòng thi."

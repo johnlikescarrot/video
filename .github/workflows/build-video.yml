@@ -27,6 +27,10 @@ on:
 permissions:
   contents: write
 
+concurrency:
+  group: build-video-${{ github.ref }}
+  cancel-in-progress: true
+
 env:
   PYTHONUNBUFFERED: "1"
 
@@ -50,47 +54,11 @@ jobs:
       - name: Print runtime projection
         run: python scripts/plan.py
 
-  audio:
-    name: Vietnamese voice-over
+  prepare:
+    name: Narration + slides (one deck pass)
     needs: test
     runs-on: ubuntu-24.04
-    timeout-minutes: 90
-    steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
-        with:
-          python-version: "3.12"
-          cache: pip
-      - name: Install deps
-        run: |
-          python -m pip install --upgrade pip
-          python -m pip install -r requirements.txt
-      - name: Plan deck
-        run: python scripts/plan.py
-      - name: Synthesise narration
-        run: python scripts/tts.py --jobs 4
-      - name: Verify every segment has audio
-        run: |
-          python - <<'PY'
-          import json
-          deck = json.load(open("dist/deck.json"))
-          man = json.load(open("dist/audio/manifest.json"))
-          missing = [s["index"] for s in deck["segments"] if str(s["index"]) not in man]
-          total = sum(v["seconds"] for v in man.values()) / 60
-          print(f"clips={len(man)} missing={missing[:10]} speech={total:.1f} min")
-          assert not missing, "narration missing"
-          PY
-      - uses: actions/upload-artifact@v4
-        with:
-          name: audio
-          path: dist/audio
-          retention-days: 7
-
-  slides:
-    name: Slides
-    needs: test
-    runs-on: ubuntu-24.04
-    timeout-minutes: 60
+    timeout-minutes: 120
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -100,16 +68,24 @@ jobs:
       - run: |
           python -m pip install --upgrade pip
           python -m pip install -r requirements.txt
-      - name: Plan deck
+      - name: Plan deck (slide N ↔ narration N)
         run: python scripts/plan.py
-      - name: Download narration manifest
-        uses: actions/download-artifact@v4
-        with:
-          name: audio
-          path: dist/audio
+      - name: Synthesise Vietnamese narration
+        run: python scripts/tts.py --jobs 8
+      - name: Verify every segment has audio
+        run: |
+          python - <<'PY'
+          import json
+          deck = json.load(open("dist/deck.json"))
+          man = json.load(open("dist/audio/manifest.json"))
+          missing = [s["index"] for s in deck["segments"] if str(s["index"]) not in man]
+          total = sum(v["seconds"] for v in man.values()) / 60
+          print(f"clips={len(man)} speech={total:.1f} min missing={missing[:8]}")
+          assert not missing, "narration missing for some segments"
+          PY
       - name: Render 1920×1080 stills + segment plan
         run: python scripts/render.py slides --out-dir dist
-      - name: Report duration
+      - name: Report planned runtime
         run: |
           python - <<'PY'
           import json
@@ -122,13 +98,15 @@ jobs:
         with:
           name: plan
           path: |
+            dist/deck.json
             dist/segment_plan.json
             dist/slides
+            dist/audio
           retention-days: 7
 
   encode:
-    name: Encode shard ${{ matrix.shard }} of 4
-    needs: slides
+    name: Encode shards
+    needs: prepare
     strategy:
       fail-fast: true
       matrix:
@@ -175,7 +153,7 @@ jobs:
 
   mux:
     name: Concat, mix and publish
-    needs: [encode, audio]
+    needs: encode
     runs-on: ubuntu-24.04
     timeout-minutes: 180
     steps:
@@ -195,10 +173,6 @@ jobs:
         with:
           name: plan
           path: dist
-      - uses: actions/download-artifact@v4
-        with:
-          name: audio
-          path: dist/audio
       - uses: actions/download-artifact@v4
         with:
           pattern: segments-*
