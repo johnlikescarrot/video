@@ -1,0 +1,6 @@
+# Narration + slide rendering for the Ngữ văn 10 lecture film.
+# edge-tts talks to the Microsoft Edge read-aloud endpoint (free, no API key,
+# Vietnamese neural voices). gTTS is the documented fallback; Pillow draws frames.
+edge-tts>=7.0.0
+gTTS>=2.5.1
+Pillow>=10.3.0
