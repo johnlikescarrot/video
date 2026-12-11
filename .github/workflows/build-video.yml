@@ -28,8 +28,10 @@ permissions:
   contents: write
 
 concurrency:
-  group: build-video-${{ github.ref }}
-  cancel-in-progress: true
+  # distinct from the 1 Hz still-render workflow so a full 100-min build is
+  # never pre-empted by a short preview render
+  group: build-video-final-${{ github.ref }}
+  cancel-in-progress: false
 
 env:
   PYTHONUNBUFFERED: "1"
