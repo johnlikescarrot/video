@@ -38,3 +38,14 @@ python -m maxfilm.assemble --parts-dir build/max/smoke/parts --output dist/smoke
 ```
 
 Bản `--smoke` dùng audio im lặng, 1 câu mỗi phần và 10 giây/chương (60 giây cho toàn bộ phim ghép) để kiểm tra toàn bộ đường ống mà không chờ 33 giờ. Dùng `--chapters 11` nếu muốn smoke đủ 11 câu trong mỗi phần.
+
+
+## GitHub Actions
+
+Workflow [`max-length-video.yml`](../.github/workflows/max-length-video.yml) có ba tầng:
+
+1. `prepare`: chạy unit test, kiểm tra kiến trúc 118.800 giây, smoke 10 giây và tạo draft release `video-max-<run_number>`.
+2. `render`: matrix 6 job song song, mỗi job dựng một phần 5h30m (hoặc 10 giây ở `mode=smoke`), rồi upload MP4/SRT/manifest/transcript lên draft release.
+3. `assemble`: tải 6 phần, ghép `-c copy`, kiểm tra `ffprobe` (>90 phút, <2 GiB), tạo SRT/transcript/manifest cuối và publish release khi `mode=maximum`.
+
+Chạy thủ công: **Actions → Maximum-length Ngữ văn 10 lecture film (33h) → Run workflow**. Chọn `mode=smoke` để kiểm tra 60 giây hoặc `mode=maximum` để tạo phim 33 giờ. Mỗi lần merge thay đổi trong `maxfilm/`, `data/exam_study_content.json`, `requirements-max.txt` hoặc chính workflow sẽ tự động chạy `maximum`.

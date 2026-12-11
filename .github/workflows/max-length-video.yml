@@ -1,0 +1,215 @@
+name: Maximum-length Ngữ văn 10 lecture film (33h)
+
+on:
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: "smoke = 60-second validation; maximum = full 33-hour film"
+        required: true
+        default: maximum
+        type: choice
+        options:
+          - smoke
+          - maximum
+      publish_release:
+        description: "Publish the draft release after a successful maximum build"
+        required: false
+        default: true
+        type: boolean
+  push:
+    branches: [main]
+    paths:
+      - "maxfilm/**"
+      - "data/exam_study_content.json"
+      - "requirements-max.txt"
+      - ".github/workflows/max-length-video.yml"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: max-length-video-${{ github.ref }}
+  cancel-in-progress: false
+
+env:
+  PYTHONUNBUFFERED: "1"
+
+jobs:
+  prepare:
+    name: Validate renderer and create draft release
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    outputs:
+      tag: ${{ steps.meta.outputs.tag }}
+      mode: ${{ steps.meta.outputs.mode }}
+      publish_release: ${{ steps.meta.outputs.publish_release }}
+    env:
+      GH_TOKEN: ${{ github.token }}
+      MODE: ${{ github.event.inputs.mode || 'maximum' }}
+      PUBLISH: ${{ github.event.inputs.publish_release || 'true' }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - name: Install system dependencies
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq ffmpeg espeak-ng
+          ffmpeg -version | head -1
+      - name: Install Python dependencies
+        run: python -m pip install --upgrade pip && python -m pip install -r requirements-max.txt
+      - name: Validate 11-question / 33-hour architecture
+        run: |
+          python -m unittest tests.test_maxfilm -v
+          python - <<'PY'
+          from maxfilm import content
+          total = sum(content.build_part(p)["duration_seconds"] for p in range(1, 7))
+          assert total == 118800, total
+          assert total > 90 * 60
+          print(f"Full film: {total} seconds = {total/3600:.0f} hours")
+          PY
+      - name: Smoke-test one part locally
+        run: python -m maxfilm.render_part --part 1 --smoke --mock-audio --out-dir "$RUNNER_TEMP/maxfilm-smoke"
+      - name: Compute run metadata
+        id: meta
+        run: |
+          TAG="video-max-${{ github.run_number }}"
+          echo "tag=$TAG" >> "$GITHUB_OUTPUT"
+          echo "mode=$MODE" >> "$GITHUB_OUTPUT"
+          if [ "$PUBLISH" = "false" ]; then echo "publish_release=false" >> "$GITHUB_OUTPUT"; else echo "publish_release=true" >> "$GITHUB_OUTPUT"; fi
+          echo "Release tag: $TAG · mode: $MODE · publish: $PUBLISH"
+      - name: Create draft release for inter-job transfer
+        run: |
+          gh release create "${{ steps.meta.outputs.tag }}" \
+            --draft \
+            --title "Ngữ văn 10 · Phim ôn tập 33 giờ · run ${{ github.run_number }}" \
+            --notes "Video ôn tập cuối học kì I Ngữ văn 10 (2026–2027). Bao phủ 11 câu hỏi của đề tái tạo theo ma trận, qua 6 lượt học / 66 chương. Tệp DOCX nguồn chỉ có ma trận và bản đặc tả; đây không phải đề thi chính thức. Giọng đọc là AI voice tiếng Việt."
+
+  render:
+    name: Render part ${{ matrix.part }} / 6
+    needs: prepare
+    runs-on: ubuntu-24.04
+    timeout-minutes: 360
+    strategy:
+      fail-fast: false
+      max-parallel: 6
+      matrix:
+        part: [1, 2, 3, 4, 5, 6]
+    env:
+      GH_TOKEN: ${{ github.token }}
+      TAG: ${{ needs.prepare.outputs.tag }}
+      MODE: ${{ needs.prepare.outputs.mode }}
+      PART: ${{ matrix.part }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - name: Install system dependencies
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq ffmpeg espeak-ng
+      - name: Install Python dependencies
+        run: python -m pip install --upgrade pip && python -m pip install -r requirements-max.txt
+      - name: Render 5h30m part (or smoke equivalent)
+        run: |
+          mkdir -p "dist/part-$PART"
+          if [ "$MODE" = "smoke" ]; then
+            python -m maxfilm.render_part --part "$PART" --smoke --mock-audio --out-dir "dist/part-$PART"
+          else
+            python -m maxfilm.render_part --part "$PART" --out-dir "dist/part-$PART"
+          fi
+      - name: Upload part assets to the draft release
+        run: |
+          gh release upload "$TAG" \
+            "dist/part-$PART/part-$PART.mp4" \
+            "dist/part-$PART/part-$PART.srt" \
+            "dist/part-$PART/part-$PART.manifest.json" \
+            "dist/part-$PART/part-$PART.transcript.txt" \
+            --clobber
+      - name: Part summary
+        run: |
+          python - <<'PY' >> "$GITHUB_STEP_SUMMARY"
+          import json, os
+          p = int(os.environ["PART"])
+          m = json.load(open(f"dist/part-{p}/part-{p}.manifest.json"))
+          print(f"## Phần {p}/6")
+          print(f"- Thời lượng: {m['duration_human']}")
+          print(f"- Slide: {m['slide_count']} · Câu: {', '.join(map(str, m['question_ids']))}")
+          print(f"- Dung lượng: {m['file_bytes']:,} bytes")
+          PY
+
+  assemble:
+    name: Concatenate and publish the final MP4
+    needs: [prepare, render]
+    if: success()
+    runs-on: ubuntu-24.04
+    timeout-minutes: 360
+    env:
+      GH_TOKEN: ${{ github.token }}
+      TAG: ${{ needs.prepare.outputs.tag }}
+      MODE: ${{ needs.prepare.outputs.mode }}
+      PUBLISH: ${{ needs.prepare.outputs.publish_release }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - name: Install system dependencies
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq ffmpeg
+      - name: Install Python dependencies
+        run: python -m pip install --upgrade pip && python -m pip install -r requirements-max.txt
+      - name: Download all six parts from the draft release
+        run: |
+          mkdir -p parts
+          gh release download "$TAG" --dir parts --clobber
+          ls -lh parts/part-*.mp4
+      - name: Concatenate with stream copy and verify
+        run: |
+          mkdir -p dist
+          if [ "$MODE" = "smoke" ]; then
+            python -m maxfilm.assemble --parts-dir parts --output dist/final.mp4 --expected-seconds 60 --allow-short
+          else
+            python -m maxfilm.assemble --parts-dir parts --output dist/final.mp4 --expected-seconds 118800
+          fi
+      - name: Upload final assets to the release
+        run: |
+          gh release upload "$TAG" \
+            dist/final.mp4 \
+            dist/final.srt \
+            dist/final.transcript.txt \
+            dist/final.manifest.json \
+            --clobber
+      - name: Publish the maximum-length release
+        if: env.MODE == 'maximum' && env.PUBLISH == 'true'
+        run: gh release edit "$TAG" --draft=false
+      - name: Keep small QA files as a run artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: max-length-video-qa-${{ github.run_number }}
+          path: |
+            dist/final.manifest.json
+            dist/final.srt
+            dist/final.transcript.txt
+          if-no-files-found: error
+          retention-days: 30
+      - name: Write final job summary
+        run: |
+          python - <<'PY' >> "$GITHUB_STEP_SUMMARY"
+          import json
+          m = json.load(open("dist/final.manifest.json"))
+          print("## Video hoàn chỉnh")
+          print(f"- **Thời lượng:** {m['duration_human']} ({m['total_duration_seconds']} giây)")
+          print(f"- **Vượt 90 phút:** {m['exceeds_90_minutes']}")
+          print(f"- **Cấu trúc:** {m['parts']} phần · {m['passes']} lượt · {m['chapters_total']} chương · 11 câu/lượt")
+          print(f"- **Định dạng:** {m['resolution']} · {m['fps']} fps · {m['codec']}")
+          print(f"- **Dung lượng:** {m['file_megabytes']} MB")
+          print(f"- **SHA-256:** `{m['mp4_sha256']}`")
+          PY
+          echo "- **Release tag:** $TAG" >> "$GITHUB_STEP_SUMMARY"
