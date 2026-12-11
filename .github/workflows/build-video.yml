@@ -1,0 +1,97 @@
+name: Build exam lecture video
+
+# The video is assembled from content/*.json by the Python pipeline in src/.
+# This workflow is intentionally workflow_dispatch-only while the content is
+# being authored; the final PR adds the push trigger for main.
+
+on:
+  workflow_dispatch:
+    inputs:
+      max_slides:
+        description: "Only render the first N slides (0 = all)"
+        type: number
+        default: 0
+      length_scale:
+        description: "Piper length scale (1.0 = normal, 1.05 = slower)"
+        type: number
+        default: 1.0
+
+permissions:
+  contents: read
+
+concurrency:
+  group: build-video-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 240
+    env:
+      MAX_SLIDES: ${{ inputs.max_slides }}
+      LENGTH_SCALE: ${{ inputs.length_scale }}
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Install Python dependencies
+        run: |
+          python -m pip install --upgrade pip
+          python -m pip install --no-cache-dir piper-tts playwright
+          python -m playwright install --with-deps chromium
+
+      - name: Download Vietnamese voice model
+        run: |
+          mkdir -p models
+          curl -L --fail --retry 3 --retry-delay 2 \
+            -o models/vi_VN-vais1000-medium.onnx \
+            https://github.com/quangminh1212/MythLab/releases/download/piper-models/vi_VN-vais1000-medium.onnx
+          curl -L --fail --retry 3 --retry-delay 2 \
+            -o models/vi_VN-vais1000-medium.onnx.json \
+            https://github.com/quangminh1212/MythLab/releases/download/piper-models/vi_VN-vais1000-medium.onnx.json
+
+      - name: Build video
+        env:
+          MAX_SLIDES_ARG: ${{ inputs.max_slides }}
+        run: |
+          set -euo pipefail
+          args=(--voice-model models/vi_VN-vais1000-medium.onnx
+                --voice-config models/vi_VN-vais1000-medium.onnx.json
+                --length-scale "$LENGTH_SCALE")
+          if [ "${MAX_SLIDES_ARG:-0}" != "0" ]; then
+            args+=(--max-slides "${MAX_SLIDES_ARG}")
+          fi
+          python src/build.py "${args[@]}"
+
+      - name: Write job summary
+        if: always()
+        run: |
+          if [ -f dist/manifest.json ]; then
+            python - <<'PY'
+          import json
+          m = json.load(open('dist/manifest.json', encoding='utf-8'))
+          lines = [
+              '## Exam lecture video',
+              '',
+              f"- Slides: **{m['slide_count']}**",
+              f"- Duration: **{m['duration_seconds'] / 60:.1f} minutes**",
+              f"- Language: {m['language']}",
+              f"- Generated: {m['generated_at']}",
+          ]
+          open('$GITHUB_STEP_SUMMARY', 'a', encoding='utf-8').write('\n'.join(lines) + '\n')
+          PY
+          fi
+
+      - name: Upload video package
+        uses: actions/upload-artifact@v4
+        with:
+          name: ngu-van-10-video
+          path: dist/
+          if-no-files-found: error
+          compression-level: 0
+          retention-days: 30
