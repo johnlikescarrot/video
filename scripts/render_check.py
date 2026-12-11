@@ -13,7 +13,6 @@ from build import load_content, render_all  # noqa: E402
 
 def main() -> int:
     meta, sections, slides = load_content()
-    slides = slides[:2]
     render_all(slides, strict=False, check_only=True)
     print(f"render check OK: {len(slides)} slides")
     return 0
