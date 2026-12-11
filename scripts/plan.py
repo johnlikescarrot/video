@@ -34,7 +34,7 @@ EXAM_PATH = ROOT / "content" / "exam.json"
 TEACHING_PATH = ROOT / "content" / "teaching.json"
 
 BOLD = re.compile(r"\*\*(.+?)\*\*")
-MERGE_CHARS = 420          # prose blocks merge while the slide stays comfortable
+MERGE_CHARS = 190          # prose blocks merge while the slide stays comfortable
 
 
 @dataclass
@@ -260,7 +260,7 @@ def build_deck() -> dict:
                 size = sum(len(x) for x in b.get("body", []))
                 prev = segments[-1]
                 if (prev.layout == "prose" and prev.chapter == label and prev.kicker == section
-                        and size < MERGE_CHARS and sum(len(x) for x in prev.body) < MERGE_CHARS + 160):
+                        and size < MERGE_CHARS and sum(len(x) for x in prev.body) < MERGE_CHARS + 80):
                     prev.body.extend(b.get("body", []))
                     prev.narration = (prev.narration + " " + narration).strip()
                     continue

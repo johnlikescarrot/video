@@ -159,6 +159,15 @@ def layout_prose(im, d, seg, deck):
         hairline(d, MARGIN, y, MARGIN + 96, ACCENT, 4)
         y += 40
     body = [b for b in seg.get("body", []) if b]
+    # the headline already carries the bold lead, so drop the duplicate prefix in the body
+    if body and seg.get("title"):
+        lead = f"**{seg['title']}.**"
+        alt = f"**{seg['title']}**"
+        if body[0].startswith(lead):
+            body[0] = body[0][len(lead):].strip()
+        elif body[0].startswith(alt):
+            body[0] = body[0][len(alt):].strip(" .")
+        body = [b for b in body if b]
     total_chars = sum(len(b) for b in body)
     size = 45 if total_chars < 260 else 40 if total_chars < 470 else 35 if total_chars < 700 else 31
     leading = 1.6 if size >= 45 else 1.56
@@ -327,7 +336,8 @@ def layout_table(im, d, seg, deck):
     for i, h in enumerate(head):
         d.text((col_x[i] + 18, y + 18), h, font=sans(22, "semibold"), fill=INK)
     y += 62
-    row_h = table.get("row_height") or max(52, min(96, (FOOT_RULE - y - 20) // max(1, len(rows))))
+    avail = FOOT_RULE - 90 - y
+    row_h = table.get("row_height") or max(52, min(150, avail // max(1, len(rows))))
     for r_i, row in enumerate(rows):
         if r_i % 2 == 1:
             d.rectangle((MARGIN, y, W - MARGIN, y + row_h), fill=(250, 246, 236))
