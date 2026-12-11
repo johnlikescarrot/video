@@ -1,0 +1,20 @@
+{
+  "output": "/home/runner/work/video/video/dist/de-ngu-van-10-hki-2026-2027.mp4",
+  "duration_seconds": 7581.86,
+  "duration_hhmmss": "02:06:21",
+  "duration_minutes": 126.36,
+  "size_bytes": 513876731,
+  "scenes": 207,
+  "narration_chars": 97410,
+  "rate": "-12%",
+  "pad_seconds": 1.2,
+  "tts_engines": {
+    "edge": 207
+  },
+  "coverage": {
+    "reading_questions": 10,
+    "writing": true
+  },
+  "preview": false,
+  "min_minutes_required": 95.0
+}
