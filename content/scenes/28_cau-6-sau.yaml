@@ -1,0 +1,212 @@
+id: d08-cau-6-sau
+kind: question
+question_no: 6
+tier: BIẾT
+marks: 0,5 điểm
+eyebrow: ÔN SÂU · CÂU 6 · BIẾT
+footer: Ôn sâu · Câu 6 · Thanh Hải — Mùa Xuân Nho Nhỏ
+date: sâu 06
+question: Nhận diện giọng điệu của nhân vật trữ tình trong khổ thơ cuối và cho biết những biểu hiện trực tiếp của cảm xúc ở đó.
+blocks:
+- say: 'Vì sao đề hỏi về giọng điệu? Vì giọng điệu là thứ khó nói nhất trong thơ nhưng lại là thứ người đọc cảm nhận ngay lập tức. Khi em nghe ai đó nói một câu, em biết ngay họ đang giận hay đang yêu,
+    đang kể hay đang ra lệnh — chưa cần hiểu nghĩa của câu. Đó là giọng. Trong thơ, giọng điệu là cái tương tự: cách nhà thơ nói, không phải điều nhà thơ nói. Câu hỏi về giọng điệu vì thế kiểm tra một năng
+    lực rất riêng: trực giác ngôn ngữ. Đề hỏi em nhận diện giọng điệu của nhân vật trữ tình trong khổ thơ cuối và cho biết những biểu hiện trực tiếp của cảm xúc. Điều này có nghĩa là em phải làm hai việc:
+    nghe được giọng, và chỉ ra được bằng chứng ngôn từ của giọng ấy. Chỉ nói giọng điệu thiết tha, sau đó im lặng, chưa đủ. Phải chỉ ra từ nào tạo ra sự thiết tha ấy. Trong bài Mùa xuân nho nhỏ, khổ cuối
+    đặc biệt không chỉ vì đẹp mà vì nó đổi giọng: từ thể thơ năm chữ đều đặn của cả bài, khổ cuối chuyển sang nhịp của câu hát, của làn điệu dân ca. Đó là một trong những khoảnh khắc đẹp nhất của thơ ca
+    Việt Nam hiện đại, và cũng là một bài kiểm tra rất hay về khả năng nghe thơ.'
+  card:
+    display: Giọng điệu — cách nói, không phải điều được nói
+    lead: Nghe được giọng chưa đủ; phải chỉ ra từ ngữ tạo ra giọng ấy.
+    kicker: CÂU 6 · 01 · VÌ SAO CÂU HỎI NÀY TỒN TẠI
+  beats:
+  - label: GIỌNG
+    title: Ai trả lời em trên điện thoại?
+    body: Em biết người đó đang vui hay mệt trước khi nghe hết câu.
+  - label: THƠ
+    title: Khổ cuối đổi giọng
+    body: Từ nhịp 5 chữ sang nhịp câu hát, làn điệu dân ca.
+- say: 'Kiến thức nền về giọng điệu trong thơ trữ tình. Trước hết, phân biệt ba khái niệm dễ nhầm. Giọng điệu là cách nhà thơ nói — qua từ ngữ, nhịp thơ, cách láy, cách ngắt. Tình cảm là nội dung cảm xúc
+    — vui, buồn, thương, nhớ. Tâm trạng là trạng thái cụ thể của tình cảm trong một thời điểm — bồn chồn, lắng lại, phấn chấn, dâng trào. Ba khái niệm ấy liên quan nhưng khác nhau, và đề thi có thể hỏi
+    bất kỳ khái niệm nào. Bây giờ là bốn giọng điệu thường gặp trong thơ trữ tình Việt Nam. Giọng tự sự: nhà thơ kể lại, nhịp đều, nhiều từ chỉ thời gian và sự việc. Giọng trữ tình bộc bạch: nhà thơ nói
+    thẳng cảm xúc, nhiều điệp từ, nhiều câu cảm thán, ví dụ ơi con chim chiền chiện. Giọng triết lí: nhà thơ suy ngẫm, nhiều câu hỏi tu từ, nhiều cấu trúc đối lập, ví dụ đất nước bốn ngàn năm vất vả và
+    gian lao. Giọng ngợi ca — đây là giọng đặc biệt phù hợp với Mùa xuân nho nhỏ, lấy từ nhịp của thơ ca dân gian, gắn với làn điệu dân ca, mang âm hưởng của lời hát. Ngoài ra, giọng điệu còn được tạo ra
+    bởi tốc độ. Câu thơ ngắn, nhịp nhanh tạo cảm giác phấn chấn; câu thơ dài, nhịp chậm tạo cảm giác lắng đọng. Khổ cuối của Mùa xuân nho nhỏ chọn cả hai: dừng lại ở câu ngắn, rồi bung ra ở câu dài, tạo
+    nhịp của một bài hát thực sự.'
+  card:
+    display: Bốn giọng thường gặp
+    lead: Tự sự · bộc bạch · triết lí · ngợi ca. Cộng với tốc độ do nhịp câu thơ.
+    kicker: CÂU 6 · 02 · KIẾN THỨC NỀN
+  beats:
+  - label: TỰ SỰ
+    title: Kể lại
+    body: Nhịp đều, nhiều từ chỉ thời gian, sự việc.
+  - label: BỘC BẠCH
+    title: Nói thẳng cảm xúc
+    body: 'Điệp từ, cảm thán: “Ơi con chim chiền chiện”.'
+  - label: TRIẾT LÍ
+    title: Suy ngẫm
+    body: 'Câu hỏi tu từ, câu đối lập: “Vất vả và gian lao”.'
+  - label: NGỢI CA
+    title: Lời hát
+    body: Nhịp dân ca, âm hưởng của làn điệu.
+- say: 'Đọc kỹ khổ thơ cuối trong đề. Mùa xuân ta xin hát, câu Nam ai, Nam bình, nước non ngàn dặm mình, nước non ngàn dặm tình, nhịp phách tiền đất Huế. Chúng ta tìm bằng chứng trực tiếp của cảm xúc, từng
+    chữ một. Thứ nhất, từ ta xin hát. Động từ xin không phải là cầu xin; trong thơ, xin là một cách nói khiêm nhường và tha thiết của người nguyện. Đây là dấu hiệu trực tiếp của giọng thiết tha. Thứ hai,
+    cụm Nam ai, Nam bình. Đây là tên hai làn điệu dân ca Huế, gắn với quê hương tác giả. Đưa tên làn điệu vào thơ không phải để miêu tả âm nhạc, mà để gọi lên cả một vùng văn hoá. Đây là dấu hiệu của giọng
+    tự hào. Thứ ba, cấu trúc nước non ngàn dặm mình, nước non ngàn dặm tình. Hai câu lặp nhau gần như hoàn toàn, chỉ đổi một chữ ở cuối — mình thành tình. Đây là một thủ pháp rất khéo: cái lặp tạo cảm giác
+    ngân nga, như một điệp khúc của bài hát; cái đổi tạo ra một bước nhảy về nghĩa, từ người sang tình người. Đây là dấu hiệu trực tiếp của giọng thiết tha ở cấp độ ngôn từ. Thứ tư, nhịp phách tiền đất
+    Huế. Câu kết bằng một hình ảnh âm nhạc cụ thể, đưa cả bài thơ về với nhịp phách của quê nhà. Đây là dấu hiệu của sự gắn bó với cội nguồn. Bốn dấu hiệu, bốn cấp độ: từ nguyện, từ văn hoá, từ cấu trúc,
+    từ hình ảnh. Đó chính là câu trả lời cho câu hỏi của đề.'
+  card:
+    display: Bốn dấu hiệu trực tiếp
+    lead: “xin hát” · “Nam ai, Nam bình” · “mình → tình” · “nhịp phách tiền đất Huế”.
+    kicker: CÂU 6 · 03 · ĐỌC KỸ VĂN BẢN
+  beats:
+  - label: '1'
+    title: ta xin hát
+    body: “Xin” — lời nguyện, không phải cầu xin.
+  - label: '2'
+    title: Nam ai, Nam bình
+    body: Hai làn điệu Huế — cả một vùng văn hoá.
+  - label: '3'
+    title: mình → tình
+    body: Lặp gần hoàn toàn, đổi một chữ — điệp khúc rồi bước nhảy nghĩa.
+  - label: '4'
+    title: nhịp phách tiền
+    body: Kết bằng âm nhạc quê nhà — gắn bó cội nguồn.
+- say: 'Kỹ thuật làm bài. Câu hỏi giọng điệu có mẫu trả lời hai phần rất rõ. Phần một: nhận diện giọng điệu bằng một cụm tính từ. Phần hai: chỉ ra các biểu hiện trực tiếp, mỗi biểu hiện gắn với một từ hoặc
+    một cấu trúc trong văn bản. Các em cần tránh một sai lầm: viết phần một bằng năm tính từ chồng chất — thiết tha, sâu lắng, da diết, nồng nàn, tha thiết — mà không có phần hai. Giám khảo sẽ cho một phần
+    nhỏ điểm, vì không có bằng chứng. Ngược lại, một học sinh viết hai tính từ và bốn dẫn chứng rõ ràng sẽ đạt điểm tối đa. Vì vậy nguyên tắc là: ít tính từ, nhiều dẫn chứng. Về cách trình bày, hãy đi theo
+    thứ tự của văn bản, từ đầu đến cuối khổ thơ, để giám khảo dễ theo dõi. Đừng nhảy từ câu cuối lên câu đầu. Và hãy dùng từ trực tiếp khi đề yêu cầu — dấu hiệu trực tiếp nghĩa là dấu hiệu nằm ngay trong
+    từ ngữ, không phải suy ra từ hình ảnh. Ví dụ, giọng thiết tha không phải suy ra từ bông hoa mà từ chữ xin hát. Phân biệt trực tiếp và gián tiếp là điều đề bài rất để ý, và cũng là chỗ phân loại học
+    sinh.'
+  card:
+    display: 'Hai phần: giọng – dẫn chứng'
+    lead: Ít tính từ, nhiều dẫn chứng. Đi theo thứ tự văn bản, đừng nhảy câu.
+    kicker: CÂU 6 · 04 · KỸ THUẬT LÀM BÀI
+  beats:
+  - label: PHẦN 1
+    title: Một cụm tính từ
+    body: Thiết tha, tự hào — đừng chồng năm tính từ.
+  - label: PHẦN 2
+    title: Bốn dẫn chứng theo thứ tự
+    body: Từ đầu đến cuối khổ thơ.
+  - label: LƯU Ý
+    title: Trực tiếp ≠ gián tiếp
+    body: “Xin hát” là trực tiếp; bông hoa là suy ra.
+- say: 'Workshop: bài làm mẫu. Giọng điệu của nhân vật trữ tình trong khổ thơ cuối là giọng thiết tha, tự hào, mang đậm âm hưởng dân ca xứ Huế. Điều này được thể hiện trực tiếp qua bốn dấu hiệu. Thứ nhất,
+    lời nguyện ta xin hát mở đầu khổ thơ, trong đó động từ xin bày tỏ một thái độ khiêm nhường và tha thiết, như một lời thỉnh cầu của người muốn được dâng hiến. Thứ hai, việc tác giả chọn hát hai làn điệu
+    Nam ai và Nam bình — những làn điệu dân ca gắn bó với quê hương Huế — cho thấy niềm tự hào về văn hoá quê hương. Thứ ba, cấu trúc lặp nước non ngàn dặm mình, nước non ngàn dặm tình với một chữ cuối
+    được thay đổi đã tạo ra một điệp khúc, vừa ngân nga như lời hát, vừa chuyển từ cái riêng sang cái chung, từ con người sang tình yêu. Thứ tư, câu kết nhịp phách tiền đất Huế đưa bài thơ trở về với nhịp
+    điệu âm nhạc của quê nhà, khép lại bằng một hình ảnh gắn bó với cội nguồn. Bốn dấu hiệu, một giọng điệu: thiết tha và tự hào. Các em thấy cách tổ chức không? Câu mở nêu giọng điệu. Bốn câu tiếp theo,
+    mỗi câu một dẫn chứng và một nhận xét. Câu kết tổng hợp lại. Tổng cộng khoảng một trăm bốn mươi chữ — hơi nhiều so với nửa điểm, nhưng đây là câu hỏi yêu cầu cả nhận diện và dẫn chứng, nên viết đủ hai
+    phần là cần thiết. Nếu phải rút ngắn, hãy giữ ba dẫn chứng đầu và bỏ dẫn chứng thứ tư — nhưng đừng bỏ câu mở.'
+  card:
+    display: Một giọng, bốn dấu hiệu, một câu khép
+    lead: Câu mở nêu giọng · bốn câu dẫn chứng · câu kết tổng hợp.
+    kicker: 'CÂU 6 · 05 · WORKSHOP: BÀI LÀM MẪU'
+  beats:
+  - label: MỞ
+    title: Thiết tha, tự hào, đậm chất Huế
+    body: Một câu, ba tính từ — đủ.
+  - label: THÂN
+    title: Bốn dấu hiệu theo thứ tự
+    body: xin hát → Nam ai Nam bình → mình/tình → nhịp phách.
+  - label: KẾT
+    title: Bốn dấu hiệu, một giọng
+    body: Tổng hợp lại bằng một câu ngắn.
+- say: 'Nhận xét của giám khảo. Câu này có một đặc điểm rất riêng: giám khảo khó cho điểm tuyệt đối nếu học sinh chỉ nêu giọng điệu mà không dẫn chứng, nhưng cũng khó trừ điểm nếu học sinh dẫn chứng đầy
+    đủ dù giọng điệu có hơi khác cách gọi. Ví dụ, học sinh nói giọng điệu hào hùng thay vì thiết tha — giám khảo có thể vẫn cho điểm nếu dẫn chứng hợp lí, vì hào hùng và thiết tha cùng chỉ một cường độ
+    cảm xúc cao. Đây là điểm khác biệt giữa môn Văn và môn Toán: có nhiều câu trả lời đúng, miễn là có lí lẽ và dẫn chứng. Tuy nhiên, có một sai lầm giám khảo luôn trừ điểm: nhầm giọng điệu với nội dung.
+    Học sinh viết giọng điệu của khổ thơ là ca ngợi quê hương — đó là nội dung, không phải giọng điệu. Giọng điệu phải là một tính từ chỉ cách nói: thiết tha, trang trọng, tự hào, ngọt ngào, tha thiết.
+    Nội dung là cái được nói tới: quê hương, đất nước, mùa xuân. Đây là lỗi phổ biến thứ hai sau lỗi nhầm so sánh với ẩn dụ, và nó cũng dễ tránh nếu em nhớ câu hỏi: giọng điệu là cách nói. Một mẹo nhỏ khi
+    tự kiểm tra: nếu câu trả lời của em có thể dùng để trả lời câu hỏi nội dung của khổ thơ là gì, thì nó chưa phải câu trả lời về giọng điệu.'
+  card:
+    display: Nhiều đáp án đúng — nếu có dẫn chứng
+    lead: Nhưng đừng nhầm giọng điệu với nội dung. Giọng = cách nói, không phải điều nói.
+    kicker: CÂU 6 · 06 · NGHE – NHẬN XÉT
+  beats:
+  - label: LINH HOẠT
+    title: Thiết tha / hào hùng
+    body: Cùng cường độ cảm xúc — đều có thể được điểm.
+  - label: LUÔN TRỪ
+    title: “Ca ngợi quê hương”
+    body: Đó là nội dung, không phải giọng điệu.
+  - label: TỰ KIỂM
+    title: Câu trả lời có dùng được cho câu hỏi nội dung?
+    body: Nếu có — em đang trả lời sai câu.
+- say: 'So sánh liên văn bản. Giọng điệu là thứ thay đổi rõ nhất khi ta đặt các bài thơ cạnh nhau. Trong Đồng chí, Chính Hữu dùng giọng kể rất trầm, gần như giọng nói: Quê hương anh nước mặn đồng chua —
+    không có từ cảm thán, không có câu hỏi, chỉ có sự thật được đặt xuống. Đó là giọng của người lính kể chuyện mình. Trong Tây Tiến, Quang Dũng dùng giọng hoài niệm, có phần bi tráng: Nhớ về rừng núi nhớ
+    chơi vơi — chữ nhớ lặp hai lần trong một dòng, tạo ra một giọng ngân dài như tiếng vọng. Trong Đây thôn Vĩ Dạ, Hàn Mặc Tử dùng giọng mộng mị, có khi như lời mời, có khi như câu hỏi vô vọng: Sao anh
+    không về chơi thôn Vĩ? Còn Mùa xuân nho nhỏ có khổ cuối mang giọng của một bài hát thực sự — vì tác giả đưa cả tên làn điệu vào thơ. Khi các em xếp bốn giọng cạnh nhau, các em sẽ thấy một điều: giọng
+    điệu không phải là lựa chọn tự do của nhà thơ. Nó được quyết định bởi hoàn cảnh sáng tác và bởi điều nhà thơ muốn người đọc làm sau khi đọc xong. Chính Hữu muốn ta hiểu; Quang Dũng muốn ta nhớ; Hàn
+    Mặc Tử muốn ta băn khoăn; Thanh Hải muốn ta hát. Bốn động từ, bốn giọng điệu, bốn mục đích. Đó là cách đọc thơ ở tầng sâu nhất.'
+  card:
+    display: Bốn giọng, bốn điều muốn người đọc làm
+    lead: Chính Hữu muốn ta hiểu. Quang Dũng muốn ta nhớ. Hàn Mặc Tử muốn ta băn khoăn. Thanh Hải muốn ta hát.
+    kicker: CÂU 6 · 07 · SO SÁNH LIÊN VĂN BẢN
+  beats:
+  - label: ĐỒNG CHÍ
+    title: Giọng kể trầm
+    body: Không cảm thán, chỉ sự thật được đặt xuống.
+  - label: TÂY TIẾN
+    title: Giọng hoài niệm
+    body: “Nhớ… nhớ” — ngân dài như tiếng vọng.
+  - label: VĨ DẠ
+    title: Giọng mộng mị
+    body: Lời mời hóa câu hỏi vô vọng.
+  - label: MÙA XUÂN
+    title: Giọng lời hát
+    body: Tên làn điệu được đưa thẳng vào thơ.
+- say: 'Bẫy nâng cao và biến thể. Dạng câu hỏi này có thể hỏi: Nhận xét về giọng điệu của bài thơ. — câu này hỏi cả bài, không phải một khổ, nên phải nói sự thay đổi giọng từ đầu đến cuối. Hoặc: Giọng điệu
+    khổ thơ thứ nhất khác khổ thơ cuối như thế nào? — câu này yêu cầu so sánh, không chỉ nhận diện. Hoặc: Những biểu hiện của cảm xúc trực tiếp trong khổ thơ cuối là gì? — câu này không hỏi giọng điệu,
+    chỉ hỏi biểu hiện, nên trả lời bằng danh sách dẫn chứng. Bẫy thứ nhất: nhầm giọng điệu với nội dung. Bẫy thứ hai: nêu giọng điệu mà không dẫn chứng. Bẫy thứ ba: liệt kê năm sáu tính từ đồng nghĩa mà
+    không phân biệt sắc thái. Bẫy thứ tư: bỏ qua yếu tố nhịp điệu — giọng điệu được tạo ra không chỉ bởi từ ngữ mà còn bởi nhịp câu. Khổ cuối có nhịp dài hơn các khổ trước, và chính độ dài ấy tạo ra cảm
+    giác ngân nga. Nếu em chỉ phân tích từ ngữ mà bỏ nhịp, câu trả lời vẫn đúng nhưng thiếu một tầng. Và ở mức độ Hiểu, người ta chấm các tầng; càng nhiều tầng, càng nhiều điểm.'
+  card:
+    display: Bốn bẫy, bốn biến thể
+    lead: Giọng ≠ nội dung. Giọng cần dẫn chứng. Đừng bỏ nhịp điệu — nhịp cũng tạo giọng.
+    kicker: CÂU 6 · 08 · BẪY NÂNG CAO
+  beats:
+  - label: BẪY 1
+    title: Giọng / nội dung
+    body: “Ca ngợi quê hương” là nội dung.
+  - label: BẪY 2
+    title: Không dẫn chứng
+    body: Năm tính từ không bằng một câu thơ.
+  - label: BẪY 3
+    title: Chồng tính từ đồng nghĩa
+    body: Thiết tha, da diết, nồng nàn — chọn một, chứng minh bốn.
+  - label: BẪY 4
+    title: Bỏ nhịp điệu
+    body: Nhịp dài ở khổ cuối cũng tạo ra giọng ngân nga.
+- say: 'Đề luyện tập tự viết. Bốn bài, mỗi bài bốn phút. Bài một: Viết câu trả lời hoàn chỉnh cho câu hỏi số sáu, giới hạn trong một trăm chữ, đúng cấu trúc hai phần. Bài hai: So sánh giọng điệu khổ một
+    và khổ sáu của bài thơ, viết ba câu. Bài ba: Chọn một bài thơ khác trong Bài 2 và nhận diện giọng điệu của nó trong hai câu, kèm hai dẫn chứng. Bài bốn: Viết lại câu kết của khổ cuối theo một giọng
+    khác — ví dụ giọng triết lí — và giải thích sự khác biệt. Bài thứ tư là bài khó nhất nhưng cũng thú vị nhất: nó buộc em phải hiểu giọng điệu đến mức có thể tạo ra nó. Khi em viết thử một giọng khác,
+    em sẽ nhận ra vì sao tác giả chọn giọng này mà không chọn giọng khác. Đó là cách đọc sáng tạo — không phải thay đổi tác phẩm, mà là hiểu tác phẩm sâu hơn bằng cách thử đi con đường khác. Và đó cũng
+    là tinh thần của mức độ Vận dụng trong bản đặc tả.'
+  card:
+    display: Viết lại bằng giọng khác
+    lead: Muốn hiểu vì sao tác giả chọn giọng này, hãy thử viết bằng giọng khác.
+    kicker: CÂU 6 · 09 · ĐỀ LUYỆN TẬP
+  beats:
+  - label: BÀI 1
+    title: Một trăm chữ, hai phần
+    body: Câu trả lời hoàn chỉnh cho câu 6.
+  - label: BÀI 2
+    title: Khổ 1 vs khổ 6
+    body: Ba câu so sánh giọng điệu.
+  - label: BÀI 3
+    title: Một bài khác
+    body: Giọng + hai dẫn chứng.
+  - label: BÀI 4
+    title: Đổi giọng
+    body: Viết lại câu kết theo giọng triết lí.
+- say: 'Tổng kết câu hỏi số sáu. Khổ thơ cuối Mùa xuân nho nhỏ là một khoảnh khắc chuyển giọng đẹp nhất trong bài: từ cái tôi riêng tư của khổ một, qua cái ta cộng đồng của khổ bốn, đến cái ta xin hát của
+    khổ sáu — và trong lời hát ấy, cả bài thơ trở thành một bài ca. Câu trả lời cho đề là: giọng thiết tha, tự hào, đậm chất Huế; biểu hiện trực tiếp là xin hát, Nam ai Nam bình, cấu trúc mình/tình, nhịp
+    phách tiền. Nhưng các em đã học được nhiều hơn một câu trả lời. Các em học được rằng giọng điệu là cách nói, không phải điều nói; rằng ít tính từ với nhiều dẫn chứng luôn thắng nhiều tính từ với ít
+    dẫn chứng; và rằng muốn hiểu vì sao một nhà thơ chọn giọng này, cách tốt nhất là thử viết bằng giọng khác. Hẹn gặp các em ở câu hỏi số bảy — câu đầu tiên của mức độ Hiểu, và cũng là câu đầu tiên chúng
+    ta phải phân tích giá trị thẩm mĩ của một hình ảnh cụ thể.'
+  card:
+    display: Từ “tôi” đến “ta xin hát”
+    lead: Khổ cuối biến cả bài thơ thành một bài ca. Câu 7 bắt đầu mức Hiểu.
+    kicker: CÂU 6 · 10 · TỔNG KẾT CÂU HỎI
