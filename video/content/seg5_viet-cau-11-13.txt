@@ -179,6 +179,145 @@ say: |
   Trước khi rời phần Viết, hãy soát toàn bộ bằng checklist bốn dòng này. Câu mười một: vấn đề, mục đích, đối tượng đã rõ, cấu trúc ba phần đã đủ chưa.
   Câu mười hai: ba luận điểm đã trọn vẹn, mỗi luận điểm có lí lẽ và bằng chứng, bài viết mạch lạc và chuẩn tiếng Việt chưa. Câu mười ba: giọng điệu có cảm thông, có hóa giải tâm lí e ngại, tu từ linh hoạt và cá tính riêng đã hiện diện chưa. Và toàn bài có một câu chuyện nhỏ, vài hình ảnh ẩn dụ cùng một lời kêu gọi cụ thể hay không. Đủ đầy checklist, bốn điểm Viết nằm trọn trong tay em.
 
+=== bullets
+title: Dàn ý chi tiết bài văn thuyết phục
+label: BẢN VẼ CHI TIẾT CHO 35 PHÚT VIẾT
+bullet: Mở bài (≈60 chữ): tình huống mở + vấn đề + mục đích + đối tượng
+bullet: Thân 1 — Biểu hiện (≈120 chữ): hiện trạng + ví dụ quan sát + số liệu nếu có
+bullet: Thân 2 — Lí do từ bỏ (≈180 chữ): tác hại đa chiều + lí lẽ + bằng chứng
+bullet: Thân 3 — Cách từ bỏ (≈150 chữ): giải pháp thiết thực + lộ trình nhỏ + khích lệ
+bullet: Kết bài (≈60 chữ): tổng kết + lời kêu gọi + hình ảnh mở
+say: |
+  Hãy cùng dựng bản vẽ chi tiết cho toàn bài văn, với dung lượng gợi ý cho từng phần, đủ để em phân bổ thời gian hợp lí trong ba mươi lăm phút viết.
+  Mở bài khoảng sáu mươi chữ: một tình huống mở, nêu vấn đề, mục đích và đối tượng. Thân bài thứ nhất về biểu hiện, khoảng một trăm hai mươi chữ, mô tả hiện trạng kèm ví dụ quan sát và số liệu nếu có. Thân bài thứ hai về lí do cần từ bỏ, khoảng một trăm tám mươi chữ, phần nặng nhất, phân tích tác hại đa chiều với lí lẽ và bằng chứng. Thân bài thứ ba về cách từ bỏ, khoảng một trăm năm mươi chữ, giải pháp thiết thực, lộ trình nhỏ và lời khích lệ. Kết bài khoảng sáu mươi chữ: tổng kết, kêu gọi, và một hình ảnh mở. Tổng cộng khoảng sáu trăm chữ, vừa đủ cho một bài văn thuyết phục trọn vẹn, không dài dòng.
+
+=== answer
+title: Mẫu đoạn văn — Thân bài, Luận điểm 1
+label: HIỆN TRẠNG ĐƯỢC KỂ BẰNG TỰ SỰ
+line: "Ngày hôm qua, trong giờ ra chơi, tôi đếm được mười hai trên mười lăm người bạn của mình đang cúi mặt vào màn hình. Không ai nói với ai câu nào, dù ngồi cạnh nhau."
+line: Đó không phải cảnh phim, đó là hiện thực lớp học của chúng ta. Trung bình, một bạn trẻ dành hơn bốn giờ mỗi ngày cho điện thoại — bốn giờ lấy đi giấc ngủ, ánh mắt và cả những cuộc trò chuyện thật.
+say: |
+  Đây là mẫu đoạn văn cho luận điểm đầu tiên, trình bày biểu hiện, viết theo lối tự sự để lôi cuốn người đọc ngay từ những dòng đầu. Em nghe nhé.
+  Ngày hôm qua, trong giờ ra chơi, tôi đếm được mười hai trên mười lăm người bạn của mình đang cúi mặt vào màn hình. Không ai nói với ai câu nào, dù ngồi cạnh nhau. Đó không phải cảnh trong phim, đó là hiện thực lớp học của chúng ta. Trung bình, một bạn trẻ dành hơn bốn giờ mỗi ngày cho điện thoại, bốn giờ lặng lẽ lấy đi giấc ngủ, ánh mắt, và cả những cuộc trò chuyện thật. Nhìn xem, mở bài và thân bài một chỉ khoảng một trăm hai mươi chữ, nhưng người đọc đã thấy được hiện trạng, đã bắt đầu suy nghĩ. Đó là sức mạnh của việc kể một câu chuyện nhỏ có thật.
+
+=== answer
+title: Mẫu đoạn văn — Thân bài, Luận điểm 2
+label: TÁC HẠI ĐƯỢC PHÂN TÍCH ĐA CHIỀU
+line: "Bốn giờ ấy đánh đổi lấy điều gì? Đôi mắt mỏi mòn sau lớp kính cận dày thêm mỗi năm; giấc ngủ bị cắt vụn vì những đêm cày video đến hai giờ sáng."
+line: Nghiêm trọng hơn, chiếc điện thoại đang ăn mòn các mối quan hệ: mâm cơm gia đình nguội đi khi mỗi người một màn hình, tình bạn thu lại trong những lượt thích hờ hững.
+line: Đánh đổi phút giây thật lấy giờ phút ảo — liệu có xứng đáng?
+say: |
+  Luận điểm thứ hai là trái tim của bài viết, và đây là mẫu đoạn văn tham khảo. Bốn giờ ấy đánh đổi lấy điều gì. Đôi mắt mỏi mòn sau lớp kính cận dày thêm mỗi năm, giấc ngủ bị cắt vụn vì những đêm cày video đến hai giờ sáng.
+  Nghiêm trọng hơn, chiếc điện thoại đang ăn mòn các mối quan hệ: mâm cơm gia đình nguội đi khi mỗi người một màn hình, tình bạn thu lại trong những lượt thích hờ hững. Và câu hỏi tu từ khép lại đoạn văn: đánh đổi phút giây thật lấy giờ phút ảo, liệu có xứng đáng. Chú ý kỹ thuật sử dụng: một câu hỏi tu từ ở cuối đoạn, đặt đúng lúc người đọc đã đủ thấm tác hại, khiến họ buộc phải tự trả lời. Đó là nghệ thuật thuyết phục.
+
+=== answer
+title: Mẫu đoạn văn — Luận điểm 3 và Kết bài
+label: CHO NGƯỜI ĐỌC CON ĐƯỜNG VÀ NIỀM TIN
+line: Thân 3: "Tin vui là chúng ta không cần bỏ hoàn toàn chiếc điện thoại, chỉ cần giành lại quyền làm chủ. Hãy bắt đầu nhỏ: ba mươi phút mỗi ngày để máy ra xa, tắt thông báo vô ích, và thay bằng mười trang sách, một vòng chạy bộ, hay một cuộc trò chuyện với mẹ."
+line: Kết bài: "Đêm nay, khi dòng chữ cuối cùng này khép lại, tôi muốn rủ bạn một thử thách nhỏ: ba mươi phút không màn hình. Thế giới rộng lớn và một thế hệ trẻ rực rỡ đang chờ ta ở phía sau chiếc điện thoại."
+say: |
+  Và cuối cùng, mẫu đoạn văn cho luận điểm ba cùng lời kết. Tin vui là chúng ta không cần bỏ hoàn toàn chiếc điện thoại, chỉ cần giành lại quyền làm chủ. Hãy bắt đầu nhỏ: ba mươi phút mỗi ngày để máy ra xa, tắt những thông báo vô ích, và thay bằng mười trang sách, một vòng chạy bộ, hay một cuộc trò chuyện với mẹ.
+  Còn đây là kết bài mẫu. Đêm nay, khi dòng chữ cuối cùng này khép lại, tôi muốn rủ bạn một thử thách nhỏ: ba mươi phút không màn hình. Thế giới rộng lớn và một thế hệ trẻ rực rỡ đang chờ ta ở phía sau chiếc điện thoại. Chú ý cách kết bài hoạt động: tổng kết trong một lời mời cụ thể, khả thi, và khép lại bằng một hình ảnh mở đầy cảm hứng, để người đọc mang theo hình ảnh ấy lâu sau khi gấp bài viết lại.
+
+=== bullets
+title: Kho bằng chứng & số liệu gợi ý
+label: DẪN CHỨNG THẬT — SỨC NẶNG THẬT
+bullet: Số liệu thời gian sử dụng điện thoại của giới trẻ (theo khảo sát uy tín)
+bullet: Tỉ lệ cận thị, mất ngủ, lo âu ở học sinh liên quan đến màn hình
+bullet: Quan sát đời thường: lớp học, bàn ăn, quán trà sữa, phòng ngủ
+bullet: Câu chuyện thay đổi thành công của một người bạn, một người nổi tiếng
+say: |
+  Một bài văn thuyết phục chỉ mạnh khi có bằng chứng thật. Hãy chuẩn bị sẵn kho dẫn chứng này. Thứ nhất, số liệu thời gian sử dụng điện thoại của giới trẻ từ các khảo sát uy tín, nhưng nhớ ghi rõ nguồn nếu có thể.
+  Thứ hai, các số liệu về sức khỏe: tỉ lệ cận thị, mất ngủ, lo âu ở học sinh có liên quan đến thời gian màn hình. Thứ ba, quan sát đời thường, thứ mà em có sẵn trong tay: lớp học, bàn ăn gia đình, quán trà sữa, phòng ngủ. Thứ tư, câu chuyện thay đổi thành công, dù chỉ là của một người bạn hoặc một thần tượng mà em mến mộ. Bằng chứng thật luôn có sức nặng gấp mười lần lí thuyết suông.
+
+=== bullets
+title: Kho hình ảnh, ẩn dụ, câu hỏi tu từ
+label: GIA VỊ CHO BÀI VIẾT
+bullet: Ẩn dụ: "chiếc điện thoại là chiếc nam châm hút tuổi xuân"
+bullet: So sánh: "thời gian trôi trên màn hình như cát chảy qua kẽ tay"
+bullet: Câu hỏi tu từ: "Bạn còn nhớ lần cuối cùng mình nhìn lên trời là khi nào?"
+bullet: Điệp từ nhấn mạnh: "đủ rồi những đêm thức trắng vì một thế giới ảo"
+say: |
+  Để bài viết có sức hấp dẫn và truyền cảm hứng, hãy rắc vào đó những gia vị ngôn từ. Một vài gợi ý em có thể dùng hoặc biến tấu.
+  Ẩn dụ: chiếc điện thoại là chiếc nam châm hút tuổi xuân. So sánh: thời gian trôi trên màn hình như cát chảy qua kẽ tay. Câu hỏi tu từ đánh động lương tri: bạn còn nhớ lần cuối cùng mình nhìn lên bầu trời là khi nào. Điệp từ tạo nhịp nhấn: đủ rồi những đêm thức trắng vì một thế giới ảo. Những hình ảnh như thế khiến bài văn của em không chỉ thuyết phục bằng lí lẽ, mà còn lay động bằng thẩm mĩ.
+
+=== bullets
+title: Bảy lỗi thường gặp ở phần Viết
+label: TRÁNH ĐIỂM DƯỚI VÌ ĐIỀU NHỎ
+bullet: Lạc đề: sang kể chuyện đời mình quên mất mục đích thuyết phục
+bullet: Hô hào, áp đặt: "phải bỏ ngay", "không được dùng" — khiến người đọc phản kháng
+bullet: Luận điểm trùng lặp, thiếu mạch lạc giữa các đoạn
+bullet: Bằng chứng bịa đặt, phóng đại, thiếu kiểm chứng
+bullet: Thiếu giải pháp — bài viết chỉ toàn tác hại, không có lối ra
+bullet: Lỗi chính tả, dùng từ, ngữ pháp ở những dòng cuối vội vã
+bullet: Không có cá tính — bài văn nhạt nhòa, giống mọi bài khác
+say: |
+  Hãy cùng liệt kê bảy lỗi thường gặp khiến phần Viết mất điểm đáng tiếc. Lạc đề, khi em mải kể chuyện đời mình mà quên mục đích thuyết phục. Hô hào áp đặt, với những câu như phải bỏ ngay, không được dùng, khiến người đọc phản kháng thay vì đồng tình.
+  Luận điểm trùng lặp và thiếu mạch lạc giữa các đoạn. Bằng chứng bịa đặt, phóng đại, thiếu kiểm chứng, phá hỏng uy tín bài viết. Bài viết chỉ toàn tác hại mà thiếu giải pháp, không cho người đọc lối ra. Lỗi chính tả, dùng từ, ngữ pháp ở những dòng cuối vội vã. Và cuối cùng, thiếu cá tính, khiến bài văn nhạt nhòa, giống hệt mọi bài khác. Biết bảy lỗi này để tránh, em đã đi được nửa đường đến điểm cao.
+
+=== table
+title: Bảng tự chấm bài Viết theo thang 4 điểm
+label: ĐỐI CHIẾU VỚI ĐẶC TẢ
+row: | Tiêu chí (theo đặc tả) | Tự chấm
+row: | Câu 11 · Vấn đề, mục đích, đối tượng, cấu trúc 3 phần | 1,0 điểm
+row: | Câu 12 · Luận điểm logic, lí lẽ & bằng chứng, mạch lạc, chuẩn tiếng Việt | 1,0 điểm
+row: | Câu 13 · Giọng điệu, hóa giải e ngại, tu từ, cá tính | 2,0 điểm
+say: |
+  Cuối cùng, bảng tự chấm dành riêng cho phần Viết, bám sát đặc tả đề thi. Ba tiêu chí tương ứng ba câu hỏi tích hợp.
+  Câu mười một, một điểm cho vấn đề, mục đích, đối tượng và cấu trúc ba phần. Câu mười hai, một điểm cho hệ thống luận điểm logic, lí lẽ và bằng chứng, mạch lạc cùng chuẩn tiếng Việt. Câu mười ba, hai điểm cho giọng điệu thuyết phục, hóa giải tâm lí e ngại, tu từ linh hoạt và cá tính riêng. Sau khi viết xong, hãy tự chấm theo bảng này. Nếu tổng từ ba phẩy hai điểm trở lên, bài viết của em đã ở mức khá giỏi rồi.
+
+=== steps
+title: Quy trình viết 35 phút không lo vội
+label: TỐI ƯU TỪNG PHÚT
+step: 5 phút: nháp dàn ý theo bản vẽ chi tiết, chốt vấn đề & đối tượng
+step: 8 phút: viết Mở bài + Luận điểm 1 (hiện trạng)
+step: 12 phút: viết Luận điểm 2 (tác hại) — phần quan trọng nhất
+step: 7 phút: viết Luận điểm 3 (giải pháp) + Kết bài
+step: 3 phút: soát chính tả, liên kết, tiêu đề nếu có
+say: |
+  Để không bao giờ rơi vào cảnh vội vã năm phút cuối, hãy theo dõi quy trình ba mươi lăm phút này. Năm phút đầu để nháp dàn ý theo bản vẽ chi tiết, chốt lại vấn đề và đối tượng thuyết phục.
+  Tám phút tiếp theo viết mở bài và luận điểm đầu tiên về hiện trạng. Mười hai phút cho luận điểm thứ hai về tác hại, phần quan trọng nhất, cần lí lẽ sâu và bằng chứng đắt. Bảy phút cho luận điểm thứ ba về giải pháp cùng lời kết. Và ba phút cuối để soát chính tả, các từ liên kết, và tiêu đề nếu có. Ba mươi lăm phút, năm bước, một bài viết trọn vẹn.
+
+=== tip
+title: Nếu em bế tắc ý tưởng
+label: THOÁT KHỎI VÙNG TỐI TƯ DUY
+text: Viết trước câu hỏi tu từ bạn muốn trả lời → kể một câu chuyện nhỏ em từng chứng kiến → liệt kê 3 tác hại và 3 giải pháp → ý tưởng sẽ tự xuất hiện.
+say: |
+  Vẫn có những lúc đầu óc trống rỗng, ngồi mãi không ra chữ. Khi ấy, hãy thử công thức thoát bế tắc này. Đầu tiên, viết ra một câu hỏi tu từ mà em muốn trả lời trong bài viết, ví dụ tại sao chúng ta không thể rời mắt khỏi màn hình.
+  Sau đó, kể một câu chuyện nhỏ mà em từng chứng kiến, chỉ cần một khoảnh khắc thật. Rồi liệt kê nhanh ba tác hại và ba giải pháp, không cần câu văn trau chuốt. Khi ba bước ấy xong, em sẽ thấy ý tưởng tự nhiên xuất hiện, vì thực ra chúng vẫn luôn ở trong đầu em, chỉ cần một cú hích để trào ra mà thôi.
+
+=== bullets
+title: Đề luyện tập 2 — một quan niệm cần từ bỏ
+label: RÈN KĨ NĂNG TRÊN ĐỀ MỚI
+bullet: Quan niệm: "Điểm số quyết định tất cả tương lai của em"
+bullet: Vấn đề: áp lực điểm số khiến người trẻ đánh mất tuổi thơ, sức khỏe, đam mê
+bullet: Đối tượng: bạn học sinh đang sống dưới áp lực điểm số
+bullet: Bài toán: thuyết phục từ bỏ quan niệm ấy mà không phủ nhận giá trị học tập
+say: |
+  Để kĩ năng viết trở nên thuần thục, hãy thử sức với đề luyện tập thứ hai, lần này là một quan niệm chứ không phải thói quen. Quan niệm cần từ bỏ: điểm số quyết định tất cả tương lai của em.
+  Vấn đề nghị luận: áp lực điểm số khiến người trẻ đánh mất tuổi thơ, sức khỏe và cả những đam mê chân chính. Đối tượng hướng tới: những bạn học sinh đang sống dưới áp lực điểm số khủng khiếp. Và bài toán tinh tế nhất: thuyết phục người khác từ bỏ quan niệm ấy mà không hề phủ nhận giá trị của học tập. Đó là ranh giới mỏng manh giữa thuyết phục và cực đoan, và em phải bước thật khéo.
+
+=== answer
+title: Dàn ý nhanh đề luyện tập 2
+label: ÁP DỤNG ĐÚNG KHUNG BA LUẬN ĐIỂM
+line: Luận điểm 1 — Biểu hiện: chạy đua điểm số, học thêm tràn lan, coi điểm thấp là thảm họa.
+line: Luận điểm 2 — Lí do từ bỏ: điểm số chỉ đo một lát cắt kiến thức; sức khỏe tinh thần, kĩ năng sống, đam mê mới là vốn quý dài hạn.
+line: Luận điểm 3 — Cách từ bỏ: học vì hiểu, không vì điểm; đánh giá bản thân qua tiến bộ; cha mẹ thầy cô cần đổi góc nhìn.
+say: |
+  Hãy dựng dàn ý nhanh cho đề luyện tập này, áp dụng đúng khung ba luận điểm. Luận điểm đầu tiên về biểu hiện: chạy đua điểm số, học thêm tràn lan, coi một điểm thấp như một thảm họa tận thế.
+  Luận điểm thứ hai về lí do cần từ bỏ: điểm số chỉ đo được một lát cắt kiến thức trong một buổi thi, trong khi sức khỏe tinh thần, kĩ năng sống và đam mê mới là vốn quý dài hạn của cả đời người. Luận điểm thứ ba về cách từ bỏ: hãy học vì sự hiểu biết thay vì vì con điểm, hãy tự đánh giá bản thân qua tiến bộ thay qua thứ hạng, và cha mẹ thầy cô cũng cần đổi góc nhìn để giải áp lực cho người trẻ. Chú ý sự tinh tế trong luận điểm hai: không hề phủ nhận học tập, chỉ phủ nhận việc thần thánh hóa điểm số. Đó chính là đẳng cấp của người viết thuyết phục.
+
+=== answer
+title: Ba phong cách mở bài — em chọn phong cách nào?
+label: TỰ SỰ · LÝ LUẬN · HỎI – ĐÁP
+line: Tự sự: "Đêm qua tôi mơ thấy một tờ giấy điểm số bay đầy trời, mỗi con số là một gánh nặng đè lên vai người bạn nhỏ của tôi."
+line: Lý luận: "Người ta vẫn nói điểm số quyết định tương lai. Nhưng nếu một con số có thể quyết định cả đời người, thì lẽ nào chúng ta đang sống vì những con số?"
+line: Hỏi – đáp: "Điểm số có quan trọng không? Có. Nhưng điểm số có phải tất cả không? Câu trả lời là không — và đó là điều chúng ta cần nói với nhau hôm nay."
+say: |
+  Cuối cùng, hãy cùng so sánh ba phong cách mở bài cho cùng một vấn đề, để em thấy sự phong phú của ngôn ngữ và chọn cho mình phong cách phù hợp.
+  Phong cách tự sự, giàu hình ảnh: đêm qua tôi mơ thấy một tờ giấy điểm số bay đầy trời, mỗi con số là một gánh nặng đè lên vai người bạn nhỏ của tôi. Phong cách lý luận, sắc bén: người ta vẫn nói điểm số quyết định tương lai, nhưng nếu một con số có thể quyết định cả đời người, thì lẽ nào chúng ta đang sống vì những con số. Và phong cách hỏi đáp, gần gũi: điểm số có quan trọng không, có; nhưng điểm số có phải tất cả không, câu trả lời là không, và đó là điều chúng ta cần nói với nhau hôm nay.
+  Ba phong cách, ba sắc thái, cùng phục vụ một mục đích thuyết phục. Hãy chọn phong cách hợp với cá tính của em nhất, và luyện nó đến khi nhuần nhuyễn.
+
 === section
 title: Còn một chặng cuối
 subtitle: Tổng ôn, bảng điểm và tâm thế phòng thi
