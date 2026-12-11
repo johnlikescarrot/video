@@ -32,9 +32,12 @@ on:
       - "video/content/script/**"
       - ".github/workflows/build-ngu-van-10.yml"
 
+# Only supersede *preview* runs. A full build on main must survive the next
+# push (several parallel agents share this repository), otherwise the film is
+# cancelled mid-render and no artifact is ever produced.
 concurrency:
-  group: lecture-video-${{ github.ref }}
-  cancel-in-progress: true
+  group: lecture-video-${{ github.ref }}-${{ github.event_name }}
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
 
 permissions:
   contents: write
@@ -68,6 +71,15 @@ jobs:
         run: |
           python -m pip install --upgrade pip
           pip install -r video/pipeline/requirements.txt
+
+      - name: Restore narration cache
+        uses: actions/cache@v4
+        with:
+          path: |
+            video/output/work/audio
+            video/output/work/audio_index.json
+          key: narration-${{ hashFiles('video/content/script/*.md') }}
+          restore-keys: narration-
 
       - name: Validate script and report coverage
         working-directory: video
