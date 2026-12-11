@@ -1,0 +1,204 @@
+id: d07-cau-5-sau
+kind: question
+question_no: 5
+tier: BIẾT
+marks: 0,5 điểm
+eyebrow: ÔN SÂU · CÂU 5 · BIẾT
+footer: Ôn sâu · Câu 5 · Thanh Hải — Mùa Xuân Nho Nhỏ
+date: sâu 05
+question: 'Chỉ ra và gọi tên một biện pháp tu từ được sử dụng trong hai dòng thơ: “Đất nước như vì sao / Cứ đi lên phía trước”.'
+blocks:
+- say: 'Vì sao câu hỏi về biện pháp tu từ lại có mặt trong mọi đề Ngữ văn? Câu trả lời nằm ở một sự thật đơn giản: thơ ca không nói bằng cách thông thường. Nếu muốn nói đất nước tươi sáng, người viết bình
+    thường sẽ viết đất nước tươi sáng. Nhưng nhà thơ viết đất nước như vì sao. Chỉ thêm một chữ như mà cả câu thơ bỗng mở ra một tầng nghĩa mới: vì sao là thứ ở trên cao, xa, sáng, bền bỉ, và có hướng.
+    Đó là phép màu của biện pháp tu từ — nó nén nhiều nghĩa vào ít chữ. Khi đề hỏi em gọi tên biện pháp tu từ, đề đang kiểm tra xem em có nhận ra chỗ ngôn ngữ đã rời khỏi cách nói thường, và có gọi được
+    đúng tên cái chỗ ấy. Đây là câu hỏi thuộc mức độ Biết, vì vậy yêu cầu rất khiêm tốn: một tên gọi đúng và một dẫn chứng đúng. Nhưng đừng vì thế mà xem nhẹ. Trong bản đặc tả, câu hỏi này chiếm nửa điểm,
+    và nửa điểm ấy nằm trong nhóm bốn mươi phần trăm điểm mà học sinh giỏi có thể lấy trọn vẹn nếu cẩn thận. Điều đáng tiếc là rất nhiều em biết câu trả lời nhưng viết sai tên, ví dụ gọi so sánh là ẩn dụ,
+    và mất điểm oan.'
+  card:
+    display: Thơ không nói cách thông thường
+    lead: Biện pháp tu từ nén nhiều nghĩa vào ít chữ. Đề hỏi em có nhận ra chỗ ấy không.
+    kicker: CÂU 5 · 01 · VÌ SAO CÂU HỎI NÀY TỒN TẠI
+  beats:
+  - label: BÌNH THƯỜNG
+    title: Đất nước tươi sáng
+    body: Nói thẳng — không có tầng nghĩa phụ.
+  - label: THƠ
+    title: Đất nước như vì sao
+    body: Thêm một chữ “như” — mở ra cao, xa, sáng, bền.
+- say: 'Kiến thức nền về các biện pháp tu từ thường gặp. Các em cần nhớ chính xác bốn biện pháp, vì bốn biện pháp này chiếm phần lớn số câu hỏi trong các đề. So sánh: đối chiếu hai sự vật dựa trên nét tương
+    đồng, có từ so sánh như, giống, tựa, là. Ví dụ đất nước như vì sao. Ẩn dụ: gọi tên sự vật này bằng tên sự vật khác có nét tương đồng, nhưng không có từ so sánh. Ví dụ mùa xuân nho nhỏ — mùa xuân ở đây
+    không phải mùa, mà là cuộc đời, là khát vọng. Nhân hoá: gán thuộc tính của người cho vật. Ví dụ Từng giọt long lanh rơi — giọt không thể rơi như người bước đi, nhưng ta vẫn cảm thấy sự sống động. Hoán
+    dụ: gọi tên sự vật này bằng tên sự vật khác có quan hệ gần gũi, thường là bộ phận thay cho toàn thể. Ví dụ tôi đưa tay tôi hứng — tay thay cho cả con người. Ngoài ra còn điệp từ, điệp ngữ, đảo ngữ,
+    câu hỏi tu từ, liệt kê. Nhưng với câu hỏi trong đề, các em chỉ cần bốn biện pháp đầu. Bí quyết ghi nhớ: phân biệt bằng dấu hiệu hình thức. Có từ so sánh là so sánh. Không có từ so sánh mà gọi tên khác
+    là ẩn dụ. Có hành động của người gắn vào vật là nhân hoá. Có bộ phận thay cho toàn thể là hoán dụ.'
+  card:
+    display: Bốn biện pháp, bốn dấu hiệu
+    lead: So sánh có từ nối. Ẩn dụ không có. Nhân hoá cho vật tính người. Hoán dụ lấy bộ phận.
+    kicker: CÂU 5 · 02 · KIẾN THỨC NỀN
+  beats:
+  - label: SO SÁNH
+    title: Có từ nối
+    body: như · giống · tựa · là → đất nước như vì sao.
+  - label: ẨN DỤ
+    title: Không từ nối
+    body: Gọi tên khác → mùa xuân nho nhỏ = khát vọng.
+  - label: NHÂN HOÁ
+    title: Vật mang tính người
+    body: Giọt “rơi”, đất nước “đi lên”.
+  - label: HOÁN DỤ
+    title: Bộ phận ↔ toàn thể
+    body: “Tay” thay cho cả con người.
+- say: 'Đọc kỹ hai dòng thơ trong đề. Đất nước như vì sao, cứ đi lên phía trước. Chúng ta tìm dấu hiệu tu từ. Thứ nhất: chữ như ở giữa câu. Đây là dấu hiệu không thể nhầm lẫn của phép so sánh. Thứ hai:
+    hai vế của phép so sánh. Vế được so sánh là đất nước — một khái niệm trừu tượng, rộng lớn. Vế so sánh là vì sao — một hình ảnh cụ thể, ở xa, sáng. Phép so sánh này làm được một việc rất khéo: nó biến
+    một khái niệm trừu tượng thành một hình ảnh nhìn thấy được. Thứ ba, chúng ta chú ý tới động từ đi lên ở dòng sau. Đất nước không tự đi được; chỉ con người mới đi. Khi tác giả cho đất nước đi lên, tác
+    giả đang dùng phép nhân hoá. Vậy hai dòng thơ này có hai biện pháp tu từ: so sánh ở dòng một, nhân hoá ở dòng hai. Đề chỉ yêu cầu một biện pháp, nên em có thể chọn biện pháp nào dễ chỉ ra hơn — và so
+    sánh là lựa chọn an toàn nhất vì có dấu hiệu rõ ràng. Nhưng nếu em nêu cả hai, giám khảo sẽ đánh giá cao hơn vì em thấy được nhiều tầng. Một lưu ý quan trọng: đừng gọi đây là ẩn dụ. Ẩn dụ không có từ
+    nối. Chỉ cần có chữ như, đó là so sánh. Đây là lỗi phổ biến nhất và cũng dễ tránh nhất.'
+  card:
+    display: Hai dòng, hai phép tu từ
+    lead: So sánh ở dòng một (có chữ “như”). Nhân hoá ở dòng hai (đất nước “đi lên”).
+    kicker: CÂU 5 · 03 · ĐỌC KỸ VĂN BẢN
+  beats:
+  - label: SO SÁNH
+    title: Đất nước như vì sao
+    body: Trừu tượng → hình ảnh nhìn thấy được.
+  - label: NHÂN HOÁ
+    title: Cứ đi lên phía trước
+    body: Chỉ người mới đi — đất nước được nhân hoá.
+  - label: CẢNH BÁO
+    title: Có “như” → không phải ẩn dụ
+    body: Lỗi phổ biến nhất, cũng dễ tránh nhất.
+- say: 'Kỹ thuật làm bài. Câu hỏi biện pháp tu từ là câu hỏi có cấu trúc cố định, nên em có thể học một mẫu và dùng cho mọi đề. Bước một: đọc hai dòng thơ, khoanh tròn mọi từ nghi vấn — như, tựa, giống,
+    là, ơi, chi, sao. Bước hai: xác định vế A và vế B của phép tu từ. Bước ba: gọi tên biện pháp. Bước bốn: viết câu trả lời theo mẫu ba phần — nêu tên, chỉ dấu hiệu, chỉ hai vế. Ví dụ: Hai dòng thơ sử
+    dụng biện pháp so sánh tu từ qua từ so sánh như; đất nước được so sánh với vì sao để gợi lên vẻ đẹp bền bỉ và hướng đi lên của dân tộc. Câu ấy có ba phần: tên (so sánh), dấu hiệu (từ như), hai vế và
+    hiệu quả (đất nước / vì sao, gợi vẻ đẹp bền bỉ). Ba phần trong một câu, khoảng ba mươi chữ, đủ nửa điểm. Các em lưu ý phần thứ ba — hiệu quả nghệ thuật. Ở mức Biết, phần này không bắt buộc. Nhưng chỉ
+    cần thêm mười chữ, em đã nâng câu trả lời lên ngang mức Hiểu. Đó là khoản đầu tư có lãi nhất trong toàn bài thi.'
+  card:
+    display: 'Mẫu ba phần: tên – dấu hiệu – hiệu quả'
+    lead: Ba mươi chữ, đủ nửa điểm. Thêm mười chữ hiệu quả, nâng lên ngang mức Hiểu.
+    kicker: CÂU 5 · 04 · KỸ THUẬT LÀM BÀI
+  beats:
+  - label: '1'
+    title: Khoanh từ nghi vấn
+    body: như · tựa · giống · là · ơi · chi.
+  - label: '2'
+    title: Xác định vế A, vế B
+    body: Đất nước (A) — vì sao (B).
+  - label: '3'
+    title: Gọi tên
+    body: So sánh tu từ.
+  - label: '4'
+    title: Viết ba phần
+    body: Tên · dấu hiệu · hiệu quả nghệ thuật.
+- say: 'Workshop: bài làm mẫu, ba mức độ. Mức một, đủ điểm tối thiểu: Hai dòng thơ sử dụng biện pháp so sánh. Mức hai, đủ điểm và có dấu hiệu: Hai dòng thơ sử dụng biện pháp so sánh tu từ, thể hiện qua
+    từ so sánh như — đất nước được so sánh với vì sao. Mức ba, đủ điểm, có dấu hiệu, có hiệu quả: Hai dòng thơ sử dụng biện pháp so sánh tu từ qua từ như, đối chiếu đất nước với vì sao; hình ảnh vì sao
+    gợi lên vẻ đẹp bền bỉ, luôn toả sáng và hướng về phía trước, rất phù hợp với niềm tin của tác giả vào tương lai dân tộc. Ngoài ra, động từ đi lên ở dòng thứ hai còn cho thấy tác giả sử dụng phép nhân
+    hoá, khiến đất nước hiện lên như một con người đang bước tới. Các em thấy ba mức chênh nhau bao nhiêu không? Không nhiều về độ dài, nhưng rất nhiều về chất lượng. Mức một có thể mất một phần tư điểm
+    vì thiếu chứng cứ. Mức hai an toàn. Mức ba là bài của học sinh giỏi và cũng là bài giúp em giữ phong độ cho các câu sau. Lời khuyên thực tế: hãy luôn viết ở mức hai, và thêm phần hiệu quả nếu còn thời
+    gian. Đừng bao giờ viết ở mức một.'
+  card:
+    display: Ba mức, chênh nhau vài chữ
+    lead: Đủ tên · tên + dấu hiệu · tên + dấu hiệu + hiệu quả. Luôn viết ít nhất mức hai.
+    kicker: 'CÂU 5 · 05 · WORKSHOP: BÀI LÀM MẪU'
+  beats:
+  - label: MỨC 1
+    title: Chỉ tên
+    body: “Sử dụng biện pháp so sánh.” — dễ mất điểm vì thiếu chứng cứ.
+  - label: MỨC 2
+    title: Tên + dấu hiệu
+    body: “… qua từ so sánh như.” — an toàn.
+  - label: MỨC 3
+    title: Tên + dấu hiệu + hiệu quả
+    body: “Vì sao gợi vẻ đẹp bền bỉ, hướng về tương lai.”
+- say: 'Nhận xét của giám khảo. Câu này được chấm rất nhanh, thường dưới năm giây, vì giám khảo chỉ cần tìm hai thứ: tên biện pháp và dấu hiệu. Nếu em viết so sánh ở đầu câu, giám khảo thấy ngay. Nếu em
+    viết dẫn dắt mất ba dòng rồi mới nói tên biện pháp, giám khảo có thể phải đọc lại — và điều đó không tốt cho bài của em. Vì vậy, nguyên tắc vàng: nêu tên biện pháp ngay trong từ đầu tiên hoặc từ thứ
+    hai của câu trả lời. Giám khảo cũng đặc biệt chú ý tới một lỗi: học sinh nêu tên biện pháp đúng, nhưng dẫn chứng lại nằm ở dòng khác, khổ khác. Ví dụ đề hỏi trong hai dòng này, nhưng em lại dẫn câu
+    Từng giọt long lanh rơi ở khổ một. Đó là lỗi lạc đề nhỏ nhưng vẫn bị trừ, vì dẫn chứng phải nằm trong đúng phạm vi đề hỏi. Cuối cùng, giám khảo đánh giá cao những bài có thêm hiệu quả nghệ thuật, vì
+    nó chứng tỏ học sinh không học vẹt tên biện pháp mà thật sự hiểu nó làm gì cho câu thơ. Chỉ mười chữ thôi, nhưng nó nói lên rất nhiều về người viết.'
+  card:
+    display: Giám khảo chỉ tìm hai thứ
+    lead: Tên biện pháp · dấu hiệu. Nêu tên ngay từ đầu câu — đừng dẫn dắt ba dòng.
+    kicker: CÂU 5 · 06 · NGHE – NHẬN XÉT
+  beats:
+  - label: THỨ 1
+    title: Tên biện pháp
+    body: Nêu ngay từ đầu — giám khảo chấm dưới năm giây.
+  - label: THỨ 2
+    title: Dấu hiệu trong đúng phạm vi
+    body: Đề hỏi hai dòng này → dẫn chứng phải ở hai dòng này.
+  - label: CỘNG
+    title: Hiệu quả nghệ thuật
+    body: Mười chữ nói lên em hiểu, không học vẹt.
+- say: 'So sánh liên văn bản. Phép so sánh trong Đất nước như vì sao thuộc một họ hàng rất lớn trong thơ Việt Nam. Trong bài Đồng chí, Chính Hữu so sánh: Đầu súng trăng treo — một phép so sánh ngầm không
+    có từ nối, nên thực ra đó là ẩn dụ, và là một trong những câu thơ hay nhất của thơ ca kháng chiến. Trong Tây Tiến, Quang Dũng dùng so sánh để tạo độ tương phản: Người đi Châu Mộc chiều sương ấy — không
+    có từ nối nhưng có phép đối. Trong Đây thôn Vĩ Dạ, Hàn Mặc Tử dùng so sánh rất tinh tế: Vườn ai mướt quá xanh như ngọc — so sánh trực tiếp, có từ như, và đối tượng so sánh là một viên ngọc. Các em có
+    thể thấy sự khác biệt: Hàn Mặc Tử so sánh để làm đẹp hơn, Thanh Hải so sánh để nâng cao tầm vóc. Cùng một phép so sánh, hai mục đích khác nhau. Khi phân tích, đừng chỉ nói tác giả dùng phép so sánh;
+    hãy nói tác giả dùng phép so sánh để làm gì. Đây là bước chuyển từ mức Biết lên mức Hiểu, và cũng là bước chuyển từ học thuộc lên hiểu bài. Trong bài thi, một câu ngắn như thế đủ để giám khảo thấy em
+    đọc được nhiều hơn một bài.'
+  card:
+    display: Cùng phép so sánh, khác mục đích
+    lead: Hàn Mặc Tử so sánh để làm đẹp. Thanh Hải so sánh để nâng tầm vóc.
+    kicker: CÂU 5 · 07 · SO SÁNH LIÊN VĂN BẢN
+  beats:
+  - label: ĐỒNG CHÍ
+    title: “Đầu súng trăng treo”
+    body: So sánh ngầm = ẩn dụ — câu thơ hay nhất của kháng chiến.
+  - label: VĨ DẠ
+    title: “Xanh như ngọc”
+    body: Có từ như — so sánh trực tiếp để làm đẹp.
+  - label: MÙA XUÂN
+    title: “Như vì sao”
+    body: So sánh để nâng tầm vóc, mở hướng đi lên.
+- say: 'Bẫy nâng cao và biến thể. Dạng câu hỏi này có thể biến thành: Nêu tác dụng của biện pháp tu từ trong hai dòng thơ. — đây là mức Hiểu, và câu trả lời phải nói được hiệu quả biểu đạt. Hoặc: Chỉ ra
+    hai biện pháp tu từ trong khổ thơ. — nếu đề hỏi hai, phải nêu hai, nêu một là mất nửa điểm. Hoặc: Phân tích giá trị của hình ảnh vì sao. — đây là câu hỏi về hình ảnh, không phải biện pháp, nhưng vẫn
+    phải gọi tên biện pháp để làm nền. Bẫy thứ nhất: nhầm so sánh với ẩn dụ. Có từ như là so sánh. Bẫy thứ hai: nêu tên biện pháp mà không chỉ ra dấu hiệu. Bẫy thứ ba: chỉ ra dấu hiệu nhưng không xác định
+    hai vế. Bẫy thứ tư: nêu hiệu quả chung chung — làm cho câu thơ hay hơn, sinh động hơn. Những cụm từ ấy không có thông tin. Thay vào đó hãy nói cụ thể: hình ảnh vì sao gợi lên sự bền bỉ, sự toả sáng,
+    hướng đi lên không ngừng. Cụ thể hoá là kỹ năng phân biệt giữa một bài làm có học và một bài làm hiểu. Hãy luyện nó ở mọi câu, không chỉ câu này.'
+  card:
+    display: Bốn bẫy, một nguyên tắc
+    lead: Có “như” là so sánh. Nêu dấu hiệu. Xác định hai vế. Đừng nói “hay hơn”.
+    kicker: CÂU 5 · 08 · BẪY NÂNG CAO
+  beats:
+  - label: BẪY 1
+    title: So sánh / ẩn dụ
+    body: Có từ nối → so sánh.
+  - label: BẪY 2
+    title: Thiếu dấu hiệu
+    body: Tên biện pháp phải đi kèm bằng chứng.
+  - label: BẪY 3
+    title: Thiếu hai vế
+    body: A so sánh với B — phải nói rõ cả hai.
+  - label: BẪY 4
+    title: “Hay hơn, sinh động hơn”
+    body: Không có thông tin — thay bằng hiệu quả cụ thể.
+- say: 'Đề luyện tập tự viết. Bốn bài, mỗi bài ba phút. Bài một: Tìm trong bài Mùa xuân nho nhỏ ba phép so sánh hoặc ẩn dụ, gọi tên và chỉ ra dấu hiệu. Bài hai: Chọn một câu thơ có phép nhân hoá, viết một
+    đoạn giải thích vì sao tác giả chọn nhân hoá thay vì miêu tả trực tiếp. Bài ba: Viết câu trả lời hoàn chỉnh cho câu hỏi số năm của đề, theo mẫu ba phần đã học, giới hạn trong bốn mươi chữ. Bài bốn:
+    Đổi đề — nếu đề hỏi nêu tác dụng của phép so sánh thay vì gọi tên phép so sánh, câu trả lời của em sẽ khác thế nào? Bốn bài tập này luyện đúng bốn kỹ năng mà câu hỏi biện pháp tu từ cần: nhận diện,
+    lí giải, viết, và thích ứng với biến thể. Bài thứ tư quan trọng nhất, vì nó dạy em rằng mọi câu hỏi trong đề đều có họ hàng với nhau, và người học giỏi là người nhìn ra họ hàng ấy để chuẩn bị một lần
+    cho nhiều câu.'
+  card:
+    display: Bốn bài, ba phút mỗi bài
+    lead: Nhận diện · lí giải · viết · thích ứng với biến thể.
+    kicker: CÂU 5 · 09 · ĐỀ LUYỆN TẬP
+  beats:
+  - label: BÀI 1
+    title: Ba phép tu từ
+    body: Gọi tên và chỉ dấu hiệu cho từng phép.
+  - label: BÀI 2
+    title: Vì sao nhân hoá
+    body: So với miêu tả trực tiếp thì hơn ở đâu?
+  - label: BÀI 3
+    title: Viết bốn mươi chữ
+    body: Đúng mẫu ba phần cho câu 5.
+  - label: BÀI 4
+    title: Đổi đề
+    body: Hỏi tác dụng khác hỏi tên — câu trả lời khác thế nào?
+- say: 'Tổng kết câu hỏi số năm. Nửa điểm, ba phần, ba mươi chữ. Câu trả lời là: so sánh tu từ, dấu hiệu là từ như, hai vế là đất nước và vì sao, và nếu muốn thêm thì hiệu quả: gợi vẻ đẹp bền bỉ và hướng
+    đi lên. Nhưng điều các em mang theo lớn hơn thế: một mẫu câu dùng cho mọi câu hỏi tu từ trong mọi đề thi. Tên — dấu hiệu — hai vế — hiệu quả. Bốn chỗ, điền nội dung vào, câu trả lời luôn đủ điểm. Và
+    một nguyên tắc tư duy: trong môn Văn, mọi câu trả lời đều phải kiểm chứng được bằng chữ trong văn bản. Nếu một câu trả lời không chỉ ra được chữ nào, dòng nào, thì đó chưa phải là câu trả lời — đó là
+    cảm nhận. Cảm nhận có chỗ của nó, ở phần Vận dụng. Nhưng ở phần Biết, giám khảo cần bằng chứng. Hẹn gặp các em ở câu hỏi số sáu, nơi chúng ta làm việc với giọng điệu — khái niệm trừu tượng nhất nhưng
+    cũng thú vị nhất trong sáu câu nhận biết.'
+  card:
+    display: Tên – dấu hiệu – hai vế – hiệu quả
+    lead: Bốn chỗ điền nội dung vào, mọi câu tu từ đều đủ điểm.
+    kicker: CÂU 5 · 10 · TỔNG KẾT CÂU HỎI
