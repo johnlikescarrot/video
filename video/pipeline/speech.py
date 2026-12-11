@@ -22,7 +22,7 @@ from dataclasses import dataclass
 
 VOICE = os.environ.get("VIDEO_VOICE", "vi-VN-HoaiMyNeural")
 VOICE_FALLBACKS = ["vi-VN-NamMinhNeural", "vi-VN-HoaiMyNeural"]
-RATE = os.environ.get("VIDEO_RATE", "-10%")
+RATE = os.environ.get("VIDEO_RATE", "-15%")
 CONCURRENCY = int(os.environ.get("VIDEO_TTS_CONCURRENCY", "6"))
 ESTIMATED_CPS = float(os.environ.get("VIDEO_ESTIMATED_CPS", "5.0"))
 

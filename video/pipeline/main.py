@@ -31,6 +31,8 @@ def main(argv=None) -> int:
                     help="synthesise a few slides and project the full duration")
     ap.add_argument("--min-minutes", type=float, default=90.0,
                     help="hard floor for the final duration")
+    ap.add_argument("--target-minutes", type=float, default=105.0,
+                    help="pace slides to reach this runtime when narration is short")
     ap.add_argument("--out", default=os.path.join(theme.OUTPUT_DIR, "ngu-van-10-cuoi-hki-1.mp4"))
     ap.add_argument("--workdir", default=os.path.join(theme.OUTPUT_DIR, "work"))
     args = ap.parse_args(argv)
@@ -82,7 +84,8 @@ def main(argv=None) -> int:
     os.makedirs(os.path.dirname(os.path.abspath(args.out)), exist_ok=True)
 
     narration = speech.synthesise(slides, args.workdir, silent=args.silent)
-    manifest = build_mod.build(slides, narration["clips"], args.workdir, args.out)
+    manifest = build_mod.build(slides, narration["clips"], args.workdir, args.out,
+                               target_seconds=args.target_minutes * 60)
 
     print("\n================ SUMMARY ================")
     print(f"duration      : {manifest['duration_minutes']} min "
