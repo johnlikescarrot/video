@@ -3,3 +3,6 @@
 *.mp4
 __pycache__/
 *.py[cod]
+
+# Pipeline build video
+/build/
