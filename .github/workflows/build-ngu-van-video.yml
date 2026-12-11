@@ -129,6 +129,10 @@ jobs:
       - name: Emit subtitles + chapters
         run: python scripts/build_subtitles.py
 
+      - name: Verify film against requirements
+        run: |
+          python scripts/verify_video.py             --video output/de-ngu-van-10-hki-2026-2027.mp4             --srt output/subtitles.srt             --min-minutes 90
+
       - name: Enforce >90 minute duration
         run: |
           DUR=$(ffprobe -v error -show_entries format=duration \
@@ -162,6 +166,7 @@ jobs:
             output/chapters-youtube.txt
             output/build_report.json
             output/audio/manifest.json
+            output/verification.json
             output/thumbnail.png
           retention-days: 30
           compression-level: 0
