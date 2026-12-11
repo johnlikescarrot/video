@@ -43,6 +43,9 @@ jobs:
       - name: Contrast audit (design tokens)
         run: python -m renderer.check_tokens
 
+      - name: Layout overflow audit (every scene)
+        run: python -m renderer.check_layout
+
       - name: Unit tests
         run: python -m pytest -q
 
