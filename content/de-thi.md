@@ -57,31 +57,63 @@
 
 ### Câu hỏi
 
-**Câu 1 (0,5 điểm) — Mức Biết.** Xác định thể thơ và bố cục của bài thơ "Mùa xuân nho nhỏ".
+### Câu 1 (0,5 điểm)
+Xác định thể thơ và bố cục của bài thơ "Mùa xuân nho nhỏ".
+*Mức Biết*
 
-**Câu 2 (0,5 điểm) — Mức Biết.** Chỉ ra từ ngữ, hình ảnh tiêu biểu trong bài thơ và nêu tác dụng của chúng.
 
-**Câu 3 (0,5 điểm) — Mức Biết.** Phân tích cách gieo vần và ngắt nhịp trong bài thơ.
+### Câu 2 (0,5 điểm)
+Chỉ ra từ ngữ, hình ảnh tiêu biểu trong bài thơ và nêu tác dụng của chúng.
+*Mức Biết*
 
-**Câu 4 (0,5 điểm) — Mức Biết.** Xác định nhân vật trữ tình (chủ thể trữ tình) và đối tượng trữ tình trong bài thơ.
 
-**Câu 5 (0,5 điểm) — Mức Biết.** Chỉ ra những biểu hiện trực tiếp của tình cảm, cảm xúc và giọng điệu của nhân vật trữ tình.
+### Câu 3 (0,5 điểm)
+Phân tích cách gieo vần và ngắt nhịp trong bài thơ.
+*Mức Biết*
 
-**Câu 6 (0,5 điểm) — Mức Biết.** Kể tên các biện pháp tu từ được sử dụng trong bài thơ và cho ví dụ minh họa.
 
-**Câu 7 (0,5 điểm) — Mức Hiểu.** Phân tích giá trị thẩm mĩ và tác dụng biểu đạt của hình ảnh "mùa xuân nho nhỏ" trong bài thơ.
+### Câu 4 (0,5 điểm)
+Xác định nhân vật trữ tình (chủ thể trữ tình) và đối tượng trữ tình trong bài thơ.
+*Mức Biết*
 
-**Câu 8 (0,5 điểm) — Mức Hiểu.** Lí giải tình cảm, cảm xúc của nhân vật trữ tình thể hiện qua ngôn từ và hình ảnh thơ.
 
-**Câu 9 (1,0 điểm) — Mức Hiểu.** Nêu cảm hứng chủ đạo, chủ đề, tư tưởng và thông điệp mà tác giả muốn gửi gắm qua bài thơ.
+### Câu 5 (0,5 điểm)
+Chỉ ra những biểu hiện trực tiếp của tình cảm, cảm xúc và giọng điệu của nhân vật trữ tình.
+*Mức Biết*
 
-**Câu 10 (1,0 điểm) — Mức Vận dụng.** Rút ra bài học về cách nghĩ, cách ứng xử có ý nghĩa đối với bản thân từ nội dung bài thơ. Liên hệ, so sánh với một tác phẩm thơ đã học trong Bài 2: Vẻ đẹp của thơ ca.
+
+### Câu 6 (0,5 điểm)
+Kể tên các biện pháp tu từ được sử dụng trong bài thơ và cho ví dụ minh họa.
+*Mức Biết*
+
+
+### Câu 7 (0,5 điểm)
+Phân tích giá trị thẩm mĩ và tác dụng biểu đạt của hình ảnh "mùa xuân nho nhỏ" trong bài thơ.
+*Mức Hiểu*
+
+
+### Câu 8 (0,5 điểm)
+Lí giải tình cảm, cảm xúc của nhân vật trữ tình thể hiện qua ngôn từ và hình ảnh thơ.
+*Mức Hiểu*
+
+
+### Câu 9 (1,0 điểm)
+Nêu cảm hứng chủ đạo, chủ đề, tư tưởng và thông điệp mà tác giả muốn gửi gắm qua bài thơ.
+*Mức Hiểu*
+
+
+### Câu 10 (1,0 điểm)
+Rút ra bài học về cách nghĩ, cách ứng xử có ý nghĩa đối với bản thân từ nội dung bài thơ. Liên hệ, so sánh với một tác phẩm thơ đã học trong Bài 2: Vẻ đẹp của thơ ca.
+*Mức Vận dụng*
+
 
 ---
 
 ## PHẦN II. VIẾT (4,0 điểm)
 
-**Câu 11 (4,0 điểm).** Viết bài văn nghị luận thuyết phục người khác từ bỏ một thói quen hay một quan niệm trong đời sống giới trẻ hiện nay (ví dụ: thói quen thức khuya chơi điện tử, quan niệm "học tủ", thói quen sống ảo, quan niệm coi nhẹ việc đọc sách...).
+### Câu 11 (4,0 điểm)
+Viết bài văn nghị luận thuyết phục người khác từ bỏ một thói quen hay một quan niệm trong đời sống giới trẻ hiện nay (ví dụ: thói quen thức khuya chơi điện tử, quan niệm "học tủ", thói quen sống ảo, quan niệm coi nhẹ việc đọc sách...).
+
 
 Yêu cầu:
 - Xác định đúng vấn đề nghị luận, mục đích thuyết phục và đối tượng hướng tới.
