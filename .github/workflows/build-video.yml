@@ -1,88 +1,150 @@
-name: Build Ngữ văn 10 Final Video
+name: Build final video (> 90 minutes)
 
 on:
+  workflow_dispatch:
+    inputs:
+      build_seconds:
+        description: "Limit video length in seconds (0 = full build)"
+        required: false
+        default: "0"
+      fps:
+        description: "Frames per second"
+        required: false
+        default: "12"
+      publish_release:
+        description: "Attach the MP4 to a GitHub Release"
+        required: false
+        default: "true"
   push:
-    branches: [main, "arena/**"]
+    branches: [main]
     paths:
       - "content/**"
-      - "scripts/**"
+      - "renderer/**"
+      - "design-systems/**"
+      - "assets/**"
       - ".github/workflows/build-video.yml"
   pull_request:
     branches: [main]
     paths:
       - "content/**"
-      - "scripts/**"
+      - "renderer/**"
       - ".github/workflows/build-video.yml"
-  workflow_dispatch:
-    inputs:
-      upload_release:
-        description: "Upload final video as a GitHub Release asset"
-        required: false
-        default: "true"
+
+# One build at a time: the full render is hours of CPU.
+concurrency:
+  group: build-video-${{ github.ref }}
+  cancel-in-progress: true
 
 permissions:
   contents: write
 
+env:
+  PYTHONUNBUFFERED: "1"
+  TTS_MODE: edge
+
 jobs:
   build:
     runs-on: ubuntu-latest
-    timeout-minutes: 120
-
+    timeout-minutes: 330
     steps:
-      - name: Checkout
-        uses: actions/checkout@v4
+      - uses: actions/checkout@v4
 
-      - name: Set up Python
-        uses: actions/setup-python@v5
+      - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
+          cache: pip
 
-      - name: Install system deps (ffmpeg + Vietnamese font)
+      - name: Install ffmpeg
         run: |
-          sudo apt-get update
-          sudo apt-get install -y ffmpeg fonts-dejavu-core
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq ffmpeg
           ffmpeg -version | head -1
-          fc-list | grep -i dejavu | head -3
 
       - name: Install Python deps
         run: |
           python -m pip install --upgrade pip
-          pip install -r scripts/requirements.txt
+          pip install -r requirements.txt
 
-      - name: Generate narration audio (Vietnamese TTS)
-        run: python scripts/generate_audio.py
+      - name: Validate scripts
+        run: python -m renderer.merge_scripts
 
-      - name: Generate slides
-        run: python scripts/generate_slides.py
+      - name: Pre-flight duration estimate
+        run: python -m renderer estimate | tee estimate.json
 
-      - name: Build final video
-        run: python scripts/build_video.py
-
-      - name: Report duration
+      - name: Fail early if the script is too short for a > 90 min video
         run: |
-          DUR=$(ffprobe -v error -show_entries format=duration -of default=noprint_wrappers=1:nokey=1 output/final_video.mp4)
-          echo "Final video duration (seconds): $DUR"
-          python3 -c "d=float('$DUR'); print(f'Duration: {d/60:.1f} minutes')"
-          ls -lh output/final_video.mp4
+          python - <<'EOF'
+          import json, sys
+          est = json.load(open("estimate.json"))
+          minutes = est["estimated_video_minutes"]
+          print(f"estimated video: {minutes} minutes")
+          if minutes < 90:
+              sys.exit(f"Script would only produce {minutes} min; need > 90 min. Add content.")
+          EOF
 
-      - name: Upload video artifact
-        uses: actions/upload-artifact@v4
+      - name: Cache narration audio
+        uses: actions/cache@v4
         with:
-          name: ngu-van-10-final-video
-          path: output/final_video.mp4
-          retention-days: 90
+          path: build/audio
+          key: tts-${{ hashFiles('content/script/**/*.md') }}-${{ hashFiles('renderer/audio.py') }}
+          restore-keys: |
+            tts-
+
+      - name: Render video
+        env:
+          LIMIT: ${{ github.event.inputs.build_seconds || '0' }}
+          FPS: ${{ github.event.inputs.fps || '12' }}
+        run: |
+          LIMIT="${LIMIT:-0}"; FPS="${FPS:-12}"
+          ARGS="--fps $FPS --crf 23 --preset veryfast"
+          if [ "$LIMIT" != "0" ]; then ARGS="$ARGS --limit-seconds $LIMIT"; fi
+          python -m renderer build $ARGS | tee build-log.txt
+
+      - name: Verify duration
+        run: |
+          python - <<'EOF'
+          import json, subprocess
+          stats = json.load(open("build/build-stats.json"))
+          dur = float(subprocess.run(
+              ["ffprobe", "-v", "error", "-show_entries", "format=duration",
+               "-of", "default=noprint_wrappers=1:nokey=1", "build/final_video.mp4"],
+              capture_output=True, text=True, check=True).stdout.strip())
+          print(f"ffprobe duration: {dur/60:.2f} min, size {stats['file_mb']} MB")
+          with open("build/DURATION.txt", "w") as fh:
+              fh.write(f"{dur/60:.2f} minutes\n")
+          limit = "${{ github.event.inputs.build_seconds || '0' }}"
+          if limit in ("0", ""):
+              assert dur > 90 * 60, f"video is only {dur/60:.1f} min, needs > 90"
+          print("duration check OK")
+          EOF
+
+      - name: Export poster frames
+        run: python -m renderer poster --count 12 --out build/posters || true
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: final-video
+          path: |
+            build/final_video.mp4
+            build/posters
+            build/build-stats.json
+            build/timeline.json
+            build-log.txt
+            estimate.json
+          retention-days: 30
+          compression-level: 0
 
       - name: Publish GitHub Release
-        if: github.event_name != 'pull_request'
+        if: github.event_name == 'push' && github.ref == 'refs/heads/main' && github.event.inputs.publish_release != 'false'
         uses: softprops/action-gh-release@v2
         with:
-          tag_name: video-v1
-          name: "Ngữ văn 10 — Ôn tập cuối học kì I (Video)"
+          tag_name: video-hki-2026-2027-v1
+          name: "Ngữ văn 10 — Đề & đáp án cuối học kì I 2026–2027 (video > 90 phút)"
           body: |
-            Video ôn tập & giải đề kiểm tra cuối học kì I môn Ngữ văn lớp 10
-            (Năm học 2026–2027), bao quát toàn bộ 11 câu hỏi theo ma trận đề.
+            Video ôn tập và chữa đề **kiểm tra cuối học kì I môn Ngữ văn lớp 10, năm học 2026–2027**.
 
-            - Phần I: Đọc hiểu thơ trữ tình hiện đại (10 câu)
-            - Phần II: Viết nghị luận thuyết phục (1 câu)
-          files: output/final_video.mp4
+            - Toàn bộ **11 câu hỏi** theo Ma trận & Bản đặc tả: 10 câu Đọc hiểu + 1 câu Viết.
+            - Ngữ liệu: *Mùa xuân chín* — Hàn Mặc Tử (Bài 2, Vẻ đẹp của thơ ca).
+            - Thời lượng thực tế: xem `build/DURATION.txt` trong artifact `final-video`.
+          files: build/final_video.mp4
           fail_on_unmatched_files: true

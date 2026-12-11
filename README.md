@@ -8,9 +8,11 @@ Kho này dùng GitHub Actions để tạo video mô phỏng bài kiểm tra cu�
 
 | Pipeline | Workflow | Mục tiêu |
 |---|---|---|
-| 120 phút · 1080p/30fps | [`.github/workflows/render-exam-video.yml`](.github/workflows/render-exam-video.yml) | 5 phút mở đầu + đúng 90 phút làm bài + 20 phút tự rà + 5 phút kết thúc; không narration để phục vụ làm bài yên tĩnh |
+| **120 phút · 1080p/30fps (chính)** | [`.github/workflows/render-exam-video.yml`](.github/workflows/render-exam-video.yml) | 5 phút mở đầu + đúng 90 phút làm bài + 20 phút tự rà + 5 phút kết thúc; SRT + manifest; không narration để phục vụ làm bài yên tĩnh |
+| Phim bài giảng > 90 phút · có giọng đọc | [`.github/workflows/build-ngu-van-10.yml`](.github/workflows/build-ngu-van-10.yml) | Dựng từ `video/content/script/` (10 chương, ~94 KB lời giảng bao trọn 11 câu) bằng edge-tts; có ngưỡng `min_minutes=90` cứng |
+| Renderer > 90 phút · có giọng đọc | [`.github/workflows/build-video.yml`](.github/workflows/build-video.yml) | `renderer/` + `content/script/`; ước lượng thời lượng trước, fail nếu < 90 phút; SRT, poster, release |
+| Deck 122 phút dự toán · 1920×1080 | [`.github/workflows/build.yml`](.github/workflows/build.yml) (nhánh `arena/**`) | Chương DSL `content/chapters/` + `content/teaching.json`; 259 segments, mọi câu 1–11 đều có slide |
 | 100 phút · 720p/15fps (cũ) | [`.github/workflows/render-exam.yml`](.github/workflows/render-exam.yml) | Bộ dựng ban đầu, vẫn được giữ để đối chiếu |
-| Tối đa thời lượng · nhiều job song song | sẽ bổ sung ở PR sau | Mở rộng thành phim ôn tập 6 lượt × 11 câu, dùng 1fps/1080p, TTS tiếng Việt và release asset |
 
 Cấu trúc đề hiện tại: **11 câu / 10 điểm / 90 phút** — 10 câu Đọc hiểu (6 Biết · 3 Hiểu · 1 Vận dụng = 6 điểm) và 1 bài Viết nghị luận thuyết phục (4 điểm, tích hợp 3 mức độ). Phân bổ 54 phút Đọc hiểu + 36 phút Viết tương ứng 60/40. Các mốc từng câu là phân bổ luyện tập, không phải yêu cầu chính thức trong ma trận.
 
