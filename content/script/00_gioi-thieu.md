@@ -87,7 +87,7 @@ Hàn Mặc Tử tên thật là Nguyễn Trọng Trí, sinh năm một chín mư
 SCENE: analysis
 [KICKER: BỐI CẢNH SÁNG TÁC]
 [TITLE: Mùa xuân chín — nỗi nhớ đặt vào mùa xuân quê nhà]
-- Bài thơ nằm trong tập Gái quê, xuất bản năm 1936.
+- Bài thơ nằm trong phần Hương thơm của tập Đau thương (còn gọi là Thơ Điên), xuất bản năm 1938.
 - Bối cảnh: người khách xa quê, giữa độ xuân sắc nhất của đồng quê Miền Trung.
 - Đây là bài thơ giàu tính hồi tưởng, đậm chất làng quê Việt Nam.
 [NOTE: Bài thơ không có một câu thơ nào nhắc trực tiếp chữ "tôi" — cái tôi được giấu trong nỗi nhớ.]

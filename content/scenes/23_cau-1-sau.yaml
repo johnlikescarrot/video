@@ -1,0 +1,198 @@
+id: d03-cau-1-sau
+kind: question
+question_no: 1
+tier: BIẾT
+marks: 0,5 điểm
+eyebrow: ÔN SÂU · CÂU 1 · BIẾT
+footer: Ôn sâu · Câu 1 · Thanh Hải — Mùa Xuân Nho Nhỏ
+date: sâu 01
+question: Xác định thể thơ của văn bản trên.
+blocks:
+- say: 'Vì sao câu hỏi về thể thơ lại tồn tại trong mọi đề Ngữ văn? Bởi vì thể thơ không phải một chi tiết trang trí của văn bản; nó là cách một bài thơ thở. Một bài thơ lục bát đọc lên ta nghe nhịp ru,
+    một bài thơ năm chữ đọc lên ta nghe nhịp bước, một bài thơ tự do đọc lên ta nghe nhịp nói. Khi giám khảo hỏi em xác định thể thơ, họ đang hỏi: em có nghe được hơi thở của bài thơ này chưa? Em có biết
+    phân biệt sự khác nhau giữa các kiểu nhịp điệu chưa? Câu hỏi nửa điểm này là cánh cửa đầu tiên. Đi qua đúng cánh cửa ấy, em bước vào bài thơ bằng một tư thế đúng. Đi qua sai, em đọc một bài thơ như
+    đọc một bản tin, và mất đi phần lớn khả năng cảm nhận. Hơn nữa, trong bản đặc tả, đây là câu hỏi thuộc mức độ Biết, và mức độ Biết chiếm bốn mươi phần trăm tổng điểm. Nghĩa là, sáu câu nhận biết này
+    — trong đó có câu hỏi về thể thơ — mang lại bốn điểm. Đó là mức điểm cao nhất, dễ lấy nhất, và cũng dễ mất nhất. Một học sinh trung bình có thể viết bài văn nghị luận bốn điểm rất khá, nhưng vẫn mất
+    ba điểm vì phần nhận biết làm ẩu. Đó là lý do câu hỏi nửa điểm ấy xứng đáng được luyện tập nghiêm túc như bất kỳ câu hỏi nào trong bài.'
+  card:
+    display: Thể thơ là hơi thở của văn bản
+    lead: Nửa điểm — nhưng là cánh cửa đầu tiên để đọc đúng một bài thơ.
+    kicker: CÂU 1 · 01 · VÌ SAO CÂU HỎI NÀY TỒN TẠI
+  beats:
+  - label: '01'
+    title: Thể thơ quyết định nhịp
+    body: Lục bát nghe ru, năm chữ nghe bước, tự do nghe nói.
+  - label: '02'
+    title: Nhận biết = 40% điểm
+    body: Sáu câu nhỏ, bốn điểm — mức điểm cao nhất và dễ mất nhất.
+- say: 'Kiến thức nền trước khi trả lời. Các em cần phân biệt bốn loại thể thơ thường gặp trong chương trình Ngữ văn Mười. Một là thơ năm chữ, hay ngũ ngôn hiện đại: mỗi dòng năm tiếng, số dòng không cố
+    định, gieo vần có thể liền hoặc cách. Hai là thơ bảy chữ, hay thất ngôn: mỗi dòng bảy tiếng, thường gặp ở thơ Đường luật và thơ mới. Ba là thơ lục bát: cặp câu sáu tiếng và tám tiếng, gieo vần theo
+    lối vần chân, chữ cuối câu sáu hiệp vần với chữ thứ sáu của câu tám. Bốn là thơ tự do: số tiếng mỗi dòng không bằng nhau, nhịp điệu được tạo ra bằng ngắt dòng và khoảng trắng. Ngoài bốn loại này còn
+    có thơ bốn chữ, thơ tám chữ, thơ thất ngôn bát cú, thơ Đường luật. Cách phân biệt nhanh nhất là đếm số chữ của dòng thứ nhất, rồi kiểm tra lại dòng thứ hai và dòng thứ ba. Nếu cả ba dòng cùng số chữ,
+    thể thơ gần như đã được xác định. Nếu số chữ thay đổi, đó là thơ tự do. Các em lưu ý một trường hợp đánh lừa rất phổ biến: thơ song thất lục bát, gồm hai dòng bảy chữ rồi một cặp lục bát. Thể thơ này
+    có cả bảy chữ và sáu tám chữ, nên nếu chỉ đếm dòng đầu sẽ dễ bị nhầm. Trong chương trình Ngữ văn Mười, các em gặp Mùa xuân nho nhỏ là thơ năm chữ, Đồng chí là thơ bảy chữ theo thể tự do, Tây Tiến là
+    thơ bảy chữ và Đây thôn Vĩ Dạ cũng bảy chữ.'
+  card:
+    display: Bốn thể thơ cần phân biệt
+    lead: Năm chữ · bảy chữ · lục bát · tự do. Đếm ba dòng là đủ để xác định.
+    kicker: CÂU 1 · 02 · KIẾN THỨC NỀN
+  beats:
+  - label: NĂM CHỮ
+    title: Ngũ ngôn hiện đại
+    body: Mùa xuân nho nhỏ — số dòng không cố định, vần liền hoặc cách.
+  - label: BẢY CHỮ
+    title: Thất ngôn / thơ mới
+    body: Tây Tiến, Đây thôn Vĩ Dạ — mỗi dòng bảy tiếng.
+  - label: LỤC BÁT
+    title: Sáu – tám
+    body: Cặp câu sáu tiếng và tám tiếng, vần chân.
+  - label: TỰ DO
+    title: Số chữ không đều
+    body: Nhịp điệu do ngắt dòng và khoảng trắng tạo ra.
+- say: 'Bây giờ chúng ta đọc kỹ khổ thơ liên quan trực tiếp đến câu hỏi này. Khổ thứ nhất của Mùa xuân nho nhỏ gồm sáu dòng: Mọc giữa dòng sông xanh, một bông hoa tím biếc, ơi con chim chiền chiện, hót
+    chi mà vang trời, từng giọt long lanh rơi, tôi đưa tay tôi hứng. Đếm số chữ: dòng một năm chữ, dòng hai năm chữ, dòng ba năm chữ, dòng bốn năm chữ, dòng năm năm chữ, dòng sáu năm chữ. Cả sáu dòng đều
+    năm chữ. Các em hãy chú ý một điều tinh tế: mặc dù cùng năm chữ, các dòng không đọc đều nhau. Dòng Mọc giữa dòng sông xanh ngắt nhịp hai trên ba, nghe khoan thai. Dòng Hót chi mà vang trời có thể ngắt
+    ba trên hai, nghe dồn dập hơn, như câu hỏi tu từ vang lên. Đó là lý do vì sao thơ năm chữ hiện đại không bị nhàm chán dù số chữ bằng nhau: nhịp điệu bên trong mỗi dòng được tác giả thay đổi linh hoạt.
+    Khi đọc to khổ thơ này, các em hãy thử hai cách: đọc đều theo nhịp hai ba, rồi đọc theo nhịp tự nhiên của hơi thở. Các em sẽ nghe thấy bài thơ chuyển từ đều đặn sang sống động. Chính sự linh hoạt ấy
+    là dấu hiệu của một nhà thơ đã nhuần nhuyễn thể thơ mình chọn.'
+  card:
+    display: Sáu dòng — sáu lần năm chữ
+    lead: 'Cùng năm chữ nhưng nhịp trong dòng thay đổi: 2/3, 3/2, 1/4.'
+    kicker: CÂU 1 · 03 · ĐỌC KỸ VĂN BẢN
+  beats:
+  - label: DÒNG 1
+    title: Mọc giữa / dòng sông xanh
+    body: Nhịp 2/3 — khoan thai, như hơi thở mở ra.
+  - label: DÒNG 4
+    title: Hót chi mà / vang trời
+    body: Nhịp 3/2 — dồn dập, như câu hỏi tu từ.
+- say: 'Kỹ thuật làm bài. Khi gặp câu hỏi xác định thể thơ, các em thực hiện bốn động tác trong vòng ba mươi giây. Động tác một: đếm số chữ của dòng đầu tiên bằng cách đánh số nhỏ trên đầu từng chữ trong
+    đề. Đừng đếm bằng mắt; hãy đánh số, vì mắt rất dễ bỏ sót. Động tác hai: kiểm tra dòng thứ hai và dòng thứ ba. Nếu cả ba dòng cùng số chữ, chuyển sang động tác ba. Nếu khác nhau, ghi ngay thơ tự do.
+    Động tác ba: kiểm tra có phải lục bát không bằng cách xem hai dòng liên tiếp có phải sáu và tám chữ hay không. Động tác bốn: kiểm tra niêm luật. Nếu là bảy chữ và có cấu trúc tám câu với các cặp đối
+    chặt chẽ, đó là thất ngôn bát cú Đường luật. Nếu bảy chữ nhưng không theo niêm luật, đó là thơ bảy chữ hiện đại. Một mẹo ghi nhớ: Nhìn dòng đầu, đếm – kiểm – gọi tên. Ba bước, ba giây mỗi bước. Và đừng
+    quên bước cuối cùng, cũng là bước làm nên điểm số: viết một câu giải thích ngắn kèm theo. Ví dụ: Văn bản được viết theo thể thơ năm chữ, thể hiện qua việc cả sáu khổ thơ đều có năm chữ mỗi dòng. Câu
+    giải thích ấy chứng minh rằng em không đoán, mà em suy luận. Giám khảo chấm điểm dựa trên bằng chứng, và đây chính là bằng chứng các em cung cấp.'
+  card:
+    display: Đếm – kiểm – gọi tên
+    lead: Bốn động tác trong ba mươi giây, kèm một câu chứng minh.
+    kicker: CÂU 1 · 04 · KỸ THUẬT LÀM BÀI
+  beats:
+  - label: '1'
+    title: Đánh số chữ dòng đầu
+    body: Không đếm bằng mắt — mắt hay bỏ sót chữ.
+  - label: '2'
+    title: Kiểm dòng 2 và dòng 3
+    body: Cùng số chữ → thể cố định. Khác → thơ tự do.
+  - label: '3'
+    title: Kiểm niêm luật
+    body: Bảy chữ + tám câu + đối chặt = Đường luật.
+  - label: '4'
+    title: Gọi tên + chứng minh
+    body: “Thể thơ năm chữ, vì cả sáu khổ đều năm chữ mỗi dòng.”
+- say: 'Workshop: bài làm mẫu. Chúng ta cùng đọc một bài làm hoàn chỉnh cho câu hỏi này, viết theo đúng cách một học sinh giỏi nên viết trong phòng thi. Câu thứ nhất: Văn bản trên được viết theo thể thơ
+    năm chữ, còn gọi là ngũ ngôn hiện đại. Câu thứ hai: Toàn bộ sáu khổ của bài thơ — từ khổ mở đầu Mọc giữa dòng sông xanh đến khổ cuối Nhịp phách tiền đất Huế — đều được cấu tạo từ những dòng năm chữ.
+    Câu thứ ba: Cách gieo vần trong bài khá linh hoạt, khi thì vần chân liền, khi thì vần cách, cho thấy tác giả không bị ràng buộc bởi niêm luật chặt chẽ như thơ ngũ ngôn cổ điển. Các em thấy không? Ba
+    câu, chưa đến bốn mươi chữ. Nhưng ba câu ấy đã làm được ba việc: nêu kết luận, đưa dẫn chứng, và mở rộng một chút để chứng tỏ hiểu biết. Đây là cấu trúc kinh điển của một câu trả lời mức Biết: kết luận
+    trước, dẫn chứng sau, mở rộng nếu còn chỗ. Hãy chú ý thứ tự. Học sinh yếu thường kể lể trước rồi mới kết luận, khiến giám khảo phải đi tìm câu trả lời trong một đoạn dài. Học sinh giỏi trả lời trước,
+    giải thích sau, khiến giám khảo gật đầu ngay từ câu đầu tiên. Cách trình bày này áp dụng được cho cả sáu câu hỏi mức Biết trong đề.'
+  card:
+    display: Ba câu, bốn mươi chữ
+    lead: Kết luận — dẫn chứng — mở rộng. Chấm xong ngay ở câu thứ nhất.
+    kicker: 'CÂU 1 · 05 · WORKSHOP: BÀI LÀM MẪU'
+  beats:
+  - label: CÂU 1
+    title: Kết luận
+    body: “Văn bản được viết theo thể thơ năm chữ, còn gọi là ngũ ngôn hiện đại.”
+  - label: CÂU 2
+    title: Dẫn chứng
+    body: “Toàn bộ sáu khổ, từ khổ mở đầu đến khổ cuối, đều năm chữ mỗi dòng.”
+  - label: CÂU 3
+    title: Mở rộng
+    body: “Gieo vần linh hoạt, không bị ràng buộc bởi niêm luật Đường luật.”
+- say: 'Giờ hãy nghe chính giám khảo suy nghĩ khi đọc bài làm mẫu ấy. Đọc câu một, giám khảo nghĩ: học sinh nêu đúng tên thể thơ, lại còn nêu được tên đầy đủ là ngũ ngôn hiện đại. Đây là câu trả lời đầy
+    đủ, không có gì để trừ. Cho nửa điểm. Nhưng hãy quan sát một tình huống khác: nếu học sinh chỉ viết Năm chữ, giám khảo vẫn cho nửa điểm, nhưng sẽ ghi vào phần nhận xét là trả lời quá sơ sài. Vậy khác
+    biệt giữa một câu trả lời đúng và một câu trả lời tốt không nằm ở điểm số, mà nằm ở ấn tượng. Mà ấn tượng lại ảnh hưởng đến các câu sau theo tâm lý dây chuyền: nếu phần đầu sạch sẽ, chắc chắn, giám
+    khảo đọc phần sau với tâm thế nhẹ nhàng hơn. Bây giờ xét một tình huống ngược lại: học sinh trả lời Lục bát. Giám khảo sẽ không chỉ ghi sai, mà còn nghi ngờ khả năng đọc thể thơ của cả bài. Do đó, nếu
+    chỉ được chắc chắn một điều khi làm câu một, hãy chắc chắn rằng em đã đếm đúng số chữ. Đếm đúng là nền móng của mọi suy luận tiếp theo.'
+  card:
+    display: Giám khảo nghĩ gì khi đọc
+    lead: Đúng tên thể thơ = 0,5 điểm. Trả lời sạch sẽ = ấn tượng cho cả bài.
+    kicker: CÂU 1 · 06 · NGHE – NHẬN XÉT
+  beats:
+  - label: ĐÚNG ĐỦ
+    title: “Năm chữ (ngũ ngôn hiện đại)”
+    body: Điểm tối đa, ấn tượng tốt.
+  - label: ĐÚNG SƠ
+    title: “Năm chữ”
+    body: Vẫn đủ điểm nhưng bị ghi nhận sơ sài.
+  - label: SAI
+    title: “Lục bát”
+    body: Mất điểm và khiến giám khảo nghi ngờ phần còn lại.
+- say: 'So sánh liên văn bản — kỹ năng làm nên chiều sâu của người học văn. Trong Bài 2, Vẻ đẹp của thơ ca, các em đã gặp ba bài thơ rất khác nhau về thể thơ nhưng gần nhau về cảm hứng dân tộc. Đồng chí
+    của Chính Hữu là thơ bảy chữ tự do: những dòng thất ngôn không theo niêm luật, thỉnh thoảng xuống thành câu sáu chữ để tạo độ dừng. Tây Tiến của Quang Dũng cũng bảy chữ nhưng nhịp điệu khác hẳn: dồn
+    dập, tang thương, như tiếng vó ngựa. Đây thôn Vĩ Dạ của Hàn Mặc Tử bảy chữ, nhưng là thơ mới, mỗi dòng như một lát cắt của giấc mộng. Mùa xuân nho nhỏ của Thanh Hải chọn thể năm chữ. Vì sao? Bởi vì
+    năm chữ tạo ra nhịp điệu gần với lời nguyện, gần với câu hát dân ca. Khi ghép các bài thơ cạnh nhau, các em sẽ thấy một điều thú vị: thể thơ không phải là áo khoác bề ngoài; nó là giọng nói của nội
+    dung. Nhà thơ chọn năm chữ khi muốn nói lời dâng hiến, bảy chữ khi muốn nói lời tráng ca, lục bát khi muốn nói lời ru. Hiểu điều này, các em không còn trả lời câu hỏi thể thơ bằng cách đếm máy móc;
+    các em trả lời bằng cách nghe giọng điệu, và đếm chỉ để xác nhận điều mình đã nghe.'
+  card:
+    display: Thể thơ là giọng nói của nội dung
+    lead: Năm chữ nghe như lời nguyện. Bảy chữ nghe như tráng ca. Lục bát nghe như lời ru.
+    kicker: CÂU 1 · 07 · SO SÁNH LIÊN VĂN BẢN
+  beats:
+  - label: ĐỒNG CHÍ
+    title: Bảy chữ tự do
+    body: Nhịp dứt khoát, gần gũi lời nói.
+  - label: TÂY TIẾN
+    title: Bảy chữ
+    body: Dồn dập, tang thương — như tiếng vó ngựa.
+  - label: MÙA XUÂN NHO NHỎ
+    title: Năm chữ
+    body: Khoan thai, như lời nguyện, như câu hát.
+- say: 'Bẫy nâng cao và các biến thể của đề. Dạng câu hỏi này có thể được hỏi theo ít nhất bốn cách khác nhau. Cách một: Văn bản trên thuộc thể thơ nào? Cách hai: Xác định thể loại của văn bản. — chú ý,
+    thể loại khác thể thơ; thể loại là thơ trữ tình, còn thể thơ là năm chữ. Cách ba: Bài thơ được sáng tác theo thể thơ gì? Cách bốn: Vì sao em xác định văn bản trên là thơ năm chữ? — câu này đòi hỏi dẫn
+    chứng, không chỉ nêu tên. Bẫy phổ biến nhất là đánh tráo khái niệm thể thơ và thể loại. Câu hỏi về thể loại thì phải trả lời thơ trữ tình, không phải năm chữ. Bẫy thứ hai: câu hỏi hỏi về phương thức
+    biểu đạt. Phương thức biểu đạt của bài thơ là biểu cảm, có kết hợp tự sự và miêu tả. Ba khái niệm này — thể loại, thể thơ, phương thức biểu đạt — thường bị học sinh gộp làm một, và đó là lý do mất điểm
+    trong những đề khó hơn. Hãy ghi ba khái niệm ấy thành một cụm ghi nhớ: thể loại là gia đình lớn, thể thơ là kiểu nhà, phương thức là cách sống trong nhà. Gia đình lớn của Mùa xuân nho nhỏ là thơ trữ
+    tình; kiểu nhà là thơ năm chữ; cách sống là biểu cảm kết hợp tự sự và miêu tả. Phân biệt được ba lớp này, các em sẽ không còn sợ những câu hỏi đổi từ.'
+  card:
+    display: Ba khái niệm hay bị gộp
+    lead: Thể loại = gia đình · Thể thơ = kiểu nhà · Phương thức = cách sống.
+    kicker: CÂU 1 · 08 · BẪY NÂNG CAO
+  beats:
+  - label: THỂ LOẠI
+    title: Thơ trữ tình
+    body: Gia đình lớn — loại văn bản.
+  - label: THỂ THƠ
+    title: Năm chữ
+    body: Kiểu nhà — hình thức câu chữ.
+  - label: PHƯƠNG THỨC
+    title: Biểu cảm
+    body: Cách sống trong nhà — có kèm tự sự, miêu tả.
+- say: 'Đề luyện tập tự viết. Các em hãy tạm dừng video, lấy giấy, và thực hiện ba bài tập nhỏ sau, mỗi bài ba phút. Bài tập một: Cho bốn khổ thơ đầu của bài Mùa xuân nho nhỏ, hãy viết một đoạn bốn câu
+    trả lời câu hỏi xác định thể thơ và nêu dẫn chứng. Bài tập hai: Cho khổ thơ cuối cùng, hãy đếm số chữ từng dòng và cho biết khổ thơ này có giữ nguyên thể thơ của cả bài không. Bài tập ba: Hãy tìm trong
+    bài thơ hai dòng có cách ngắt nhịp khác nhau, đọc to lên, và mô tả cảm giác nhịp điệu em nghe được. Ba bài tập này luyện ba kỹ năng: nhận diện, kiểm chứng và cảm nhận. Kỹ năng thứ ba là kỹ năng quan
+    trọng nhất và cũng ít được luyện nhất. Học sinh thường được dạy đếm chữ nhưng hiếm khi được dạy nghe nhịp. Nhưng chính việc nghe nhịp mới làm cho việc đếm chữ trở nên có ý nghĩa. Viết xong, các em hãy
+    đọc lại bài làm mẫu ở phần workshop và tự so sánh. Điểm khác biệt giữa bài của em và bài mẫu chính là phần em cần luyện thêm.'
+  card:
+    display: Ba bài tập, chín phút
+    lead: Nhận diện · kiểm chứng · cảm nhận. Kỹ năng thứ ba ít ai luyện.
+    kicker: CÂU 1 · 09 · ĐỀ LUYỆN TẬP
+  beats:
+  - label: BÀI 1
+    title: Viết bốn câu có dẫn chứng
+    body: Ba phút — xác định thể thơ cho bốn khổ đầu.
+  - label: BÀI 2
+    title: Đếm chữ khổ cuối
+    body: Khổ cuối có giữ nguyên thể thơ của cả bài không?
+  - label: BÀI 3
+    title: Nghe hai nhịp khác nhau
+    body: Đọc to, mô tả cảm giác nhịp điệu.
+- say: 'Tổng kết câu hỏi. Chúng ta đã đi mười vòng quanh một câu hỏi nửa điểm. Từ chỗ hiểu vì sao thể thơ quan trọng, qua kiến thức nền bốn thể thơ, qua việc đọc kỹ khổ thơ, kỹ thuật đếm ba dòng, bài làm
+    mẫu, nhận xét của giám khảo, so sánh liên văn bản, bẫy thể loại, đến bài tập tự luyện. Câu trả lời cuối cùng vẫn chỉ là một dòng: thơ năm chữ, ngũ ngôn hiện đại. Nhưng các em đã có được thứ quý hơn
+    câu trả lời: phương pháp. Phương pháp đếm ba dòng, phương pháp phân biệt thể loại – thể thơ – phương thức, và thói quen nghe nhịp điệu trước khi gọi tên. Khi thi, các em chỉ cần bốn mươi chữ. Nhưng
+    để viết được bốn mươi chữ ấy một cách tự tin, các em đã chuẩn bị bốn mươi phút học sâu. Đó là bản chất của việc ôn tập: chuẩn bị nhiều, trình bày gọn. Hẹn gặp lại các em ở câu hỏi số hai — nơi chúng
+    ta phân biệt nhân vật trữ tình và đối tượng trữ tình, một cặp khái niệm bị nhầm nhiều hơn cả thể thơ.'
+  card:
+    display: Bốn mươi chữ — bốn mươi phút
+    lead: 'Ôn tập là chuẩn bị nhiều, trình bày gọn. Câu 2: nhân vật và đối tượng trữ tình.'
+    kicker: CÂU 1 · 10 · TỔNG KẾT CÂU HỎI

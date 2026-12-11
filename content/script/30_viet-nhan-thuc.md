@@ -7,7 +7,7 @@ Chúng ta bước sang phần quan trọng nhất của đề: phần Viết, b�
 
 SCENE: exam
 [KICKER: Câu 11 · 4,0 điểm · Biết 1,0 · Hiểu 1,0 · Vận dụng 2,0]
-[TITLE: Viết một bài văn nghị luận (khoảng 600 đến 800 chữ) thuyết phục người khác từ bỏ một thói quen hoặc một quan niệm chưa phù hợp trong đời sống của giới trẻ hiện nay.]
+[TITLE: Viết một bài văn nghị luận (khoảng 600 – 800 chữ) thuyết phục người khác từ bỏ một thói quen hoặc một quan niệm chưa phù hợp trong đời sống của giới trẻ hiện nay.]
 [SUB: Gợi ý chọn vấn đề: thức khuya lướt màn hình; so sánh bản thân trên mạng xã hội; học để đối phó; cho rằng học văn là học thuộc.]
 Câu mười một, bốn điểm.
 Đề yêu cầu viết một bài văn nghị luận khoảng sáu trăm đến tám trăm chữ, thuyết phục người khác từ bỏ một thói quen hoặc một quan niệm chưa phù hợp trong đời sống của giới trẻ hiện nay.

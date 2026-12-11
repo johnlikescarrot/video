@@ -100,6 +100,119 @@ say: |
   Hãy nhớ chìa khóa xuyên suốt của mức Vận dụng: kiến thức của bài thơ cộng với trải nghiệm của chính em. Bài thơ là điểm xuất phát, cuộc sống của em là điểm đến.
   Đừng lặp lại nội dung bài thơ theo kiểu tóm tắt, hãy mang bài thơ vào cuộc sống của em, để bài thơ lên tiếng trong hoàn cảnh của em. Đó chính là lúc em chứng minh mình không chỉ hiểu thơ, mà còn sống được với thơ.
 
+=== bullets
+title: Kho tác phẩm liên hệ sẵn sàng
+label: CHUẨN BỊ TRƯỚC — LÀM BÀI NHANH
+bullet: Thơ về quê hương, làng xóm: vẻ đẹp bình dị, đời thường, kí ức tuổi thơ
+bullet: Thơ về thiên nhiên: mùa xuân, biển, sóng, vẻ đẹp kì vĩ và thơ mộng
+bullet: Thơ về con người: tình mẹ, tình bạn, tình yêu tuổi trẻ trong sáng
+bullet: Nguyên tắc chọn: nhớ rõ tác giả, tác phẩm, ít nhất một chi tiết tiêu biểu
+say: |
+  Hãy chuẩn bị trước một kho tác phẩm liên hệ nhỏ, để khi gặp câu mười, em không phải mất thời gian lục tìm trong trí nhớ. Kho thứ nhất là thơ về quê hương, làng xóm, với những bài ca ngợi vẻ đẹp bình dị, đời thường và kí ức tuổi thơ.
+  Kho thứ hai là thơ về thiên nhiên, mùa xuân, biển, sóng, nơi vẻ đẹp kì vĩ và thơ mộng được nâng niu. Kho thứ ba là thơ về con người, tình mẹ, tình bạn, tình yêu tuổi trẻ trong sáng. Với mỗi tác phẩm, hãy nhớ rõ tác giả, tên bài, và ít nhất một chi tiết tiêu biểu để so sánh. Ba kho, mỗi kho hai tác phẩm, em đã có sáu lựa chọn trong tay, đủ cho mọi đề thi.
+
+=== answer
+title: Bài làm mẫu hoàn chỉnh — Câu 10
+label: ĐỦ BA YÊU CẦU A · B · C
+line: a) Bài học: sống chậm lại, để mắt tới vẻ đẹp bình dị quanh mình — một vạt nắng, tiếng chim buổi sớm cũng có thể nuôi dưỡng tâm hồn.
+line: b) Liên hệ: bài thơ trong đề và một bài thơ về thiên nhiên đã học (Bài 2: Vẻ đẹp của thơ ca) cùng say đắm vẻ đẹp đời thường, cùng dùng hình ảnh giàu nhạc điệu; riêng bài trong đề da diết nỗi nhớ, bài kia rạo rực niềm tự hào.
+line: c) Rung động: tôi xao xuyến trước cánh bướm vàng giữa vườn xanh — vẻ đẹp nhỏ bé mà bền bỉ; tôi tin con người cần những khoảng lặng để rung động, và muốn gìn giữ vẻ đẹp bình dị ấy ngay hôm nay.
+say: |
+  Và đây là bài làm mẫu hoàn chỉnh cho câu mười, đủ ba yêu cầu, em có thể dùng làm khung để viết theo giọng của riêng mình. Phần a: bài học tôi rút ra là hãy sống chậm lại, để mắt tới vẻ đẹp bình dị quanh mình, một vạt nắng trên sân, tiếng chim buổi sớm, đều có thể nuôi dưỡng tâm hồn ta mỗi ngày.
+  Phần b, liên hệ: bài thơ trong đề và một bài thơ về thiên nhiên đã học trong bài hai, vẻ đẹp của thơ ca, cùng say đắm trước vẻ đẹp đời thường, cùng dùng hình ảnh giàu nhạc điệu để biểu đạt cảm xúc; điểm riêng ở chỗ, nếu bài trong đề da diết nỗi nhớ thì bài kia rạo rực niềm tự hào. Phần c, rung động: tôi xao xuyến trước cánh bướm vàng giữa vườn xanh, vẻ đẹp nhỏ bé mà bền bỉ; tôi tin rằng con người cần những khoảng lặng để rung động, và tôi muốn gìn giữ vẻ đẹp bình dị ấy ngay từ hôm nay. Ba phần tách bạch, đánh dấu a, b, c rõ ràng, trọn vẹn một điểm.
+
+=== bullets
+title: Chọn bài học không sáo rỗng
+label: CỤ THỂ HƠN LÀ TRIẾT LÝ
+bullet: Bắt đầu từ chính trải nghiệm của em: điều gì trong bài thơ chạm em nhất?
+bullet: Biến bài học thành một hành động nhỏ, làm được ngay
+bullet: Tránh câu "bài thơ giúp em sống đẹp hơn" — quá rộng, quá chung
+bullet: Nói như con người thật, không như quyển sách giáo khoa
+say: |
+  Bí quyết để phần a không sáo rỗng nằm ở bốn gợi ý này. Trước hết, hãy bắt đầu từ chính trải nghiệm của em: điều gì trong bài thơ chạm vào em nhất, đó thường là bài học chân thật nhất.
+  Thứ hai, biến bài học thành một hành động nhỏ làm được ngay, ví dụ tối nay em sẽ dành mười phút ngồi im nghe tiếng dế thay vì lướt điện thoại. Thứ ba, tránh những câu quá rộng như bài thơ giúp em sống đẹp hơn, vì nó không đọng lại gì trong lòng người đọc. Thứ tư, hãy nói như một con người thật, không như một quyển sách giáo khoa. Bài học chân thành luôn mạnh hơn bài học hoa mỹ.
+
+=== steps
+title: Ba bước liên hệ so sánh trong chín mươi giây
+label: YÊU CẦU B — NHANH VÀ CHÍNH XÁC
+step: Nêu tên tác giả, tác phẩm sẽ liên hệ (một dòng)
+step: Chỉ điểm gần gũi: nội dung hoặc cách biểu đạt (một câu)
+step: So sánh ngắn: giống ở đâu, riêng ở đâu (một câu)
+say: |
+  Với yêu cầu b, em chỉ cần chín mươi giây, tương đương ba câu viết. Bước một, nêu rõ tên tác giả và tác phẩm sẽ liên hệ. Bước hai, chỉ ra điểm gần gũi giữa hai bài thơ, có thể là nội dung hoặc cách biểu đạt cảm xúc.
+  Bước ba, so sánh ngắn gọn: chúng giống nhau ở đâu, và riêng mỗi bài ở đâu. Ba câu, ba bước, không dài dòng, nhưng đủ chứng tỏ em đã đọc rộng và suy ngẫm sâu. Đây là phần điểm dễ lấy nhất nếu em chuẩn bị trước kho tác phẩm.
+
+=== tip
+title: Mở lòng nhưng giữ chừng mực
+label: NGHỆ THUẬT CỦA PHẦN C
+text: Viết cảm xúc thật, nhưng vẫn giữ mạch lạc và lập luận — rung động có dẫn chứng, có suy nghĩ, không sướt mướt.
+say: |
+  Phần c là phần điểm lớn nhất của câu mười, và cũng là phần dễ viết hỏng nhất nếu em buông lỏng cảm xúc quá đà. Nguyên tắc ở đây là mở lòng nhưng giữ chừng mực.
+  Hãy viết cảm xúc thật, nhưng vẫn giữ mạch lạc và lập luận: rung động phải có dẫn chứng, có suy nghĩ đi kèm, tuyệt đối không sướt mướt. Một câu văn chứa cả trái tim và khối óc luôn mạnh hơn một trang giấy nhoè nước mắt. Đó là tinh thần của mức Vận dụng.
+
+=== checklist
+title: Tự chấm câu 10 theo ba ý
+label: TRƯỚC KHI RỜI KHỎI PHẦN ĐỌC HIỂU
+item: Ý a — bài học cụ thể, gắn trải nghiệm bản thân?
+item: Ý b — đủ tác giả, tác phẩm, điểm giống, điểm riêng?
+item: Ý c — rung động thật, quan điểm rõ, có dẫn chứng?
+item: Ba ý tách bạch, đánh dấu a, b, c?
+say: |
+  Trước khi rời khỏi phần Đọc hiểu, hãy tự chấm câu mười theo bốn câu hỏi này. Ý a đã cụ thể và gắn với trải nghiệm bản thân chưa. Ý b đã đủ tác giả, tác phẩm, điểm giống và điểm riêng chưa.
+  Ý c đã có rung động thật, quan điểm rõ ràng và dẫn chứng chưa. Và ba ý có được tách bạch, đánh dấu a, b, c rõ ràng hay không. Bốn câu trả lời có, phần Đọc hiểu của em hoàn hảo.
+
+=== answer
+title: Luyện tập: trả lời câu 10 cho bài thơ luyện tập
+label: BA YÊU CẦU — MỘT LẦN NỮA CHO THÀNH THẠO
+line: a) Bài học: tình thân là tài sản lớn nhất của đời người — hãy gọi về nhà, hãy nói lời yêu thương khi còn có thể.
+line: b) Liên hệ: bài "Chiều trên sông" và bài thơ về tình mẹ đã học (Bài 2) cùng ngợi ca tình mẹ; riêng bài này da diết qua bóng hình đợi chờ, bài kia ấm áp qua kí ức tuổi thơ.
+line: c) Rung động: hình ảnh mẹ khâu áo dưới hiên nhà cũ làm tôi nghẹn lại — tôi tin mỗi cuộc gọi về nhà là một món quà, và tôi sẽ gọi cho mẹ ngay tối nay.
+say: |
+  Hãy hoàn thiện bài luyện tập bằng cách trả lời câu mười cho bài thơ Chiều trên sông, đủ ba yêu cầu. Phần a, bài học: tình thân là tài sản lớn nhất của đời người, hãy gọi về nhà, hãy nói lời yêu thương khi còn có thể.
+  Phần b, liên hệ: bài Chiều trên sông và một bài thơ về tình mẹ đã học trong bài hai, vẻ đẹp của thơ ca, cùng ngợi ca tình mẹ; điểm riêng ở chỗ, bài này da diết qua bóng hình đợi chờ, còn bài kia ấm áp qua kí ức tuổi thơ. Phần c, rung động: hình ảnh mẹ khâu áo dưới hiên nhà cũ làm tôi nghẹn lại; tôi tin mỗi cuộc gọi về nhà là một món quà, và tôi sẽ gọi cho mẹ ngay tối nay. Em thấy đấy, khi đã quen công thức, em có thể trả lời câu mười cho bất kỳ bài thơ nào trong vòng năm phút.
+
+=== bullets
+title: Bẫy liên hệ hay gặp
+label: YÊU CẦU B — ĐỪNG MẤT ĐIỂM OAN
+bullet: Quên tên tác giả hoặc viết sai tên tác phẩm
+bullet: Liên hệ quá xa: chọn bài không có điểm chung rõ ràng
+bullet: Chỉ kể nội dung bài kia mà không so sánh
+bullet: So sánh dài dòng, lấn sang phần c của câu hỏi
+say: |
+  Ở phần liên hệ, có bốn cái bẫy hay khiến em mất điểm oan. Bẫy thứ nhất, quên tên tác giả hoặc viết sai tên tác phẩm, lỗi nhỏ nhưng để lại ấn tượng xấu. Hãy ghi nhớ chính xác vài cặp tác giả tác phẩm quen thuộc.
+  Bẫy thứ hai, liên hệ quá xa, chọn một bài thơ không có điểm chung rõ ràng, khiến phần so sánh gượng ép. Bẫy thứ ba, chỉ kể nội dung bài kia mà quên so sánh, trong khi đề yêu cầu so sánh điểm gần gũi. Bẫy thứ tư, so sánh dài dòng lấn sang phần c. Chỉ cần hai câu cho phần b là đủ: một câu nêu điểm chung, một câu nêu điểm riêng. Ngắn gọn mà sắc sảo.
+
+=== checklist
+title: Hoàn tất phần Đọc hiểu — kiểm kê điểm
+label: 6,0 ĐIỂM ĐÃ ĐƯỢC PHỦ KÍN
+item: Câu 1–6: 3,0 điểm Biết — trả lời đủ ý, có ví dụ
+item: Câu 7–8: 1,0 điểm Hiểu — bốn bước, có dẫn chứng
+item: Câu 9: 1,0 điểm Hiểu — đủ bốn tầng khái niệm
+item: Câu 10: 1,0 điểm Vận dụng — đủ a, b, c
+say: |
+  Hãy kiểm kê điểm trước khi rời phần Đọc hiểu. Sáu câu Biết tương ứng ba điểm, đã trả lời đủ ý và có ví dụ cụ thể. Hai câu bảy và tám, một điểm Hiểu, đã viết theo bốn bước với dẫn chứng đầy đủ.
+  Câu chín, một điểm Hiểu, đã nêu đủ bốn tầng cảm hứng, chủ đề, tư tưởng, thông điệp. Câu mười, một điểm Vận dụng, đã trả lời đủ ba ý a, b, c tách bạch. Tổng cộng sáu điểm, phủ kín phần Đọc hiểu. Giờ là lúc bước vào phần thi đầy thử thách và cũng đầy cơ hội: phần Viết.
+
+=== bullets
+title: Đúng/Sai — tinh thần Vận dụng
+label: KIỂM TRA LẦN CUỐI
+bullet: 1. Bài học rút ra nên viết thật cụ thể, gắn với đời sống bản thân. (Đúng/Sai?)
+bullet: 2. Liên hệ so sánh chỉ cần kể nội dung tác phẩm khác, không cần so sánh. (Đúng/Sai?)
+bullet: 3. Phần rung động cá nhân nên viết bằng giọng chân thành, có suy nghĩ. (Đúng/Sai?)
+say: |
+  Ba phát biểu cuối cùng cho tinh thần Vận dụng. Câu một: bài học rút ra nên viết thật cụ thể, gắn với đời sống của bản thân. Câu hai: liên hệ so sánh chỉ cần kể nội dung tác phẩm khác là đủ, không cần so sánh.
+  Câu ba: phần rung động cá nhân nên viết bằng giọng chân thành, có suy nghĩ đi kèm. Ba câu ngắn, nhưng mỗi câu là một nguyên tắc làm bài quan trọng. Đáp án ngay sau đây.
+
+=== answer
+title: Chữa Đúng/Sai tinh thần Vận dụng
+label: ĐÁP ÁN & GHI NHỚ
+line: 1. ĐÚNG — cụ thể hóa bài học là bí quyết chống sáo rỗng.
+line: 2. SAI — đề yêu cầu so sánh điểm gần gũi: phải có cả "giống" và "riêng".
+line: 3. ĐÚNG — chân thành nhưng không sướt mướt; rung động có lập luận.
+say: |
+  Chữa nhanh ba câu. Câu một, ĐÚNG: cụ thể hóa bài học chính là bí quyết chống sáo rỗng, một bài học nhỏ làm được ngay luôn mạnh hơn một triết lý lớn lao.
+  Câu hai, SAI: đề bài yêu cầu so sánh điểm gần gũi, nghĩa là em phải nêu được cả chỗ giống lẫn chỗ riêng, kể nội dung thôi là chưa đủ. Câu ba, ĐÚNG: viết bằng giọng chân thành, có suy nghĩ đi kèm, rung động nhưng không sướt mướt, đó là đẳng cấp của mức Vận dụng. Ghi nhớ ba nguyên tắc này, em sẽ không mất điểm oan ở câu hỏi mở.
+
 === section
 title: Khép lại phần Đọc hiểu
 subtitle: Sáu điểm đã được mổ xẻ trọn vẹn

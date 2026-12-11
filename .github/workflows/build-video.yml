@@ -1,145 +1,229 @@
-name: Build final video (> 90 minutes)
+name: Build Ngữ văn 10 final video
 
 on:
   workflow_dispatch:
     inputs:
-      build_seconds:
-        description: "Limit video length in seconds (0 = full build)"
+      shards:
+        description: Number of parallel encode shards
+        default: "4"
         required: false
-        default: "0"
-      fps:
-        description: "Frames per second"
+      preset:
+        description: x264 preset (veryfast on 4-core runners)
+        default: "veryfast"
         required: false
-        default: "12"
-      publish_release:
-        description: "Attach the MP4 to a GitHub Release"
+      crf:
+        description: x264 quality (lower = better)
+        default: "23"
         required: false
-        default: "true"
-  # This narration pipeline is retained as an optional, manually-run path.
-  # The checked-in script corpus is not the source of the selected 150-minute
-  # silent study video, which is built by render-exam.yml.
-
-# One build at a time: the full render is hours of CPU.
-concurrency:
-  group: build-video-${{ github.ref }}
-  cancel-in-progress: true
+  push:
+    branches: [main]
+    paths:
+      - "content/**"
+      - "scripts/**"
+      - "assets/fonts/**"
+      - ".github/workflows/build-video.yml"
+      - "requirements.txt"
 
 permissions:
   contents: write
 
+concurrency:
+  group: build-video-${{ github.ref }}
+  cancel-in-progress: true
+
 env:
   PYTHONUNBUFFERED: "1"
-  TTS_MODE: edge
 
 jobs:
-  build:
-    runs-on: ubuntu-latest
-    timeout-minutes: 330
+  test:
+    name: Content & render contracts
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
     steps:
       - uses: actions/checkout@v4
-
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
           cache: pip
+      - name: Install deps
+        run: |
+          python -m pip install --upgrade pip
+          python -m pip install -r requirements.txt
+      - name: Contract tests for this pipeline (blueprint, deck, every layout)
+        run: python -m unittest discover -s tests -p "test_content.py" -v
+      - name: Print runtime projection
+        run: python scripts/plan.py
 
+  prepare:
+    name: Narration + slides (one deck pass)
+    needs: test
+    runs-on: ubuntu-24.04
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: |
+          python -m pip install --upgrade pip
+          python -m pip install -r requirements.txt
+      - name: Plan deck (slide N ↔ narration N)
+        run: python scripts/plan.py
+      - name: Synthesise Vietnamese narration
+        run: python scripts/tts.py --jobs 8
+      - name: Verify every segment has audio
+        run: |
+          python - <<'PY'
+          import json
+          deck = json.load(open("dist/deck.json"))
+          man = json.load(open("dist/audio/manifest.json"))
+          missing = [s["index"] for s in deck["segments"] if str(s["index"]) not in man]
+          total = sum(v["seconds"] for v in man.values()) / 60
+          print(f"clips={len(man)} speech={total:.1f} min missing={missing[:8]}")
+          assert not missing, "narration missing for some segments"
+          PY
+      - name: Render 1920×1080 stills + segment plan
+        run: python scripts/render.py slides --out-dir dist
+      - name: Report planned runtime
+        run: |
+          python - <<'PY'
+          import json
+          plan = json.load(open("dist/segment_plan.json"))
+          total = plan[-1]["start"] + plan[-1]["duration"]
+          print(f"planned runtime: {total/60:.1f} min across {len(plan)} slides")
+          assert total > 90 * 60, "video must be longer than 90 minutes"
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: plan
+          path: |
+            dist/deck.json
+            dist/segment_plan.json
+            dist/slides
+            dist/audio
+          retention-days: 7
+
+  encode:
+    name: Encode shards
+    needs: prepare
+    strategy:
+      fail-fast: true
+      matrix:
+        shard: ["1/4", "2/4", "3/4", "4/4"]
+    runs-on: ubuntu-24.04
+    timeout-minutes: 300
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
       - name: Install ffmpeg
         run: |
           sudo apt-get update -qq
           sudo apt-get install -y -qq ffmpeg
           ffmpeg -version | head -1
-
-      - name: Install Python deps
-        run: |
+      - run: |
           python -m pip install --upgrade pip
-          pip install -r requirements.txt
-
-      - name: Validate scripts
-        run: python -m renderer.merge_scripts
-
-      - name: Pre-flight duration estimate
-        run: python -m renderer estimate | tee estimate.json
-
-      - name: Fail early if the script is too short for a > 90 min video
-        run: |
-          python - <<'EOF'
-          import json, sys
-          est = json.load(open("estimate.json"))
-          minutes = est["estimated_video_minutes"]
-          print(f"estimated video: {minutes} minutes")
-          if minutes < 90:
-              sys.exit(f"Script would only produce {minutes} min; need > 90 min. Add content.")
-          EOF
-
-      - name: Cache narration audio
-        uses: actions/cache@v4
+          python -m pip install -r requirements.txt
+      - uses: actions/download-artifact@v4
         with:
-          path: build/audio
-          key: tts-${{ hashFiles('content/script/**/*.md') }}-${{ hashFiles('renderer/audio.py') }}
-          restore-keys: |
-            tts-
-
-      - name: Render video
+          name: plan
+          path: dist
+      - name: Encode this shard
         env:
-          LIMIT: ${{ github.event.inputs.build_seconds || '0' }}
-          FPS: ${{ github.event.inputs.fps || '12' }}
+          SEGMENT_MODE: parallel
+          SEGMENT_WORKERS: "6"
         run: |
-          LIMIT="${LIMIT:-0}"; FPS="${FPS:-12}"
-          ARGS="--fps $FPS --crf 23 --preset veryfast"
-          if [ "$LIMIT" != "0" ]; then ARGS="$ARGS --limit-seconds $LIMIT"; fi
-          python -m renderer build $ARGS | tee build-log.txt
-
-      - name: Verify duration
+          python scripts/render.py segment --out-dir dist \
+            --preset "${{ github.event.inputs.preset || 'veryfast' }}" \
+            --crf "${{ github.event.inputs.crf || '23' }}" \
+            --shard "${{ matrix.shard }}"
+      - name: Verify clips
         run: |
-          python - <<'EOF'
-          import json, subprocess
-          stats = json.load(open("build/build-stats.json"))
-          dur = float(subprocess.run(
-              ["ffprobe", "-v", "error", "-show_entries", "format=duration",
-               "-of", "default=noprint_wrappers=1:nokey=1", "build/final_video.mp4"],
-              capture_output=True, text=True, check=True).stdout.strip())
-          print(f"ffprobe duration: {dur/60:.2f} min, size {stats['file_mb']} MB")
-          with open("build/DURATION.txt", "w") as fh:
-              fh.write(f"{dur/60:.2f} minutes\n")
-          limit = "${{ github.event.inputs.build_seconds || '0' }}"
-          if limit in ("0", ""):
-              assert dur > 90 * 60, f"video is only {dur/60:.1f} min, needs > 90"
-          print("duration check OK")
-          EOF
-
-      - name: Export poster frames
-        run: python -m renderer poster --count 12 --out build/posters || true
-
+          ls dist/segments | wc -l
+          du -sh dist/segments
       - uses: actions/upload-artifact@v4
         with:
-          name: final-video
-          path: |
-            build/final_video.mp4
-            build/final_video.srt
-            build/final_video.vtt
-            build/chapters.txt
-            build/posters
-            build/build-stats.json
-            build/timeline.json
-            build-log.txt
-            estimate.json
-          retention-days: 30
+          name: segments-${{ strategy.job-index }}
+          path: dist/segments
+          retention-days: 7
           compression-level: 0
 
-      - name: Publish GitHub Release
-        if: github.event_name == 'push' && github.ref == 'refs/heads/main' && github.event.inputs.publish_release != 'false'
-        uses: softprops/action-gh-release@v2
+  mux:
+    name: Concat, mix and publish
+    needs: encode
+    runs-on: ubuntu-24.04
+    timeout-minutes: 180
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
         with:
-          tag_name: video-hki-2026-2027-v1
-          name: "Ngữ văn 10 — Đề & đáp án cuối học kì I 2026–2027 (video > 90 phút)"
-          body: |
-            Video ôn tập và chữa đề **kiểm tra cuối học kì I môn Ngữ văn lớp 10, năm học 2026–2027**.
-
-            - Toàn bộ **11 câu hỏi** theo Ma trận & Bản đặc tả: 10 câu Đọc hiểu + 1 câu Viết.
-            - Ngữ liệu: *Mùa xuân chín* — Hàn Mặc Tử (Bài 2, Vẻ đẹp của thơ ca).
-            - Thời lượng thực tế: xem `build/DURATION.txt` trong artifact `final-video`.
-          files: |
-            build/final_video.mp4
-            build/final_video.srt
-            build/chapters.txt
-          fail_on_unmatched_files: true
+          python-version: "3.12"
+          cache: pip
+      - name: Install ffmpeg
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq ffmpeg
+      - run: |
+          python -m pip install --upgrade pip
+          python -m pip install -r requirements.txt
+      - uses: actions/download-artifact@v4
+        with:
+          name: plan
+          path: dist
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: segments-*
+          path: shards
+          merge-multiple: true
+      - name: Place clips
+        run: |
+          mkdir -p dist/segments
+          find shards -name 'seg-*.mp4' -exec cp -n {} dist/segments/ \;
+          ls dist/segments | wc -l
+      - name: Concat + mix + mux
+        run: |
+          python scripts/render.py concat --out-dir dist --audio-dir dist/audio \
+            --output dist/ngu-van-10-hki-2026-2027.mp4
+      - name: Build transcript and manifest
+        run: python scripts/report.py --out-dir dist
+      - name: Verify final runtime
+        run: |
+          python - <<'PY'
+          import json, subprocess
+          data = json.load(open("dist/manifest.json"))
+          print(f"final runtime {data['duration_hms']} ({data['duration_min']:.1f} min)")
+          assert data["duration_sec"] > 90 * 60, "must exceed 90 minutes"
+          assert data["questions"] == 11
+          PY
+      - name: Write chapters into the MP4
+        run: |
+          python - <<'PY'
+          import subprocess
+          subprocess.run(["ffmpeg", "-hide_banner", "-loglevel", "error", "-y",
+                          "-i", "dist/ngu-van-10-hki-2026-2027.mp4",
+                          "-f", "ffmetadata", "-i", "dist/chapters.txt", "-map_metadata", "1",
+                          "-codec", "copy", "dist/final.mp4"], check=True)
+          PY
+          mv dist/final.mp4 dist/ngu-van-10-hki-2026-2027.mp4
+      - uses: actions/upload-artifact@v4
+        with:
+          name: ngu-van-10-hki-2026-2027-video
+          path: |
+            dist/ngu-van-10-hki-2026-2027.mp4
+            dist/transcript.md
+            dist/manifest.json
+            dist/segment_plan.json
+          retention-days: 90
+      - name: Publish GitHub Release asset
+        continue-on-error: true
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          TAG="video-$(date -u +%Y%m%d-%H%M)"
+          gh release create "$TAG" dist/ngu-van-10-hki-2026-2027.mp4 \
+            --title "Ngữ văn 10 · Cuối HKI 2026–2027 · video bài giảng" \
+            --notes-file dist/transcript.md || true
+          echo "release: $TAG"

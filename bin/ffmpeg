@@ -1,0 +1,3 @@
+#!/bin/sh
+# Local dev shim: the sandbox ships no system ffmpeg, so use imageio-ffmpeg's static build.
+exec /usr/local/lib/python3.11/dist-packages/imageio_ffmpeg/binaries/ffmpeg-linux-x86_64-v9.0.2 "$@"
