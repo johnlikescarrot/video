@@ -1,0 +1,42 @@
+{
+  "title": "Đề kiểm tra cuối học kỳ I · Ngữ văn 10",
+  "subtitle": "Năm học 2026–2027 · Đề luyện tập theo ma trận",
+  "provenance": "Bộ câu hỏi và văn bản thơ dưới đây được biên soạn mới theo ma trận trong tài liệu đính kèm; tài liệu nguồn không cung cấp đề chính thức hay ngữ liệu thơ cụ thể.",
+  "exam_minutes": 90,
+  "opening_minutes": 2,
+  "closing_minutes": 8,
+  "poem": {
+    "title": "BẬC THỀM SAU MƯA",
+    "author": "Ngữ liệu biên soạn cho video luyện tập",
+    "stanzas": [
+      ["Mưa vừa khép cửa ngoài hiên,", "Mầm non nghiêng giọt, trời lên sắc ngà."],
+      ["Mẹ hong một nhánh hương hoa,", "Bàn tay thơm đất đi qua tháng ngày."],
+      ["Con nghe ngõ nhỏ đầy mây,", "Tiếng chim khâu nắng vào cây trước nhà."],
+      ["Bậc thềm còn đọng phù sa,", "Dấu chân ai mở lối xa dịu dàng."],
+      ["Mai dù gió cuốn mây ngàn,", "Xin gìn một hạt bình an trong lòng."]
+    ]
+  },
+  "reading_questions": [
+    {"id": 1, "level": "Nhận biết", "points": 0.5, "minutes": 2, "text": "Văn bản được viết theo thể thơ nào? Nêu một căn cứ hình thức giúp em xác định thể thơ ấy."},
+    {"id": 2, "level": "Nhận biết", "points": 0.5, "minutes": 2, "text": "Xác định nhân vật trữ tình và đối tượng được hướng tới trong bài thơ."},
+    {"id": 3, "level": "Nhận biết", "points": 0.5, "minutes": 2, "text": "Chỉ ra hai hình ảnh gợi tả thiên nhiên sau cơn mưa trong văn bản."},
+    {"id": 4, "level": "Nhận biết", "points": 0.5, "minutes": 2, "text": "Tìm một từ ngữ hoặc hình ảnh thể hiện trực tiếp sự nâng niu, yêu thương của người con dành cho mẹ."},
+    {"id": 5, "level": "Nhận biết", "points": 0.5, "minutes": 2, "text": "Chỉ ra một biện pháp tu từ trong câu thơ “Tiếng chim khâu nắng vào cây trước nhà” và nêu dấu hiệu nhận biết."},
+    {"id": 6, "level": "Nhận biết", "points": 0.5, "minutes": 2, "text": "Nhận xét cách gieo vần ở các dòng thơ trong một khổ thơ em chọn."},
+    {"id": 7, "level": "Thông hiểu", "points": 0.5, "minutes": 5, "text": "Phân tích tác dụng của hình ảnh nhân hóa “Tiếng chim khâu nắng” trong việc gợi tả không gian và cảm xúc của bài thơ."},
+    {"id": 8, "level": "Thông hiểu", "points": 0.5, "minutes": 5, "text": "Những chi tiết về bàn tay người mẹ và bậc thềm gợi cho em hiểu gì về tình cảm gia đình, quê nhà trong bài thơ?"},
+    {"id": 9, "level": "Thông hiểu", "points": 1, "minutes": 5, "text": "Nêu cảm hứng chủ đạo và thông điệp của bài thơ. Lí giải bằng ít nhất hai chi tiết cụ thể trong văn bản."},
+    {"id": 10, "level": "Vận dụng", "points": 1, "minutes": 8, "text": "Từ lời nhắn “Xin gìn một hạt bình an trong lòng”, hãy rút ra một bài học có ý nghĩa với em và liên hệ với một trải nghiệm hoặc tác phẩm thơ đã học. Trình bày khoảng 5–7 câu."}
+  ],
+  "writing": {
+    "points": 4,
+    "minutes": 47,
+    "prompt": "Viết bài văn nghị luận (khoảng 500–600 chữ) thuyết phục một người bạn từ bỏ thói quen trì hoãn việc học. Bài viết cần nêu biểu hiện và nguyên nhân của thói quen; phân tích những hệ quả; đề xuất cách thay đổi khả thi; dùng lí lẽ, dẫn chứng phù hợp; thể hiện sự cảm thông, tôn trọng và khích lệ người được thuyết phục. Em có thể lựa chọn một trải nghiệm gần gũi để làm dẫn chứng."
+  },
+  "reflection": [
+    {"title": "Tự rà soát phần Đọc hiểu", "text": "Kiểm tra câu trả lời có bám sát ngữ liệu; phân biệt nhận biết với lí giải; dùng dẫn chứng ngắn, chính xác; diễn đạt rõ tác dụng nghệ thuật và thông điệp."},
+    {"title": "Tự rà soát bài Viết", "text": "Đủ mở bài, thân bài, kết bài? Luận điểm có mạch lạc? Có phân tích nguyên nhân, hệ quả và giải pháp? Giọng điệu có thấu hiểu, không áp đặt? Đã soát chính tả và câu văn?"},
+    {"title": "Gợi ý phân bổ điểm", "text": "Đọc hiểu: 6,0 điểm (10 câu: 3,0 nhận biết · 2,0 thông hiểu · 1,0 vận dụng). Viết: 4,0 điểm, tích hợp xác định vấn đề, lập luận – bằng chứng và khả năng thuyết phục sáng tạo."},
+    {"title": "Một lời nhắn trước khi kết thúc", "text": "Đây là đề luyện tập, không phải đề thi chính thức. Hãy đối chiếu câu trả lời với ma trận và tiêu chí của giáo viên; xem mỗi lần viết lại là một cơ hội tìm được tiếng nói riêng."}
+  ]
+}
