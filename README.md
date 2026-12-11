@@ -73,3 +73,12 @@ truy vết từng quy tắc nằm trong [`docs/design-system.md`](docs/design-sy
   thời gian 90 phút, tự luận 100%, Đọc hiểu 6,0 điểm (10 câu) / Viết 4,0 điểm
   (1 câu), tỉ lệ 40% Biết – 30% Hiểu – 30% Vận dụng.
 * Ngữ liệu đọc hiểu: bài thơ *Mùa xuân nho nhỏ* — Thanh Hải (1980).
+
+
+## Các đường ống khác trong kho
+
+`main` còn có hai đường ống độc lập cho cùng đề bài — `scripts/render_exam.py`
+(Canva-style deck) và `scripts/render_video.py` (khung hình tối giản). Chúng
+giữ nguyên trong `docs/ngu-van-10/` và các workflow `render-exam*.yml`; đường
+ống trong README này là bản dựng đầy đủ, có narration tiếng Việt và xuất bản
+MP4 > 90 phút qua GitHub Releases.
