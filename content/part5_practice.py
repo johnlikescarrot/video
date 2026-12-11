@@ -50,34 +50,34 @@ CHAPTERS.append(("LUYỆN ĐỀ", "05 · Luyện đề tổng hợp · Hướng 
 
 # ---------------------------------------------------------------- exam blocks
 CHAPTERS.append(("LUYỆN ĐỀ · ĐỌC HIỂU", "05 · Thi thật · Đọc hiểu", [
-    practice(8, "**Câu 1–2** (1,0 điểm). Trả lời ngắn, đúng ý. Câu 1: thể thơ. Câu 2: các từ ngữ, hình ảnh thiên nhiên ở khổ 1.",
+    practice(6, "**Câu 1–2** (1,0 điểm). Trả lời ngắn, đúng ý. Câu 1: thể thơ. Câu 2: các từ ngữ, hình ảnh thiên nhiên ở khổ 1.",
              ["Câu 1 viết 1–2 câu, nêu thể thơ và dấu hiệu.", "Câu 2 liệt kê đủ các hình ảnh, chia nhóm nếu được.",
               "Không phân tích dài ở câu 0,5 điểm."],
-             narration="Bắt đầu câu một và câu hai. Tám phút cho một điểm. Đây là phần các em phải lấy trọn, nên hãy viết gọn và đúng. "
+             narration="Bắt đầu câu một và câu hai. Sáu phút cho một điểm. Đây là phần các em phải lấy trọn, nên hãy viết gọn và đúng. "
                        "Đồng hồ chạy.",
              kicker="CÂU 1–2 · 1,0 ĐIỂM · 8 PHÚT"),
-    practice(7, "**Câu 3** (1,0 điểm). Phân tích tác dụng của nhân hoá trong hai câu thơ về gió và mùa xuân.",
+    practice(6, "**Câu 3** (1,0 điểm). Phân tích tác dụng của nhân hoá trong hai câu thơ về gió và mùa xuân.",
              ["Gọi đúng tên biện pháp.", "Chỉ ra chữ “trêu”, “sang”.",
               "Phân tích hiệu quả hình ảnh và hiệu quả cảm xúc."],
-             narration="Câu ba, bảy phút. Đây là câu đầu tiên cần lí lẽ. Hãy viết đủ bốn bước: gọi tên, chỉ chữ, phân tích cách hoạt động, nêu hiệu quả. "
+             narration="Câu ba, sáu phút. Đây là câu đầu tiên cần lí lẽ. Hãy viết đủ bốn bước: gọi tên, chỉ chữ, phân tích cách hoạt động, nêu hiệu quả. "
                        "Đừng quên hiệu quả cảm xúc, đó là phần nhiều bạn bỏ sót.",
              kicker="CÂU 3 · 1,0 ĐIỂM · 7 PHÚT"),
-    practice(8, "**Câu 4** (1,0 điểm). Nêu cảm hứng chủ đạo và lí giải vì sao bài thơ vừa tươi sáng vừa man mác.",
+    practice(7, "**Câu 4** (1,0 điểm). Nêu cảm hứng chủ đạo và lí giải vì sao bài thơ vừa tươi sáng vừa man mác.",
              ["Nêu cảm hứng bằng một câu.", "Hai vẻ: tươi sáng (dẫn chứng khổ 1–2), man mác (dẫn chứng khổ 2–4).",
               "Kết bằng một câu đánh giá."],
-             narration="Câu bốn, tám phút. Đây là câu có hai vế, đừng trả lời một vế. Hãy viết vế thứ nhất trong hai câu, vế thứ hai trong ba đến bốn câu, "
+             narration="Câu bốn, bảy phút. Đây là câu có hai vế, đừng trả lời một vế. Hãy viết vế thứ nhất trong hai câu, vế thứ hai trong ba đến bốn câu, "
                        "rồi kết bằng một câu đánh giá.",
              kicker="CÂU 4 · 1,0 ĐIỂM · 8 PHÚT"),
-    practice(7, "**Câu 5** (1,0 điểm). Chỉ ra và phân tích hiệu quả của dấu gạch đầu dòng và dấu ngoặc kép trong khổ cuối.",
+    practice(6, "**Câu 5** (1,0 điểm). Chỉ ra và phân tích hiệu quả của dấu gạch đầu dòng và dấu ngoặc kép trong khổ cuối.",
              ["Chỉ đúng vị trí hai dấu câu.", "Nêu hiệu quả: tạo lời thoại nội tâm.",
               "Gắn với nỗi nhớ của “khách xa”."],
-             narration="Câu năm, bảy phút. Đề yêu cầu hai việc: chỉ ra và phân tích. Hãy chắc chắn câu trả lời của các em có cả hai. "
+             narration="Câu năm, sáu phút. Đề yêu cầu hai việc: chỉ ra và phân tích. Hãy chắc chắn câu trả lời của các em có cả hai. "
                        "Phần phân tích nên gắn với nỗi nhớ của người khách xa.",
              kicker="CÂU 5 · 1,0 ĐIỂM · 7 PHÚT"),
-    practice(10, "**Câu 6** (1,0 điểm). Viết đoạn 5–7 câu: bài học về cách sống, cách ứng xử rút ra từ bài thơ.",
+    practice(8, "**Câu 6** (1,0 điểm). Viết đoạn 5–7 câu: bài học về cách sống, cách ứng xử rút ra từ bài thơ.",
              ["Đúng 5–7 câu (đếm!).", "Bài học gắn với một hình ảnh của bài thơ.",
               "Có một liên hệ bản thân cụ thể.", "Không hô khẩu hiệu."],
-             narration="Câu sáu, mười phút. Đây là câu vận dụng, cần suy nghĩ. Hãy viết một câu nêu bài học, hai đến ba câu lí giải, "
+             narration="Câu sáu, tám phút. Đây là câu vận dụng, cần suy nghĩ. Hãy viết một câu nêu bài học, hai đến ba câu lí giải, "
                        "một đến hai câu liên hệ bản thân, và một câu kết. Hãy đếm số câu trước khi nộp.",
              kicker="CÂU 6 · 1,0 ĐIỂM · 10 PHÚT"),
     scene("advice",
@@ -97,16 +97,16 @@ CHAPTERS.append(("LUYỆN ĐỀ · VIẾT", "05 · Thi thật · Phần viết",
              narration="Năm phút lập dàn ý. Đừng viết thành văn. Chỉ cần một bộ xương: vấn đề, mở bài, ba luận điểm, kết bài. "
                        "Dàn ý tốt sẽ giúp các em viết nhanh và không lạc.",
              kicker="PHẦN II · DÀN Ý · 5 PHÚT"),
-    practice(25, "**Viết bài văn** trong 25 phút. Mở bài bốn bước, ba đoạn thân bài, kết bài khích lệ.",
+    practice(18, "**Viết bài văn** trong 18 phút. Mở bài bốn bước, ba đoạn thân bài, kết bài khích lệ.",
              ["Mỗi đoạn có câu chủ đề.", "Lí lẽ có giải thích, không chỉ khẳng định.",
               "Bằng chứng cụ thể, gần gũi.", "Giọng đồng cảm, có đại từ “chúng ta”."],
-             narration="Hai mươi lăm phút viết bài. Mình sẽ im lặng để các em tập trung. Hãy viết liền mạch, đừng dừng lại sửa từng câu. "
+             narration="Mười tám phút viết bài. Mình sẽ im lặng để các em tập trung. Hãy viết liền mạch, đừng dừng lại sửa từng câu. "
                        "Sửa sẽ làm ở năm phút cuối. Chúc các em viết tốt.",
              kicker="PHẦN II · VIẾT BÀI · 25 PHÚT"),
-    practice(5, "**Rà soát toàn bài**: đếm câu câu 6, kiểm tra bố cục ba phần, lỗi chính tả, dấu câu, xưng hô.",
+    practice(4, "**Rà soát toàn bài**: đếm câu câu 6, kiểm tra bố cục ba phần, lỗi chính tả, dấu câu, xưng hô.",
              ["Câu 6 đúng 5–7 câu.", "Bài viết đủ ba phần, mỗi phần rõ ràng.",
               "Không có câu cụt, không có lỗi chính tả nặng.", "Thay các từ lặp bằng từ đồng nghĩa."],
-             narration="Năm phút cuối. Đây là năm phút quý nhất. Hãy đọc lại toàn bài, đếm số câu của câu sáu, kiểm tra ba phần của bài viết, "
+             narration="Bốn phút cuối. Đây là bốn phút quý nhất. Hãy đọc lại toàn bài, đếm số câu của câu sáu, kiểm tra ba phần của bài viết, "
                        "và sửa các lỗi chính tả. Đừng viết thêm ý mới, chỉ sửa những gì đã có.",
              kicker="RÀ SOÁT · 5 PHÚT"),
 ]))

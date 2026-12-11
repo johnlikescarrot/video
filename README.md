@@ -55,3 +55,25 @@ Tài liệu nguồn là **ma trận và bản đặc tả**, không kèm đề c
 trong video là bản biên soạn mới, tuân thủ đúng các con số của ma trận. Ngữ liệu thơ là văn
 bản hư cấu phục vụ luyện tập. Xem `docs/open-design-research.md` để biết các nguyên tắc
 thiết kế lấy từ OpenDesign.
+
+---
+
+## Pipeline song song: `video/` + `build-lecture-video.yml`
+
+Bổ sung bởi nhánh `arena/e4e4834f-video`: một pipeline dựng video bài giảng **thứ hai**
+(tên file workflow riêng để không xung đột pipeline trên), phủ **đủ 13/13 câu hỏi**
+(10 câu Đọc hiểu + 3 câu Viết theo kí hiệu 1\*) của ma trận, ước lượng **~92–112 phút**.
+
+- Kịch bản block-based: `video/content/seg1…seg6.txt` (~14.500 từ lời giảng tiếng Việt)
+- Renderer PIL/ffmpeg theo nguyên tắc HyperFrames của open-design: `video/README.md`
+- Tài liệu: `docs/ngu-van-10/` (đề minh hoạ, ma trận) · `docs/research-open-design.md`
+- Chạy: `.github/workflows/build-lecture-video.yml` → 6 segment song song → assemble
+  (gate > 90 phút) → GitHub Release `video-hki-ngu-van-10-2026`
+
+## Pipeline videoExam dài — workflow `Build Ngữ văn 10 HKI exam video (long)`
+
+Bên cạnh các pipeline ở trên, repo còn một bộ dựng riêng (nhánh `arena/92d0d5d6-video`) tạo **video bài giảng toàn bộ 11 câu hỏi** của đề kiểm tra cuối HKI với thời lượng **sàn 5 giờ** (khẳng định ≥ 90 phút ở cả local lẫn CI):
+
+- **Nội dung**: `content/part1_intro.json` · `content/part2_reading.json` · `content/part3_writing.json` — ma trận + bản đặc tả từ DOCX, Câu 1–10 Đọc hiểu (đề bài → hướng dẫn → đáp án mẫu → lưu ý mỗi câu), Câu 11 Viết kèm dàn ý và bài văn mẫu, bảng tổng kết 11 câu.
+- **Pipeline**: `scripts/build_deck.py` → 71 slide specs → `scripts/render_exam_slides.py` (PNG 1920×1080, Be Vietnam Pro) → `scripts/tts_exam_slides.py` (edge-tts `vi-VN-NamMinhNeural` → espeak-ng → silence) → `scripts/build_exam_video.py` (sàn `MIN_TOTAL_SECONDS`, encode 5 fps CRF 21, concat, assert ≥ 5400 s).
+- **Dựng trên Actions**: `gh workflow run build-ngu-van-10-hki-video.yml --ref main -f min_total_seconds=18000`, artifact `de-kiem-tra-cuoi-hki-ngu-van-10-2026-2027` (MP4 + `stats.json`, giữ 30 ngày).

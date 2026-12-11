@@ -1,0 +1,30 @@
+{
+  "sections": [
+    {
+      "id": "pham-ii",
+      "label": "Phần II · Viết",
+      "slides": [
+        {
+          "id": "timed-section-ii",
+          "kind": "section",
+          "duration": 20,
+          "number": "02",
+          "title": "PHẦN II · VIẾT",
+          "subtitle": "Bài văn nghị luận thuyết phục · 1 câu hỏi · 4,0 điểm",
+          "items": ["Xác định vấn đề", "Xây dựng luận điểm", "Kết bài – soát lỗi"]
+        },
+        {
+          "id": "timed-essay",
+          "kind": "question",
+          "duration": 2700,
+          "question": {
+            "badge": "CÂU 7",
+            "points": "4,0 điểm · Tích hợp 3 mức độ",
+            "title": "Thuyết phục từ bỏ một thói quen",
+            "text": "Trong đời sống ngày nay, việc so sánh bản thân với người khác trên mạng xã hội đã trở thành một thói quen của nhiều bạn trẻ. Hãy viết một bài văn nghị luận (khoảng 500–600 chữ) thuyết phục một người bạn cùng tuổi từ bỏ thói quen này.\n\nYêu cầu:\n\na) Nêu được biểu hiện, nguyên nhân và hệ quả của thói quen so sánh bản thân trên mạng xã hội.\n\nb) Đề xuất những cách thay đổi khả thi, phù hợp với đời sống của tuổi trẻ.\n\nc) Sử dụng lí lẽ và dẫn chứng phù hợp; thể hiện sự cảm thông, tôn trọng, khích lệ người được thuyết phục."
+          }
+        }
+      ]
+    }
+  ]
+}

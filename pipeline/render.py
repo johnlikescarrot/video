@@ -16,15 +16,48 @@ def render_still(scene, progress, poster_dir, chapter_meta):
     meta = dict(scene)
     meta["progress"] = progress
     meta["chapter_title"] = chapter_meta
-    img = slides.render(meta, None, progress)
+    img = slides.render(meta, scene.get("beat_durs"), progress)
     path = os.path.join(poster_dir, scene["id"] + ".png")
     img.save(path, optimize=False)
     return path
 
 
+def _beat_audio(beats, gap=0.35):
+    """concat beat mp3s with a small breath between them; returns (path, durations)."""
+    from .ffmpeg_util import ff, probe_duration
+    if len(beats) == 1:
+        return beats[0], [probe_duration(beats[0])]
+    # note: a gap of 0.35 s is inserted between beats by the filter below
+    list_path = beats[0] + ".concat.txt"
+    with open(list_path, "w", encoding="utf-8") as fh:
+        for b in beats:
+            fh.write(f"file '{os.path.abspath(b)}'\n")
+        # silence inserted between beats
+        silence = beats[0] + ".silence.mp3"
+        subprocess.run([ff(), "-y", "-f", "lavfi", "-i",
+                        "anullsrc=r=48000:cl=stereo", "-t", f"{gap:.3f}",
+                        "-c:a", "libmp3lame", "-b:a", "64k", silence],
+                       capture_output=True, text=True)
+    # build a filtered concat: beat, silence, beat, silence ...
+    args = ["-y"]
+    for b in beats:
+        args += ["-i", b]
+    total = sum(probe_duration(b) for b in beats)
+    args += ["-f", "lavfi", "-t", f"{total + gap*(len(beats)-1):.3f}",
+             "-i", "anullsrc=r=48000:cl=stereo", "-filter_complex",
+             "".join(f"[{i}:a]" for i in range(len(beats))) +
+             f"concat=n={len(beats)}:v=0:a=1[c]", "-map", "[c]",
+             "-c:a", "libmp3lame", "-b:a", "96k", list_path + ".mp3"]
+    proc = subprocess.run([ff()] + args, capture_output=True, text=True)
+    if proc.returncode != 0:
+        raise RuntimeError("beat concat failed: " + proc.stderr[-1500:])
+    return list_path + ".mp3", [probe_duration(b) for b in beats]
+
+
 def make_segment(scene, still_path, out_path, crf=28, preset="ultrafast"):
     dur = scene["duration"]
     fade_out_start = max(0.0, dur - 0.55)
+    audio_in, beat_durs = _beat_audio(scene["beats"]) if scene.get("beats") else (scene["audio"], [scene["audio_dur"]])
     vf = (
         f"[0:v]scale={W}:{H}:flags=lanczos,setsar=1,fps={FPS},"
         f"fade=t=in:st=0:d=0.42,fade=t=out:st={fade_out_start:.3f}:d=0.55,"
@@ -32,7 +65,7 @@ def make_segment(scene, still_path, out_path, crf=28, preset="ultrafast"):
     )
     args = [
         "-y", "-loop", "1", "-framerate", "1", "-t", f"{dur:.3f}", "-i", still_path,
-        "-i", scene["audio"],
+        "-i", audio_in,
         "-filter_complex", vf,
         "-map", "[v]", "-map", "1:a",
         "-c:v", "libx264", "-preset", preset, "-crf", str(crf),
@@ -115,4 +148,50 @@ def render_hold_segment(scene, still_root, out_path, crf=28, preset="ultrafast")
     proc = subprocess.run([ff()] + args, capture_output=True, text=True)
     if proc.returncode != 0:
         raise RuntimeError(f"hold segment {scene['id']} failed:\n{proc.stderr[-2500:]}")
+    return out_path
+
+
+def make_read_segment(scene, chunks, out_path, crf=28, preset="ultrafast"):
+    """Highlight-synced recitation: stills switch at beat offsets.
+
+    chunks: [(t_start, png_path)] with t relative to narration start.
+    A small crossfade between chunks would blur text, so the stills cut hard
+    on the beat; that reads as a page turn, which is the intent.
+    """
+    from .ffmpeg_util import ff
+    dur = scene["duration"]
+    lead = scene["start_pad"]
+    audio_in, _ = _beat_audio(scene["beats"])
+    # timeline: base still until first offset, then chunks
+    filters = ["[0:v]scale=%d:%d:flags=lanczos,setsar=1,fps=%d,format=yuv420p[base]"
+               % (W, H, FPS)]
+    cur = "base"
+    labels = [("base", 0.0)]
+    for i, (t_start, path) in enumerate(chunks[1:], start=1):
+        start = lead + chunks[i][0]
+        end = lead + (chunks[i + 1][0] if i + 1 < len(chunks) else dur)
+        filters.append(
+            "[%d:v]scale=%d:%d:flags=lanczos,setsar=1,fps=%d,format=yuv420p,"
+            "trim=duration=%.3f,setpts=PTS-STARTPTS+%.3f/TB[c%d]"
+            % (i, W, H, FPS, max(0.4, end - start), start, i))
+        nxt = "v%d" % i
+        filters.append("[%s][c%d]overlay=0:0:format=auto:eof_action=pass[%s]" % (cur, i, nxt))
+        cur = nxt
+    filters.append("[%s]fade=t=in:st=0:d=0.42,fade=t=out:st=%.3f:d=0.55,format=yuv420p[vout]"
+                   % (cur, max(0.0, dur - 0.55)))
+    inputs = []
+    for t, path in chunks:
+        inputs += ["-loop", "1", "-framerate", "1", "-t", "%.3f" % dur, "-i", path]
+    args = ["-y"] + inputs + ["-i", audio_in,
+            "-filter_complex", ";".join(filters),
+            "-map", "[vout]", "-map", "%d:a" % len(chunks),
+            "-c:v", "libx264", "-preset", preset, "-crf", str(crf),
+            "-tune", "stillimage", "-pix_fmt", "yuv420p",
+            "-g", "120", "-keyint_min", "24", "-sc_threshold", "0",
+            "-c:a", "aac", "-b:a", "128k", "-ar", "48000", "-ac", "2",
+            "-af", "adelay=%d|%d,apad,atrim=0:%.3f" % (int(lead * 1000), int(lead * 1000), dur),
+            "-t", "%.3f" % dur, "-movflags", "+faststart", out_path]
+    proc = subprocess.run([ff()] + args, capture_output=True, text=True)
+    if proc.returncode != 0:
+        raise RuntimeError("read segment %s failed:\n%s" % (scene["id"], proc.stderr[-2500:]))
     return out_path

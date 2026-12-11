@@ -102,11 +102,11 @@ def validate(meta: Mapping[str, Any], sections: Sequence[Mapping[str, Any]], sli
         if kind not in VALID_KINDS:
             raise SystemExit(f"Slide {slide_id}: unknown kind {kind!r}")
         script = str(slide.get("script", "")).strip()
-        if not script:
-            raise SystemExit(f"Slide {slide_id}: missing narration script")
-        if len(script) < 25:
+        if not script and not slide.get("duration"):
+            raise SystemExit(f"Slide {slide_id}: missing narration script or duration")
+        if script and len(script) < 25:
             raise SystemExit(f"Slide {slide_id}: script too short ({len(script)} chars)")
-        if len(script) > 1800:
+        if script and len(script) > 1800:
             LOG.warning("Slide %s has a long script (%d chars)", slide_id, len(script))
     for section in sections:
         if not section.get("slides"):
@@ -180,6 +180,7 @@ def build_segments(
     durations: Sequence[float],
     *,
     force: bool = False,
+    timed: bool = False,
 ) -> list[Path]:
     LOG.info("Encoding %d video segments", len(slides))
     segment_dir = BUILD_DIR / "segments"
@@ -195,9 +196,18 @@ def build_segments(
             continue
         if not png.exists():
             raise SystemExit(f"Missing rendered slide: {png}")
-        if not wav.exists():
+        wav = None if timed else BUILD_DIR / "audio" / f"{stem}.wav"
+        if wav is not None and not wav.exists():
             raise SystemExit(f"Missing narration: {wav}")
-        make_segment(png, wav, mp4, duration, index=index, total=len(slides))
+        make_segment(
+            png,
+            mp4,
+            duration,
+            index=index,
+            total=len(slides),
+            audio_wav=wav,
+            timed=timed,
+        )
         segments.append(mp4)
         if index % 10 == 0 or index == len(slides):
             LOG.info("  video %d/%d", index, len(slides))
@@ -209,18 +219,21 @@ def assemble(
     durations: Sequence[float],
     sections: Sequence[Mapping[str, Any]],
     meta: Mapping[str, Any],
+    *,
+    timed: bool = False,
 ) -> Path:
     DIST_DIR.mkdir(parents=True, exist_ok=True)
     filename = str(meta.get("filename") or "ngu-van-10-ky-i-2026-2027.mp4")
     final_path = DIST_DIR / filename
     LOG.info("Concatenating %d segments", len(slides))
     try:
-        concat_segments(build_segments(slides, durations), final_path)
+        concat_segments(build_segments(slides, durations, timed=timed), final_path)
     except Exception as exc:
         LOG.warning("Stream-copy concatenation failed (%s); falling back to re-encode", exc)
-        concat_segments_reencode(build_segments(slides, durations), final_path)
+        concat_segments_reencode(build_segments(slides, durations, timed=timed), final_path)
 
-    write_srt(slides, durations, DIST_DIR / "captions.srt")
+    if any(str(slide.get("script", "")).strip() for slide in slides):
+        write_srt(slides, durations, DIST_DIR / "captions.srt")
     write_manifest(
         DIST_DIR / "manifest.json",
         meta=meta,
@@ -265,6 +278,7 @@ def parse_args(argv: Sequence[str] | None = None) -> argparse.Namespace:
     parser.add_argument("--skip-render", action="store_true", help="Reuse existing PNG slides")
     parser.add_argument("--skip-audio", action="store_true", help="Reuse existing WAV narration")
     parser.add_argument("--skip-video", action="store_true", help="Stop after audio")
+    parser.add_argument("--mode", choices=("narrated", "timed"), default="narrated", help="narrated = TTS-driven; timed = fixed-duration exam slides")
     parser.add_argument("--check", action="store_true", help="Render and report overflow, then exit")
     parser.add_argument("--no-strict", action="store_true", help="Do not fail on slide overflow")
     parser.add_argument("--force-audio", action="store_true", help="Re-synthesize all narration")
@@ -292,6 +306,20 @@ def main(argv: Sequence[str] | None = None) -> int:
         LOG.info("Skipping slide rendering")
     else:
         render_all(slides, strict=not args.no_strict)
+
+    if args.mode == "timed":
+        durations = []
+        for slide in slides:
+            value = slide.get("duration")
+            if value is None:
+                value = slide.get("duration_seconds", 60)
+            durations.append(float(value))
+        total = sum(durations)
+        LOG.info("Timed mode: %d slides, %.1f minutes", len(slides), total / 60.0)
+        if total < 90 * 60:
+            LOG.warning("Timed video is shorter than 90 minutes (%.1f min)", total / 60.0)
+        assemble(slides, durations, sections, meta, timed=True)
+        return 0
 
     if not args.skip_audio:
         from piper import PiperVoice
@@ -324,7 +352,7 @@ def main(argv: Sequence[str] | None = None) -> int:
         LOG.info("Skipping video assembly; total narration %.1f min", sum(durations) / 60.0)
         return 0
 
-    assemble(slides, durations, sections, meta)
+    assemble(slides, durations, sections, meta, timed=False)
     return 0
 
 

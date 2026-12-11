@@ -222,16 +222,6 @@ def narratable_text(scene: Scene) -> str:
             parts.append(scene.title)
         if scene.sub:
             parts.append(scene.sub)
-    elif scene.kind == "quote":
-        # ``scene.lines`` are appended once below for every kind; narrating them
-        # here as well made the narrator read the poem twice.
-        if scene.sub:
-            parts.append(scene.sub)
-    elif scene.kind == "outro":
-        if scene.title:
-            parts.append(scene.title)
-        if scene.sub:
-            parts.append(scene.sub)
 
     parts.extend(scene.verse)
     parts.extend(line for line in scene.lines if line)

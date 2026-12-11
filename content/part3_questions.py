@@ -107,10 +107,10 @@ def build_question(q, n, prev_topic, next_topic):
         cells=[{"label": f"Hỏi {k+1}", "text": qq, "color": "#C9A227"} for k, (qq, aa) in enumerate(q["quiz"])]))
 
     # 9. timed writing
-    blocks.append(practice(4, f"Viết câu trả lời của em cho **câu {n}** ({pts}) ra giấy, đúng độ dài đề cho phép.",
+    blocks.append(practice(2, f"Viết câu trả lời của em cho **câu {n}** ({pts}) ra giấy, đúng độ dài đề cho phép.",
         ["Mở bằng đúng động từ của đề.", "Có dẫn chứng từ ngữ liệu.",
          "Đủ các ý trong hướng dẫn chấm."],
-        narration=f"Bây giờ là phiếu luyện tập cho câu {n}. Bốn phút để các em viết thật. "
+        narration=f"Bây giờ là phiếu luyện tập cho câu {n}. Hai phút để các em viết thật. "
                   "Hãy đặt đồng hồ và viết như đang trong phòng thi. Khi bốn phút kết thúc, các em tự chấm bằng ba tiêu chí trên màn hình.",
         kicker=f"PHIẾU LUYỆN TẬP · CÂU {n}"))
 
@@ -184,7 +184,7 @@ CHAPTERS.append(("SỔ TAY DẠNG CÂU", "03 · Sổ tay dạng câu hỏi", [
           layout="advice", kicker="MẸO TỔNG HỢP",
           headline="Năm câu mở đầu cho năm dạng câu hỏi.",
           body="“Bài thơ viết theo thể…” · “Những từ ngữ, hình ảnh tiêu biểu là…” · “Tác giả đã sử dụng biện pháp…” · “Cảm hứng chủ đạo của bài thơ là…” · “Từ bài thơ, em rút ra bài học…”"),
-    practice(8, "Chọn **hai dạng câu hỏi** trong sổ tay và viết hai câu trả lời mẫu (mỗi câu 3–5 dòng) cho bài Mùa xuân chín.",
+    practice(6, "Chọn **hai dạng câu hỏi** trong sổ tay và viết hai câu trả lời mẫu (mỗi câu 3–5 dòng) cho bài Mùa xuân chín.",
              ["Mỗi câu mở bằng đúng công thức của dạng.", "Có ít nhất một dẫn chứng từ bài thơ.",
               "Không vượt quá số điểm cho phép."],
              narration="Phiếu luyện tập cuối chặng: tám phút để các em chọn hai dạng câu hỏi trong sổ tay và viết hai câu trả lời mẫu. "

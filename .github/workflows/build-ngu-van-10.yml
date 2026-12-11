@@ -32,9 +32,12 @@ on:
       - "video/content/script/**"
       - ".github/workflows/build-ngu-van-10.yml"
 
+# Only supersede *preview* runs. A full build on main must survive the next
+# push (several parallel agents share this repository), otherwise the film is
+# cancelled mid-render and no artifact is ever produced.
 concurrency:
-  group: lecture-video-${{ github.ref }}
-  cancel-in-progress: true
+  group: lecture-video-${{ github.ref }}-${{ github.event_name }}
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
 
 permissions:
   contents: write
@@ -69,12 +72,21 @@ jobs:
           python -m pip install --upgrade pip
           pip install -r video/pipeline/requirements.txt
 
+      - name: Restore narration cache
+        uses: actions/cache@v4
+        with:
+          path: |
+            video/output/work/audio
+            video/output/work/audio_index.json
+          key: narration-${{ hashFiles('video/content/script/*.md') }}
+          restore-keys: narration-
+
       - name: Validate script and report coverage
         working-directory: video
         run: |
           python -m pipeline.main --check | tee /tmp/content-check.txt
 
-      - name: "Preview check: render all 91 frames"
+      - name: "Preview check: render every frame"
         working-directory: video
         run: |
           python -m pipeline.main --slides-only --workdir "$VIDEO_OUTPUT_DIR/preview-work"
@@ -103,7 +115,23 @@ jobs:
           MIN_MINUTES: ${{ github.event.inputs.min_minutes || '90' }}
         run: |
           set -o pipefail
-          python -m pipeline.main --min-minutes "$MIN_MINUTES" 2>&1 | tee /tmp/build.log
+          # --min-minutes 0: the hard gate lives in its own step *after* the
+          # artifact upload, so a short film still produces a downloadable file
+          # and a readable duration instead of a bare red X.
+          python -m pipeline.main --min-minutes 0 --target-minutes 105 2>&1 | tee /tmp/build.log
+
+      - name: Upload film artifact
+        if: ${{ github.event_name != 'pull_request' }}
+        uses: actions/upload-artifact@v4
+        with:
+          name: ngu-van-10-lecture-film
+          path: |
+            video/output/ngu-van-10-cuoi-hki-1.mp4
+            video/output/build-summary.json
+            video/output/work/chapters.txt
+            video/output/work/manifest.json
+          retention-days: 30
+          if-no-files-found: error
 
       - name: Verify duration and coverage
         if: ${{ github.event_name != 'pull_request' }}
@@ -117,6 +145,7 @@ jobs:
               "ffprobe", "-v", "error", "-show_entries", "format=duration",
               "-of", "default=noprint_wrappers=1:nokey=1", out]).strip())
           summary = json.load(open(os.path.join(os.environ["VIDEO_OUTPUT_DIR"], "build-summary.json")))
+          open("/tmp/duration.txt", "w").write(f"{dur:.0f}")
           mb = os.path.getsize(out) / 1e6
           print(f"duration: {dur/60:.2f} min ({dur:.0f} s)")
           print(f"size: {mb:.1f} MB, slides: {summary['slides']}, chapters: {len(summary['chapters'])}")
@@ -131,19 +160,6 @@ jobs:
               for ch in summary["chapters"]:
                   s = int(ch["start"]); fh.write(f"| {ch['title']} | {s//60:02d}:{s%60:02d} |\n")
           PY
-
-      - name: Upload film artifact
-        if: ${{ github.event_name != 'pull_request' }}
-        uses: actions/upload-artifact@v4
-        with:
-          name: ngu-van-10-lecture-film
-          path: |
-            video/output/ngu-van-10-cuoi-hki-1.mp4
-            video/output/build-summary.json
-            video/output/work/chapters.txt
-            video/output/work/manifest.json
-          retention-days: 30
-          if-no-files-found: error
 
       - name: Publish release asset
         if: ${{ github.event_name != 'pull_request' && github.event.inputs.publish_release != 'false' }}

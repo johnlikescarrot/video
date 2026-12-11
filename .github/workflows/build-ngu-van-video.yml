@@ -24,7 +24,7 @@ on:
         required: false
       crf:
         description: "x264 CRF (higher = smaller file, lower quality)"
-        default: "27"
+        default: "32"
         required: false
       narration_mode:
         description: "auto | offline (offline skips all network TTS)"
@@ -123,7 +123,7 @@ jobs:
           set -o pipefail
           python scripts/build_video.py \
             --min-minutes ${{ inputs.min_minutes || 95 }} \
-            --crf ${{ inputs.crf || 27 }} \
+            --crf ${{ inputs.crf || 32 }} \
             --hold 6.5 | tee render.log
 
       - name: Emit subtitles + chapters
