@@ -69,7 +69,13 @@ jobs:
           python-version: "3.12"
           cache: pip
       - name: Install test deps
-        run: python -m pip install -q Pillow PyYAML
+        run: |
+          # Some suites in this repo (added by other pipelines) use pytest and
+          # yaml, so install both dev requirements and the runtime deps.
+          python -m pip install -q Pillow PyYAML numpy pytest pyyaml
+          if [ -f requirements-dev.txt ]; then
+            python -m pip install -q -r requirements-dev.txt || true
+          fi
       - name: Contract + coverage tests
         run: python -m unittest discover -s tests -v
 
