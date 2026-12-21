@@ -2,3 +2,4 @@ node_modules/
 dist/
 artifacts/
 *.mp4
+!deliverables/grade10-semester-review.mp4
