@@ -42,6 +42,9 @@ scripts/         manifest.ts (thuyết minh), gen-music.mjs (nhạc nền gốc)
 
 Video là tài liệu luyện tập, không thay thế đề cương/giáo viên và không thể bảo đảm kết quả thi. Hãy tự giải trước khi xem lời giải, rồi đối chiếu với tài liệu học chính thức.
 
+## Pipeline bổ sung hk1-alt (TypeScript + resvg + ffmpeg)
+
+Repo còn chứa một pipeline render độc lập thứ hai trong thư mục `hk1-alt/` (291 cảnh, kế hoạch 112 phút, 93 lệnh hỏi: Văn 11 · Toán 22 · Lý 22 · Anh 38), dựng bằng SVG/resvg + ffmpeg zoompan, chạy mẫu trên mỗi PR và render full khi dispatch thủ công workflow `render-hk1-alt.yml`; MP4 của nó cũng tải lên **đúng Release duy nhất** `on-tap-cuoi-hki-lop10-2026-2027` của repo. Chi tiết: `hk1-alt/README.md`, nghiên cứu tại `docs/hk1-alt-research.md`.
 
 ---
 
