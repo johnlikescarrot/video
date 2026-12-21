@@ -120,24 +120,59 @@ jobs:
       - name: Sinh nhạc nền gốc (work royalty-free, loop 120 giây)
         run: npm run music
 
-      - name: Đọc thuyết minh bằng giọng đọc (edge-tts → dự phòng espeak-ng)
+      - name: Đọc thuyết minh bằng giọng đọc (edge-tts → espeak-ng → im lặng, không bao giờ chết job vì 1 cảnh)
         run: |
-          pip install --quiet edge-tts
+          pip install --quiet edge-tts || echo "::warning::cài edge-tts thất bại — sẽ dùng espeak-ng"
           mkdir -p audio-scenes narration-wav audio
-          jq -c '.[]' out-manifest/manifest.json | while IFS= read -r row; do
+          total=$(jq 'length' out-manifest/manifest.json)
+          n_edge=0; n_espeak=0; n_silent=0
+          make_silence() { # $1=id $2=secs — dựng cảnh im lặng đúng độ dài để pipeline không bị chặn
+            ffmpeg -y -v error -f lavfi -i anullsrc=r=48000:cl=stereo -t "$2" -c:a pcm_s16le "narration-wav/$1.wav"
+            n_silent=$((n_silent+1))
+            echo "::warning::TTS thất bại hoàn toàn cho cảnh $1 — dùng đoạn im lặng ${2}s"
+          }
+          while IFS= read -r row; do
             id=$(echo "$row" | jq -r .id)
             secs=$(echo "$row" | jq -r .seconds)
             lang=$(echo "$row" | jq -r .lang)
             if [ "$lang" = "en" ]; then voice="en-US-AriaNeural"; evoice="en"; else voice="vi-VN-HoaiMyNeural"; evoice="vi"; fi
+            txt="out-manifest/narration/$id.txt"
             rm -f "audio-scenes/$id.mp3" "audio-scenes/$id.wav"
-            edge-tts --voice "$voice" --file "out-manifest/narration/$id.txt" --write-media "audio-scenes/$id.mp3" \
-              || espeak-ng -v "$evoice" -f "out-manifest/narration/$id.txt" -w "audio-scenes/$id.wav"
-            src="audio-scenes/$id.mp3"; [ -f "$src" ] || src="audio-scenes/$id.wav"
-            dur=$(ffprobe -v error -show_entries format=duration -of csv=p=0 "$src")
+            src=""
+            # 1) edge-tts: thử tối đa 3 lần (rate-limit mạng hay xảy ra khi nhiều run song song)
+            if command -v edge-tts >/dev/null 2>&1; then
+              for attempt in 1 2 3; do
+                if edge-tts --voice "$voice" --file "$txt" --write-media "audio-scenes/$id.mp3" >/dev/null 2>&1 \
+                   && [ -s "audio-scenes/$id.mp3" ]; then
+                  src="audio-scenes/$id.mp3"; n_edge=$((n_edge+1)); break
+                fi
+                sleep $((attempt * 3))
+              done
+            fi
+            # 2) dự phòng espeak-ng
+            if [ -z "$src" ]; then
+              if espeak-ng -v "$evoice" -f "$txt" -w "audio-scenes/$id.wav" >/dev/null 2>&1 \
+                 && [ -s "audio-scenes/$id.wav" ]; then
+                src="audio-scenes/$id.wav"; n_espeak=$((n_espeak+1))
+              fi
+            fi
+            # 3) im lặng đúng độ dài cảnh
+            if [ -z "$src" ]; then make_silence "$id" "$secs"; continue; fi
+            # Fit độ dài + kiểm tra kỹ lưỡng
+            dur=$(ffprobe -v error -show_entries format=duration -of csv=p=0 "$src" 2>/dev/null || echo "")
+            if [ -z "$dur" ] || [ "$dur" = "0.000000" ]; then make_silence "$id" "$secs"; continue; fi
             tempo=$(awk -v d="$dur" -v s="$secs" 'BEGIN{t=d/s; if(t>1.4)t=1.4; if(t<0.75)t=0.75; print t}')
-            ffmpeg -y -v error -i "$src" -filter:a "atempo=$tempo,apad,atrim=0:${secs}" -ar 48000 -ac 2 "narration-wav/$id.wav"
-            echo "OK $id (${secs}s, tempo=$tempo)"
-          done
+            if ! ffmpeg -y -v error -i "$src" -filter:a "atempo=$tempo,apad,atrim=0:${secs}" -ar 48000 -ac 2 "narration-wav/$id.wav"; then
+              make_silence "$id" "$secs"; continue
+            fi
+            echo "OK $id (${secs}s, tempo=$tempo, nguồn=$(basename "$src"))"
+          done < <(jq -c '.[]' out-manifest/manifest.json)
+          made=$(ls narration-wav 2>/dev/null | wc -l)
+          echo "Tóm tắt TTS: edge-tts=$n_edge · espeak=$n_espeak · im lặng=$n_silent · đã tạo=$made/$total"
+          if [ "$made" -lt "$total" ]; then
+            echo "::error::Thiếu file thuyết minh ($made/$total) — dừng để sửa, không render video lỗi tiếng."
+            exit 1
+          fi
 
       - name: Nối thuyết minh theo từng môn
         run: |
