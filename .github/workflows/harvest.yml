@@ -1,15 +1,15 @@
 name: Harvest đề thi 2026-2027 (VietJack + Loigiaihay)
-true:
+on:
   workflow_dispatch:
     inputs:
       samples:
-        description: Lưu HTML mẫu (research/crawl/samples) để phát triển parser
+        description: 'Lưu HTML mẫu (research/crawl/samples) để phát triển parser'
         type: boolean
         default: false
   push:
     paths:
-    - scripts/harvest.ts
-    - .github/workflows/harvest.yml
+      - 'scripts/harvest.ts'
+      - '.github/workflows/harvest.yml'
 permissions:
   contents: write
 jobs:
@@ -17,30 +17,23 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 60
     steps:
-    - uses: actions/checkout@v4
-    - uses: actions/setup-node@v4
-      with:
-        node-version: 22
-    - run: npx tsx scripts/harvest.ts ${{ inputs.samples && '--samples' || '' }} >
-        research/crawl/log.txt 2>&1; echo EXIT=$?; tail -50 research/crawl/log.txt;
-        exit 0
-    - name: Crawl
-      run: "npx tsx scripts/harvest.ts ${{ inputs.samples && '--samples' || '' }}\n\
-        \          cat research/crawl/summary.txt 2>/dev/null || true\n          echo\
-        \ \"--- samples\"; ls -la research/crawl/samples 2>/dev/null || true"
-    - name: Commit bank
-      run: 'git config user.name arena-ci
-
-        git config user.email arena-ci@users.noreply.github.com
-
-        git add research/crawl/index.json research/crawl/questions.json research/crawl/summary.txt
-        research/crawl/samples 2>/dev/null || true
-
-        git commit -m "chore(research): harvest đề 2026-2027 từ VietJack & Loigiaihay
-        [skip ci]" || true
-
-        git pull --rebase || true
-
-        git push || true
-
-        '
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: npm ci --no-audit --no-fund || npm install --no-audit --no-fund
+      - name: Crawl
+        run: |
+          mkdir -p research/crawl
+          FLAG=""
+          if [ "${{ inputs.samples }}" = "true" ]; then FLAG="--samples"; fi
+          npx tsx scripts/harvest.ts $FLAG > research/crawl/log.txt 2>&1 || true
+          tail -60 research/crawl/log.txt
+      - name: Commit bank
+        run: |
+          git config user.name arena-ci
+          git config user.email arena-ci@users.noreply.github.com
+          git add research/crawl 2>/dev/null || true
+          git commit -m "chore(research): harvest đề 2026-2027 từ VietJack & Loigiaihay [skip ci]" || true
+          git pull --rebase || true
+          git push || true
