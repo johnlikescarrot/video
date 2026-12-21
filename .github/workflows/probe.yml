@@ -7,10 +7,14 @@ on:
 jobs:
   probe:
     runs-on: ubuntu-latest
+    permissions:
+      contents: write
     steps:
+      - uses: actions/checkout@v4
       - name: all probes
+        continue-on-error: true
         run: |
-          exec > /tmp/report.txt 2>&1
+          exec > reports/probe.txt 2>&1
           echo "== ENV"; nproc; free -h | head -2; df -h / | tail -1; node -v; npm -v; python3 --version; ffmpeg -version 2>&1 | head -1 || echo NOFFMPEG; pip --version
           echo "== SITES"
           UA="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Safari/537.36"
@@ -22,23 +26,47 @@ jobs:
           done
           echo "== PIP edge-tts"
           pip install --quiet edge-tts 2>&1 | tail -3
-          python3 -c "import edge_tts; print('edge_tts ok', edge_tts.__version__ if hasattr(edge_tts,'__version__') else '')" 2>&1
+          python3 -c "import edge_tts; print('edge_tts ok')" 2>&1
           echo "== TTS try"
-          edge-tts --voice vi-VN-HoaiMyNeural --text "Xin chào các em học sinh lớp 10, chào mừng đến với video ôn thi học kì một." --write-media /tmp/t.mp3 2>&1 | tail -3
+          timeout 60 edge-tts --voice vi-VN-HoaiMyNeural --text "Xin chào các em học sinh lớp 10, chào mừng đến với video ôn thi học kì một." --write-media /tmp/t.mp3 2>&1 | tail -3
           ls -la /tmp/t.mp3 2>&1 && ffprobe -v error -show_entries format=duration -of default=nw=1:nk=1 /tmp/t.mp3 2>&1
           echo "== NPM check"
           npm view remotion version 2>&1 | tail -2
-          npm view @remotion/cli version 2>&1 | tail -2
-          npm view puppeteer version 2>&1 | tail -1
+          npm view @napi-rs/canvas version 2>&1 | tail -2
+          npm view @ffmpeg-installer/ffmpeg version 2>&1 | tail -1
           echo "== WHISPER try"
           pip install --quiet faster-whisper 2>&1 | tail -3
           python3 -c "import faster_whisper; print('faster_whisper ok')" 2>&1
+          timeout 300 python3 -c "
+from faster_whisper import WhisperModel
+m = WhisperModel('small', device='cpu', compute_type='int8')
+segs, info = m.transcribe('/tmp/t.mp3', language='vi')
+print('ASR:', ' '.join(s.text for s in segs))
+" 2>&1 | tail -5
           echo "== PY figs"
           pip install --quiet matplotlib numpy sympy 2>&1 | tail -2
           python3 -c "import matplotlib, numpy, sympy; print('mpl ok', matplotlib.__version__)" 2>&1
+          echo "== CANVAS bench"
+          mkdir -p /tmp/bench && cd /tmp/bench && npm init -y >/dev/null 2>&1 && npm install --silent @napi-rs/canvas 2>&1 | tail -2
+          node -e "
+          const {createCanvas} = require('@napi-rs/canvas');
+          const c = createCanvas(1920,1080); const ctx = c.getContext('2d');
+          const t0=Date.now();
+          for(let f=0;f<120;f++){
+            const g=ctx.createLinearGradient(0,0,1920,1080); g.addColorStop(0,'#0b1026'); g.addColorStop(1,'#1b2a6b');
+            ctx.fillStyle=g; ctx.fillRect(0,0,1920,1080);
+            for(let i=0;i<300;i++){ ctx.beginPath(); ctx.arc((i*97+f*3)%1920,(i*53)%1080, 4+((i+f)%9), 0, 6.283); ctx.fillStyle='rgba(120,200,255,0.5)'; ctx.fill(); }
+            ctx.font='bold 64px sans-serif'; ctx.fillStyle='#fff'; ctx.fillText('Câu '+(f+1)+': Nội dung câu hỏi', 120, 300);
+            c.toBuffer('image/jpeg', 90);
+          }
+          console.log('canvas 120 frames jpeg ms', Date.now()-t0, 'fps', (120000/(Date.now()-t0)).toFixed(1));
+          "
           echo "== DONE"
-      - uses: actions/upload-artifact@v4
+      - name: push report
         if: always()
-        with:
-          name: probe-report
-          path: /tmp/report.txt
+        run: |
+          git config user.name arena-ci
+          git config user.email arena-ci@users.noreply.github.com
+          git add reports/probe.txt || true
+          git commit -m "chore(ci): probe report [skip ci]" || true
+          git push || true
