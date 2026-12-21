@@ -125,7 +125,7 @@ jobs:
           pip install --quiet edge-tts || echo "::warning::cài edge-tts thất bại — sẽ dùng espeak-ng"
           mkdir -p audio-scenes narration-wav audio
           total=$(jq 'length' out-manifest/manifest.json)
-          n_edge=0; n_espeak=0; n_silent=0
+          n_edge=0; n_espeak=0; n_silent=0; EDGE_OK=1; edge_fail=0
           make_silence() { # $1=id $2=secs — dựng cảnh im lặng đúng độ dài để pipeline không bị chặn
             ffmpeg -y -v error -f lavfi -i anullsrc=r=48000:cl=stereo -t "$2" -c:a pcm_s16le "narration-wav/$1.wav"
             n_silent=$((n_silent+1))
@@ -139,19 +139,26 @@ jobs:
             txt="out-manifest/narration/$id.txt"
             rm -f "audio-scenes/$id.mp3" "audio-scenes/$id.wav"
             src=""
-            # 1) edge-tts: thử tối đa 3 lần (rate-limit mạng hay xảy ra khi nhiều run song song)
-            if command -v edge-tts >/dev/null 2>&1; then
-              for attempt in 1 2 3; do
-                if edge-tts --voice "$voice" --file "$txt" --write-media "audio-scenes/$id.mp3" >/dev/null 2>&1 \
+            # 1) edge-tts: mỗi lần gọi chặn tối đa 45s; nếu3 cảnh liên tiếp đều fail mà chưa có cảnh nào OK → bỏ edge-tts, chuyển espeak-ng cho phần còn lại (chống treo job)
+            if [ "$EDGE_OK" = "1" ] && command -v edge-tts >/dev/null 2>&1; then
+              for attempt in 1 2; do
+                if timeout 45 edge-tts --voice "$voice" --file "$txt" --write-media "audio-scenes/$id.mp3" >/dev/null 2>&1 \
                    && [ -s "audio-scenes/$id.mp3" ]; then
                   src="audio-scenes/$id.mp3"; n_edge=$((n_edge+1)); break
                 fi
                 sleep $((attempt * 3))
               done
+              if [ -z "$src" ]; then
+                edge_fail=$((edge_fail+1))
+                if [ "$edge_fail" -ge 3 ] && [ "$n_edge" -eq 0 ]; then
+                  EDGE_OK=0
+                  echo "::warning::edge-tts liên tục thất bại — chuyển hẳn sang espeak-ng cho các cảnh còn lại"
+                fi
+              fi
             fi
-            # 2) dự phòng espeak-ng
+            # 2) dự phòng espeak-ng (local, không phụ thuộc mạng)
             if [ -z "$src" ]; then
-              if espeak-ng -v "$evoice" -f "$txt" -w "audio-scenes/$id.wav" >/dev/null 2>&1 \
+              if timeout 30 espeak-ng -v "$evoice" -f "$txt" -w "audio-scenes/$id.wav" >/dev/null 2>&1 \
                  && [ -s "audio-scenes/$id.wav" ]; then
                 src="audio-scenes/$id.wav"; n_espeak=$((n_espeak+1))
               fi
