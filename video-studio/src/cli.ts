@@ -32,7 +32,9 @@ function run(cmd: string, args: string[], label = ''): Promise<void> {
 
 function concatFiles(files: string[], out: string): Promise<void> {
   const listFile = out + '.list.txt';
-  fs.writeFileSync(listFile, files.map((f) => `file '${f}'`).join('\n'));
+  // path TUYỆT ĐỐI: concat demuxer resolve path tương đối theo thư mục chứa list file
+  // → path tương đối (vd. dist/x.chunk.mp4) sẽ bị nhân đôi thành dist/dist/x...
+  fs.writeFileSync(listFile, files.map((f) => `file '${path.resolve(f)}'`).join('\n'));
   return run(
     FF,
     ['-y', '-f', 'concat', '-safe', '0', '-i', listFile, '-c', 'copy', out],
