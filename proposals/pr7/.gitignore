@@ -1,0 +1,9 @@
+node_modules/
+out/
+dist/
+*.log
+.DS_Store
+# Khong commit video/container nang vao git - MP4 chi nam trong GitHub Release duy nhat
+*.mp4
+*.wav
+*.webm
