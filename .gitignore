@@ -1,0 +1,20 @@
+# dependencies
+node_modules/
+video-studio/node_modules/
+video-studio/test.png
+
+# build output
+video-studio/dist/
+work/
+
+# rendered media (uploaded to GitHub Releases, never committed)
+*.mp4
+*.wav
+*.avi
+*.mov
+*.mkv
+*.flac
+
+# scratch
+*.log
+.DS_Store
