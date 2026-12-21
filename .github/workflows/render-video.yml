@@ -7,11 +7,6 @@ name: Render video ôn tập >90 phút (TypeScript/Remotion)
 #            tải TẤT CẢ lên MỘT GitHub Release duy nhất, sắp xếp theo dung lượng giảm dần
 on:
   workflow_dispatch:
-    inputs:
-      publish_release:
-        description: 'Đăng video lên GitHub Release duy nhất sau khi render'
-        type: boolean
-        default: true
 
 permissions:
   contents: write
@@ -61,6 +56,9 @@ jobs:
 
       - name: Cài dependencies
         run: npm ci
+
+      - name: Kiểm tra TypeScript
+        run: npm run typecheck
 
       - name: Sinh manifest thuyết minh (kiểm tra >90 phút)
         run: npm run manifest
@@ -136,7 +134,7 @@ jobs:
           cache: npm
       - run: npm ci
       - name: Tải browser cho Remotion
-        run: npx remotion browser ensure || true
+        run: npx remotion browser ensure
       - name: Render composition ${{ matrix.comp }} (720p30 H.264, không tiếng — sẽ mix sau)
         run: npx remotion render src/index.ts ${{ matrix.comp }} out/${{ matrix.subject }}.mp4 --codec=h264 --concurrency=50%
       - name: Upload video ${{ matrix.subject }}
@@ -183,16 +181,18 @@ jobs:
           ffmpeg -y -v error -f concat -safe 0 -i concat-final.txt -c copy "final/mega-on-tap-cuoi-hki-lop10.mp4"
           for f in final/*.mp4; do
             d=$(ffprobe -v error -show_entries format=duration -of csv=p=0 "$f")
-            echo "$f — $(printf '%.0f' $d) giây — $(numfmt --to=iec $(stat -c%s "$f"))"
+            size=$(stat -c%s "$f")
+            if [ "$size" -ge 2147483648 ]; then echo "GitHub Release asset is over 2 GiB: $f" >&2; exit 1; fi
+            echo "$f — $(printf '%.0f' "$d") giây — $(numfmt --to=iec "$size")"
           done
       - name: Ghi chú phát hành sắp xếp theo dung lượng MP4 giảm dần
         run: |
           {
-            echo "## 🎬 VIDEO ÔN TẬP CUỐI HKI LỚP 10 (2026–2027) — BẢN PHÁT HÀNH DUY NHẤT"
+            echo "## Video ôn tập cuối HKI lớp 10 (2026–2027)"
             echo ""
-            echo "140 phút · 82 cảnh · Toán — Vật lí — Ngữ văn — Tiếng Anh dôle"
+            echo "Bản tổng hợp khoảng 140 phút · 82 cảnh · Toán — Vật lí — Ngữ văn — Tiếng Anh."
             echo ""
-            echo "Câu hỏi và lời giải tự biên soạn theo ma trận cuối kì I 2026–2027 được cung cấp trong repository. Đây không phải ngân hàng câu hỏi đầy đủ của VietJack/Loigiaihay hay đề chính thức. Render bằng TypeScript (Remotion) trên GitHub Actions; OpenDesign chỉ là tham khảo thiết kế, không phải dịch vụ render được gọi trực tiếp."
+            echo "Câu hỏi và ví dụ tự biên soạn theo các ma trận đính kèm; không phải đề chính thức hay bản chép câu hỏi từ VietJack/Loigiaihay. Xem README và docs/phan-tich-ma-tran.md để biết giới hạn nguồn. Không đảm bảo kết quả thi."
             echo ""
             echo "| Thứ tự theo dung lượng MP4 | File | Dung lượng | Thời lượng |"
             echo "|---|---|---|---|"
@@ -204,16 +204,17 @@ jobs:
             done
           } > release-notes.md
           cat release-notes.md
-      - name: Đăng TẤT CẢ MP4 lên MỘT GitHub Release duy nhất
-        if: ${{ inputs.publish_release }}
+      - name: Đăng tất cả MP4 vào một GitHub Release duy nhất
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
           TAG="on-tap-cuoi-hki-lop10-2026-2027"
+          mapfile -t ASSETS < <(ls -S final/*.mp4)
+          TITLE="On tap cuoi HKI Lop 10 (2026-2027) — Mega Video >90 phut"
           if gh release view "$TAG" >/dev/null 2>&1; then
-            gh release delete "$TAG" --yes --cleanup-tag
+            gh release upload "$TAG" "${ASSETS[@]}" --clobber
+            gh release edit "$TAG" --title "$TITLE" --notes-file release-notes.md
+          else
+            gh release create "$TAG" "${ASSETS[@]}" --title "$TITLE" --notes-file release-notes.md
           fi
-          gh release create "$TAG" final/*.mp4 \
-            --title "🎬 On tap cuoi HKI Lop 10 (2026-2027) — Mega Video >90 phut" \
-            --notes-file release-notes.md
-          echo "Đã đăng 1 release duy nhất với các MP4 sắp xếp theo dung lượng giảm dần (xem release-notes.md)."
+          echo "Đã tải các MP4 lên release $TAG; ghi chú liệt kê file theo dung lượng giảm dần."
