@@ -1,0 +1,20 @@
+{
+  "name": "grade10-semester1-study-film",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "A matrix-aligned, original 100-minute Grade 10 exam-prep film rendered with HyperFrames.",
+  "scripts": {
+    "build": "tsc --noEmit",
+    "generate": "tsx src/generate.ts",
+    "test": "tsx --test src/*.test.ts"
+  },
+  "dependencies": {
+    "gsap": "^3.14.2"
+  },
+  "devDependencies": {
+    "@types/node": "^22.15.30",
+    "tsx": "^4.19.4",
+    "typescript": "^5.8.3"
+  }
+}
