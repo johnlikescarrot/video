@@ -17,7 +17,9 @@ on:
         type: boolean
         default: true
   push:
-    branches: [main]
+    # Render ngay trên nhánh arena (theo quy ước repo) để có kích thước MP4 thật
+    # trước khi hợp nhất PR — dùng cho việc xếp hạng “MP4 lớn nhất trước”.
+    branches: [main, 'arena/**']
     paths:
       - 'proposals/pr1-root-remotion/**'
       - '.github/workflows/render-remotion-video.yml'
