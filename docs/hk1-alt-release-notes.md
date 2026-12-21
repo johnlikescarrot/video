@@ -1,4 +1,4 @@
-## 🎬 Video tổng ôn cuối HK1 lớp 10 (2026–2027) — bản phát hành duy nhất
+## 🎬 Video tổng ôn cuối HK1 lớp 10 (2026–2027) — pipeline hk1-alt trong Release duy nhất của repo
 
 **File chính:** `hk1-lop10-2026-2027-full.mp4` — **hơn 90 phút** (kế hoạch 291 cảnh, khoảng 112 phút), 1280×720, 24fps, có chapter điều hướng từng câu trong trình phát hỗ trợ chương.
 

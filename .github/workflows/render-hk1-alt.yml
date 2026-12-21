@@ -1,18 +1,18 @@
-name: Render video HK1 Lop 10
+name: Render video HK1 (hk1-alt pipeline)
 
-# PR  -> job "sample": render thu 6 canh dau (~dirty test nhanh), upload artifact
-# push lenh main / workflow_dispatch (mode=full) -> job "full": render toan bo >90 phut
-#        va tai len DUNG MOT GitHub Release duy nhat (tag hk1-lop10-2026-2027-v1)
+# Pipeline song song nam trong thu muc hk1-alt/ (khong dung cham pipeline Remotion tren main).
+# PR                       -> job "sample": render thu 6 canh dau de soat loi.
+# workflow_dispatch manual -> mode=full: render >90 phut va tai MP4 len DUNG MOT Release
+#                             duy nhat cua repo (tag on-tap-cuoi-hki-lop10-2026-2027,
+#                             cung release voi pipeline Remotion), khong tu dong chay khi push.
 
 on:
   pull_request:
     branches: [main]
-  push:
-    branches: [main]
   workflow_dispatch:
     inputs:
       mode:
-        description: "sample (render thu) hoac full (>90 phut, len Release)"
+        description: "sample (render thu) hoac full (>90 phut, len Release duy nhat)"
         type: choice
         options: [full, sample]
         default: full
@@ -22,10 +22,10 @@ on:
         default: true
 
 permissions:
-  contents: write # can de tao/ghi len Release duy nhat
+  contents: write
 
 concurrency:
-  group: render-video-${{ github.ref }}
+  group: render-video-hk1-alt-${{ github.ref }}
   cancel-in-progress: false
 
 jobs:
@@ -39,84 +39,92 @@ jobs:
         with:
           node-version: 22
           cache: npm
+          cache-dependency-path: hk1-alt/package-lock.json
       - name: Cai ffmpeg + font co dau tieng Viet
         run: |
           sudo apt-get update -qq
           sudo apt-get install -y -qq ffmpeg fonts-noto-core fonts-dejavu-core
       - run: npm ci --no-audit --no-fund
-      - name: Kiem chung ngan hang cau hoi + typecheck
+        working-directory: hk1-alt
+      - name: Kiem chung ngan hang cau hoi + typecheck (hk1-alt)
+        working-directory: hk1-alt
         run: |
           npm run verify
           npm run typecheck
       - name: Render sample (6 canh dau)
+        working-directory: hk1-alt
         run: npm run render:sample
       - name: Thong tin file mau
         run: |
-          ffprobe -v error -show_entries format=duration,size -of default=noprint_wrappers=1 out/sample-hk1-lop10.mp4
-          cat out/timeline.json | head -20
+          ffprobe -v error -show_entries format=duration,size -of default=noprint_wrappers=1 hk1-alt/out/sample-hk1-lop10.mp4
+          head -20 hk1-alt/out/timeline.json
       - uses: actions/upload-artifact@v4
         with:
           name: video-sample-hk1-lop10
           path: |
-            out/sample-hk1-lop10.mp4
-            out/timeline.json
-            out/question-bank.json
+            hk1-alt/out/sample-hk1-lop10.mp4
+            hk1-alt/out/timeline.json
+            hk1-alt/out/question-bank.json
           retention-days: 14
 
   full:
-    if: github.event_name == 'push' || (github.event_name == 'workflow_dispatch' && inputs.mode == 'full')
+    if: github.event_name == 'workflow_dispatch' && inputs.mode == 'full'
     runs-on: ubuntu-latest
     timeout-minutes: 330
     env:
-      RELEASE_TAG: hk1-lop10-2026-2027-v1
+      RELEASE_TAG: on-tap-cuoi-hki-lop10-2026-2027
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
         with:
           node-version: 22
           cache: npm
+          cache-dependency-path: hk1-alt/package-lock.json
       - name: Cai ffmpeg + font co dau tieng Viet
         run: |
           sudo apt-get update -qq
           sudo apt-get install -y -qq ffmpeg fonts-noto-core fonts-dejavu-core
       - run: npm ci --no-audit --no-fund
+        working-directory: hk1-alt
       - name: Kiem chung truoc khi render full
+        working-directory: hk1-alt
         run: |
           npm run verify
           npm run typecheck
       - name: Render toan bo frame (291 canh, >90 phut)
+        working-directory: hk1-alt
         run: npx tsx src/renderFrames.ts --full
-      - name: Doc loi bang TTS (co the bo qua neu mang loi - se fallback nhac nen)
+      - name: Doc loi bang TTS (loi mang se fallback nhac nen)
         if: inputs.with_narration != false
         continue-on-error: true
+        working-directory: hk1-alt
         run: |
           pip install --quiet edge-tts
           python3 scripts/tts.py
       - name: Ghep video full (zoompan + hat troi + nhac goc + TTS neu co)
+        working-directory: hk1-alt
         run: npx tsx src/makeVideo.ts --full
       - name: Kiem tra thoi luong + dung luong
         run: |
-          ffprobe -v error -show_entries format=duration,size -of default=noprint_wrappers=1 out/hk1-lop10-2026-2027-full.mp4
-          ls -lh out/hk1-lop10-2026-2027-full.mp4
-      - name: Tai len MOT GitHub Release duy nhat
+          ffprobe -v error -show_entries format=duration,size -of default=noprint_wrappers=1 hk1-alt/out/hk1-lop10-2026-2027-full.mp4
+          ls -lh hk1-alt/out/hk1-lop10-2026-2027-full.mp4
+      - name: Tai len MOT GitHub Release duy nhat cua repo
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
           if gh release view "$RELEASE_TAG" >/dev/null 2>&1; then
-            echo "Release $RELEASE_TAG da ton tai - dung lai release nay (khong tao release moi)."
+            echo "Release duy nhat $RELEASE_TAG da ton tai - chi them/ghi de MP4 hk1-alt vao day."
           else
             gh release create "$RELEASE_TAG" \
               --target "$GITHUB_SHA" \
-              --title "HK1 Lop 10 2026-2027 — Video tong on >90 phut (Van · Toan · Ly · Anh)" \
-              --notes-file docs/release-notes.md
+              --title "On tap cuoi HKI Lop 10 (2026-2027) — Mega Video >90 phut" \
+              --notes-file docs/hk1-alt-release-notes.md
           fi
           gh release upload "$RELEASE_TAG" \
-            out/hk1-lop10-2026-2027-full.mp4 \
-            out/timeline.json \
-            out/question-bank.json \
-            out/chapters.txt \
+            hk1-alt/out/hk1-lop10-2026-2027-full.mp4 \
+            hk1-alt/out/timeline.json \
+            hk1-alt/out/question-bank.json \
+            hk1-alt/out/chapters.txt \
             --clobber
-          echo "=== Asset trong Release duy nhat, sap xep theo dung luong MP4 lon nhat giam dan ==="
-          gh release view "$RELEASE_TAG" --json assets,url \
-            --jq '.assets | sort_by(-.size) | .[] | "\(.size)\t\(.name)"'
-          gh release view "$RELEASE_TAG" --json url --jq .url
+          echo "=== Tat ca asset trong Release duy nhat, sap xep theo dung luong (MP4 lon nhat truoc) ==="
+          gh release view "$RELEASE_TAG" --json assets --jq '.assets | sort_by(-.size) | .[] | "\(.size)\t\(.name)"'

@@ -1,7 +1,7 @@
 # Nghiên cứu nguồn và đối chiếu ma trận — HK1 Lớp 10 (2026–2027)
 
 Tài liệu này ghi lại cách 4 file ma trận trong repo được đọc, đối chiếu với cấu trúc đề trên
-VietJack và Lời Giải Hay, và cách ngân hàng câu hỏi gốc trong `src/data/` bao phủ từng ô ma trận.
+VietJack và Lời Giải Hay, và cách ngân hàng câu hỏi gốc trong `hk1-alt/src/data/` bao phủ từng ô ma trận.
 
 ## 1. Bốn file ma trận gốc (đã trích xuất trực tiếp từ .docx/.pdf trong repo)
 
@@ -35,16 +35,16 @@ Trang tổng hợp của VietJack cho thấy đề HK1 Văn 10 được tổ ch�
 - Lời Giải Hay — Đề thi Ngữ Văn 10 (ngân hàng đề cuối kì 1 có đáp án): https://loigiaihay.com/v2/de-thi-lop-10-s-de-thi-de-kiem-tra-ngu-van-10-c299.html
 - Lời Giải Hay — Đề thi HK1 Tiếng Anh 10 Global Success (Listening/Vocabulary/Grammar/Reading/Writing có hướng dẫn giải): https://loigiaihay.com/de-thi-hoc-ki-1-tieng-anh-10-global-success-de-so-6-a154601.html
 
-**Quyết định bản quyền:** ngân hàng trong `src/data/` là **đề luyện tập gốc tự soạn** (số liệu tự chọn và tự kiểm chứng, bài thơ/ngữ liệu tự viết), chỉ “bám” dạng bài và độ khó theo ma trận + thói quen ra đề của hai nguồn trên. Không chép nguyên văn đề/đáp án thu phí của VietJack hay Lời Giải Hay vào video.
+**Quyết định bản quyền:** ngân hàng trong `hk1-alt/src/data/` là **đề luyện tập gốc tự soạn** (số liệu tự chọn và tự kiểm chứng, bài thơ/ngữ liệu tự viết), chỉ “bám” dạng bài và độ khó theo ma trận + thói quen ra đề của hai nguồn trên. Không chép nguyên văn đề/đáp án thu phí của VietJack hay Lời Giải Hay vào video.
 
 ## 3. Open Design (nexu-io/open-design) — phần áp dụng thực tế
 Repo https://github.com/nexu-io/open-design (Apache-2.0) là workspace thiết kế bằng AI với hệ thống **design-systems / design-templates / motion-templates** (ví dụ trang Studio mô tả kể cả HyperFrames để “Create motion graphics … and export to MP4”). Dự án này mượn đúng tinh thần đó ở mức engineering khả thi trong GitHub Actions:
-- **Design tokens theo môn** (mỗi môn một cặp gradient/chip riêng, glass-card, lưới, vòng quỹ đạo) — `src/svg.ts`.
-- **Motion template “scene card”** lặp lại nhất quán: ĐỀ → LỜI GIẢI → BẪY/GHI NHỚ; camera zoompan tiến/lùi liên tục từng khung hình + lớp hạt trôi + fade chuyển cảnh (`src/makeVideo.ts`) — tức hình ảnh chuyển động ở **mọi khung hình (24fps)**, vượt yêu cầu “hoạt hình mỗi giây”.
+- **Design tokens theo môn** (mỗi môn một cặp gradient/chip riêng, glass-card, lưới, vòng quỹ đạo) — `hk1-alt/src/svg.ts`.
+- **Motion template “scene card”** lặp lại nhất quán: ĐỀ → LỜI GIẢI → BẪY/GHI NHỚ; camera zoompan tiến/lùi liên tục từng khung hình + lớp hạt trôi + fade chuyển cảnh (`hk1-alt/src/makeVideo.ts`) — tức hình ảnh chuyển động ở **mọi khung hình (24fps)**, vượt yêu cầu “hoạt hình mỗi giây”.
 - Không kéo toàn bộ monorepo/pnpm workspace của open-design vào (nặng, không cần thiết cho render), thay vào đó trích xuất hệ thiết kế tối thiểu + pipeline TypeScript/ffmpeg tự chủ.
 
 ## 4. Nhạc nền
-Nhạc được **tổng hợp bằng code** (`src/music.ts`): vòng hoà âm C–G–Am–F, giai điệu ngũ cung tự biên, tempo 104 BPM, xác định (seed cố định) — không dùng bản ghi thương mại, nên phát hành công khai không vướng bản quyền. Lời đọc TTS (edge-tts, giọng vi-VN/en-US) là tuỳ chọn ở Actions; nếu lỗi mạng, workflow tự fallback nhạc nền.
+Nhạc được **tổng hợp bằng code** (`hk1-alt/src/music.ts`): vòng hoà âm C–G–Am–F, giai điệu ngũ cung tự biên, tempo 104 BPM, xác định (seed cố định) — không dùng bản ghi thương mại, nên phát hành công khai không vướng bản quyền. Lời đọc TTS (edge-tts, giọng vi-VN/en-US) là tuỳ chọn ở Actions; nếu lỗi mạng, workflow tự fallback nhạc nền.
 
 ## 5. Giới hạn trung thực
 “Khoá học xem video là đạt 10/10” là điều không ai đảm bảo được. Video này tối đa hoá xác suất điểm cao bằng: phủ kín 93/93 lệnh hỏi theo 4 ma trận, mỗi câu có lời giải từng bước + phân tích bẫy, và vòng làm-lại ở cuối. Phần tự luận Văn/Anh chấm theo tiêu chí như hướng dẫn chấm thật (tham khảo bài mẫu trong `docs/`).
