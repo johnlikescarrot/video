@@ -12,7 +12,7 @@ Pipeline TypeScript/Remotion để dựng một video ôn tập cuối kì I l�
 ## Căn cứ nội dung và giới hạn nguồn
 
 - Bốn tệp đính kèm trong kho là **ma trận/bản đặc tả**, không phải đề thi đầy đủ; chúng xác định phạm vi và dạng năng lực. Tóm tắt, điểm cần xác minh và giới hạn trích xuất được ghi trong `docs/phan-tich-ma-tran.md`.
-- Các câu hỏi, ví dụ và bài thơ trong video là **nội dung tự biên soạn** theo ma trận, không phải câu hỏi chính thức hoặc bản sao của VietJack/Loigiaihay. Không thể xác nhận đây là tất cả câu hỏi trên hai website: môi trường sản xuất chưa kiểm kê từng đề/trang, và tài liệu trong kho không chứa câu hỏi đó. Muốn trích dẫn/thêm câu hỏi cụ thể cần URL, kiểm tra ngày truy cập và quyền sử dụng.
+- Các câu hỏi, ví dụ và bài thơ trong video là **nội dung tự biên soạn** theo ma trận, không phải đề chính thức hoặc bản sao của VietJack/Loigiaihay. Đã rà soát trang tổng hợp VietJack 2026–2027 và một số trang mẫu cả bốn môn; trang Ngữ văn mẫu khác cấu trúc ma trận đính kèm. Đã xem một mẫu Vật lí Loigiaihay theo chương trình cũ và không dùng làm đề cương hiện tại. Không thể xác nhận đây là tất cả câu hỏi trên hai website; ghi chú URL và giới hạn kiểm tra ở `docs/nghien-cuu-ban-dau.md`. Không tái bản nguyên văn câu hỏi/bài thơ nếu chưa xác minh quyền sử dụng.
 - `docs/nghien-cuu-ban-dau.md` ghi rõ phạm vi khảo sát ban đầu và các phần chưa được kiểm chứng. Không cam kết đầy đủ mọi đề, kỷ lục “nhất từ trước đến nay” hay bảo đảm người xem đạt điểm 10.
 - OpenDesign là workspace thiết kế; workflow kiểm tra các thư mục design-system/template nếu có và dự án dùng Remotion/TypeScript để render. Đây không phải tích hợp một API render OpenDesign.
 
