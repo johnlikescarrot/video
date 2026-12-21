@@ -1,4 +1,4 @@
-generatedAt: 2026-12-21T05:14:33.522Z
+generatedAt: 2026-12-21T05:29:07.490Z
 pages: 62
 questions: 2396
 bySubject: {"toan":1874,"nguvan":522}
@@ -6,38 +6,38 @@ vietjack	toan	21	2026-2027	https://vietjack.com/de-kiem-tra-lop-10/bo-5-de-on-th
 vietjack	toan	5	2026-2027	https://vietjack.com/de-kiem-tra-lop-10/de-thi-hoc-ki-1-toan-10-thpt-chuyen-le-quy-don-dn-2026-2027.jsp	Đề thi Học kì 1 Toán 10 năm 2026-2027 trường THPT Chuyên Lê Quý Đôn (Đà Nẵng)
 vietjack	toan	5	2026-2027	https://vietjack.com/de-kiem-tra-lop-10/de-thi-hoc-ki-1-toan-10-thpt-viet-duc-hn-2026-2027.jsp	Đề thi Học kì 1 Toán 10 năm 2026-2027 trường THPT Việt Đức (Hà Nội)
 vietjack	toan	5	2026-2027	https://vietjack.com/de-kiem-tra-lop-10/de-thi-hoc-ki-1-toan-10-thpt-tran-phu-hk-hn-2026-2027.jsp	Đề thi Học kì 1 Toán 10 năm 2026-2027 trường THPT Trần Phú - Hoàn Kiếm (Hà Nội)
-vietjack	toan	56	2026-2027	https://vietjack.com/de-kiem-tra-lop-10/de-thi-toan-lop-10-hoc-ki-1.jsp	100+ Đề thi Cuối kì 1 Toán 10 năm 2026-2027 cả nước (có đáp án)
 vietjack	toan	5	2026-2027	https://vietjack.com/de-kiem-tra-lop-10/de-minh-hoa-cuoi-ki-1-toan-10-thpt-le-hong-phong-2026-2027.jsp	Đề minh họa Học kì 1 Toán 10 năm 2026-2027 trường THPT Lê Hồng Phong (Lào Cai)
-vietjack	toan	21	2026-2027	https://vietjack.com/de-kiem-tra-lop-10/de-thi-cuoi-ki-1-toan-10-nam-2026-2027-co-loi-giai-de-1.jsp	Đề thi Cuối kì 1 Toán 10 năm 2026-2027 có lời giải (Đề 1)
 vietjack	toan	5	2026-2027	https://vietjack.com/de-kiem-tra-lop-10/de-on-tap-cuoi-ki-1-toan-10-thpt-gia-dinh-2026-2027.jsp	Đề ôn tập Học kì 1 Toán 10 năm 2026-2027 trường THPT Gia Định (Tp.HCM)
+vietjack	toan	21	2026-2027	https://vietjack.com/de-kiem-tra-lop-10/de-thi-cuoi-ki-1-toan-10-nam-2026-2027-co-loi-giai-de-1.jsp	Đề thi Cuối kì 1 Toán 10 năm 2026-2027 có lời giải (Đề 1)
+vietjack	toan	56	2026-2027	https://vietjack.com/de-kiem-tra-lop-10/de-thi-toan-lop-10-hoc-ki-1.jsp	100+ Đề thi Cuối kì 1 Toán 10 năm 2026-2027 cả nước (có đáp án)
 vietjack	toan	5	2026-2027	https://vietjack.com/de-kiem-tra-lop-10/de-on-tap-cuoi-ki-1-toan-10-thpt-ngo-quyen-2026-2027.jsp	Đề ôn tập Học kì 1 Toán 10 năm 2026-2027 trường THPT Ngô Quyền (Tp.HCM)
+vietjack	toan	20	2026-2027	https://vietjack.com/de-kiem-tra-lop-10/de-thi-cuoi-ki-1-toan-10-nam-2026-2027-co-loi-giai-de-2.jsp	Đề thi Cuối kì 1 Toán 10 năm 2026-2027 có lời giải (Đề 2)
 vietjack	toan	5	2026-2027	https://vietjack.com/de-kiem-tra-lop-10/de-on-tap-cuoi-ki-1-toan-10-thpt-pham-phu-thu-2026-2027.jsp	Đề ôn tập Học kì 1 Toán 10 năm 2026-2027 trường THPT Phạm Phú Thứ (Đà Nẵng)
 vietjack	toan	5	2026-2027	https://vietjack.com/de-kiem-tra-lop-10/de-on-tap-cuoi-ki-1-toan-10-thpt-thu-duc-2026-2027.jsp	Đề ôn tập Học kì 1 Toán 10 năm 2026-2027 trường THPT Thủ Đức (Tp.HCM)
-vietjack	toan	20	2026-2027	https://vietjack.com/de-kiem-tra-lop-10/de-thi-cuoi-ki-1-toan-10-nam-2026-2027-co-loi-giai-de-2.jsp	Đề thi Cuối kì 1 Toán 10 năm 2026-2027 có lời giải (Đề 2)
-vietjack	toan	21	2026-2027	https://vietjack.com/de-kiem-tra-lop-10/de-thi-cuoi-ki-1-toan-10-nam-2026-2027-co-loi-giai-de-3.jsp	Đề thi Cuối kì 1 Toán 10 năm 2026-2027 có lời giải (Đề 3)
 vietjack	toan	5	2026-2027	https://vietjack.com/de-kiem-tra-lop-10/de-on-tap-cuoi-ki-1-toan-10-thpt-nguyen-du-2026-2027.jsp	Đề ôn tập Học kì 1 Toán 10 năm 2026-2027 trường THPT Nguyễn Du (Tp.HCM)
+vietjack	toan	21	2026-2027	https://vietjack.com/de-kiem-tra-lop-10/de-thi-cuoi-ki-1-toan-10-nam-2026-2027-co-loi-giai-de-3.jsp	Đề thi Cuối kì 1 Toán 10 năm 2026-2027 có lời giải (Đề 3)
 vietjack	toan	5	2026-2027	https://vietjack.com/de-kiem-tra-lop-10/de-on-tap-cuoi-ki-1-toan-10-thcs-thpt-duc-tri-2026-2027.jsp	Đề ôn tập Học kì 1 Toán 10 năm 2026-2027 trường THCS và THPT Đức Trí (Tp.HCM)
 vietjack	toan	5	2026-2027	https://vietjack.com/de-kiem-tra-lop-10/de-tham-khao-cuoi-ki-1-toan-10-thpt-bac-thanh-long-2026-2027.jsp	Đề tham khảo Học kì 1 Toán 10 năm 2026-2027 trường THPT Bắc Thanh Long (Hà Nội)
-vietjack	toan	165	2026-2027	https://vietjack.com/de-thi/de-thi-toan-lop-10-hoc-ki-1-dtvj2021.jsp	Bộ 10 Đề thi Toán 10 Học kì 1 năm 2026-2027 tải nhiều nhất
 vietjack	toan	195	2026-2027	https://vietjack.com/de-thi/de-thi-hoc-ki-1-toan-lop-10-co-dap-an-dtvj2021.jsp	[Năm 2026-2027] Đề thi Học kì 1 Toán lớp 10 có đáp án (6 đề)
-vietjack	toan	164	2026-2027	https://vietjack.com/de-thi/de-thi-toan-lop-10-hoc-ki-1-co-ma-tran-dtvj2021.jsp	Đề thi Học kì 1 Toán lớp 10 năm 2026-2027 có ma trận (8 đề)
 vietjack	toan	136	2026-2027	https://vietjack.com/de-kiem-tra-lop-10/de-thi-hoc-ki-1-toan-lop-10-ket-noi.jsp	25+ Đề thi Cuối kì 1 Toán 10 Kết nối tri thức năm 2026-2027 (có đáp án)
+vietjack	toan	165	2026-2027	https://vietjack.com/de-thi/de-thi-toan-lop-10-hoc-ki-1-dtvj2021.jsp	Bộ 10 Đề thi Toán 10 Học kì 1 năm 2026-2027 tải nhiều nhất
+vietjack	toan	164	2026-2027	https://vietjack.com/de-thi/de-thi-toan-lop-10-hoc-ki-1-co-ma-tran-dtvj2021.jsp	Đề thi Học kì 1 Toán lớp 10 năm 2026-2027 có ma trận (8 đề)
 vietjack	nguvan	5	2026-2027	https://vietjack.com/de-kiem-tra-lop-10/de-thi-cuoi-ki-1-ngu-van-10-nam-2026-2027-co-loi-giai-de-2.jsp	Đề thi Cuối kì 1 Văn 10 năm 2026-2027 có lời giải (Đề 2)
 vietjack	toan	206	2026-2027	https://vietjack.com/de-kiem-tra-lop-10/bo-de-thi-toan-lop-10-hoc-ki-1.jsp	Bộ Đề thi Toán 10 Học kì 1 năm 2026-2027 (60 đề)
-vietjack	nguvan	58	2026-2027	https://vietjack.com/de-thi/de-thi-ngu-van-lop-10-hoc-ki-1-co-ma-tran-dtvj2021.jsp	Đề thi Học kì 1 Văn 10 năm 2026-2027 có ma trận (20 đề)
 vietjack	nguvan	55	2026-2027	https://vietjack.com/de-thi/de-thi-ngu-van-lop-10-hoc-ki-1-dtvj2021.jsp	Bộ 15 Đề thi Văn 10 Học kì 1 năm 2026-2027 tải nhiều nhất
-loigiaihay	toan	9	-	https://loigiaihay.com/de-thi-hoc-ki-1-toan-10-chan-troi-sang-tao-co-dap-an-va-loi-giai-chi-tiet-a124499.html	Đề thi học kì 1 Toán 10 bộ sách Chân trời sáng tạo có đáp án và lời giải chi tiết
+vietjack	nguvan	58	2026-2027	https://vietjack.com/de-thi/de-thi-ngu-van-lop-10-hoc-ki-1-co-ma-tran-dtvj2021.jsp	Đề thi Học kì 1 Văn 10 năm 2026-2027 có ma trận (20 đề)
 loigiaihay	toan	11	-	https://loigiaihay.com/de-thi-hoc-ki-1-toan-10-ket-noi-tri-thuc-co-dap-an-va-loi-giai-chi-tiet-a124495.html	Đề thi học kì 1 Toán 10 bộ sách kết nối tri thức có đáp án và lời giải chi tiết
 loigiaihay	toan	9	-	https://loigiaihay.com/de-thi-hoc-ki-1-toan-10-canh-dieu-co-dap-an-va-loi-giai-chi-tiet-a124504.html	Đề thi học kì 1 Toán 10 bộ sách Cánh diều có đáp án và lời giải chi tiết
-loigiaihay	toan	43	-	https://loigiaihay.com/de-cuong-on-tap-hoc-ki-1-toan-10-ket-noi-tri-thuc-a177643.html	Đề cương ôn tập học kì 1 Toán 10 - Kết nối tri thức | Đề thi, đề kiểm tra Toán lớp 10 - Kết nối tri thức
+loigiaihay	toan	9	-	https://loigiaihay.com/de-thi-hoc-ki-1-toan-10-chan-troi-sang-tao-co-dap-an-va-loi-giai-chi-tiet-a124499.html	Đề thi học kì 1 Toán 10 bộ sách Chân trời sáng tạo có đáp án và lời giải chi tiết
 loigiaihay	toan	11	-	https://loigiaihay.com/de-thi-hoc-ki-1-toan-10-ket-noi-tri-thuc-e28981.html	Đề thi học kì 1 Toán 10 bộ sách kết nối tri thức có đáp án và lời giải chi tiết
+loigiaihay	toan	43	-	https://loigiaihay.com/de-cuong-on-tap-hoc-ki-1-toan-10-ket-noi-tri-thuc-a177643.html	Đề cương ôn tập học kì 1 Toán 10 - Kết nối tri thức | Đề thi, đề kiểm tra Toán lớp 10 - Kết nối tri thức
 loigiaihay	toan	44	-	https://loigiaihay.com/de-thi-hoc-ki-1-toan-10-ket-noi-tri-thuc-de-so-1-a124204.html	Đề thi học kì 1 Toán 10 Kết nối tri thức - Đề số 1 | Đề thi, đề kiểm tra Toán lớp 10 - Kết nối tri thức
-loigiaihay	toan	39	-	https://loigiaihay.com/de-thi-hoc-ki-1-toan-10-ket-noi-tri-thuc-de-so-8-a124424.html	Đề thi học kì 1 Toán 10 Kết nối tri thức - Đề số 8 | Đề thi, đề kiểm tra Toán lớp 10 - Kết nối tri thức
-loigiaihay	toan	57	-	https://loigiaihay.com/de-thi-hoc-ki-1-toan-10-ket-noi-tri-thuc-de-so-2-a124237.html	Đề thi học kì 1 Toán 10 Kết nối tri thức - Đề số 2 | Đề thi, đề kiểm tra Toán lớp 10 - Kết nối tri thức
-loigiaihay	toan	44	-	https://loigiaihay.com/de-thi-hoc-ki-1-toan-10-ket-noi-tri-thuc-de-so-3-a124238.html	Đề thi học kì 1 Toán 10 Kết nối tri thức - Đề số 3 | Đề thi, đề kiểm tra Toán lớp 10 - Kết nối tri thức
-loigiaihay	toan	44	-	https://loigiaihay.com/de-thi-hoc-ki-1-toan-10-ket-noi-tri-thuc-de-so-4-a124240.html	Đề thi học kì 1 Toán 10 Kết nối tri thức - Đề số 4 | Đề thi, đề kiểm tra Toán lớp 10 - Kết nối tri thức
 loigiaihay	toan	49	-	https://loigiaihay.com/de-thi-hoc-ki-1-toan-10-ket-noi-tri-thuc-de-so-5-a124393.html	Đề thi học kì 1 Toán 10 Kết nối tri thức - Đề số 5 | Đề thi, đề kiểm tra Toán lớp 10 - Kết nối tri thức
+loigiaihay	toan	44	-	https://loigiaihay.com/de-thi-hoc-ki-1-toan-10-ket-noi-tri-thuc-de-so-3-a124238.html	Đề thi học kì 1 Toán 10 Kết nối tri thức - Đề số 3 | Đề thi, đề kiểm tra Toán lớp 10 - Kết nối tri thức
 loigiaihay	toan	44	-	https://loigiaihay.com/de-thi-hoc-ki-1-toan-10-ket-noi-tri-thuc-de-so-6-a124394.html	Đề thi học kì 1 Toán 10 Kết nối tri thức - Đề số 6 | Đề thi, đề kiểm tra Toán lớp 10 - Kết nối tri thức
+loigiaihay	toan	39	-	https://loigiaihay.com/de-thi-hoc-ki-1-toan-10-ket-noi-tri-thuc-de-so-8-a124424.html	Đề thi học kì 1 Toán 10 Kết nối tri thức - Đề số 8 | Đề thi, đề kiểm tra Toán lớp 10 - Kết nối tri thức
+loigiaihay	toan	44	-	https://loigiaihay.com/de-thi-hoc-ki-1-toan-10-ket-noi-tri-thuc-de-so-4-a124240.html	Đề thi học kì 1 Toán 10 Kết nối tri thức - Đề số 4 | Đề thi, đề kiểm tra Toán lớp 10 - Kết nối tri thức
+loigiaihay	toan	57	-	https://loigiaihay.com/de-thi-hoc-ki-1-toan-10-ket-noi-tri-thuc-de-so-2-a124237.html	Đề thi học kì 1 Toán 10 Kết nối tri thức - Đề số 2 | Đề thi, đề kiểm tra Toán lớp 10 - Kết nối tri thức
 loigiaihay	toan	39	-	https://loigiaihay.com/de-thi-hoc-ki-1-toan-10-ket-noi-tri-thuc-de-so-9-a124425.html	Đề thi học kì 1 Toán 10 Kết nối tri thức - Đề số 9 | Đề thi, đề kiểm tra Toán lớp 10 - Kết nối tri thức
 loigiaihay	toan	38	-	https://loigiaihay.com/de-thi-hoc-ki-1-toan-10-ket-noi-tri-thuc-de-so-10-a124426.html	Đề thi học kì 1 Toán 10 Kết nối tri thức - Đề số 10 | Đề thi, đề kiểm tra Toán lớp 10 - Kết nối tri thức
 loigiaihay	toan	53	-	https://loigiaihay.com/de-thi-hoc-ki-1-toan-10-ket-noi-tri-thuc-de-so-14-a189420.html	Đề thi học kì 1 Toán 10 Kết nối tri thức - Đề số 14 | Đề thi, đề kiểm tra Toán lớp 10 - Kết nối tri thức
@@ -46,20 +46,20 @@ loigiaihay	toan	43	-	https://loigiaihay.com/de-thi-hoc-ki-2-toan-10-de-so-10-a19
 loigiaihay	toan	43	-	https://loigiaihay.com/de-thi-hoc-ki-2-toan-10-de-so-9-a192934.html	Đề thi học kì 2 Toán 10 - Đề số 9 | Đề thi, đề kiểm tra Toán lớp 10 - Kết nối tri thức
 loigiaihay	toan	55	-	https://loigiaihay.com/de-thi-hoc-ki-1-toan-10-ket-noi-tri-thuc-de-so-13-a178720.html	Đề thi học kì 1 Toán 10 Kết nối tri thức - Đề số 13 | Đề thi, đề kiểm tra Toán lớp 10 - Kết nối tri thức
 loigiaihay	toan	43	-	https://loigiaihay.com/de-thi-hoc-ki-2-toan-10-de-so-8-a192893.html	Đề thi học kì 2 Toán 10 - Đề số 8 | Đề thi, đề kiểm tra Toán lớp 10 - Kết nối tri thức
-loigiaihay	nguvan	30	-	https://loigiaihay.com/de-cuong-on-tap-hk1-van-10-ket-noi-tri-thuc-co-dap-an-a153327.html	ĐỀ CƯƠNG ÔN TẬP HK1 Văn 10 Kết nối tri thức có đáp án
 loigiaihay	toan	43	-	https://loigiaihay.com/de-thi-hoc-ki-2-toan-10-de-so-6-a192776.html	Đề thi học kì 2 Toán 10 - Đề số 6 | Đề thi, đề kiểm tra Toán lớp 10 - Kết nối tri thức
+loigiaihay	nguvan	30	-	https://loigiaihay.com/de-cuong-on-tap-hk1-van-10-ket-noi-tri-thuc-co-dap-an-a153327.html	ĐỀ CƯƠNG ÔN TẬP HK1 Văn 10 Kết nối tri thức có đáp án
 loigiaihay	nguvan	20	-	https://loigiaihay.com/de-thi-hoc-ki-1-van-10-ket-noi-tri-thuc-de-so-1-a123245.html	Đề thi học kì 1 Văn 10 Kết nối tri thức - Đề số 1 | Đề thi, đề kiểm tra Văn 10 - Kết nối tri thức
 loigiaihay	nguvan	20	-	https://loigiaihay.com/de-thi-hoc-ki-1-van-10-ket-noi-tri-thuc-de-so-2-a123247.html	Đề thi học kì 1 Văn 10 Kết nối tri thức - Đề số 2 | Đề thi, đề kiểm tra Văn 10 - Kết nối tri thức
+loigiaihay	nguvan	19	-	https://loigiaihay.com/de-thi-hoc-ki-1-van-10-ket-noi-tri-thuc-de-so-3-a123253.html	Đề thi học kì 1 Văn 10 Kết nối tri thức - Đề số 3 | Đề thi, đề kiểm tra Văn 10 - Kết nối tri thức
 loigiaihay	nguvan	20	-	https://loigiaihay.com/de-thi-hoc-ki-1-van-10-ket-noi-tri-thuc-de-so-4-a123256.html	Đề thi học kì 1 Văn 10 Kết nối tri thức - Đề số 4 | Đề thi, đề kiểm tra Văn 10 - Kết nối tri thức
 loigiaihay	nguvan	19	-	https://loigiaihay.com/de-thi-hoc-ki-1-van-10-ket-noi-tri-thuc-de-so-5-a123310.html	Đề thi học kì 1 Văn 10 Kết nối tri thức - Đề số 5 | Đề thi, đề kiểm tra Văn 10 - Kết nối tri thức
-loigiaihay	nguvan	19	-	https://loigiaihay.com/de-thi-hoc-ki-1-van-10-ket-noi-tri-thuc-de-so-3-a123253.html	Đề thi học kì 1 Văn 10 Kết nối tri thức - Đề số 3 | Đề thi, đề kiểm tra Văn 10 - Kết nối tri thức
 loigiaihay	nguvan	20	-	https://loigiaihay.com/de-thi-hoc-ki-1-van-10-ket-noi-tri-thuc-de-so-6-a123311.html	Đề thi học kì 1 Văn 10 Kết nối tri thức - Đề số 6 | Đề thi, đề kiểm tra Văn 10 - Kết nối tri thức
 loigiaihay	nguvan	20	-	https://loigiaihay.com/de-thi-hoc-ki-1-van-10-ket-noi-tri-thuc-de-so-8-a123765.html	Đề thi học kì 1 Văn 10 Kết nối tri thức - Đề số 8 | Đề thi, đề kiểm tra Văn 10 - Kết nối tri thức
 loigiaihay	nguvan	19	-	https://loigiaihay.com/de-thi-hoc-ki-1-van-10-ket-noi-tri-thuc-de-so-9-a123767.html	Đề thi học kì 1 Văn 10 Kết nối tri thức - Đề số 9 | Đề thi, đề kiểm tra Văn 10 - Kết nối tri thức
 loigiaihay	nguvan	19	-	https://loigiaihay.com/de-thi-hoc-ki-1-van-10-ket-noi-tri-thuc-de-so-10-a123845.html	Đề thi học kì 1 Văn 10 Kết nối tri thức - Đề số 10 | Đề thi, đề kiểm tra Văn 10 - Kết nối tri thức
 loigiaihay	nguvan	100	-	https://loigiaihay.com/20-de-thi-hoc-ki-1-van-10-ket-noi-tri-thuc-co-dap-an-va-loi-giai-chi-tiet-a131842.html	20 đề thi học kì 1 Văn 10 kết nối tri thức có đáp án và lời giải chi tiết
-loigiaihay	nguvan	20	-	https://loigiaihay.com/de-thi-hoc-ki-1-van-10-ket-noi-tri-thuc-de-so-14-a154707.html	Đề thi học kì 1 Văn 10 Kết nối tri thức - Đề số 14 | Đề thi, đề kiểm tra Văn 10 - Kết nối tri thức
 loigiaihay	nguvan	20	-	https://loigiaihay.com/de-thi-hoc-ki-1-van-10-ket-noi-tri-thuc-de-so-13-a154697.html	Đề thi học kì 1 Văn 10 Kết nối tri thức - Đề số 13 | Đề thi, đề kiểm tra Văn 10 - Kết nối tri thức
+loigiaihay	nguvan	20	-	https://loigiaihay.com/de-thi-hoc-ki-1-van-10-ket-noi-tri-thuc-de-so-14-a154707.html	Đề thi học kì 1 Văn 10 Kết nối tri thức - Đề số 14 | Đề thi, đề kiểm tra Văn 10 - Kết nối tri thức
 loigiaihay	nguvan	20	-	https://loigiaihay.com/de-thi-hoc-ki-1-van-10-ket-noi-tri-thuc-de-so-15-a154720.html	Đề thi học kì 1 Văn 10 Kết nối tri thức - Đề số 15 | Đề thi, đề kiểm tra Văn 10 - Kết nối tri thức
 loigiaihay	nguvan	14	-	https://loigiaihay.com/de-thi-hoc-ki-1-van-10-ket-noi-tri-thuc-de-so-16-a178644.html	Đề thi học kì 1 Văn 10 Kết nối tri thức - Đề số 16 | Đề thi, đề kiểm tra Văn 10 - Kết nối tri thức
 loigiaihay	nguvan	14	-	https://loigiaihay.com/de-thi-hoc-ki-1-van-10-ket-noi-tri-thuc-de-so-17-a178647.html	Đề thi học kì 1 Văn 10 Kết nối tri thức - Đề số 17 | Đề thi, đề kiểm tra Văn 10 - Kết nối tri thức
