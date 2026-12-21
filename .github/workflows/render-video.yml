@@ -32,14 +32,14 @@ jobs:
           path: .opendesign
           fetch-depth: 1
           sparse-checkout: |
-            design-systems
+            craft
             design-templates
           sparse-checkout-cone-mode: false
 
-      - name: Liệt kê tài nguyên thiết kế từ OpenDesign
+      - name: Liệt kê craft docs và design templates từ OpenDesign
         run: |
-          echo "Design systems có sẵn trong OpenDesign:"
-          ls .opendesign/design-systems 2>/dev/null | head -20 || true
+          echo "OpenDesign craft guidance:"
+          ls .opendesign/craft 2>/dev/null | head -20 || true
           echo "Design templates có sẵn trong OpenDesign:"
           ls .opendesign/design-templates 2>/dev/null | head -20 || true
 
@@ -136,8 +136,8 @@ jobs:
       - run: npm ci
       - name: Tải browser cho Remotion
         run: npx remotion browser ensure
-      - name: Render composition ${{ matrix.comp }} (720p30 H.264, không tiếng — sẽ mix sau)
-        run: npx remotion render src/index.ts ${{ matrix.comp }} out/${{ matrix.subject }}.mp4 --codec=h264 --concurrency=50%
+      - name: Render composition ${{ matrix.comp }} (720p30 H.264, tối ưu dung lượng; sẽ mix tiếng sau)
+        run: npx remotion render src/index.ts ${{ matrix.comp }} out/${{ matrix.subject }}.mp4 --codec=h264 --pixel-format=yuv420p --image-format=jpeg --crf=27 --concurrency=50%
       - name: Upload video ${{ matrix.subject }}
         uses: actions/upload-artifact@v4
         with:
@@ -154,11 +154,11 @@ jobs:
       - uses: actions/checkout@v4
       - name: Cài ffmpeg + jq
         run: sudo apt-get update && sudo apt-get install -y ffmpeg jq
-      - name: Tải thuyết minh + nhạc
+      - name: Tải thuyết minh + nhạc (giữ nguyên đường dẫn audio/ và public/)
         uses: actions/download-artifact@v4
         with:
           name: audio
-          path: audio
+          path: .
       - name: Tải 4 video
         uses: actions/download-artifact@v4
         with:
