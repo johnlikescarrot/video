@@ -1,6 +1,6 @@
 # Nghiên cứu ban đầu: ôn tập cuối HKI lớp 10 (2026–2027)
 
-Trạng thái: **chưa hoàn thành video**. Ngày khảo sát: 21/12/2026. Đây là bản xác định phạm vi, không phải ngân hàng đề đầy đủ hoặc khẳng định đề thi thực tế.
+Trạng thái: **pipeline đã có; chưa có MP4 được render và kiểm định trong phiên này**. Ngày rà soát nguồn: 21/12/2026. Đây là hồ sơ phạm vi và kiểm tra các trang mẫu, không phải ngân hàng đề đầy đủ hoặc khẳng định đây là đề thi thực tế.
 
 ## Đối chiếu các tài liệu trong kho
 
@@ -13,23 +13,32 @@ Trạng thái: **chưa hoàn thành video**. Ngày khảo sát: 21/12/2026. Đâ
 
 Các ma trận mô tả cấu trúc và năng lực, không cung cấp toàn bộ câu hỏi của kỳ thi. Tệp tiếng Anh có một số số liệu tổng hợp không nhất quán với các dòng chi tiết; không tự suy diễn cơ cấu điểm chính thức, cần người phụ trách xác nhận. Công thức trong tệp Toán có đối tượng Word có thể không trích xuất đầy đủ dưới dạng văn bản; khi biên soạn cần đối chiếu trực tiếp bản gốc.
 
-## Khảo sát nguồn công khai
+## Rà soát nguồn công khai (21/12/2026)
 
-Ngày truy cập/đối chiếu: 21-12-2026.
+### VietJack
 
-- [VietJack – danh mục đề cuối kì 1 Ngữ văn 10](https://vietjack.com/de-kiem-tra-lop-10/de-thi-ngu-van-lop-10-hoc-ki-1.jsp) đang giới thiệu bộ “30+” đề cuối kì 1 Văn 10 năm 2026–2027 và liên kết tới các đề 1–2 cùng lời giải, bên cạnh đề từ các năm trước. Trang là một danh mục nhiều đề/bộ sách, không chứng minh có một đề chính thức duy nhất trùng ma trận Ngữ văn được gửi.
-- [VietJack – Ngữ văn 10 Kết nối tri thức](https://vietjack.com/de-kiem-tra-lop-10/de-thi-hoc-ki-1-ngu-van-lop-10-ket-noi.jsp) cũng là một bộ đề theo bộ sách. Cần kiểm tra từng trang đề và ma trận đi kèm trước khi dùng để đối chiếu; không suy ra rằng danh sách tổng hợp bao phủ mọi câu hỏi của kỳ thi.
-- [Loigiaihay – đề kiểm tra Ngữ văn 10](https://loigiaihay.com/v2/de-thi-lop-10-s-de-thi-de-kiem-tra-ngu-van-10-c299.html) và [Loigiaihay – Toán 10 Kết nối tri thức](https://loigiaihay.com/v2/de-thi-lop-10-s-de-thi-kiem-tra-toan-10-ket-noi-tri-thuc-c995.html) là các danh mục theo môn/bộ sách. Kết quả tìm kiếm dẫn tới cả đề cũ và trang kiểm tra tổng hợp; chưa xác minh được một bộ toàn văn 2026–2027 trên Loigiaihay khớp các ma trận đầu vào. Vì vậy, các bài tập và lời giải trong dự án không được mô tả là nội dung lấy từ hai trang này.
-- [OpenDesign](https://github.com/nexu-io/open-design) là workspace cộng tác thiết kế; README của dự án mô tả HyperFrames là công cụ tạo motion graphics từ HTML và xuất MP4. Pipeline repository này dùng TypeScript/Remotion trên GitHub Actions; OpenDesign được checkout làm nguồn tham khảo design system/template, không được nhầm thành một GitHub Action hay runtime video riêng.
+- [Danh mục đề cuối kì I lớp 10](https://vietjack.com/de-kiem-tra-lop-10/de-thi-cuoi-ki-1-lop-10.jsp) đang liệt kê các trang mang nhãn 2026–2027 cho Toán, Ngữ văn, Tiếng Anh và Vật lí. Đây là trang tổng hợp; tiêu đề “đề ôn thi” và nhãn “có lời giải” không chứng minh đó là đề của trường/địa phương cụ thể.
+- Đã xem trang mẫu [Toán – Đề 1](https://vietjack.com/de-kiem-tra-lop-10/de-thi-cuoi-ki-1-toan-10-nam-2026-2027-co-loi-giai-de-1.jsp), [Ngữ văn – Đề 1](https://vietjack.com/de-kiem-tra-lop-10/de-thi-cuoi-ki-1-ngu-van-10-nam-2026-2027-co-loi-giai-de-1.jsp), [Tiếng Anh – Đề 1](https://vietjack.com/de-kiem-tra-lop-10/de-thi-cuoi-ki-1-tieng-anh-10-nam-2026-2027-co-loi-giai-de-1.jsp), [Vật lí – Đề 1](https://vietjack.com/de-kiem-tra-lop-10/de-thi-cuoi-ki-1-vat-li-10-nam-2026-2027-co-loi-giai-de-1.jsp). Các trang hiển thị thông tin trường/năm còn để trống ở phần đề mẫu. Vì vậy chỉ dùng để tham khảo dạng bài, không gán nhãn “đề chính thức”.
+- **Sai khác quan trọng với ma trận Ngữ văn đính kèm:** trang mẫu VietJack hiển thị phần đọc hiểu trích truyện sử thi và phần viết phân tích thơ; ma trận được giao yêu cầu đọc hiểu thơ trữ tình hiện đại (60%) và viết bài thuyết phục từ bỏ một thói quen/quan niệm (40%). Không thể lấy nguyên mẫu đó làm cấu trúc chuẩn cho video này.
+- Các trang mẫu Toán, Tiếng Anh và Vật lí có một số dạng/chủ điểm gần với ma trận tương ứng, nhưng một ví dụ trên website không xác nhận đủ cấu trúc, tỉ lệ điểm hay toàn bộ câu hỏi cho ma trận riêng của người dùng.
 
-Không sao chép hàng loạt nội dung đề, lời giải, hình ảnh hay nhạc của bên thứ ba khi chưa xác định quyền sử dụng. Có thể biên soạn câu hỏi gốc theo ma trận và ghi rõ đây là câu hỏi luyện tập. Cần phân biệt đề luyện được công bố với đề chính thức của trường.
+### Loigiaihay
 
-## Việc cần hoàn tất trước khi coi đây là tài liệu ôn tập đã kiểm chứng
+- Đã xem trang [Đề số 7 – kiểm tra học kì I Vật lí 10](https://loigiaihay.com/de-so-7-de-kiem-tra-hoc-ki-1-vat-li-10-c61a48114.html) và kết quả/trang mục [đề Vật lí 10](https://loigiaihay.com/v2/de-thi-lop-10-s-de-thi-de-kiem-tra-vat-li-10-c286.html). Ví dụ này trình bày nội dung theo phạm vi/đề cương Vật lí cũ (có cả các phần như chuyển động tròn, cân bằng vật rắn/mômen), không tương ứng đầy đủ với PDF 2026–2027 được giao. Không dùng nó để suy ra ma trận hiện tại.
+- Công cụ đọc trang không trả về trang mục Loigiaihay ở lần truy cập trực tiếp; do đó đây **không phải** kiểm kê toàn bộ kho, không xác nhận “tất cả đề” hay sự vắng mặt của đề mới. Cần giáo viên xác nhận URL đề cụ thể phù hợp ma trận trước khi dùng thêm nguồn.
 
-1. Xác nhận với giáo viên các điểm chưa nhất quán hoặc khó đọc trong ma trận, đặc biệt bảng phân bổ của tài liệu tiếng Anh và các công thức/bảng trong tài liệu Toán, Vật lí.
-2. Đối chiếu các câu hỏi, lời giải và lời dẫn trong `src/data/` với từng yêu cầu của ma trận; nhờ người có chuyên môn rà soát độc lập cả bốn môn. Các câu hỏi hiện có là bài tập do dự án biên soạn, không trích nguyên văn từ hai website.
-3. Kiểm tra phát âm tiếng Việt/Anh, nội dung lời thuyết minh, âm lượng nhạc, đồng bộ cảnh và tính dễ đọc; hiện phần tiếng Anh cần có nguồn nghe phù hợp và không thể chỉ dựa vào chữ trên màn hình.
-4. Pipeline TypeScript/Remotion và workflow đã được thêm trong repository. Cần chờ các lần chạy Actions hoàn tất thành công, kiểm tra ffprobe/dung lượng/âm thanh, rồi mới coi MP4 là bản phát hành sẵn sàng.
-5. Workflow dự kiến đưa các tệp MP4 vào một GitHub Release chuẩn duy nhất và sắp xếp danh sách theo dung lượng giảm dần. Cần kiểm tra kết quả phát hành; không hợp nhất PR khác chỉ dựa trên kích thước MP4.
+### OpenDesign và cách dựng
 
-Không có cơ sở bảo đảm mọi học sinh đạt 10 điểm, hay chứng minh sản phẩm là dài nhất/tốt nhất thế giới. Workflow có trong repository; tại lần khảo sát nguồn này chưa xác minh được MP4 hoàn chỉnh hoặc GitHub Release đã phát hành.
+- Đã xem README và `design-templates/hyperframes/` của [OpenDesign](https://github.com/nexu-io/open-design): đây là workspace thiết kế với mẫu/skill HyperFrames HTML + GSAP; tài liệu mô tả khả năng xuất MP4 qua HyperFrames.
+- Pipeline hiện có trong repo dùng React/TypeScript + Remotion, và workflow có bước checkout `design-systems`/`design-templates` của OpenDesign. Đây **không phải** một API render OpenDesign, cũng không có cơ sở gọi video là “do OpenDesign render”. Muốn dùng HyperFrames trực tiếp cần workflow riêng và kiểm tra render trong CI; không thay thế render pipeline hiện tại nếu chưa có kiểm thử.
+
+Không chép hàng loạt đề, lời giải, bài thơ, audio hay hình ảnh của bên thứ ba vào video. Video hiện dùng câu hỏi/bài tập tự biên soạn theo các ma trận. Có thể dẫn link để người học tự mở nguồn; việc tái bản nguyên văn cần kiểm tra quyền sử dụng và ghi nhận nguồn/phiên bản cụ thể.
+
+## Việc cần hoàn tất trước khi gọi video là đã phát hành
+
+1. Giáo viên xác nhận ma trận Tiếng Anh (có các ô tổng/tỉ lệ cần đối chiếu) và kiểm tra độc lập đáp án, lời giải, cách dùng công thức trong cả bốn môn.
+2. Chạy workflow GitHub Actions ở `.github/workflows/render-video.yml`; workflow là thủ công, chia render theo môn rồi ghép bản MEGA và đăng các MP4 vào cùng một Release.
+3. Kiểm tra thực tế: thời lượng từng MP4 và bản MEGA bằng `ffprobe`, tiếng Việt/font, chất lượng giọng đọc, âm lượng nhạc, phụ đề/đồng bộ, nội dung từng cảnh, dung lượng từng asset (giới hạn Release) và ghi chú sắp xếp theo kích thước. Hiện pipeline được định nghĩa nhưng chưa có render/kiểm định từ lượt này.
+4. Khi có URL đề cụ thể phù hợp ma trận và có quyền trích dẫn, bổ sung bảng truy vết URL/ngày truy cập/phần được dùng; không tuyên bố phủ hết kho nếu chưa kiểm kê.
+
+Không có cơ sở bảo đảm mọi học sinh đạt 10 điểm, hay chứng minh video là dài nhất/tốt nhất thế giới. Workflow, nội dung tự biên soạn và kiểm tra cấu trúc đã có trong repository; tệp MP4 và GitHub Release chỉ tồn tại sau khi workflow hoàn tất thành công.
