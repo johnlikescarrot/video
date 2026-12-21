@@ -1,0 +1,55 @@
+SEED OK [vietjack/toan] 100+ Đề thi Cuối kì 1 Toán 10 năm 2026-2027 cả nước (có đáp án) (295028 bytes)
+SEED OK [vietjack/toan] 25+ Đề thi Cuối kì 1 Toán 10 Kết nối tri thức năm 2026-2027 (có đáp án) (290381 bytes)
+SEED OK [vietjack/nguvan] 30+ Đề thi Cuối kì 1 Văn 10 năm 2026-2027 cả nước (có đáp án) (207589 bytes)
+SEED FAIL https://vietjack.com/de-kiem-tra-lop-10/de-thi-vat-li-lop-10-hoc-ki-1.jsp
+SEED FAIL https://vietjack.com/de-kiem-tra-lop-10/de-thi-tieng-anh-lop-10-hoc-ki-1.jsp
+SEED OK [loigiaihay/other] Tổng hợp đề thi học kì 1 lớp 10 có đáp án và lời giải chi tiết tất cả các môn (350513 bytes)
+SEED OK [loigiaihay/toan] Đề thi học kì 1 Toán 10 bộ sách kết nối tri thức có đáp án và lời giải chi tiết (350648 bytes)
+SEED OK [loigiaihay/nguvan] Đề thi học kì 1 Ngữ Văn 10 - Kết nối tri thức có đáp án và lời giải chi tiết (356770 bytes)
+SEED OK [loigiaihay/tienganh] Đề kiểm tra học kì 1 Tiếng Anh 10 global success có đáp án và lời giải chi tiết (345750 bytes)
+Tìm thấy 42 trang đề năm học 2026-2027.
+OK [1] [vietjack/toan] 56 câu — 100+ Đề thi Cuối kì 1 Toán 10 năm 2026-2027 cả nước (có đáp án)
+OK [2] [vietjack/toan] 21 câu — Bộ 5 đề ôn thi Cuối kì 1 Toán 10 năm 2026-2027 (có lời giải)
+OK [3] [vietjack/toan] 21 câu — Đề thi Cuối kì 1 Toán 10 năm 2026-2027 có lời giải (Đề 3)
+OK [4] [vietjack/toan] 136 câu — 25+ Đề thi Cuối kì 1 Toán 10 Kết nối tri thức năm 2026-2027 (có đáp án)
+OK [5] [vietjack/toan] 5 câu — Đề thi Học kì 1 Toán 10 năm 2026-2027 trường THPT Chuyên Lê Quý Đôn (Đà Nẵng)
+OK [6] [vietjack/toan] 5 câu — Đề thi Học kì 1 Toán 10 năm 2026-2027 trường THPT Việt Đức (Hà Nội)
+OK [7] [vietjack/toan] 21 câu — Đề thi Cuối kì 1 Toán 10 năm 2026-2027 có lời giải (Đề 1)
+OK [8] [vietjack/toan] 20 câu — Đề thi Cuối kì 1 Toán 10 năm 2026-2027 có lời giải (Đề 2)
+0 câu [9] https://vietjack.com/de-kiem-tra-lop-10/de-thi-cuoi-ki-1-toan-10-thpt-chuyen-khtn-hn-2026-2027.jsp — Đề thi Học kì 1 Toán 10 năm 2026-2027 trường THPT Chuyên KHT
+OK [10] [vietjack/toan] 5 câu — Đề thi Học kì 1 Toán 10 năm 2026-2027 trường THPT Trần Phú - Hoàn Kiếm (Hà Nội)
+OK [11] [vietjack/toan] 5 câu — Đề minh họa Học kì 1 Toán 10 năm 2026-2027 trường THPT Lê Hồng Phong (Lào Cai)
+OK [12] [vietjack/toan] 5 câu — Đề ôn tập Học kì 1 Toán 10 năm 2026-2027 trường THPT Gia Định (Tp.HCM)
+OK [13] [vietjack/toan] 5 câu — Đề ôn tập Học kì 1 Toán 10 năm 2026-2027 trường THPT Phạm Phú Thứ (Đà Nẵng)
+OK [14] [vietjack/toan] 5 câu — Đề ôn tập Học kì 1 Toán 10 năm 2026-2027 trường THPT Ngô Quyền (Tp.HCM)
+OK [15] [vietjack/toan] 5 câu — Đề ôn tập Học kì 1 Toán 10 năm 2026-2027 trường THPT Nguyễn Du (Tp.HCM)
+OK [16] [vietjack/toan] 5 câu — Đề ôn tập Học kì 1 Toán 10 năm 2026-2027 trường THPT Thủ Đức (Tp.HCM)
+OK [17] [vietjack/toan] 5 câu — Đề ôn tập Học kì 1 Toán 10 năm 2026-2027 trường THCS và THPT Đức Trí (Tp.HCM)
+OK [18] [vietjack/toan] 5 câu — Đề tham khảo Học kì 1 Toán 10 năm 2026-2027 trường THPT Bắc Thanh Long (Hà Nội)
+OK [19] [vietjack/toan] 165 câu — Bộ 10 Đề thi Toán 10 Học kì 1 năm 2026-2027 tải nhiều nhất
+OK [20] [vietjack/toan] 164 câu — Đề thi Học kì 1 Toán lớp 10 năm 2026-2027 có ma trận (8 đề)
+OK [21] [vietjack/toan] 144 câu — Bộ 15 Đề thi Toán 10 Giữa học kì 1 năm 2026-2027 tải nhiều nhất
+OK [22] [vietjack/toan] 195 câu — [Năm 2026-2027] Đề thi Học kì 1 Toán lớp 10 có đáp án (6 đề)
+OK [23] [vietjack/toan] 206 câu — Bộ Đề thi Toán 10 Học kì 1 năm 2026-2027 (60 đề)
+OK [24] [vietjack/toan] 101 câu — Đề thi Toán 10 Giữa học kì 1 năm 2026-2027 có ma trận (18 đề)
+OK [25] [vietjack/toan] 87 câu — Bộ Đề thi Toán 10 Giữa kì 1 năm 2026-2027 (15 đề)
+OK [26] [vietjack/toan] 205 câu — Đề thi Giữa kì 2 Toán lớp 10 năm 2026-2027 có đáp án (40 đề)
+OK [27] [vietjack/toan] 60 câu — 100+ Đề thi Giữa kì 1 Toán 10 năm 2026-2027 cả nước (có đáp án)
+OK [28] [vietjack/toan] 174 câu — 64+ Đề thi Giữa kì 1 Toán 10 Kết nối tri thức năm 2026-2027 (có đáp án)
+OK [29] [vietjack/toan] 133 câu — 20+ Đề thi Giữa kì 2 Toán 10 Kết nối tri thức năm 2026-2027 (có đáp án)
+0 câu [30] https://vietjack.com/de-kiem-tra-lop-10/de-thi-cuoi-ki-1-ngu-van-10-nam-2026-2027-co-loi-giai-de-1.jsp — Đề thi Cuối kì 1 Văn 10 năm 2026-2027 có lời giải (Đề 1)
+0 câu [31] https://vietjack.com/de-kiem-tra-lop-10/de-thi-ngu-van-lop-10-hoc-ki-1.jsp — 30+ Đề thi Cuối kì 1 Văn 10 năm 2026-2027 cả nước (có đáp án
+0 câu [32] https://vietjack.com/de-kiem-tra-lop-7/de-thi-cuoi-ki-1-ngu-van-7-nam-2026-2027-co-loi-giai-de-1.jsp — Đề thi Cuối kì 1 Văn 7 năm 2026-2027 có lời giải (Đề 1)
+OK [33] [vietjack/nguvan] 5 câu — Đề thi Cuối kì 1 Văn 10 năm 2026-2027 có lời giải (Đề 2)
+OK [34] [vietjack/nguvan] 5 câu — Đề thi Cuối kì 1 Văn 7 năm 2026-2027 có lời giải (Đề 2)
+0 câu [35] https://vietjack.com/de-kiem-tra-lop-10/de-thi-hoc-ki-1-ngu-van-lop-10-ket-noi.jsp — 25+ Đề thi Cuối kì 1 Ngữ Văn 10 Kết nối tri thức năm 2026-20
+OK [36] [vietjack/nguvan] 52 câu — 30+ Đề thi Giữa kì 1 Văn 10 năm 2026-2027 (cấu trúc mới, có đáp án)
+OK [37] [vietjack/nguvan] 66 câu — Bộ 20 Đề thi Văn 10 Giữa học kì 1 năm 2026-2027 tải nhiều nhất
+OK [38] [vietjack/nguvan] 56 câu — Đề thi Văn 10 Giữa học kì 1 năm 2026-2027 có ma trận (15 đề)
+OK [39] [vietjack/nguvan] 70 câu — Đề thi Giữa học kì 1 Ngữ Văn lớp 10 Hà Nội năm 2026-2027 (10 đề)
+OK [40] [vietjack/nguvan] 52 câu — Đề thi Giữa học kì 1 Ngữ Văn lớp 10 Đà Nẵng năm 2026-2027 (10 đề)
+OK [41] [vietjack/nguvan] 78 câu — Đề thi Giữa học kì 1 Ngữ Văn lớp 10 Hồ Chí Minh năm 2026-2027 (10 đề)
+0 câu [42] https://vietjack.com/de-thi/de-thi-giua-ki-2-ngu-van-lop-10-co-dap-an-dtvj2022.jsp — 60+ Đề thi Văn 10 Giữa kì 2 năm 2026-2027 (cấu trúc mới, có 
+==== TỔNG KẾT ====
+Trang có câu hỏi: 36 | Tổng câu: 2348
+Theo môn: {"toan":1964,"nguvan":384}
