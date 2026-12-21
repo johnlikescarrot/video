@@ -1,0 +1,33 @@
+name: probe
+on:
+  push:
+    branches: [arena/0d75edbb-video]
+    paths: ['.github/workflows/probe.yml']
+  workflow_dispatch:
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    steps:
+      - name: env info
+        run: |
+          echo "cpu=$(nproc) mem=$(free -g | awk '/Mem:/{print $2}') disk=$(df -BG / | awk 'NR==2{print $4}')"
+          node -v; npm -v; python3 --version; ffmpeg -version | head -1 || echo "NO FFMPEG"
+          pip --version || true
+      - name: probe sites
+        run: |
+          for u in \
+            "https://vietjack.com/de-kiem-tra-lop-10/de-thi-toan-lop-10-hoc-ki-1.jsp" \
+            "https://vietjack.com/de-kiem-tra-lop-10/de-thi-hoc-ki-1-toan-lop-10-ket-noi.jsp" \
+            "https://vietjack.com/de-kiem-tra-lop-10/de-thi-ngu-van-lop-10-hoc-ki-1.jsp" \
+            "https://vietjack.com/de-kiem-tra-lop-10/de-thi-vat-li-lop-10-hoc-ki-1.jsp" \
+            "https://vietjack.com/de-kiem-tra-lop-10/de-thi-tieng-anh-lop-10-hoc-ki-1.jsp" \
+            "https://loigiaihay.com/tong-hop-de-thi-hoc-ki-1-lop-10-e30189.html" ; do
+            code=$(curl -sL --max-time 40 -A "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Safari/537.36" -o /tmp/page.html -w "%{http_code}" "$u" || echo ERR)
+            echo "STATUS=$code SIZE=$(stat -c%s /tmp/page.html 2>/dev/null) URL=$u"
+            head -c 300 /tmp/page.html | tr '\n' ' '; echo; echo "-----"
+          done
+      - name: probe pypi & npm & tts
+        run: |
+          pip install --quiet edge-tts 2>&1 | tail -2
+          edge-tts --voice vi-VN-HoaiMyNeural --text "Xin chào các em học sinh lớp 10, chào mừng đến với video ôn thi học kì một." --write-media /tmp/t.mp3 2>&1 | tail -3
+          ls -la /tmp/t.mp3 && ffprobe -v error -show_entries format=duration -of default=nw=1:nk=1 /tmp/t.mp3
