@@ -77,7 +77,7 @@ jobs:
       - name: Cài dependencies + thư viện cho Chromium (best-effort)
         continue-on-error: true
         run: |
-          sudo apt-get update -y && sudo apt-get install -y --no-install-recommends libnss3 libatk1.0-0 libatk-bridge2.0-0 libcups2 libdrm2 libxkbcommon0 libxcomposite1 libxdamage1 libxfixes3 libxrandr2 libgbm1 libasound2 fonts-noto-core || true
+          sudo apt-get update -y && sudo apt-get install -y --no-install-recommends libnss3 libatk1.0-0 libatk-bridge2.0-0 libcups2 libdrm2 libxkbcommon0 libxcomposite1 libxdamage1 libxfixes3 libxrandr2 libgbm1 libasound2 fonts-noto-core ffmpeg || true
           npm ci --no-audit --no-fund
       - name: Dựng phần mềm render
         run: npm run build
@@ -85,6 +85,7 @@ jobs:
         run: node dist/render/render.js --preview 75 --out dist/preview-75s.mp4
       - name: Kiểm tra MP4 preview
         run: |
+          command -v ffprobe >/dev/null 2>&1 || sudo apt-get install -y ffmpeg
           ffprobe -v error -show_entries format=duration,size -of default=noprint_wrappers=1 dist/preview-75s.mp4
           DUR=$(ffprobe -v error -show_entries format=duration -of csv=p=0 dist/preview-75s.mp4)
           echo "Preview duration=$DUR giây" >> "$GITHUB_STEP_SUMMARY"
@@ -116,7 +117,7 @@ jobs:
           node dist/cli.js plan >> "$GITHUB_STEP_SUMMARY"
 
   render-chunk:
-    name: Render đoạn ${{ matrix.start }}s–${{ matrix.end }}s
+    name: Render đoạn song song
     needs: [prepare-chunks]
     if: github.event_name == 'push' || (github.event_name == 'workflow_dispatch' && inputs.mode == 'full')
     runs-on: ubuntu-latest
@@ -133,7 +134,7 @@ jobs:
       - name: Cài dependencies + thư viện cho Chromium (best-effort)
         continue-on-error: true
         run: |
-          sudo apt-get update -y && sudo apt-get install -y --no-install-recommends libnss3 libatk1.0-0 libatk-bridge2.0-0 libcups2 libdrm2 libxkbcommon0 libxcomposite1 libxdamage1 libxfixes3 libxrandr2 libgbm1 libasound2 fonts-noto-core || true
+          sudo apt-get update -y && sudo apt-get install -y --no-install-recommends libnss3 libatk1.0-0 libatk-bridge2.0-0 libcups2 libdrm2 libxkbcommon0 libxcomposite1 libxdamage1 libxfixes3 libxrandr2 libgbm1 libasound2 fonts-noto-core ffmpeg || true
           npm ci --no-audit --no-fund
       - run: npm run build
       - name: Chụp frame + mã hoá đoạn ${{ matrix.start }}s–${{ matrix.end }}s
@@ -173,6 +174,7 @@ jobs:
           node dist/cli.js bank dist/question-bank.json
       - name: Kiểm tra sản phẩm cuối (thời lượng phải > 90 phút)
         run: |
+          command -v ffprobe >/dev/null 2>&1 || sudo apt-get install -y ffmpeg
           ffprobe -v error -show_entries format=duration,size -of default=noprint_wrappers=1 dist/lop10-hk1-2026-2027-full.mp4
           DUR=$(ffprobe -v error -show_entries format=duration -of csv=p=0 dist/lop10-hk1-2026-2027-full.mp4)
           python3 -c "import sys; d=float('$DUR'); assert d>5400, f'Thời lượng {d}s không vượt 90 phút'; print(f'OK: {d:.1f}s = {d/60:.2f} phút')"
