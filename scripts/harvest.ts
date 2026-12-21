@@ -264,8 +264,10 @@ const SEEDS: {url: string; site: Site; subject: Subject}[] = [
   {url: 'https://vietjack.com/de-kiem-tra-lop-10/de-thi-toan-lop-10-hoc-ki-1.jsp', site: 'vietjack', subject: 'toan'},
   {url: 'https://vietjack.com/de-kiem-tra-lop-10/de-thi-hoc-ki-1-toan-lop-10-ket-noi.jsp', site: 'vietjack', subject: 'toan'},
   {url: 'https://vietjack.com/de-kiem-tra-lop-10/de-thi-ngu-van-lop-10-hoc-ki-1.jsp', site: 'vietjack', subject: 'nguvan'},
-  {url: 'https://vietjack.com/de-kiem-tra-lop-10/de-thi-vat-li-lop-10-hoc-ki-1.jsp', site: 'vietjack', subject: 'vatli'},
-  {url: 'https://vietjack.com/de-kiem-tra-lop-10/de-thi-tieng-anh-lop-10-hoc-ki-1.jsp', site: 'vietjack', subject: 'tienganh'},
+  {url: 'https://vietjack.com/de-kiem-tra-lop-10/de-kiem-tra-vat-li-10-hoc-ki-1.jsp', site: 'vietjack', subject: 'vatli'},
+  {url: 'https://vietjack.com/de-kiem-tra-lop-10/de-kiem-tra-tieng-anh-10-hoc-ki-1.jsp', site: 'vietjack', subject: 'tienganh'},
+  {url: 'https://vietjack.com/de-kiem-tra-lop-10/de-kiem-tra-toan-10.jsp', site: 'vietjack', subject: 'toan'},
+  {url: 'https://vietjack.com/de-kiem-tra-lop-10/de-kiem-tra-ngu-van-10.jsp', site: 'vietjack', subject: 'nguvan'},
   // Loigiaihay — danh mục đề HK1 lớp 10
   {url: 'https://loigiaihay.com/tong-hop-de-thi-hoc-ki-1-lop-10-e30189.html', site: 'loigiaihay', subject: 'other'},
   {url: 'https://loigiaihay.com/de-thi-hoc-ki-1-toan-10-ket-noi-tri-thuc-co-dap-an-va-loi-giai-chi-tiet-a124495.html', site: 'loigiaihay', subject: 'toan'},
@@ -274,7 +276,7 @@ const SEEDS: {url: string; site: Site; subject: Subject}[] = [
 ];
 
 const KEY_SUBJECT = /(toan|vat-li|vat-ly|ngu-van|van-10|tieng-anh|anh-10)/i;
-const KEY_EXAM = /(cuoi-ki-1|cuoi-hoc-ki-1|hoc-ki-1|hk1|ck1|giua-ki|cuoi-ky-1)/i;
+const KEY_EXAM = /(cuoi-ki-1|cuoi-hoc-ki-1|hoc-ki-1|hk1|ck1|cuoi-ky-1|de-so-\d+)/i;
 
 async function main() {
   const samples = process.argv.includes('--samples');
@@ -302,8 +304,11 @@ async function main() {
       const subj = classifySubject(l.url + ' ' + l.text, l.text);
       const isExam = /(\.jsp|\.html)$/.test(l.url) && KEY_EXAM.test(l.url + ' ' + l.text);
       const relevant = subj !== 'other' || seed.subject !== 'other';
-      const yearOk = /2026-2027|2026-2027|2026_2027/.test(l.url + ' ' + l.text);
-      if (isExam && relevant && KEY_SUBJECT.test(l.url + ' ' + l.text) && yearOk && !seen.has(l.url)) {
+      const yearOk = seed.site === 'loigiaihay' ? true : /2026\s*[-–—_]\s*2027/.test(l.url + ' ' + l.text);
+      // loại trang khối khác (lớp 7, 11, 12...) và giữa kì
+      const gradeOk = !/(lop-(6|7|8|9|11|12)|khoi-(6|7|8|9|11|12)|-7-|lop-7|lop-11|lop-12|-11-|-12-)/.test(l.url);
+      const notMid = !/giua-ki|giua-hoc-ki|giua-ky/.test(l.url);
+      if (isExam && relevant && KEY_SUBJECT.test(l.url + ' ' + l.text) && yearOk && gradeOk && notMid && !seen.has(l.url)) {
         seen.add(l.url);
         pageQueue.push({url: l.url, site: seed.site, subject: subj === 'other' ? seed.subject : subj, from: seed.url});
       }
@@ -312,12 +317,14 @@ async function main() {
 
   console.log(`Tìm thấy ${pageQueue.length} trang đề năm học 2026-2027.`);
   // Giới hạn an toàn
-  const MAX_PAGES = 160;
+  const MAX_PAGES = 320;
   const queue = pageQueue.slice(0, MAX_PAGES);
   const sources: SourcePage[] = [];
   let done = 0;
+  const savedLgh = new Set<string>();
 
-  const workers = Array.from({length: 4}, async () => {
+
+  const workers = Array.from({length: 6}, async () => {
     while (queue.length) {
       const job = queue.shift()!;
       const html = await get(job.url);
@@ -331,14 +338,18 @@ async function main() {
       if (job.site === 'vietjack') qs = parseVietJackQuestions(html, job.url, title, job.subject);
       else qs = parseLoigiaiQuestions(html, job.url, title, job.subject);
       const year2026 = /2026\s*[-–—]\s*2027/.test(title + ' ' + html.slice(0, 20000));
+      if (job.site === 'loigiaihay' && qs.length === 0) {
+        console.log(`0 câu [${done}] ${job.url}`);
+      }
       if (qs.length > 0) {
         sources.push({site: job.site, subject: job.subject, url: job.url, title, year2026, questions: qs});
         console.log(`OK [${done}] [${job.site}/${job.subject}] ${qs.length} câu — ${title.slice(0, 80)}`);
       } else {
         console.log(`0 câu [${done}] ${job.url} — ${title.slice(0, 60)}`);
       }
-      if (samples && sources.length <= 3) {
-        writeFileSync(`research/crawl/samples/page-${job.site}-${sources.length}.html`, html);
+      if (samples && (sources.length <= 3 || (job.site === 'loigiaihay' && !savedLgh.has(job.url)) && savedLgh.size < 2)) {
+        if (job.site === 'loigiaihay') savedLgh.add(job.url);
+        writeFileSync(`research/crawl/samples/page-${job.site}-${sources.length}-${job.subject}.html`, html);
       }
     }
   });
