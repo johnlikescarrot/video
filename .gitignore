@@ -1,14 +1,4 @@
 node_modules/
-.venv/
 dist/
-out/
-tmp/
-*.mp4
-*.mkv
-*.wav
-*.mp3
-*.m4a
 *.log
 .DS_Store
-__pycache__/
-*.pyc

@@ -1,0 +1,31 @@
+{
+  "name": "lop10-hk1-2026-2027-video",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Video ôn thi cuối HK1 lớp 10 năm 2026-2027 (Ngữ văn, Toán KNTT, Tiếng Anh, Vật Lý) — TypeScript + OpenDesign/HyperFrames pattern + GitHub Actions render MP4.",
+  "type": "module",
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "validate": "node dist/validate.js",
+    "plan": "node dist/cli.js plan",
+    "chunks": "node dist/cli.js chunks",
+    "html": "node dist/cli.js html dist/preview.html",
+    "srt": "node dist/cli.js srt dist/phu-de.srt",
+    "preview:html": "npm run build && npm run html && npm run srt",
+    "serve": "node scripts/preview-server.mjs",
+    "render:preview": "npm run build && node dist/render/render.js --preview 75 --out dist/preview-75s.mp4",
+    "render:chunk": "npm run build && node dist/render/render.js",
+    "render:full": "npm run build && node dist/render/render.js --full --out dist/lop10-hk1-2026-2027-full.mp4",
+    "assemble": "npm run build && node dist/render/assemble.js",
+    "typecheck": "tsc -p tsconfig.json --noEmit"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "puppeteer": "^23.11.1",
+    "typescript": "^5.7.2"
+  },
+  "dependencies": {
+    "ffmpeg-static": "^5.2.0"
+  }
+}

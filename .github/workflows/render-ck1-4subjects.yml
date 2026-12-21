@@ -1,10 +1,10 @@
-name: Build & Release Grade 10 CK1 Videos
+name: Build & Release Grade 10 CK1 Videos (4 Subjects >94m each)
 
 on:
   workflow_dispatch:
     inputs:
       preview_sec:
-        description: '0 = Full >92 min MP4, or set seconds (e.g. 45) for fast smoke test'
+        description: '0 = Full >94 min MP4 per subject, or set seconds (e.g. 45) for fast smoke test'
         required: false
         default: '0'
       enable_tts:
@@ -12,8 +12,12 @@ on:
         type: boolean
         required: false
         default: true
+      release_tag:
+        description: 'Single GitHub Release tag receiving all rendered MP4s'
+        required: false
+        default: 'v1.0.0-mega-lop10-hki-2026-2027'
       publish_release:
-        description: 'Upload all MP4s & metadata to single release ck1-2026-2027-videos'
+        description: 'Upload all MP4s & metadata to the single GitHub Release'
         type: boolean
         required: false
         default: true
@@ -21,21 +25,23 @@ on:
     branches:
       - main
     paths:
-      - 'src/**'
-      - 'scripts/**'
-      - 'package.json'
-      - '.github/workflows/build-videos.yml'
+      - 'ck1-4subjects/**'
+      - '.github/workflows/render-ck1-4subjects.yml'
 
 permissions:
   contents: write
 
 concurrency:
-  group: grade10-videos-${{ github.ref }}
+  group: grade10-ck1-4subjects-${{ github.ref }}
   cancel-in-progress: false
+
+defaults:
+  run:
+    working-directory: ck1-4subjects
 
 jobs:
   validate:
-    name: Typecheck, Content Audit & HyperFrames
+    name: Typecheck, Content Audit & HyperFrames (4 Subjects)
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
@@ -44,6 +50,7 @@ jobs:
         with:
           node-version: '22'
           cache: 'npm'
+          cache-dependency-path: ck1-4subjects/package-lock.json
 
       - name: Install dependencies
         run: npm ci --no-audit --no-fund
@@ -51,7 +58,7 @@ jobs:
       - name: TypeScript typecheck
         run: npm run typecheck
 
-      - name: Audit all 4 courses (Zod + >92 min)
+      - name: Audit all 4 courses (Zod + >92 min floor)
         run: npm run audit:content
 
       - name: Compile TypeScript
@@ -66,10 +73,10 @@ jobs:
       - name: Upload HyperFrames + QA frames
         uses: actions/upload-artifact@v4
         with:
-          name: hyperframes-and-qa-frames
+          name: ck1-4subjects-hyperframes-and-qa
           path: |
-            out/hyperframes/**
-            out/preview-frames/**
+            ck1-4subjects/out/hyperframes/**
+            ck1-4subjects/out/preview-frames/**
           retention-days: 14
 
   render-videos:
@@ -92,12 +99,13 @@ jobs:
         with:
           node-version: '22'
           cache: 'npm'
+          cache-dependency-path: ck1-4subjects/package-lock.json
 
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
 
-      - name: Install FFmpeg & build deps
+      - name: Install FFmpeg
         run: |
           sudo apt-get update -qq
           sudo apt-get install -y --no-install-recommends ffmpeg
@@ -147,15 +155,15 @@ jobs:
       - name: Upload rendered video artifact
         uses: actions/upload-artifact@v4
         with:
-          name: video-${{ matrix.subject }}
+          name: ck1-4subjects-video-${{ matrix.subject }}
           path: |
-            out/videos/*.mp4
-            out/videos/*.srt
-            out/videos/*.probe.json
+            ck1-4subjects/out/videos/*.mp4
+            ck1-4subjects/out/videos/*.srt
+            ck1-4subjects/out/videos/*.probe.json
           retention-days: 14
 
   publish-release:
-    name: Publish Single GitHub Release (sorted largest MP4 first)
+    name: Upload All 4 Videos to Single GitHub Release (sorted largest MP4 first)
     needs: [validate, render-videos]
     if: github.event_name == 'push' || github.event.inputs.publish_release == 'true'
     runs-on: ubuntu-latest
@@ -166,6 +174,7 @@ jobs:
         with:
           node-version: '22'
           cache: 'npm'
+          cache-dependency-path: ck1-4subjects/package-lock.json
 
       - name: Install Node dependencies
         run: npm ci --no-audit --no-fund
@@ -173,36 +182,34 @@ jobs:
       - name: Download all 4 rendered video artifacts
         uses: actions/download-artifact@v4
         with:
-          pattern: video-*
-          path: out/release-assets
+          pattern: ck1-4subjects-video-*
+          path: ck1-4subjects/out/release-assets
           merge-multiple: true
 
       - name: Download HyperFrames packages
         uses: actions/download-artifact@v4
         with:
-          name: hyperframes-and-qa-frames
-          path: out/hf-bundle
+          name: ck1-4subjects-hyperframes-and-qa
+          path: ck1-4subjects/out/hf-bundle
 
       - name: Zip HyperFrames web bundle
         run: |
           mkdir -p out/release-assets
-          cd out/hf-bundle && zip -r ../release-assets/opendesign-hyperframes-all-subjects.zip hyperframes/
+          cd out/hf-bundle && zip -r ../release-assets/opendesign-hyperframes-4subjects.zip hyperframes/
           ls -lh ../release-assets/
 
       - name: Generate manifest sorted by LARGEST MP4 size descending
         run: npm run manifest -- out/release-assets
 
-      - name: Create/Update SINGLE GitHub Release (ck1-2026-2027-videos)
+      - name: Upload assets to SINGLE GitHub Release (never overwrites other pipelines)
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          TAG="ck1-2026-2027-videos"
-          TITLE="Bộ 4 Video Masterclass Lớp 10 Cuối HKI (2026–2027) — >94 Phút/Môn"
-          if gh release view "$TAG" >/dev/null 2>&1; then
-            gh release edit "$TAG" --title "$TITLE" --notes-file out/release-assets/RELEASE_NOTES.md
-          else
+          TAG="${{ github.event.inputs.release_tag || 'v1.0.0-mega-lop10-hki-2026-2027' }}"
+          TITLE="Ôn Thi Cuối HKI Lớp 10 (2026–2027) · Tổng hợp Video Masterclass Full HD 1080p"
+          if ! gh release view "$TAG" >/dev/null 2>&1; then
             gh release create "$TAG" --title "$TITLE" --notes-file out/release-assets/RELEASE_NOTES.md --latest
           fi
           gh release upload "$TAG" out/release-assets/* --clobber
-          echo "Uploaded assets:"
+          echo "All assets on $TAG (sorted largest MP4 first):"
           gh release view "$TAG" --json assets --jq '.assets | sort_by(-.size) | .[] | "\(.size) bytes  \(.name)"'
