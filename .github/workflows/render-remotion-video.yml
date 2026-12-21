@@ -303,19 +303,25 @@ jobs:
           set -euo pipefail
           mkdir -p final parts-flat audio-flat
           # Thu phẳng MỌI layout artifact (upload-artifact tính common-root khác nhau tùy số file match:
-          # audio có thể về audio/audio/… + audio/public/music.wav, video có thể giữ đường dẫn đầy đủ)
-          find parts -type f -name '*.mp4' -exec mv -n {} parts-flat/ + || true
-          find audio -type f \( -name 'narration-*.wav' -o -name 'music.wav' \) -exec mv -n {} audio-flat/ + || true
+          # audio có thể về audio/audio/… + audio/public/music.wav, video có thể giữ đường dẫn đầy đủ).
+          # LƯU Ý: với `-exec … +` thì {} phải đứng NGAY TRƯỚC + (không thì find báo
+          # "missing argument to -exec" và không di chuyển gì) → dùng `mv -n -t <thư mục> {} +`.
+          find parts -type f -name '*.mp4' -exec mv -n -t parts-flat {} + || true
+          find audio -type f \( -name 'narration-*.wav' -o -name 'music.wav' \) -exec mv -n -t audio-flat {} + || true
           echo "== parts-flat =="; ls -la parts-flat/ || true
           echo "== audio-flat =="; ls -la audio-flat/ || true
           for subj in toan vatli nguvan tienganh; do
             for c in 0 1; do
               if [ ! -s "parts-flat/$subj-part$c.mp4" ]; then
-                echo "::error::THIẾU đoạn $subj-part$c.mp4 — artifact chứa:"; find parts -type f | head -40; exit 1
+                listing=$(find parts -type f 2>/dev/null | head -40 | sed 's/$/ · /' | tr -d '\n')
+                echo "::error::THIẾU đoạn parts-flat/$subj-part$c.mp4 — parts chứa: ${listing:-TRỐNG}"
+                exit 1
               fi
             done
             if [ ! -s "audio-flat/narration-$subj.wav" ]; then
-              echo "::error::THIẾU narration-$subj.wav — artifact chứa:"; find audio -type f | head -40; exit 1
+              listing=$(find audio -type f 2>/dev/null | head -40 | sed 's/$/ · /' | tr -d '\n')
+              echo "::error::THIẾU audio-flat/narration-$subj.wav — audio chứa: ${listing:-TRỐNG}"
+              exit 1
             fi
             if [ ! -s "audio-flat/music.wav" ]; then echo "::error::THIẾU music.wav"; exit 1; fi
             : > "concat-$subj-parts.txt"
