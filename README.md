@@ -14,6 +14,7 @@ Video **MP4** ôn tập trọn bộ cuối kì I lớp 10 gồm **4 môn**, dự
 - **4 tài liệu ma trận/bản đặc tả trong repo** (Văn: tự luận 100%; Toán KNTT: 34 câu; Lý: 70% TN + 30% TL; Anh: 5 kĩ năng × 20%).
 - **VietJack** (vietjack.com) — phạm vi bài học/đề cương HKI Toán 10 KNTT (mệnh đề, tập hợp, BPT hai ẩn, hệ thức lượng, vectơ, số đặc trưng mẫu) và Vật lí 10 (động học, rơi tự do, chuyển động ném).
 - **Loigiaihay** (loigiaihay.com) — cấu trúc đề mẫu Văn 10 HKI: đọc hiểu thơ + viết bài văn nghị luận thuyết phục người khác từ bỏ thói quen/quan niệm.
+- **Phân tích ma trận từ các PR trước** — xem `docs/phan-tich-ma-tran.md` và `docs/nghien-cuu-ban-dau.md` (đã hợp nhất vào main trước PR này).
 - **OpenDesign (github.com/nexu-io/open-design)** — hệ thống design-system/design-template: workflow tự checkout hai thư mục này làm nguồn thiết kế; bộ token chuyển động trong `src/design/tokens.ts` được viết lại theo triết lý đó.
 
 > ⚠️ 100% câu hỏi trong video là **đề tự soạn** cho mục đích ôn tập, bám từng ô của ma trận — không sao chép nguyên văn đề/bài giải có bản quyền từ bất kỳ nguồn nào. Bài thơ Ngữ văn cũng là sáng tác riêng cho video.
