@@ -1,4 +1,9 @@
 node_modules/
+dist/
+dist-preview/
+*.wav
+.agent-cache/
+.DS_Store
 .venv/
 out/
 out-manifest/
@@ -10,8 +15,10 @@ videos/
 final/
 .opendesign/
 *.mp4
-*.wav
 *.mp3
 concat-*.txt
 release-notes.md
 __pycache__/
+# Pipeline TypeScript o mega-typescript/
+mega-typescript/out/
+mega-typescript/dist/

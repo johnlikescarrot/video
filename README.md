@@ -1,47 +1,82 @@
-# 🎬 Video Ôn Tập Cuối Học Kì I Lớp 10 (2026–2027) — 4 MÔN >90 PHÚT + MEGA 6,5 GIỜ
+# Video ôn thi cuối HK1 lớp 10 — 2026-2027 (TypeScript)
 
-Pipeline **TypeScript/Remotion** dựng video ôn tập cuối kì I lớp 10 gồm **4 môn** — **mỗi video môn đều dài hơn 90 phút**, tổng **230 cảnh ≈ 390 phút nội dung**, bản MEGA gộp 4 môn **≈ 6 giờ 31 phút**. Render 100% bằng GitHub Actions; thiết kế theo design-system của [nexu-io/open-design](https://github.com/nexu-io/open-design).
+Video học tập **MP4 dài hơn 90 phút** (kế hoạch: **97,9 phút** — kiểm chứng bằng
+`npm run validate`) covering **toàn bộ bốn ma trận cuối HK1** trong repo:
+Ngữ Văn, Toán (KNTT), Vật Lý và Tiếng Anh. Video được dựng hoàn toàn bằng **TypeScript**
+trên GitHub Actions: mỗi cảnh (205 cảnh — 180 câu hỏi + 25 bài học khung) được vẽ từng
+frame bằng canvas, ghép bằng FFmpeg, kèm nhạc nền tổng hợp gốc do mã tự sinh.
 
-| Môn | Số cảnh | Thời lượng | Cấu trúc bám theo ma trận |
-|---|---|---|---|
-| Toán 10 (KNTT) | 69 | **91′40″** | 12 TNKQ + 4 Đ-S + 6 TLN + 3 tự luận (27 lệnh hỏi) · Chương 1–5 · 40% Biết – 30% Hiểu – 30% Vận dụng |
-| Vật lí 10 | 66 | **95′15″** | Động học 1.1–1.9 + Động lực học 2.1–2.8 · 70% TN + 30% tự luận |
-| Ngữ văn 10 | 36 | **95′05″** | Đọc hiểu thơ trữ tình hiện đại 6-3-1 (60%) + Viết thuyết phục từ bỏ thói quen (40%) |
-| Tiếng Anh 10 | 59 | **108′10″** | Nghe 20% · Ngôn ngữ 20% · Đọc 20% · Viết 20% · Nói 20% (Unit 1–5 Global Success) |
-| **MEGA (4 môn + intro/outro/bumper)** | **230** | **≈ 6 giờ 31 phút** | Gộp trọn bộ, có chuyển màn hình từng môn |
+> Chỉ có **một** bản phát hành GitHub duy nhất (`v2026-hk1-final`), chứa MP4 mới nhất.
+> Mỗi lần render lại, file trong Release được cập nhật tại chỗ — không tạo release trùng lặp.
 
-Cổng kiểm tra tự động: `npm run manifest` **thoát mã lỗi** nếu bất kỳ môn nào ≤ 90 phút hoặc có ID câu trùng lặp.
+## Xem video
 
-## Căn cứ nội dung & nghiên cứu nguồn
+- Bản đầy đủ: mở tab **Releases** của repo → `v2026-hk1-final` → tải file
+  `on-thi-cuoi-HK1-lop10-2026-2027.mp4` (1280×720, 24fps, H.264 + AAC).
+- Bản xem trước 2,9 phút (đoạn mẫu mỗi môn): artifact `preview-mp4` của workflow
+  *Preview check*, hoặc render cục bộ bằng `npm run render:preview`.
 
-- **Bốn ma trận đề trong kho** được trích văn bản (`research/*.txt`) và đối chiếu từng ô với cảnh video — xem `docs/nghien-cuu-nguon.md`.
-- **Khảo sát vietjack.com & loigiaihay.com**: cấu trúc đề mới Toán/Vật lí/Tiếng Anh 2026–2027, dạng câu tiêu biểu (Galilei Pisa, bơi 50 m, ném ngang 4,9 m, trì hoãn…), từ vựng & ngữ pháp Unit 1–5. Câu hỏi video là **nội dung tự soạn theo ma trận + dạng tiêu biểu đã khảo sát**, không sao chép nguyên văn đề có bản quyền.
-- Bài thơ ngữ liệu Ngữ văn là **sáng tác riêng** của dự án (tránh bản quyền). Nhạc nền **tổng hợp số gốc** `scripts/gen-music.mjs` (pad + bass + arpeggio, C–G–Am–F) — royalty-free.
-- OpenDesign (`nexu-io/open-design`) được checkout sparse (design-systems, design-templates) trong job `prepare` làm nguồn token/thiết kế; render vẫn là Remotion/TypeScript.
+## Cách học với video để đạt điểm tối đa
 
-## Hiệu ứng hoạt hình MỖI GIÂY
+Mỗi câu hỏi đi qua 3 nhịp: (1) hiện đề + **đồng hồ suy nghĩ**, (2) **chốt đáp án**,
+(3) **giải thích từng bước**. Hãy bấm dừng ở nhịp 1, tự chọn/ghi đáp án ra giấy, rồi mới xem tiếp.
+Phần cuối video là 4 flashcard công thức + dàn ý — xem lại mỗi tối trước ngày thi.
 
-Mỗi cảnh biến thiên theo **từng frame** (30 fps): blob gradient trôi, 42 hạt di chuyển, thanh tiến trình, đồng hồ tổng, chữ đánh máy, vòng đếm ngược suy nghĩ, thẻ đáp án bật lò xo + pháo giấy, badge xoay. Bổ sung mới: **dải ánh sáng quét qua màn hình đúng mỗi giây** + **chấm nháy kim đồng hồ mỗi giây** — mọi giây đều có chuyển động thấy được. Thuyết minh: edge-tts giọng Việt `vi-VN-HoaiMyNeural`, tiếng Anh `en-US-AriaNeural` (dự phòng `espeak-ng`).
+Hiệu ứng hoạt hình **mỗi giây** (không có giây chết): thẻ lựa chọn luân phiên phát sáng,
+vòng đếm ngược trên thẻ đang sáng, linh vật nhảy theo chu kỳ 1 giây và nhìn theo chuyển động,
+huy hiệu sao xoay 60°/giây, hạt bay, đốm sáng trôi, thanh tiến trình có vạch từng giây,
+các bước giải thích và bullet kiến thức lần lượt xuất hiện.
 
-## Cách chạy (GitHub Actions)
+## Nội dung theo ma trận
 
-1. **Mọi thay đổi đi qua Pull Request** — job `validate` chạy `tsc`, cổng manifest >90 phút và smoke render 10 giây trước khi cho merge (run cũ luôn bị thay mới khi có push, không bao giờ rơi vào trạng thái “kẹt/đến giới hạn”).
-2. Sau khi merge vào `main` (hoặc **Actions → “Render video ôn tập >90 phút” → Run workflow**): job `prepare` sinh thuyết minh + nhạc → **8 job render song song** (4 môn × 2 đoạn, 720p30 H.264, x264 ultrafast) → job `mux-release` ghép đoạn, mix tiếng + nhạc, nối **bản MEGA**.
-3. **Tất cả MP4 đăng lên MỘT GitHub Release duy nhất** `on-tap-cuoi-hki-lop10-2026-2027`, ghi chú **sắp xếp theo dung lượng MP4 giảm dần**; chạy lại sẽ `--clobber` để luôn đúng một bản phát hành.
+| Môn | Ma trận | Phủ trong video |
+| --- | --- | --- |
+| Ngữ Văn (90', 100% tự luận) | Đọc hiểu thơ trữ tình hiện đại 6đ; Viết thuyết phục từ bỏ thói quen/quan niệm 4đ | Khung đọc thơ, *Tự tình I*, *Chân quê*, dàn ý + mẫu thân bài viết thuyết phục |
+| Toán KNTT (90') | Mệnh đề–Tập hợp; BPT hai ẩn; Hệ thức lượng; Vectơ; Số gần đúng & Thống kê | Trắc nghiệm + Đúng–Sai + Trả lời ngắn theo từng chương, gồm bài toán tối ưu & thực tế |
+| Vật Lý (50', 70/30) | Phần I 18 TN; Phần II 2×4 Đ/S; Phần III 2 tự luận | Động học 1.1–1.9, Động lực học 2.1–2.8 với đồ thị/hình lực vẽ minh họa |
+| Tiếng Anh | Nghe, Từ vựng–Ngữ pháp Units 1–5, Đọc, Viết, Nói | Script nghe hiện lần lượt, điền từ, đọc hiểu, sắp xếp đoạn, mẫu nói |
 
-Chạy cục bộ: `npm install && npm run typecheck && npm run manifest`; xem thử `npm run render:preview`.
+Chi tiết đối chiếu từng tài liệu: **[docs/RESEARCH.md](docs/RESEARCH.md)**.
 
-## Cấu trúc
+## Chạy và render
+
+Yêu cầu: Node ≥ 22. Local không có sẵn FFmpeg cũng chạy được nhờ
+`@ffmpeg-installer/ffmpeg` (binary kèm theo qua npm). Cần font hỗ trợ tiếng Việt
+(DejaVu/Noto Sans).
+
+```bash
+npm install --ignore-scripts   # bỏ qua postinstall tải binary ngoài (đã có qua npm)
+npm run validate               # kiểm định: >90 phút, đáp án trắc nghiệm hợp lệ, không trùng ID
+npm run render:preview         # bản mẫu ~3 phút -> dist-preview/preview.mp4
+npm run render:full            # bản đầy đủ ~98 phút -> dist/*.mp4 + nhạc nền gốc
+npm run music                  # chỉ xuất nhạc nền music-loop.wav (4 phút, lặp khi ghép)
+```
+
+### GitHub Actions
+
+- **`Preview check`** — chạy trên mọi PR và push lên nhánh `arena/**`: type-check,
+  kiểm định kho câu hỏi, render bản mẫu và kiểm tra MP4.
+- **`Render video full`** — chạy khi push code nguồn lên nhánh `arena/**` hoặc bấm
+  *Run workflow* thủ công: render bản đầy đủ (>90 phút, có bước kiểm tra ffprobe),
+  rồi tải MP4 lên **Release duy nhất** `v2026-hk1-final` (cập nhật asset tại chỗ).
+
+Nhánh làm việc hiện tại: `arena/ba5dce1e-video`. Mọi thay đổi đi qua Pull Request vào
+`main`; sau khi *Preview check* xanh, PR được hợp nhất và video đầy đủ nằm ở Release trên.
+
+## Cấu trúc mã nguồn
 
 ```
-src/data/         Ngân hàng câu hỏi (toan/vatli/van/anh + bản mở rộng *-x.ts) — 230 cảnh
-src/components/   Scene.tsx — cảnh hoạt hình, hiệu ứng mỗi giây
-src/design/       tokens.ts — design tokens (theo triết lý OpenDesign)
-src/Main.tsx      Intro/Outro/Bumper + 4 composition + MegaAll
-scripts/          manifest.ts (cổng >90 phút), frames.ts (chia đoạn render), gen-music.mjs (nhạc gốc)
-research/         Trích văn bản 4 ma trận đề
-docs/             Nghiên cứu nguồn, phân tích ma trận
-.github/workflows/render-video.yml   PR-validate → render 8 job → 1 Release duy nhất
+src/types.ts     # kiểu Scene/Question/Lesson, thời lượng từng cảnh, màu theo môn
+src/data.ts      # kho câu hỏi gốc + biến thể sinh bằng mã (có tính toán đáp án) theo 4 ma trận
+src/render.ts    # renderer canvas từng frame: hình vẽ minh họa, hiệu ứng mỗi giây, ghép FFmpeg
+src/music.ts     # tổng hợp nhạc nền Am–F–C–G 112 BPM bằng TypeScript thuần (WAV)
+src/validate.ts  # kiểm định đáp án/thời lượng/độ phủ ma trận
+docs/RESEARCH.md # nghiên cứu nguồn VietJack, Lời Giải Hay và đối chiếu ma trận
 ```
 
-Video là tài liệu luyện tập, không thay thế đề cương/giáo viên. Hãy tự giải trước khi xem lời giải, rồi đối chiếu tài liệu học chính thức — video đã trang bị checklist tự chấm để aiming điểm 10/10.
+## Lưu ý bản quyền và phạm vi
+
+Câu hỏi trong video là **luyện tập gốc** bám đơn vị kiến thức của ma trận (nhiều câu sinh từ
+biến thể số liệu có đáp án tính tự động), dùng để xác định dạng bài/bẫy sai từ các nguồn tham
+khảo công khai — xem mục 3 của [docs/RESEARCH.md](docs/RESEARCH.md). Nhạc nền do mã tổng hợp,
+không dùng tác phẩm có bản quyền.
