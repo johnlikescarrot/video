@@ -1,0 +1,79 @@
+name: Render video full >90 phút -> Một Release duy nhất
+
+on:
+  workflow_dispatch:
+  push:
+    branches: ["arena/**"]
+    paths:
+      - "src/**"
+      - ".github/workflows/render-video.yml"
+      - "package.json"
+      - "package-lock.json"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: render-video-full
+  cancel-in-progress: false
+
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    timeout-minutes: 300
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+          cache: npm
+      - name: Cài font tiếng Việt + ffmpeg
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq fonts-noto-core ffmpeg
+      - name: Cài dependencies
+        run: npm ci --ignore-scripts --no-audit --no-fund
+      - name: Kiểm định kho câu hỏi
+        run: |
+          npx tsc --noEmit
+          npm run validate | tee validate.txt
+      - name: Render MP4 đầy đủ (hơn 90 phút, 720p24, nhạc nền gốc)
+        run: npm run render:full
+      - name: Kiểm tra thời lượng và dung lượng MP4
+        run: |
+          DUR=$(ffprobe -v error -show_entries format=duration -of csv=p=0 dist/on-thi-cuoi-HK1-lop10-2026-2027.mp4)
+          echo "Thời lượng MP4 đầy đủ: $DUR giây"
+          python3 -c "import sys; sys.exit(0 if float('$DUR') >= 5400 else 1)"
+          ls -lh dist/on-thi-cuoi-HK1-lop10-2026-2027.mp4
+          echo "DURATION=$DUR" >> "$GITHUB_ENV"
+      - name: Tạo ghi chú Release
+        run: |
+          cat > release-body.md <<EOF
+          # Video ôn thi cuối HK1 lớp 10 — 2026-2027 (bản MP4 duy nhất, mới nhất)
+
+          - Môn: Ngữ Văn • Toán • Vật Lý • Tiếng Anh — bám ma trận cuối HK1 2026-2027 trong repo.
+          - Thời lượng: xem báo cáo ffprobe ở log của workflow (mục tiêu > 90 phút).
+          - Định dạng: MP4 (H.264, 1280x720, 24fps) + nhạc nền tổng hợp gốc do TypeScript tạo.
+          - Hiệu ứng hoạt hình MỖI GIÂY: thẻ đáp án phát sáng luân phiên, linh vật nhảy theo nhịp 1 giây, huy hiệu xoay, hạt bay, thanh tiến trình theo giây, bước giải thích xuất hiện tuần tự.
+          - Render bằng TypeScript trên GitHub Actions (xem workflow \`render-video.yml\`).
+          - Release này là BẢN PHÁT HÀNH DUY NHẤT: mỗi lần render lại, file MP4 được cập nhật ngay tại đây (không tạo release mới).
+
+          ## Kiểm định kho câu hỏi
+          \`\`\`
+          $(cat validate.txt)
+          \`\`\`
+          EOF
+      - name: Tải MP4 lên Release duy nhất (cập nhật asset tại chỗ)
+        uses: softprops/action-gh-release@v2
+        with:
+          tag_name: v2026-hk1-final
+          name: "Video ôn thi cuối HK1 lớp 10 2026-2027 — MP4 duy nhất (mới nhất)"
+          body_path: release-body.md
+          files: dist/on-thi-cuoi-HK1-lop10-2026-2027.mp4
+          fail_on_unmatched_files: true
+      - name: Sao lưu MP4 dạng artifact của workflow
+        uses: actions/upload-artifact@v4
+        with:
+          name: video-full-mp4
+          path: dist/on-thi-cuoi-HK1-lop10-2026-2027.mp4
+          retention-days: 3

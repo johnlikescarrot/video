@@ -1,0 +1,17 @@
+node_modules/
+.venv/
+out/
+out-manifest/
+public/
+audio/
+audio-scenes/
+narration-wav/
+videos/
+final/
+.opendesign/
+*.mp4
+*.wav
+*.mp3
+concat-*.txt
+release-notes.md
+__pycache__/

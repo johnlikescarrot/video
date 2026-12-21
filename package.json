@@ -1,0 +1,25 @@
+{
+  "name": "video-on-thi-cuoi-hk1-lop10-2026-2027",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Video ôn thi cuối HK1 lớp 10 (Văn-Toán-Lý-Anh) bằng TypeScript: renderer canvas từng frame, nhạc tổng hợp gốc, GitHub Actions render MP4 >90 phút lên một Release duy nhất.",
+  "type": "module",
+  "scripts": {
+    "validate": "tsx src/validate.ts",
+    "render:preview": "tsx src/render.ts --preview",
+    "render:full": "tsx src/render.ts",
+    "music": "tsx src/music.ts"
+  },
+  "dependencies": {
+    "@ffmpeg-installer/ffmpeg": "^1.1.0",
+    "@napi-rs/canvas": "^0.1.65"
+  },
+  "overrides": {
+    "semver": "^7.8.6"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "tsx": "^4.19.0",
+    "typescript": "^5.7.0"
+  }
+}

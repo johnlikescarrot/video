@@ -1,46 +1,82 @@
-# Siêu Video Ôn Thi Cuối HKI Lớp 10 (2026–2027) — 108 Phút Full HD 1080p
+# Video ôn thi cuối HK1 lớp 10 — 2026-2027 (TypeScript)
 
-Hệ thống sản xuất video giáo dục **100% bằng TypeScript + `@napi-rs/canvas` + FFmpeg + GitHub Actions**, thiết kế theo kiến trúc **OpenDesign (`https://github.com/nexu-io/open-design`)** (`motion-design`, `video-hyperframes`, `design-tokens.json`).
+Video học tập **MP4 dài hơn 90 phút** (kế hoạch: **97,9 phút** — kiểm chứng bằng
+`npm run validate`) covering **toàn bộ bốn ma trận cuối HK1** trong repo:
+Ngữ Văn, Toán (KNTT), Vật Lý và Tiếng Anh. Video được dựng hoàn toàn bằng **TypeScript**
+trên GitHub Actions: mỗi cảnh (205 cảnh — 180 câu hỏi + 25 bài học khung) được vẽ từng
+frame bằng canvas, ghép bằng FFmpeg, kèm nhạc nền tổng hợp gốc do mã tự sinh.
 
-## Thông số kỹ thuật
+> Chỉ có **một** bản phát hành GitHub duy nhất (`v2026-hk1-final`), chứa MP4 mới nhất.
+> Mỗi lần render lại, file trong Release được cập nhật tại chỗ — không tạo release trùng lặp.
 
-- **Thời lượng tổng**: **108 phút 00 giây** (`6,480 s` > 90 phút) — **18 shard**, **134 Hyperframes**, **95 câu hỏi / dàn ý tự luận**.
-- **Độ phân giải & khung hình**: `1920×1080` Full HD @ `24 fps` (`libx264` + `aac` 192 kbps, 48 kHz Stereo).
-- **Chuyển động mỗi giây**: Nền chuyển động liên tục, hạt ánh sáng nổi, biểu đồ vector/lượng giác/quỹ đạo ném/đồ thị `d–t`/`v–t`/boxplot hoạt hình theo nhịp, thanh EQ phản ứng trực tiếp theo năng lượng âm thanh (RMS envelope).
-- **Âm nhạc gốc (`src/audio/composer.ts`)**: Tổng hợp DSP 48 kHz Stereo PCM 100% bằng TypeScript — 6 bản phối theo từng môn (`D / G / C / F / Bb` Major, pad Maj9/Min9, sub-bass, Rhodes/marimba arpeggio, lead motif, trống nhẹ, SFX chuyển cảnh/đếm ngược/đáp án, ping-pong delay, limiter `tanh`).
+## Xem video
 
-## Cấu trúc 18 Shard (song song trên GitHub Actions)
+- Bản đầy đủ: mở tab **Releases** của repo → `v2026-hk1-final` → tải file
+  `on-thi-cuoi-HK1-lop10-2026-2027.mp4` (1280×720, 24fps, H.264 + AAC).
+- Bản xem trước 2,9 phút (đoạn mẫu mỗi môn): artifact `preview-mp4` của workflow
+  *Preview check*, hoặc render cục bộ bằng `npm run render:preview`.
 
-| Shard | Nội dung | Thời lượng |
-|---|---|---|
-| `00` | Khai mạc & Bản đồ 4 Ma trận 2026–2027 | 4 phút (240 s) |
-| `01`–`04` | **Ngữ văn 10** (Thơ trữ tình, *Trưa hè*, *Xing Nhã* & Nghị luận, 3 dàn ý thuyết phục) | 24 phút (1,440 s) |
-| `05`–`09` | **Toán 10 KNTT** (Ch.1–2 Ven & BPT tối ưu, Ch.3 Lượng giác, Ch.4 Vectơ & Oxy, Ch.5 Thống kê) | 30 phút (1,800 s) |
-| `10`–`13` | **Vật lý 10** (Động học, Rơi tự do & Ném, 3 ĐL Newton, Ma sát/Archimedes & Tự luận) | 24 phút (1,440 s) |
-| `14`–`16` | **Tiếng Anh 10 Global Success** (5 kĩ năng × 20%: Listening, Language, Reading, Writing, Speaking) | 21 phút (1,260 s) |
-| `17` | Về đích 10/10 — Boss Rush 4 môn, 7 quy tắc phòng thi & Credits | 5 phút (300 s) |
+## Cách học với video để đạt điểm tối đa
 
-## Nguồn dữ liệu đối chiếu
+Mỗi câu hỏi đi qua 3 nhịp: (1) hiện đề + **đồng hồ suy nghĩ**, (2) **chốt đáp án**,
+(3) **giải thích từng bước**. Hãy bấm dừng ở nhịp 1, tự chọn/ghi đáp án ra giấy, rồi mới xem tiếp.
+Phần cuối video là 4 flashcard công thức + dàn ý — xem lại mỗi tối trước ngày thi.
 
-- **4 Ma trận gốc trong repository**:
-  - `MA TRẬN CUỐI HKI NGỮ VĂN 10 NĂM 2026-2027.docx`
-  - `MA-TRẬN-ĐỀ-KIỂM-TRA-TOÁN-10-CUỐI-HỌC-KỲ-I-2026-2027.docx`
-  - `Ma_tran_cuoi_HK1_L10_-_2026-2027_61e22.pdf`
-  - `_K10_MA TRẬN CK1.docx`
-- **Ngân hàng đề & đáp án**: `vietjack.com` (bộ đề Cuối kì 1 năm học 2026–2027) và `loigiaihay.com` (bộ đề Kết nối tri thức & Global Success).
-- Toàn bộ bài toán Toán 10 & Vật lý 10 đã được kiểm chứng số học tự động bằng Python trước khi đưa vào dữ liệu TypeScript.
+Hiệu ứng hoạt hình **mỗi giây** (không có giây chết): thẻ lựa chọn luân phiên phát sáng,
+vòng đếm ngược trên thẻ đang sáng, linh vật nhảy theo chu kỳ 1 giây và nhìn theo chuyển động,
+huy hiệu sao xoay 60°/giây, hạt bay, đốm sáng trôi, thanh tiến trình có vạch từng giây,
+các bước giải thích và bullet kiến thức lần lượt xuất hiện.
 
-## Lệnh phát triển
+## Nội dung theo ma trận
+
+| Môn | Ma trận | Phủ trong video |
+| --- | --- | --- |
+| Ngữ Văn (90', 100% tự luận) | Đọc hiểu thơ trữ tình hiện đại 6đ; Viết thuyết phục từ bỏ thói quen/quan niệm 4đ | Khung đọc thơ, *Tự tình I*, *Chân quê*, dàn ý + mẫu thân bài viết thuyết phục |
+| Toán KNTT (90') | Mệnh đề–Tập hợp; BPT hai ẩn; Hệ thức lượng; Vectơ; Số gần đúng & Thống kê | Trắc nghiệm + Đúng–Sai + Trả lời ngắn theo từng chương, gồm bài toán tối ưu & thực tế |
+| Vật Lý (50', 70/30) | Phần I 18 TN; Phần II 2×4 Đ/S; Phần III 2 tự luận | Động học 1.1–1.9, Động lực học 2.1–2.8 với đồ thị/hình lực vẽ minh họa |
+| Tiếng Anh | Nghe, Từ vựng–Ngữ pháp Units 1–5, Đọc, Viết, Nói | Script nghe hiện lần lượt, điền từ, đọc hiểu, sắp xếp đoạn, mẫu nói |
+
+Chi tiết đối chiếu từng tài liệu: **[docs/RESEARCH.md](docs/RESEARCH.md)**.
+
+## Chạy và render
+
+Yêu cầu: Node ≥ 22. Local không có sẵn FFmpeg cũng chạy được nhờ
+`@ffmpeg-installer/ffmpeg` (binary kèm theo qua npm). Cần font hỗ trợ tiếng Việt
+(DejaVu/Noto Sans).
 
 ```bash
-npm install
-npm run typecheck          # Kiểm tra TypeScript strict
-npm run verify             # Xác thực đủ 18 shard, 108 phút (> 90 phút), không trùng ID
-npm run build:hyperframes  # Sinh bản xem trước OpenDesign Hyperframes (open-design/index.html)
-npx tsx src/renderer/render-shard.ts --shard 00 --stills --out out/stills
-npx tsx src/renderer/render-shard.ts --shard 00 --out out
+npm install --ignore-scripts   # bỏ qua postinstall tải binary ngoài (đã có qua npm)
+npm run validate               # kiểm định: >90 phút, đáp án trắc nghiệm hợp lệ, không trùng ID
+npm run render:preview         # bản mẫu ~3 phút -> dist-preview/preview.mp4
+npm run render:full            # bản đầy đủ ~98 phút -> dist/*.mp4 + nhạc nền gốc
+npm run music                  # chỉ xuất nhạc nền music-loop.wav (4 phút, lặp khi ghép)
 ```
 
-## GitHub Actions & Release
+### GitHub Actions
 
-Workflow `.github/workflows/build-mega-video.yml` chạy song song **18 job render**, sau đó ghép không suy giảm chất lượng (`ffmpeg -f concat -c copy`) thành **1 video tổng 108 phút** + **4 video từng môn** + bản xem trước HTML OpenDesign Hyperframes và tải tất cả lên **duy nhất 1 GitHub Release** (`v1.0.0-mega-lop10-hki-2026-2027`).
+- **`Preview check`** — chạy trên mọi PR và push lên nhánh `arena/**`: type-check,
+  kiểm định kho câu hỏi, render bản mẫu và kiểm tra MP4.
+- **`Render video full`** — chạy khi push code nguồn lên nhánh `arena/**` hoặc bấm
+  *Run workflow* thủ công: render bản đầy đủ (>90 phút, có bước kiểm tra ffprobe),
+  rồi tải MP4 lên **Release duy nhất** `v2026-hk1-final` (cập nhật asset tại chỗ).
+
+Nhánh làm việc hiện tại: `arena/ba5dce1e-video`. Mọi thay đổi đi qua Pull Request vào
+`main`; sau khi *Preview check* xanh, PR được hợp nhất và video đầy đủ nằm ở Release trên.
+
+## Cấu trúc mã nguồn
+
+```
+src/types.ts     # kiểu Scene/Question/Lesson, thời lượng từng cảnh, màu theo môn
+src/data.ts      # kho câu hỏi gốc + biến thể sinh bằng mã (có tính toán đáp án) theo 4 ma trận
+src/render.ts    # renderer canvas từng frame: hình vẽ minh họa, hiệu ứng mỗi giây, ghép FFmpeg
+src/music.ts     # tổng hợp nhạc nền Am–F–C–G 112 BPM bằng TypeScript thuần (WAV)
+src/validate.ts  # kiểm định đáp án/thời lượng/độ phủ ma trận
+docs/RESEARCH.md # nghiên cứu nguồn VietJack, Lời Giải Hay và đối chiếu ma trận
+```
+
+## Lưu ý bản quyền và phạm vi
+
+Câu hỏi trong video là **luyện tập gốc** bám đơn vị kiến thức của ma trận (nhiều câu sinh từ
+biến thể số liệu có đáp án tính tự động), dùng để xác định dạng bài/bẫy sai từ các nguồn tham
+khảo công khai — xem mục 3 của [docs/RESEARCH.md](docs/RESEARCH.md). Nhạc nền do mã tổng hợp,
+không dùng tác phẩm có bản quyền.
