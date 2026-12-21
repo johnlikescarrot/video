@@ -1,0 +1,22 @@
+{
+  "name": "lop10-hk1-review-video",
+  "version": "1.0.0",
+  "description": "Video ôn thi cuối kì 1 lớp 10 năm học 2026-2027 (Ngữ Văn, Toán, Vật lý, Tiếng Anh) - generated with TypeScript",
+  "private": true,
+  "type": "commonjs",
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "build:audio": "tsx src/music.ts",
+    "build:video": "tsx src/main.ts",
+    "build": "npm run typecheck && npm run build:video"
+  },
+  "dependencies": {
+    "@ffmpeg-installer/ffmpeg": "^1.1.0",
+    "@napi-rs/canvas": "^1.1.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "tsx": "^4.23.16",
+    "typescript": "^5.7.0"
+  }
+}
