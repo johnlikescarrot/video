@@ -1,6 +1,6 @@
 # 🎬 Video Ôn Tập Cuối Học Kì I Lớp 10 (2026–2027) — MEGA >90 phút
 
-Video **MP4** ôn tập trọn bộ cuối kì I lớp 10 gồm **4 môn**, dựng hoàn toàn bằng **TypeScript (Remotion) trên GitHub Actions** — **82 cảnh, ~140 phút** (vượt xa mốc 90 phút):
+Pipeline để tạo video MP4 ôn tập cuối kì I lớp 10 gồm **4 môn**, dựng bằng **TypeScript (Remotion) trên GitHub Actions** — **82 cảnh, khoảng 140 phút** khi render thành công. Repository hiện chứa mã nguồn; MP4 chỉ được tạo sau khi chạy workflow.
 
 | Môn | Số cảnh | Thời lượng | Cấu trúc đề bám theo |
 |---|---|---|---|
@@ -9,15 +9,13 @@ Video **MP4** ôn tập trọn bộ cuối kì I lớp 10 gồm **4 môn**, dự
 | Ngữ văn 10 | 10 | 43′00″ | Đọc hiểu thơ trữ tình hiện đại 6-3-1 (60%) + Viết thuyết phục (40%) |
 | Tiếng Anh 10 | 15 | 23′05″ | Nghe 20% · Ngôn ngữ 20% · Đọc 20% · Viết 20% · Nói 20% |
 
-## Nguồn đã nghiên cứu
+## Nguồn và phạm vi đã kiểm tra
 
-- **4 tài liệu ma trận/bản đặc tả trong repo** (Văn: tự luận 100%; Toán KNTT: 34 câu; Lý: 70% TN + 30% TL; Anh: 5 kĩ năng × 20%).
-- **VietJack** (vietjack.com) — phạm vi bài học/đề cương HKI Toán 10 KNTT (mệnh đề, tập hợp, BPT hai ẩn, hệ thức lượng, vectơ, số đặc trưng mẫu) và Vật lí 10 (động học, rơi tự do, chuyển động ném).
-- **Loigiaihay** (loigiaihay.com) — cấu trúc đề mẫu Văn 10 HKI: đọc hiểu thơ + viết bài văn nghị luận thuyết phục người khác từ bỏ thói quen/quan niệm.
-- **Phân tích ma trận từ các PR trước** — xem `docs/phan-tich-ma-tran.md` và `docs/nghien-cuu-ban-dau.md` (đã hợp nhất vào main trước PR này).
-- **OpenDesign (github.com/nexu-io/open-design)** — hệ thống design-system/design-template: workflow tự checkout hai thư mục này làm nguồn thiết kế; bộ token chuyển động trong `src/design/tokens.ts` được viết lại theo triết lý đó.
+- Đã đọc 4 tài liệu ma trận/bản đặc tả trong repository: Văn (90 phút, tự luận; đọc hiểu 60% + viết 40%), Toán 10 KNTT (90 phút), Vật lí (PDF ghi 50 phút; 70% trắc nghiệm + 30% tự luận), và ma trận tiếng Anh (nghe, ngôn ngữ, đọc, viết, nói). Chi tiết/điểm chưa nhất quán được ghi tại `docs/phan-tich-ma-tran.md` và `docs/nghien-cuu-ban-dau.md`.
+- **VietJack** (`vietjack.com`) và **Loigiaihay** (`loigiaihay.com`): chưa kiểm kê/đối chiếu từng trang đề hay từng câu hỏi trong môi trường thực hiện bản cập nhật này. Ghi chú nghiên cứu sẵn có trong kho chỉ mô tả khảo sát ở mức danh mục và nêu rằng chưa xác minh tính đầy đủ; vì vậy video không tuyên bố chứa mọi câu hỏi từ hai trang, cũng không gán bài tập cho các trang này.
+- **OpenDesign** (`github.com/nexu-io/open-design`): workflow checkout và liệt kê một phần design-systems/design-templates; mã video dùng bộ design token nội bộ. Đây là tham khảo/tư duy thiết kế, không phải tích hợp HyperFrames hay API OpenDesign để render.
 
-> ⚠️ 100% câu hỏi trong video là **đề tự soạn** cho mục đích ôn tập, bám từng ô của ma trận — không sao chép nguyên văn đề/bài giải có bản quyền từ bất kỳ nguồn nào. Bài thơ Ngữ văn cũng là sáng tác riêng cho video.
+> Các câu hỏi/lời giải trong `src/data/` được biên soạn để luyện theo ma trận, không phải bản sao của đề thi thật. Video không đảm bảo mọi người xem đạt điểm 10; giáo viên cần kiểm duyệt nội dung và lời giải trước khi dùng làm học liệu chính thức.
 
 ## Hiệu ứng “mỗi giây”
 

@@ -192,7 +192,7 @@ jobs:
             echo ""
             echo "140 phút · 82 cảnh · Toán — Vật lí — Ngữ văn — Tiếng Anh dôle"
             echo ""
-            echo "Câu hỏi tự soạn bám ma trận đề cuối kì I 2026–2027 và phạm vi luyện tập trên VietJack / Loigiaihay. Render 100% bằng TypeScript (Remotion) trên GitHub Actions; thiết kế theo design-system của nexu-io/open-design."
+            echo "Câu hỏi và lời giải tự biên soạn theo ma trận cuối kì I 2026–2027 được cung cấp trong repository. Đây không phải ngân hàng câu hỏi đầy đủ của VietJack/Loigiaihay hay đề chính thức. Render bằng TypeScript (Remotion) trên GitHub Actions; OpenDesign chỉ là tham khảo thiết kế, không phải dịch vụ render được gọi trực tiếp."
             echo ""
             echo "| Thứ tự theo dung lượng MP4 | File | Dung lượng | Thời lượng |"
             echo "|---|---|---|---|"
