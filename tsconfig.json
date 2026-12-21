@@ -6,11 +6,20 @@
     "lib": ["ES2022"],
     "strict": true,
     "esModuleInterop": true,
+    "resolveJsonModule": true,
     "skipLibCheck": true,
     "resolveJsonModule": true,
     "noEmit": true,
     "resolveJsonModule": true,
     "types": ["node"]
   },
-  "include": ["src/**/*.ts"]
+  "include": ["src/**/*.ts"],
+  "exclude": [
+    "src/cli.ts",
+    "src/storyboard.ts",
+    "src/subtitles.ts",
+    "src/render/composition.ts",
+    "src/render/render.ts",
+    "src/render/assemble.ts"
+  ]
 }

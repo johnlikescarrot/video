@@ -10,7 +10,13 @@
     "build:video": "tsx src/main.ts",
     "build": "npm run typecheck && npm run build:video"
   },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/johnlikescarrot/video.git"
+  },
+  "license": "ISC",
   "dependencies": {
+    "@expo-google-fonts/be-vietnam-pro": "^0.4.1",
     "@ffmpeg-installer/ffmpeg": "^1.1.0",
     "@napi-rs/canvas": "^1.1.0"
   },
