@@ -83,7 +83,16 @@ jobs:
           name: built-assets-ts
           path: mega-typescript/out
       - name: Render 6 slide mau (moi mon 1 cau hoi + 1 dap an)
-        run: node dist/render.js --sample
+        run: |
+          set -o pipefail
+          ls out/ | head -20
+          node dist/render.js --sample 2>&1 | tee render-sample.log
+      - if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: render-log-sample
+          path: mega-typescript/render-sample.log
+          retention-days: 3
       - name: Kiem tra MP4 mau
         run: |
           ls -lh out/sample.mp4
@@ -121,7 +130,16 @@ jobs:
           name: built-assets-ts
           path: mega-typescript/out
       - name: Render phan ${{ matrix.subject }} (zoompan lien tuc + nhip sang moi giay)
-        run: node dist/render.js --subject=${{ matrix.subject }}
+        run: |
+          set -o pipefail
+          ls out/ out/slides/ 2>&1 | head -25
+          node dist/render.js --subject=${{ matrix.subject }} 2>&1 | tee render-${{ matrix.subject }}.log
+      - if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: render-log-${{ matrix.subject }}
+          path: mega-typescript/render-${{ matrix.subject }}.log
+          retention-days: 3
       - name: Kiem tra phan MP4
         run: |
           ls -lh out/parts/${{ matrix.subject }}.mp4
