@@ -1,49 +1,43 @@
-# Lớp 10 · Ôn tập cuối học kì I
+# 🎬 Video Ôn Tập Cuối Học Kì I Lớp 10 (2026–2027) — MEGA >90 phút
 
-Dự án TypeScript dùng **Remotion** để dựng một video ôn tập 96 phút, 1280×720, 12 fps, có chuyển động liên tục, câu hỏi luyện tập tự biên soạn và nhạc nền tổng hợp nguyên bản. GitHub Actions có thể dựng **một MP4 gộp** rồi tạo/cập nhật một GitHub Release để đính kèm tệp.
+Pipeline TypeScript/Remotion để dựng một video ôn tập cuối kì I lớp 10 gồm **4 môn**, dự kiến **82 cảnh, khoảng 140 phút**. MP4 chỉ được tạo khi chạy workflow; chưa có tệp video đã render/kiểm định trong repository.
 
-## Phạm vi nội dung và độ tin cậy
+| Môn | Số cảnh | Thời lượng | Cấu trúc đề bám theo |
+|---|---|---|---|
+| Toán 10 (KNTT) | 35 | 43′10″ | 12 TNKQ + 4 Đ-S + 6 TLN (34 đầu mục ma trận) + luyện tập biến thể |
+| Vật lí 10 | 22 | 30′00″ | Phần I 18 câu · Phần II Đ-S · Phần III tự luận (đơn vị 1.1–2.8) |
+| Ngữ văn 10 | 10 | 43′00″ | Đọc hiểu thơ trữ tình hiện đại 6-3-1 (60%) + Viết thuyết phục (40%) |
+| Tiếng Anh 10 | 15 | 23′05″ | Nghe · ngôn ngữ · đọc · viết · nói (tỉ lệ/ô tổng cần giáo viên xác nhận) |
 
-Bốn nguồn ma trận có trong kho đã được đọc và dùng làm khung chủ đề:
+## Căn cứ nội dung và giới hạn nguồn
 
-- `MA TRẬN CUỐI HKI NGỮ VĂN 10 NĂM 2026-2027.docx`: Ngữ văn 10; đọc hiểu thơ trữ tình hiện đại và bài nghị luận thuyết phục; bài kiểm tra 90 phút.
-- `MA-TRẬN-ĐỀ-KIỂM-TRA-TOÁN-10-CUỐI-HỌC-KỲ-I-2026-2027.docx`: Toán 10; mệnh đề/tập hợp, bất phương trình, tam giác, vectơ và thống kê.
-- `Ma_tran_cuoi_HK1_L10_-_2026-2027_61e22.pdf`: Vật lí 10; động học và động lực học; thời lượng bài kiểm tra ghi trong ma trận là 50 phút.
-- `_K10_MA TRẬN CK1.docx`: Tiếng Anh 10; nghe, từ vựng-ngữ pháp, đọc, viết và nói.
+- Bốn tệp đính kèm trong kho là **ma trận/bản đặc tả**, không phải đề thi đầy đủ; chúng xác định phạm vi và dạng năng lực. Tóm tắt, điểm cần xác minh và giới hạn trích xuất được ghi trong `docs/phan-tich-ma-tran.md`.
+- Các câu hỏi, ví dụ và bài thơ trong video là **nội dung tự biên soạn** theo ma trận, không phải câu hỏi chính thức hoặc bản sao của VietJack/Loigiaihay. Không thể xác nhận đây là tất cả câu hỏi trên hai website: môi trường sản xuất chưa kiểm kê từng đề/trang, và tài liệu trong kho không chứa câu hỏi đó. Muốn trích dẫn/thêm câu hỏi cụ thể cần URL, kiểm tra ngày truy cập và quyền sử dụng.
+- `docs/nghien-cuu-ban-dau.md` ghi rõ phạm vi khảo sát ban đầu và các phần chưa được kiểm chứng. Không cam kết đầy đủ mọi đề, kỷ lục “nhất từ trước đến nay” hay bảo đảm người xem đạt điểm 10.
+- OpenDesign là workspace thiết kế; workflow kiểm tra các thư mục design-system/template nếu có và dự án dùng Remotion/TypeScript để render. Đây không phải tích hợp một API render OpenDesign.
 
-**Các tệp trên là ma trận/đặc tả, không phải đề thi hoàn chỉnh và không chứa toàn bộ câu hỏi đề thi.** Các câu hỏi trong video là ví dụ ôn tập mới, được viết theo chủ đề/năng lực của ma trận; chúng **không phải** câu hỏi chính thức của VietJack hay Loigiaihay. Trong môi trường này không thể truy cập hai website đó để kiểm chứng hoặc trích xuất câu hỏi. Vì vậy video hiện tại không thể được mô tả trung thực là “đầy đủ mọi câu hỏi” từ hai website. Muốn thêm đề cụ thể, hãy cung cấp đề bạn được phép sử dụng và ghi nguồn/giấy phép; không chép hàng loạt nội dung có bản quyền.
+Nhạc nền được tổng hợp bằng mã trong `scripts/gen-music.mjs`, không dùng bản ghi thương mại bên thứ ba. Workflow thử giọng edge-tts và dự phòng espeak-ng; dịch vụ giọng đọc có thể có điều khoản riêng.
 
-Không có cách bảo đảm 100% người xem đạt điểm 10 hoặc khẳng định đây là video dài/đẹp/hoạt hình/âm nhạc “nhất từ trước đến nay”. Video là công cụ ôn tập, không phải cam kết kết quả thi. Video có nhạc tổng hợp nguyên bản nhẹ; không có lời thuyết minh/TTS trong phiên bản này.
+## Hiệu ứng “mỗi giây”
 
-## Dựng cục bộ
+Mỗi cảnh của Remotion đều **biến thiên theo từng frame**: blob gradient di chuyển, 42 hạt trôi, thanh tiến trình chạy, đồng hồ tổng thời gian cập nhật, chữ đánh máy (typewriter), vòng đếm ngược suy nghĩ, thẻ đáp án bật lò xo + pháo giấy, badge xoay liên tục. Nhạc nền là bản **tổng hợp số gốc** (pad + bass + arpeggio, progression C–G–Am–F) do `scripts/gen-music.mjs` sinh — không vi phạm bản quyền. Thuyết minh: edge-tts giọng Việt (`vi-VN-HoaiMyNeural`, Anh: `en-US-AriaNeural`), dự phòng `espeak-ng`.
 
-Yêu cầu Node.js 22 trở lên.
+## Cách render (GitHub Actions)
 
-```bash
-npm ci
-npm run validate
-npm run typecheck
-npm run score
-npm run studio
+1. Vào tab **Actions** → workflow **“Render video ôn tập >90 phút”** → **Run workflow**.
+2. Job `prepare` sinh thuyết minh + nhạc; 4 job `render` song song render từng môn (720p30 H.264); job `mux-release` mix tiếng + nhạc, nối bản **MEGA** và đăng **tất cả MP4 lên MỘT GitHub Release duy nhất** (`on-tap-cuoi-hki-lop10-2026-2027`), ghi chú sắp xếp theo **dung lượng MP4 giảm dần** (mỗi lần chạy lại sẽ thay thế release cũ để luôn có đúng một bản phát hành).
+
+Chạy cục bộ: `npm install && npm run typecheck && npm run manifest`; xem thử nhanh bằng `npm run render:preview` (60 giây đầu).
+
+## Cấu trúc
+
+```
+src/data/        Ngân hàng câu hỏi tự soạn theo ma trận (toan.ts, vatli.ts, van.ts, anh.ts)
+src/components/  Scene.tsx — cảnh hoạt hình từng giây
+src/design/      tokens.ts — design tokens (màu/chữ/motion, theo OpenDesign)
+src/Main.tsx     Intro/Outro/Bumper + 4 composition theo môn + MegaAll
+scripts/         manifest.ts (thuyết minh), gen-music.mjs (nhạc nền gốc)
+.github/workflows/render-video.yml   Pipeline render → mix → 1 Release duy nhất
 ```
 
-Để dựng toàn bộ video (thời gian dựng dài, cần đủ dung lượng đĩa và RAM):
-
-```bash
-npm run render
-```
-
-Tệp kết quả: `out/grade-10-final-review.mp4`. `src/content.ts` là nguồn nội dung chính. Mỗi thẻ có bốn nhịp 24 giây: khởi động, tự thử, lời giải, ghi nhớ. Chuyển động được tính theo từng khung hình; thời lượng hiện tại là 60 thẻ × 96 giây = 96 phút.
-
-## GitHub Actions và Release
-
-Mở **Actions → Render study video and attach to one GitHub release → Run workflow**, nhập tag release. Workflow chỉ chạy thủ công, kiểm tra nội dung/TypeScript, dựng MP4 và:
-
-- đính kèm/thay thế MP4 vào release có tag đó; hoặc
-- tạo release nếu tag chưa tồn tại.
-
-Dùng cùng một tag để giữ tất cả đầu ra trong một release. Tác vụ yêu cầu quyền `contents: write`; thời gian render phụ thuộc runner và có thể hết giới hạn thời gian/kích thước tải lên của GitHub. Không nên đưa tệp video lớn vào Git.
-
-## OpenDesign
-
-[OpenDesign](https://github.com/nexu-io/open-design) là không gian làm việc cộng tác/thiết kế mở rộng được, không phải thư viện dựng video TypeScript hay API render GitHub Actions. Pipeline thực tế ở đây là Remotion + TypeScript trên GitHub Actions; giao diện đồ họa có thể được thiết kế/phê duyệt trong OpenDesign riêng, nhưng workflow không giả vờ gọi một API OpenDesign không được tài liệu hóa.
+Video là tài liệu luyện tập, không thay thế đề cương/giáo viên và không thể bảo đảm kết quả thi. Hãy tự giải trước khi xem lời giải, rồi đối chiếu với tài liệu học chính thức.

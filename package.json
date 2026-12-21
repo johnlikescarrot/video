@@ -1,29 +1,32 @@
 {
-  "name": "grade-10-final-review-video",
+  "name": "on-tap-cuoi-hki-lop10-2026-2027",
   "version": "1.0.0",
   "private": true,
-  "description": "A TypeScript/Remotion pipeline for a motion-rich Grade 10 semester-one review video.",
+  "description": "Video ôn tập cuối HKI lớp 10 (Toán - Lý - Văn - Anh) dài hơn 90 phút, render bằng TypeScript/Remotion trên GitHub Actions. Câu hỏi tự soạn bám ma trận đề 2026-2027 và phạm vi luyện tập của VietJack / Loigiaihay.",
   "scripts": {
     "typecheck": "tsc --noEmit",
-    "validate": "tsx scripts/validate.ts",
-    "score": "tsx scripts/create-score.ts",
-    "studio": "npm run score && remotion studio src/index.tsx",
-    "render": "npm run validate && npm run typecheck && npm run score && remotion render src/index.tsx Main out/grade-10-final-review.mp4 --codec h264 --crf 26 --pixel-format yuv420p"
+    "manifest": "tsx scripts/manifest.ts",
+    "music": "node scripts/gen-music.mjs",
+    "studio": "remotion studio src/index.ts",
+    "render:preview": "remotion render src/index.ts Preview60 out/preview-60s.mp4 --codec=h264",
+    "render:toan": "remotion render src/index.ts Toan10 out/toan10.mp4 --codec=h264",
+    "render:vatli": "remotion render src/index.ts VatLi10 out/vatli10.mp4 --codec=h264",
+    "render:văn": "remotion render src/index.ts NguVan10 out/nguvan10.mp4 --codec=h264",
+    "render:anh": "remotion render src/index.ts TiengAnh10 out/tienganh10.mp4 --codec=h264",
+    "render:mega": "remotion render src/index.ts MegaAll out/mega-all.mp4 --codec=h264"
   },
   "dependencies": {
-    "@remotion/cli": "4.0.550",
-    "react": "19.1.0",
-    "react-dom": "19.1.0",
-    "remotion": "4.0.550"
+    "@remotion/cli": "^4.0.0",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "remotion": "^4.0.0"
   },
   "overrides": {
     "semver": "^7.8.6"
   },
   "devDependencies": {
-    "@types/node": "22.16.5",
-    "@types/react": "19.1.8",
-    "@types/react-dom": "19.1.7",
-    "tsx": "4.20.3",
-    "typescript": "5.8.3"
+    "@types/react": "^18.3.3",
+    "tsx": "^4.19.0",
+    "typescript": "^5.6.0"
   }
 }
