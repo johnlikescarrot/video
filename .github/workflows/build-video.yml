@@ -50,7 +50,7 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          tag=on-tap-cuoi-hki-lop10-2026-2027
+          tag=v1.0.0-mega-lop10-hki-2026-2027
           file=output/on-thi-cuoi-hk1-lop10-2026-2027-95phut.mp4
           if gh release view "$tag" >/dev/null 2>&1; then
             gh release upload "$tag" "$file" --clobber
