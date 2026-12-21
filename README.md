@@ -1,6 +1,6 @@
-# 🎬 Pipeline video ôn tập cuối học kì I lớp 10 (2026–2027) — MEGA >90 phút
+# 🎬 Video Ôn Tập Cuối Học Kì I Lớp 10 (2026–2027) — MEGA >90 phút
 
-Pipeline TypeScript/Remotion để dựng video ôn tập cuối kì I lớp 10 gồm **4 môn**, dự kiến **82 cảnh, khoảng 140 phút**. MP4 chỉ được tạo sau khi workflow chạy thành công; chưa có tệp video đã render/kiểm định trong repository.
+Pipeline TypeScript/Remotion để dựng một video ôn tập cuối kì I lớp 10 gồm **4 môn**, dự kiến **82 cảnh, khoảng 140 phút**. MP4 chỉ được tạo khi chạy workflow; chưa có tệp video đã render/kiểm định trong repository.
 
 | Môn | Số cảnh | Thời lượng | Cấu trúc đề bám theo |
 |---|---|---|---|
@@ -12,10 +12,10 @@ Pipeline TypeScript/Remotion để dựng video ôn tập cuối kì I lớp 10 
 ## Căn cứ nội dung và giới hạn nguồn
 
 - Bốn tệp đính kèm trong kho là **ma trận/bản đặc tả**, không phải đề thi đầy đủ; chúng xác định phạm vi và dạng năng lực. Tóm tắt, điểm cần xác minh và giới hạn trích xuất được ghi trong `docs/phan-tich-ma-tran.md`.
-- **VietJack** hiện liệt kê “30+” đề cuối kì 1 Ngữ văn 10 năm 2026–2027 cùng đề từ các năm trước; đây là tập hợp nhiều đề/bộ sách, không phải một đề duy nhất khớp ma trận. **Loigiaihay** có danh mục đề theo môn/bộ sách; chưa xác minh được một bộ toàn văn năm 2026–2027 khớp các ma trận này. URL, ngày truy cập và ghi chú cụ thể ở `docs/nghien-cuu-ban-dau.md`.
-- Các câu hỏi, ví dụ và bài thơ trong video là **nội dung tự biên soạn** theo ma trận, không phải câu hỏi chính thức hoặc bản sao của hai website. Không thể xác nhận đây là tất cả câu hỏi trên VietJack/Loigiaihay. Muốn thêm câu hỏi cụ thể cần URL, kiểm tra ngày và quyền sử dụng.
-- OpenDesign là workspace thiết kế; workflow kiểm tra các thư mục design-system/template nếu có và dự án dùng Remotion/TypeScript để render. Đây không phải tích hợp một API render OpenDesign.
+- **VietJack** hiện liệt kê bộ “30+” đề cuối kì 1 Ngữ văn 10 năm 2026–2027 cùng đề các năm trước; đó là một tuyển tập nhiều đề/bộ sách, không phải một đề duy nhất khớp ma trận. **Loigiaihay** có các danh mục theo môn/bộ sách; chưa xác minh được một bộ toàn văn năm 2026–2027 khớp cả bốn ma trận. URL, ngày truy cập và giới hạn đối chiếu được ghi trong `docs/nguon-tham-khao.md` và `docs/nghien-cuu-ban-dau.md`.
+- Các câu hỏi, ví dụ và bài thơ trong video là **nội dung tự biên soạn** theo ma trận, không phải câu hỏi chính thức hoặc bản sao của VietJack/Loigiaihay. Không thể xác nhận đây là tất cả câu hỏi trên hai website; muốn thêm câu hỏi cụ thể cần kiểm tra URL, ngày truy cập và quyền sử dụng.
 - Không cam kết đầy đủ mọi đề, kỷ lục “nhất từ trước đến nay” hay bảo đảm người xem đạt điểm 10.
+- OpenDesign là workspace thiết kế; workflow kiểm tra các thư mục design-system/template nếu có và dự án dùng Remotion/TypeScript để render. Đây không phải tích hợp một API render OpenDesign.
 
 Nhạc nền được tổng hợp bằng mã trong `scripts/gen-music.mjs`, không dùng bản ghi thương mại bên thứ ba. Workflow thử giọng edge-tts và dự phòng espeak-ng; dịch vụ giọng đọc có thể có điều khoản riêng.
 
@@ -41,4 +41,16 @@ scripts/         manifest.ts (thuyết minh), gen-music.mjs (nhạc nền gốc)
 .github/workflows/render-video.yml   Pipeline render → mix → 1 Release duy nhất
 ```
 
-Video là tài liệu luyện tập, không thay thế đề cương/giáo viên, không bao gồm toàn bộ đề thi trên hai website và không thể bảo đảm điểm 10. MP4 chưa tồn tại trong repository; cần chạy workflow thành công và kiểm tra kết quả trước khi chia sẻ.
+Video là tài liệu luyện tập, không thay thế đề cương/giáo viên và không thể bảo đảm kết quả thi. Hãy tự giải trước khi xem lời giải, rồi đối chiếu với tài liệu học chính thức.
+
+
+---
+
+## Pipeline TypeScript thứ hai: `mega-typescript/` (đã kiểm chứng encode mẫu)
+
+Bên cạnh pipeline Remotion ở root, repo còn có pipeline TypeScript độc lập trong thư mục
+[`mega-typescript/`](mega-typescript/README.md): slide SVG → PNG bằng resvg → MP4 bằng ffmpeg,
+78 mục luyện tập theo 4 ma trận (**5.560 giây ≈ 92,7 phút**, 341 slide, phụ đề SRT, nhạc nền tự sinh).
+Chạy workflow **"Render video TypeScript (mega-typescript)"** ở tab Actions với `mode=full` để render
+và tải video của pipeline này lên **cùng một Release duy nhất** `on-tap-cuoi-hki-lop10-2026-2027`.
+Các pipeline khác từ các PR song song được lưu nguyên vẹn tại [`proposals/`](proposals/README.md).

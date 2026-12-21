@@ -1,0 +1,25 @@
+{
+  "name": "on-tap-cuoi-hki-lop10-2026-2027",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Video on tap cuoi HKI lop 10 (Van-Toan-Ly-Anh) theo ma tran 2026-2027, render bang TypeScript + SVG + FFmpeg qua GitHub Actions.",
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "slides": "npm run build && node dist/build.js",
+    "check": "npm run build && node dist/build.js --check",
+    "render:sample": "npm run build && node dist/render.js --sample",
+    "render:subject": "npm run build && node dist/render.js",
+    "assemble": "npm run build && node dist/render.js --assemble"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "typescript": "^5.6.0"
+  },
+  "dependencies": {
+    "@fontsource/noto-sans": "^5.2.0",
+    "@resvg/resvg-js": "^2.6.2"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
