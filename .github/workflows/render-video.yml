@@ -12,7 +12,8 @@ permissions:
   contents: write
 
 concurrency:
-  group: render-video-${{ github.ref }}
+  # Every ref writes the same stable Release tag, so serialize render-and-publish runs globally.
+  group: render-video-single-release
   cancel-in-progress: false
 
 jobs:
