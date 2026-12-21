@@ -26,3 +26,5 @@ mega-typescript/dist/
 # video-studio (pipeline video-studio/)
 video-studio/test.png
 video-studio/*.log
+work/*.log
+work/*.txt
