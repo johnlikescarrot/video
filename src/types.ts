@@ -1,94 +1,51 @@
-export type SubjectId = "van" | "toan" | "anh" | "ly";
+export type Subject = "Ngữ Văn" | "Toán" | "Vật Lý" | "Tiếng Anh" | "Tổng quan";
+export type Level = "Biết" | "Hiểu" | "Vận dụng";
+export type QType = "Trắc nghiệm" | "Đúng – Sai" | "Trả lời ngắn" | "Tự luận";
+export type Diagram =
+  | "none" | "sets" | "axes" | "triangle" | "vector"
+  | "trig" | "motion" | "graph" | "forces" | "incline";
 
-export interface SubjectMeta {
-  id: SubjectId;
-  name: string;
-  book: string;
-  accent: string;
-  ghostWord: string;
-  durationMinTarget: number;
-  examTime: string;
-  examForm: string;
-  sourceMatrixFile: string;
-}
-
-export type CognitiveLevel = "Biet" | "Hieu" | "VanDung";
-
-export interface SpecCell {
-  /** Mã ô ma trận, vd TOAN-C1-TNKQ-NB */
+export interface Question {
+  kind: "question";
   id: string;
-  subject: SubjectId;
-  skill: string;
-  unit: string;
-  level: CognitiveLevel | "TichHop";
-  format: string;
-  points: string;
-  requirement: string;
-  /** Các mã câu hỏi gốc trong ngân hàng bao phủ ô này */
-  questionIds: string[];
-}
-
-export type QuestionFormat =
-  | "TNKQ"
-  | "DungSai"
-  | "TraLoiNgan"
-  | "TuLuan"
-  | "DocHieu"
-  | "Viet"
-  | "Nghe"
-  | "Noi";
-
-export interface BankQuestion {
-  id: string;
-  subject: SubjectId;
-  topic: string;
-  level: CognitiveLevel;
-  format: QuestionFormat;
-  prompt: string;
-  passage?: string;
-  options?: string[];
-  answer: string;
-  steps: string[];
-  trap: string;
-  specRef: string;
-}
-
-export type SceneKind =
-  | "intro"
-  | "matrix-map"
-  | "concept"
-  | "worked-example"
-  | "question"
-  | "answer-reveal"
-  | "deep-dive"
-  | "mock-exam"
-  | "writing-studio"
-  | "listening-lab"
-  | "trap-lab"
-  | "checklist"
-  | "outro";
-
-export interface Scene {
-  id: string;
-  subject: SubjectId;
+  subject: Exclude<Subject, "Tổng quan">;
   chapter: string;
-  kind: SceneKind;
+  level: Level;
+  qtype: QType;
+  prompt: string;
+  options?: string[];
+  answer: string; // text đáp án đúng / đáp án Đ-S / đáp án ngắn
+  explain: string[];
+  formula?: string;
+  diagram?: Diagram;
+}
+
+export interface Lesson {
+  kind: "lesson";
+  subject: Subject;
+  chapter: string;
   title: string;
-  subtitle: string;
-  durationSec: number;
   bullets: string[];
   formula?: string;
-  question?: BankQuestion;
-  /** Giây (tính từ đầu cảnh) bắt đầu hiện đáp án — thường ở 55–70% cảnh */
-  revealAtSec: number;
-  /** Mô tả hiệu ứng theo từng giây (kiểm chứng "animation mỗi giây") */
-  perSecondFx: string[];
-  caption: string;
+  diagram?: Diagram;
 }
 
-export interface Storyboard {
-  title: string;
-  totalDurationSec: number;
-  scenes: Scene[];
-  bySubjectSec: Record<SubjectId, number>;
+export type Scene = Question | Lesson;
+
+export function sceneDuration(s: Scene): number {
+  if (s.kind === "lesson") return 20;
+  switch (s.qtype) {
+    case "Trắc nghiệm": return 28;
+    case "Đúng – Sai": return 28;
+    case "Trả lời ngắn": return 32;
+    case "Tự luận": return 36;
+  }
 }
+
+export const SUBJECT_COLORS: Record<string, { main: string; glow: string; soft: string }> = {
+  "Ngữ Văn": { main: "#a78bfa", glow: "#7c3aed", soft: "#2e1065" },
+  "Toán": { main: "#38bdf8", glow: "#0284c7", soft: "#082f49" },
+  "Vật Lý": { main: "#34d399", glow: "#059669", soft: "#022c22" },
+  "Tiếng Anh": { main: "#f472b6", glow: "#db2777", soft: "#500724" },
+  "Tổng quan": { main: "#fbbf24", glow: "#d97706", soft: "#451a03" },
+};
