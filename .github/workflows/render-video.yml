@@ -1,0 +1,156 @@
+name: Render video on tap cuoi HKI lop 10
+
+# Pipeline TypeScript: sinh slide SVG -> PNG (resvg) -> MP4 bang ffmpeg.
+# - Push len main (src/**): chi render VIDEO MẪU ngan de kiem tra pipeline.
+# - workflow_dispatch voi mode=full (hoac tag mega-video-v*): render 5 phan song song,
+#   ghep thanh 1 MP4 dai > 90 phut va dua len DUY NHAT MOT GitHub Release.
+
+on:
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: 'sample = render doan mau; full = render toan bo >90 phut va len Release'
+        required: true
+        default: 'sample'
+        type: choice
+        options:
+          - sample
+          - full
+  push:
+    branches: [main]
+    tags:
+      - 'mega-video-v*'
+    paths:
+      - 'src/**'
+      - '.github/workflows/render-video.yml'
+      - 'package.json'
+      - 'package-lock.json'
+
+permissions:
+  contents: write
+
+jobs:
+  validate:
+    name: Kiem tra noi dung va sinh slide
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+          cache: 'npm'
+      - name: Cai dat ffmpeg (runner da co san, kiem tra lai cho chac)
+        run: ffmpeg -version | head -1
+      - run: npm ci
+      - name: Kiem tra tong thoi luong > 90 phut va dap an day du
+        run: npm run check
+      - name: Sinh slide PNG, phu de SRT va nhac nen
+        run: npm run slides
+      - uses: actions/upload-artifact@v4
+        with:
+          name: built-assets
+          path: |
+            out/slides
+            out/manifest.json
+            out/transcript.srt
+            out/music-loop.wav
+          retention-days: 3
+
+  sample:
+    name: Render video mau
+    needs: validate
+    if: github.event_name == 'push' && !startsWith(github.ref, 'refs/tags/') || inputs.mode == 'sample'
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+          cache: 'npm'
+      - run: npm ci
+      - run: npm run build
+      - uses: actions/download-artifact@v4
+        with:
+          name: built-assets
+          path: out
+      - name: Render 6 slide mau (moi mon 1 cau hoi + 1 dap an)
+        run: node dist/render.js --sample
+      - name: Kiem tra MP4 mau
+        run: |
+          ls -lh out/sample.mp4
+          ffprobe -v error -show_entries format=duration,size -of default=noprint_wrappers=1 out/sample.mp4
+      - uses: actions/upload-artifact@v4
+        with:
+          name: sample-video
+          path: out/sample.mp4
+          retention-days: 7
+
+  segment:
+    name: Render phan ${{ matrix.subject }}
+    needs: validate
+    if: inputs.mode == 'full' || startsWith(github.ref, 'refs/tags/mega-video-')
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    strategy:
+      fail-fast: false
+      matrix:
+        subject: [Intro, Van, Toan, Ly, Anh]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+          cache: 'npm'
+      - run: npm ci
+      - run: npm run build
+      - uses: actions/download-artifact@v4
+        with:
+          name: built-assets
+          path: out
+      - name: Render phan ${{ matrix.subject }} (nhieu slide, zoompan lien tuc)
+        run: node dist/render.js --subject=${{ matrix.subject }}
+      - name: Kiem tra phan MP4
+        run: |
+          ls -lh out/parts/${{ matrix.subject }}.mp4
+          ffprobe -v error -show_entries format=duration -of csv=p=0 out/parts/${{ matrix.subject }}.mp4
+      - uses: actions/upload-artifact@v4
+        with:
+          name: parts-${{ matrix.subject }}
+          path: out/parts/${{ matrix.subject }}.mp4
+          retention-days: 7
+
+  assemble:
+    name: Ghep video >90 phut va dua len Release duy nhat
+    needs: segment
+    if: inputs.mode == 'full' || startsWith(github.ref, 'refs/tags/mega-video-')
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+          cache: 'npm'
+      - run: npm ci
+      - run: npm run build
+      - uses: actions/download-artifact@v4
+        with:
+          name: built-assets
+          path: out
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: parts-*
+          merge-multiple: true
+          path: out/parts
+      - name: Ghep 5 phan thanh MP4 cuoi va kiem tra thoi luong
+        run: node dist/render.js --assemble
+      - name: Dua tat ca video len MOT Release duy nhat
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          TAG: on-tap-cuoi-hki-lop-10-2026-2027
+        run: |
+          gh release view "$TAG" >/dev/null 2>&1 || gh release create "$TAG" --title "Video mega on tap cuoi HKI lop 10 (2026-2027) - tren 90 phut" --notes-file docs/release-notes.md --target "$GITHUB_SHA"
+          gh release upload "$TAG" out/final.mp4 out/parts/Intro.mp4 out/parts/Van.mp4 out/parts/Toan.mp4 out/parts/Ly.mp4 out/parts/Anh.mp4 out/manifest.json out/transcript.srt out/music-loop.wav out/final-info.json --clobber
+          gh release view "$TAG"
