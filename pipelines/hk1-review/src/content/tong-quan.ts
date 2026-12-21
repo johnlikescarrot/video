@@ -2,7 +2,7 @@ import type { Segment } from "./types";
 
 /**
  * TỔNG QUAN + CHIẾN LƯỢC ĐẠT 10 + LUYỆN TẬP + ÔN NHANH + OUTRO
- * Các đoạn này giúp video đạt >90 phút và giúp 100% người xem có lộ trình đạt điểm tuyệt đối.
+ * Các đoạn này giới thiệu cách ôn tập theo các ma trận được cung cấp.
  */
 export const TONG_QUAN_SEGMENTS: Segment[] = [
   {
@@ -10,16 +10,16 @@ export const TONG_QUAN_SEGMENTS: Segment[] = [
     subject: "Tổng quan",
     title: "Giới thiệu • Video ôn thi cuối HK1 lớp 10 — 2026-2027",
     question:
-      "Chào mừng bạn đến với video ôn thi cuối học kỳ 1 lớp 10 năm học 2026-2027, dài hơn 90 phút, bao gồm Ngữ Văn, Toán, Tiếng Anh, Vật Lý. Video này chứa tất cả các câu hỏi theo ma trận đề thi. Bạn sẽ học được gì?",
+      "Chào mừng bạn đến với nội dung ôn thi cuối học kỳ 1 lớp 10 năm học 2026-2027 cho bốn môn Ngữ Văn, Toán, Tiếng Anh và Vật Lý. Chúng ta sẽ ôn tập như thế nào?",
     explanation:
-      "Chào mừng các bạn đến với video ôn thi cuối học kỳ một lớp mười năm học hai ngàn hai mươi sáu hai ngàn hai mươi bảy. Video này dài hơn chín mươi phút, là video ôn thi dài nhất và đầy đủ nhất từ trước đến nay. Video chứa tất cả các câu hỏi theo ma trận đề thi của bốn môn: Ngữ Văn, Toán, Tiếng Anh, Vật Lý. Nguồn ma trận là bốn tài liệu chính thức: Ma trận Ngữ Văn mười, Ma trận Toán mười Kết nối tri thức, Ma trận Tiếng Anh mười, Ma trận Vật Lý mười. Đối chiếu dạng đề trên VietJack và Loigiaihay, hai website giáo dục nhiều người truy cập nhất Việt Nam. Video có hoạt hình mỗi giây, nhạc nền truyền cảm hứng, giọng đọc tiếng Việt rõ ràng, slide đẹp, dễ nhìn. Mục tiêu của video là giúp một trăm phần trăm người xem đạt điểm tuyệt đối mười. Cách học hiệu quả: xem video một lần từ đầu đến cuối, ghi chép các công thức và mẹo, sau đó luyện tập lại các câu hỏi. Hãy chuẩn bị sổ tay, bút, máy tính cầm tay, và một ly nước. Bắt đầu thôi!",
+      "Chào mừng các bạn đến với nội dung ôn thi cuối học kỳ một lớp mười năm học hai ngàn hai mươi sáu hai ngàn hai mươi bảy. Chúng ta sẽ ôn tập Ngữ Văn, Toán, Tiếng Anh và Vật Lý dựa trên bốn ma trận được cung cấp. Các ví dụ trong video được biên soạn để luyện tập, không phải là toàn bộ đề thi chính thức hoặc toàn bộ câu hỏi trên các trang tham khảo. Bài thi thực tế có thể khác tùy trường. Các bạn nên xem kỹ đề cương của giáo viên, ghi lại công thức, làm thêm bài tập và kiểm tra đáp án. Kết quả học tập còn phụ thuộc vào việc luyện tập và đánh giá của nhà trường. Hãy chuẩn bị sổ tay, bút và máy tính cầm tay. Bắt đầu thôi!",
     example:
-      "Ví dụ lộ trình video: phần một tổng quan và chiến lược đạt mười, phần hai Ngữ Văn hai mươi phút, phần ba Toán ba mươi phút, phần bốn Tiếng Anh hai mươi phút, phần năm Vật Lý hai mươi phút, phần sáu luyện tập và ôn nhanh trước giờ thi.",
+      "Ví dụ lộ trình ôn tập: bắt đầu với chiến lược làm bài, lần lượt ôn Ngữ Văn, Toán, Tiếng Anh, Vật Lý, sau đó tự luyện tập và kiểm tra lại các phần còn yếu.",
     tip: "Mẹo học: xem video, ghi chép, luyện tập. Đừng chỉ xem mà không ghi. Hãy dừng video khi cần để suy nghĩ và làm bài tập.",
     points: "10,0đ mỗi môn",
     level: "Tổng hợp",
     durationSec: 120,
-    bullets: ["4 môn: Ngữ Văn • Toán • Tiếng Anh • Vật Lý", "Nguồn: 4 ma trận chính thức + VietJack + Loigiaihay", "Hoạt hình mỗi giây • Nhạc truyền cảm hứng • Slide đẹp", "Mục tiêu: 100% đạt điểm 10"],
+    bullets: ["4 môn: Ngữ Văn • Toán • Tiếng Anh • Vật Lý", "Ví dụ tự biên soạn theo 4 ma trận", "Không phải toàn bộ câu hỏi thi chính thức", "Luyện tập thêm và kiểm tra đáp án"],
     animationCue: "Tiêu đề video hiện với hiệu ứng 3D, 4 môn bay vào",
   },
   {
