@@ -1,0 +1,60 @@
+name: Render semester review video
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - 'src/**'
+      - 'content/**'
+      - 'package*.json'
+      - 'tsconfig.json'
+      - '.github/workflows/render-study-video.yml'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: grade10-review-video
+  cancel-in-progress: false
+
+jobs:
+  render-and-publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 360
+    steps:
+      - name: Check out source
+        uses: actions/checkout@v4
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - name: Install FFmpeg and Vietnamese fonts
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y ffmpeg fonts-noto-core
+      - name: Install dependencies and type-check
+        run: npm ci
+      - run: npm run build
+      - name: Render the full-length MP4
+        run: npm run render -- --out dist/grade10-semester-review.mp4
+      - name: Publish or replace the single video on the stable GitHub release
+        env:
+          GH_TOKEN: ${{ github.token }}
+          VIDEO_FILE: dist/grade10-semester-review.mp4
+        run: |
+          test -s "$VIDEO_FILE"
+          TAG=grade10-semester-review-latest
+          if gh release view "$TAG" >/dev/null 2>&1; then
+            while IFS= read -r asset; do
+              if [[ "$asset" == *.mp4 && "$asset" != "grade10-semester-review.mp4" ]]; then
+                gh release delete-asset "$TAG" "$asset" --yes
+              fi
+            done < <(gh release view "$TAG" --json assets --jq '.assets[].name')
+            gh release upload "$TAG" "$VIDEO_FILE" --clobber
+          else
+            gh release create "$TAG" "$VIDEO_FILE" \
+              --title "Grade 10 Semester I Review — latest" \
+              --notes "Generated from the original, matrix-aligned study cards in this repository. This is a revision guide, not an official examination or a guarantee of any score. Re-running this workflow replaces the MP4 asset on this same release."
+          fi

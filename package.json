@@ -1,0 +1,17 @@
+{
+  "name": "grade-10-semester-review-video",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Original animated Grade 10 semester review video generator (TypeScript + FFmpeg)",
+  "scripts": {
+    "build": "tsc --noEmit",
+    "render": "tsx src/render.ts",
+    "preview": "tsx src/render.ts --preview"
+  },
+  "devDependencies": {
+    "@types/node": "^22.13.10",
+    "tsx": "^4.19.3",
+    "typescript": "^5.8.2"
+  }
+}
