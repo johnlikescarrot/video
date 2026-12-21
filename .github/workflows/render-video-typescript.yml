@@ -43,8 +43,10 @@ jobs:
           node-version: '20'
           cache: 'npm'
           cache-dependency-path: mega-typescript/package-lock.json
-      - name: Cai dat ffmpeg (runner da co san, kiem tra lai cho chac)
-        run: ffmpeg -version | head -1
+      - name: Cai dat ffmpeg (runner hien tai khong co san)
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+          ffmpeg -version | head -1
       - run: npm ci
       - name: Kiem tra tong thoi luong > 90 phut va dap an day du
         run: npm run check
@@ -76,6 +78,8 @@ jobs:
           node-version: '20'
           cache: 'npm'
           cache-dependency-path: mega-typescript/package-lock.json
+      - name: Cai dat ffmpeg
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
       - run: npm ci
       - run: npm run build
       - uses: actions/download-artifact@v4
@@ -83,7 +87,20 @@ jobs:
           name: built-assets-ts
           path: mega-typescript/out
       - name: Render 6 slide mau (moi mon 1 cau hoi + 1 dap an)
-        run: node dist/render.js --sample
+        run: |
+          set -o pipefail
+          ls out/ | head -20
+          node dist/render.js --sample 2>&1 | tee render-sample.log
+      - if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: render-log-sample
+          path: mega-typescript/render-sample.log
+          retention-days: 3
+      - name: Ghi log render vao annotation (chan doan)
+        if: always()
+        run: |
+          if [ -f render-sample.log ]; then echo "::error title=RenderLogSample::$(tail -n 25 render-sample.log | tr '\n' ' ' | cut -c1-3400)"; fi
       - name: Kiem tra MP4 mau
         run: |
           ls -lh out/sample.mp4
@@ -114,6 +131,8 @@ jobs:
           node-version: '20'
           cache: 'npm'
           cache-dependency-path: mega-typescript/package-lock.json
+      - name: Cai dat ffmpeg
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
       - run: npm ci
       - run: npm run build
       - uses: actions/download-artifact@v4
@@ -121,7 +140,20 @@ jobs:
           name: built-assets-ts
           path: mega-typescript/out
       - name: Render phan ${{ matrix.subject }} (zoompan lien tuc + nhip sang moi giay)
-        run: node dist/render.js --subject=${{ matrix.subject }}
+        run: |
+          set -o pipefail
+          ls out/ out/slides/ 2>&1 | head -25
+          node dist/render.js --subject=${{ matrix.subject }} 2>&1 | tee render-${{ matrix.subject }}.log
+      - if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: render-log-${{ matrix.subject }}
+          path: mega-typescript/render-${{ matrix.subject }}.log
+          retention-days: 3
+      - name: Ghi log render vao annotation (chan doan)
+        if: always()
+        run: |
+          if [ -f render-${{ matrix.subject }}.log ]; then echo "::error title=RenderLog::$(tail -n 25 render-${{ matrix.subject }}.log | tr '\n' ' ' | cut -c1-3400)"; fi
       - name: Kiem tra phan MP4
         run: |
           ls -lh out/parts/${{ matrix.subject }}.mp4
@@ -148,6 +180,8 @@ jobs:
           node-version: '20'
           cache: 'npm'
           cache-dependency-path: mega-typescript/package-lock.json
+      - name: Cai dat ffmpeg
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
       - run: npm ci
       - run: npm run build
       - uses: actions/download-artifact@v4

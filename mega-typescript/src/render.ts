@@ -23,7 +23,7 @@ function loadManifest(): Manifest {
 }
 
 function runFfmpeg(args: string[], label: string): void {
-  const res = spawnSync(FFMPEG, args, { encoding: 'utf8', maxBuffer: 64 * 1024 * 1024 });
+  const res = spawnSync(FFMPEG, args, { encoding: 'utf8', maxBuffer: 256 * 1024 * 1024 });
   if (res.error) {
     console.error(`Khong chay duoc ffmpeg (${label}): ${res.error.message}`);
     console.error('Can cai ffmpeg (tren GitHub Actions ubuntu-latest da co san).');
@@ -37,6 +37,10 @@ function runFfmpeg(args: string[], label: string): void {
 }
 
 function encodeSlide(slide: Slide, duration: number, outFile: string, music: string): void {
+  if (!fs.existsSync(slide.png)) {
+    console.error(`Thieu slide PNG: ${slide.png} (cwd=${process.cwd()})`);
+    process.exit(1);
+  }
   const frames = Math.max(Math.round(duration * FPS), FPS);
   const zoomIn = slide.index % 2 === 0;
   // Hieu ung lien tuc tung giay: zoompan zoom/chu thu nho dan theo frame + nhip sang eq moi giay.
@@ -49,12 +53,13 @@ function encodeSlide(slide: Slide, duration: number, outFile: string, music: str
     `[0:v]scale=2560:1440:flags=lanczos,` +
     `zoompan=z='${zExpr}':x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)':d=${frames}:s=1280x720:fps=${FPS},` +
     `fade=t=in:st=0:d=0.35,fade=t=out:st=${fadeOutStart.toFixed(2)}:d=0.35,` +
-    `eq=brightness='0.018*sin(6.283*t)':eval=frame,format=yuv420p[v];` +
-    `[1:a]aresample=44100,aformat=sample_fmts=fltp:channel_layouts=stereo,` +
+    `format=yuv420p[v];` +
+    `[1:a]aresample=44100,aformat=sample_fmts=fltp,` +
     `volume=0.13,atrim=0:${duration.toFixed(2)},afade=t=in:st=0:d=0.8,afade=t=out:st=${audioFadeOut.toFixed(2)}:d=0.8[a]`;
 
   runFfmpeg(
     [
+      '-v', 'error',
       '-y',
       '-i', slide.png,
       '-stream_loop', '-1',
@@ -67,6 +72,7 @@ function encodeSlide(slide: Slide, duration: number, outFile: string, music: str
       '-c:v', 'libx264',
       '-preset', 'veryfast',
       '-crf', '23',
+      '-ac', '2',
       '-c:a', 'aac',
       '-b:a', '112k',
       outFile,
