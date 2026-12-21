@@ -15,21 +15,15 @@ nguyên văn đề/lời giải có bản quyền.
 
 Chi tiết phân tích: `docs/phan-tich-ma-tran.md`, `docs/nghien-cuu-ban-dau.md` (từ PR #1 và #2 đã hợp nhất).
 
-## 2. VietJack (đối chiếu cấu trúc dạng đề)
+## 2. VietJack (đối chiếu danh mục đề)
 
-- Toán 10 cuối HKI: [vietjack.com/de-kiem-tra-lop-10/de-thi-toan-lop-10-hoc-ki-1.jsp](https://vietjack.com/de-kiem-tra-lop-10/de-thi-toan-lop-10-hoc-ki-1.jsp)
-  — cấu trúc gồm phần trắc nghiệm nhiều phương án lựa chọn, đúng–sai và trả lời ngắn, phủ các chủ đề
-  mệnh đề/tập hợp, bất phương trình, hệ thức lượng, vectơ, số gần đúng — khớp với ma trận Toán trong kho.
-- Ngữ văn 10 cuối HKI: [vietjack.com/de-kiem-tra-lop-10/de-thi-ngu-van-lop-10-hoc-ki-1.jsp](https://vietjack.com/de-kiem-tra-lop-10/de-thi-ngu-van-lop-10-hoc-ki-1.jsp)
-  — gồm phần đọc hiểu và tạo lập văn bản; ma trận Văn trong kho thu hẹp vào thơ trữ tình hiện đại + bài viết thuyết phục.
-- Vật lí 10: [vietjack.com/de-kiem-tra-lop-10/de-kiem-tra-vat-li-10.jsp](https://vietjack.com/de-kiem-tra-lop-10/de-kiem-tra-vat-li-10.jsp)
-  — hệ thống đề theo chương Động học/Động lực học có đáp án, đối chiếu được phạm vi chủ đề.
+- Danh mục cuối kì 1 Ngữ văn 10: [vietjack.com/de-kiem-tra-lop-10/de-thi-ngu-van-lop-10-hoc-ki-1.jsp](https://vietjack.com/de-kiem-tra-lop-10/de-thi-ngu-van-lop-10-hoc-ki-1.jsp). Khi truy cập ngày 21-12-2026, trang giới thiệu “30+” đề cuối kì 1 Văn 10 năm học 2026–2027, hiển thị liên kết đề 1–2 có lời giải và danh sách đề các năm trước. Đây là danh mục tổng hợp; không thể coi mọi trang là một đề chính thức thống nhất hoặc khẳng định đã kiểm tra hết toàn bộ câu hỏi.
+- Danh mục Ngữ văn 10 Kết nối tri thức: [vietjack.com/de-kiem-tra-lop-10/de-thi-hoc-ki-1-ngu-van-lop-10-ket-noi.jsp](https://vietjack.com/de-kiem-tra-lop-10/de-thi-hoc-ki-1-ngu-van-lop-10-ket-noi.jsp). Dùng để nhận diện có tuyển tập theo bộ sách; cần đọc từng đề và đối chiếu ma trận trước khi lấy làm ví dụ.
+- Các danh mục Toán/Vật lí được dẫn trong phiên bản nghiên cứu trước, nhưng chưa được kiểm kê toàn văn từng đề trong lần rà soát này. Phạm vi nội dung của video lấy chính từ ma trận Toán và Vật lí đã nộp; không tuyên bố VietJack xác nhận toàn bộ câu hỏi hoặc đề kiểm tra.
 
-## 3. Lời Giải Hay (đối chiếu tài liệu học tập lớp 10)
+## 3. Loigiaihay (đối chiếu danh mục, không lấy đề làm nguồn văn bản)
 
-- Danh mục lớp 10 theo bộ sách/môn: [loigiaihay.com/lop-10.html](https://loigiaihay.com/lop-10.html)
-  — có mục đề kiểm tra học kì theo môn Toán, Vật lí, Ngữ văn, Tiếng Anh (Kết nối tri thức), dùng để
-  đối chiếu tên chủ đề và dạng bài.
+- [Danh mục đề Ngữ văn 10](https://loigiaihay.com/v2/de-thi-lop-10-s-de-thi-de-kiem-tra-ngu-van-10-c299.html) và [danh mục Toán 10 Kết nối tri thức](https://loigiaihay.com/v2/de-thi-lop-10-s-de-thi-kiem-tra-toan-10-ket-noi-tri-thuc-c995.html) phân loại tài liệu theo môn/bộ sách. Kết quả tìm kiếm cho thấy danh mục tổng hợp có cả tài liệu cũ; chưa xác minh được một bộ toàn văn 2026–2027 khớp bốn ma trận trong kho. Không lấy trang danh mục làm bằng chứng rằng video chứa mọi câu hỏi hoặc đề thật của năm học này.
 
 **Nguyên tắc bản quyền áp dụng:** chỉ dùng các trang trên để xác nhận cấu trúc dạng đề và phạm vi chủ đề.
 Toàn bộ câu hỏi, đoạn văn/thơ luyện tập và lời giải trong video là nội dung tự biên; nhạc nền tự sinh
@@ -46,8 +40,7 @@ bằng code, không lấy nhạc/hình ảnh của bên thứ ba.
 
 ## 5. Phong cách các kênh giáo dục lớn trên YouTube (chỉ tham khảo phong cách)
 
-Tham khảo các danh mục xếp hạng kênh giáo dục (ví dụ [ChannelHunt – Best Educational YouTube Channels 2026](https://channel-hunt.com/blog/best-education-youtube-channels-2026),
-[vidIQ – Top Education channels](https://vidiq.com/youtube-stats/top/category/education/)) để ghi nhận các đặc điểm trình bày nổi bật:
+Các liên kết [ChannelHunt – Best Educational YouTube Channels 2026](https://channel-hunt.com/blog/best-education-youtube-channels-2026) và [vidIQ – Top Education channels](https://vidiq.com/youtube-stats/top/category/education/) chỉ là danh mục tham khảo, không phải phép đo thống nhất theo số người đăng ký. Trong lần nghiên cứu này không xác minh một bảng xếp hạng “10 kênh đăng ký nhiều nhất” có ngày chốt và tiêu chí rõ ràng; vì vậy các ví dụ dưới đây là gợi ý phong cách sáng tạo, không phải kết luận thống kê:
 
 - **Hoạt hình phẳng, màu chủ đạo theo chủ đề** (Kurzgesagt, TED-Ed): áp dụng bằng màu nhận diện theo môn + nền tối thống nhất.
 - **Trực quan hoá từng bước tính toán** (3Blue1Brown): áp dụng bằng slide lời giải tách từng bước, mỗi bước một slide với fade/zoom liên tục.
