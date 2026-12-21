@@ -93,6 +93,10 @@ jobs:
           name: render-log-sample
           path: mega-typescript/render-sample.log
           retention-days: 3
+      - name: Ghi log render vao annotation (chan doan)
+        if: always()
+        run: |
+          if [ -f render-sample.log ]; then echo "::error title=RenderLogSample::$(tail -n 25 render-sample.log | tr '\n' ' ' | cut -c1-3400)"; fi
       - name: Kiem tra MP4 mau
         run: |
           ls -lh out/sample.mp4
@@ -140,6 +144,10 @@ jobs:
           name: render-log-${{ matrix.subject }}
           path: mega-typescript/render-${{ matrix.subject }}.log
           retention-days: 3
+      - name: Ghi log render vao annotation (chan doan)
+        if: always()
+        run: |
+          if [ -f render-${{ matrix.subject }}.log ]; then echo "::error title=RenderLog::$(tail -n 25 render-${{ matrix.subject }}.log | tr '\n' ' ' | cut -c1-3400)"; fi
       - name: Kiem tra phan MP4
         run: |
           ls -lh out/parts/${{ matrix.subject }}.mp4
