@@ -1,0 +1,252 @@
+name: Build Mega Video (TS pipeline)
+
+on:
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: "full = toàn bộ video (4 môn + tổng quan); preview = đoạn xem trước ngắn"
+        type: choice
+        default: full
+        options: [full, preview]
+      preview_seconds:
+        description: "Số giây của preview (khi mode=preview)"
+        default: "180"
+      preview_from:
+        description: "Bắt đầu preview từ cảnh # (0-based, khi mode=preview)"
+        default: "74"
+      shards:
+        description: "Số shard render song song (full)"
+        default: "4"
+
+concurrency:
+  group: build-mega-video-${{ github.ref }}
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+env:
+  TAG: on-tap-cuoi-hki-lop10-2026-2027
+  RELEASE_TITLE: "Ôn Thi Cuối HKI Lớp 10 (2026–2027) · Siêu Video 4 Môn Full HD 1080p"
+  NODE_OPTIONS: "--max-old-space-size=6144"
+
+jobs:
+  # ─────────────────────────────────────────────────────────────
+  # 1) CHUẨN BỊ: verify nội dung → lời thuyết minh → TTS → nhạc → SFX → timeline
+  # ─────────────────────────────────────────────────────────────
+  prep:
+    name: Prep (narration + TTS + music + timeline)
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install ffmpeg (apt)
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq ffmpeg
+          ffmpeg -version | head -1
+          ffprobe -version | head -1
+
+      - name: Install node deps
+        run: npm ci --no-audit --no-fund || npm install --no-audit --no-fund
+
+      - name: Install edge-tts
+        run: pip install --quiet edge-tts
+
+      - name: Verify content bank
+        run: npx tsx scripts/verify.ts
+
+      - name: Build narration
+        run: npx tsx scripts/build-narration.ts
+
+      - name: Cache TTS audio
+        id: tts-cache
+        uses: actions/cache@v4
+        with:
+          path: out/tts
+          key: tts-v3-${{ hashFiles('src/content/*.ts', 'scripts/build-narration.ts', 'scripts/tts.py') }}
+          restore-keys: |
+            tts-v3-
+
+      - name: Synthesize narration (edge-tts, cached)
+        run: python3 scripts/tts.py
+
+      - name: Build music bed (synthesized)
+        run: npx tsx scripts/build-music.ts
+
+      - name: Build SFX (synthesized)
+        run: npx tsx scripts/build-sfx.ts
+
+      - name: Build timeline
+        run: npx tsx scripts/build-timeline.ts --segment-seconds 200
+
+      - name: Upload prep artifacts
+        uses: actions/upload-artifact@v4
+        with:
+          name: prep
+          path: |
+            out/narration.json
+            out/timeline.json
+            out/tts/*.mp3
+            out/tts/durations.json
+            out/music/bgm.wav
+            out/sfx/*.wav
+          retention-days: 7
+
+  # ─────────────────────────────────────────────────────────────
+  # 2) RENDER: chia shard, mỗi shard vẽ các đoạn i % shards === k
+  # ─────────────────────────────────────────────────────────────
+  render:
+    name: Render shard ${{ matrix.shard }}/${{ matrix.total }}
+    needs: prep
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        shard: [0, 1, 2, 3]
+        total: [4]
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+
+      - name: Install ffmpeg (apt)
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq ffmpeg
+
+      - name: Install node deps
+        run: npm ci --no-audit --no-fund || npm install --no-audit --no-fund
+
+      - name: Download prep artifacts
+        uses: actions/download-artifact@v4
+        with:
+          name: prep
+          path: .
+
+      - name: Render shard (full)
+        if: ${{ inputs.mode == 'full' }}
+        timeout-minutes: 240
+        run: npx tsx scripts/render-segment.ts --shard ${{ matrix.shard }}/${{ matrix.total }}
+
+      - name: Render shard (preview)
+        if: ${{ inputs.mode == 'preview' }}
+        timeout-minutes: 60
+        run: |
+          if [ "${{ matrix.shard }}" = "0" ]; then
+            npx tsx scripts/render-segment.ts --preview ${{ inputs.preview_seconds }} --from ${{ inputs.preview_from }}
+          else
+            echo "preview chỉ chạy ở shard 0"
+          fi
+
+      - name: Upload rendered segments
+        uses: actions/upload-artifact@v4
+        with:
+          name: segs-${{ matrix.shard }}
+          path: |
+            out/seg/*.mp4
+            out/preview.mp4
+          if-no-files-found: ignore
+          retention-days: 7
+
+  # ─────────────────────────────────────────────────────────────
+  # 3) GHÉP + PHÁT HÀNH: concat các đoạn → 1 GitHub Release duy nhất
+  # ─────────────────────────────────────────────────────────────
+  assemble:
+    name: Assemble + publish Release
+    needs: render
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+
+      - name: Install ffmpeg (apt)
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq ffmpeg
+
+      - name: Install node deps
+        run: npm ci --no-audit --no-fund || npm install --no-audit --no-fund
+
+      - name: Download prep artifacts
+        uses: actions/download-artifact@v4
+        with:
+          name: prep
+          path: .
+
+      - name: Download rendered segments (all shards)
+        uses: actions/download-artifact@v4
+        with:
+          pattern: segs-*
+          path: out/segs-dl-raw
+          merge-multiple: true
+
+      - name: Collect segments
+        run: |
+          mkdir -p out/seg
+          find out/segs-dl-raw -name '*.mp4' -exec cp {} out/seg/ \;
+          ls -la out/seg | head -60
+          ls -la out/preview.mp4 2>/dev/null || true
+
+      - name: Assemble videos (full)
+        if: ${{ inputs.mode == 'full' }}
+        run: npx tsx scripts/assemble.ts
+
+      - name: Assemble preview manifest
+        if: ${{ inputs.mode == 'preview' }}
+        run: |
+          node -e '
+            const fs = require("fs");
+            const st = fs.statSync("out/preview.mp4");
+            const m = [{file: "out/preview.mp4", label: "Preview " + process.argv[1] + " giây", seconds: Number(process.argv[1]), sizeMB: Math.round(st.size / 1e5) / 10}];
+            fs.mkdirSync("out/final", {recursive: true});
+            fs.writeFileSync("out/final/manifest.json", JSON.stringify(m, null, 1));
+            console.log(m);
+          ' "${{ inputs.preview_seconds }}"
+
+      - name: Ensure release exists (single release for all videos)
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          if ! gh release view "$TAG" >/dev/null 2>&1; then
+            gh release create "$TAG" --title "$RELEASE_TITLE" --notes "Siêu video ôn thi cuối HKI lớp 10 (2026–2027): Toán 10 · Vật lí 10 · Ngữ văn 10 · Tiếng Anh 10. Toàn bộ video (file lớn nhất = MEGA tổng hợp) và từng môn được tải lên duy nhất Release này." --latest
+          fi
+
+      - name: Upload videos to the single Release
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          set -e
+          node -e 'const m=require("./out/final/manifest.json"); for (const x of m) console.log(x.file)' > /tmp/files.txt
+          cat /tmp/files.txt
+          if [ ! -s /tmp/files.txt ]; then echo "Không có file nào để upload"; exit 1; fi
+          while read -r f; do
+            [ -z "$f" ] && continue
+            echo "→ uploading $f"
+            gh release upload "$TAG" "$f" --clobber
+          done < /tmp/files.txt
+          gh release view "$TAG" --json assets --jq '.assets[] | "\(.name)  \(.size) bytes"'
+
+      - name: Summary
+        run: |
+          echo "## Kết quả build" >> $GITHUB_STEP_SUMMARY
+          echo "" >> $GITHUB_STEP_SUMMARY
+          cat out/final/manifest.json >> $GITHUB_STEP_SUMMARY || true
+          echo "" >> $GITHUB_STEP_SUMMARY
+          echo "Release: https://github.com/${{ github.repository }}/releases/tag/$TAG" >> $GITHUB_STEP_SUMMARY

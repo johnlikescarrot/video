@@ -27,6 +27,25 @@ interface Layout {
 
 const layoutCache = new Map<string, Layout>();
 
+/** LRU cache cho layoutText — đo chữ theo từng glyph rất tốn kém, phải cache giữa các frame. */
+const textCache = new Map<string, TextBlock>();
+function cachedLayout(ctx: Ctx, text: string, maxW: number, size: number, family: string, weight: number, lineHeightMul = 1.28): TextBlock {
+  const key = `${family}|${weight}|${size}|${lineHeightMul}|${maxW}|${text}`;
+  const hit = textCache.get(key);
+  if (hit) return hit;
+  const blk = layoutText(ctx, text, maxW, size, family, {weight, lineHeightMul});
+  if (textCache.size > 600) {
+    // xoá 1/4 cũ nhất
+    let n = 0;
+    for (const k of textCache.keys()) {
+      textCache.delete(k);
+      if (++n > 150) break;
+    }
+  }
+  textCache.set(key, blk);
+  return blk;
+}
+
 function ensureLayout(ctx: Ctx, s: Scene, hasPassage: boolean): Layout {
   const key = s.id + '|' + (hasPassage ? 1 : 0);
   const hit = layoutCache.get(key);
@@ -428,7 +447,7 @@ function mathCardHeight(blk: TextBlock, size: number, linesMin: number): number 
 function fitSteps(ctx: Ctx, texts: string[], maxW: number, maxH: number): {blocks: TextBlock[]; size: number} {
   let size = 31;
   const gap = 12;
-  const build = (sz: number) => texts.map((tx) => layoutText(ctx, tx, maxW - 100, sz, FONT.sans, {weight: 500, lineHeightMul: 1.28}));
+  const build = (sz: number) => texts.map((tx) => cachedLayout(ctx, tx, maxW - 100, sz, FONT.sans, 500, 1.28));
   let blocks = build(size);
   const total = () => blocks.reduce((a, b) => a + b.height + 32 + gap, 0) + 46;
   while (total() > maxH && size > 16) {
@@ -633,8 +652,8 @@ function renderMCQ(ctx: Ctx, s: Scene, t: number, dur: number, timing: SceneTimi
     const fsz = 24;
     leftFootLay = {
       ...lay,
-      formula: s.formula ? layoutText(ctx, s.formula, leftW - 48, fsz, FONT.mono, {weight: 700, lineHeightMul: 1.25}) : null,
-      tip: s.tip ? layoutText(ctx, s.tip, leftW - 48, fsz, FONT.sans, {weight: 500, lineHeightMul: 1.25}) : null,
+      formula: s.formula ? cachedLayout(ctx, s.formula, leftW - 48, fsz, FONT.mono, 700, 1.25) : null,
+      tip: s.tip ? cachedLayout(ctx, s.tip, leftW - 48, fsz, FONT.sans, 500, 1.25) : null,
     };
     leftFootH = (leftFootLay.formula ? leftFootLay.formula.height + 54 : 0) + (leftFootLay.tip ? leftFootLay.tip.height + 54 : 0) + (leftFootLay.formula && leftFootLay.tip ? 10 : 0);
   }
@@ -707,8 +726,8 @@ function renderMCQ(ctx: Ctx, s: Scene, t: number, dur: number, timing: SceneTimi
         const fsz = 27;
         const footLay: Layout = {
           ...lay,
-          formula: s.formula ? layoutText(ctx, s.formula, tfW - 44, fsz, FONT.mono, {weight: 700, lineHeightMul: 1.25}) : null,
-          tip: s.tip ? layoutText(ctx, s.tip, tfW - 44, fsz - 1, FONT.sans, {weight: 500, lineHeightMul: 1.25}) : null,
+          formula: s.formula ? cachedLayout(ctx, s.formula, tfW - 44, fsz, FONT.mono, 700, 1.25) : null,
+          tip: s.tip ? cachedLayout(ctx, s.tip, tfW - 44, fsz - 1, FONT.sans, 500, 1.25) : null,
         };
         drawFormulaTip(ctx, footLay, qX, cursorY + 14, tfW, t, dur, th, fsz, 0.9);
       }
@@ -739,8 +758,8 @@ function renderMCQ(ctx: Ctx, s: Scene, t: number, dur: number, timing: SceneTimi
       if (!narrow) return {...lay, formula: withFormula ? lay.formula : null, tip: withTip ? lay.tip : null};
       return {
         ...lay,
-        formula: withFormula && s.formula ? layoutText(ctx, s.formula, qW - 48, footSize, FONT.mono, {weight: 700, lineHeightMul: 1.25}) : null,
-        tip: withTip && s.tip ? layoutText(ctx, s.tip, qW - 48, footSize - 1, FONT.sans, {weight: 500, lineHeightMul: 1.25}) : null,
+        formula: withFormula && s.formula ? cachedLayout(ctx, s.formula, qW - 48, footSize, FONT.mono, 700, 1.25) : null,
+        tip: withTip && s.tip ? cachedLayout(ctx, s.tip, qW - 48, footSize - 1, FONT.sans, 500, 1.25) : null,
       };
     };
     const hOf = (l: Layout) => (l.formula ? l.formula.height + 54 : 0) + (l.tip ? l.tip.height + 54 : 0) + (l.formula && l.tip ? 10 : 0);
@@ -801,7 +820,7 @@ function drawTrueFalse(
       cy += 76;
       continue;
     }
-    const blk = layoutText(ctx, s.tfItems![i], w - 250, 29, FONT.sans, {weight: 600, lineHeightMul: 1.24});
+    const blk = cachedLayout(ctx, s.tfItems![i], w - 250, 29, FONT.sans, 600, 1.24);
     const h = Math.max(66, blk.height + 26);
     const isRight = ans[i] === 'D';
     const answered = t >= timing.answerAt + i * 0.25;
@@ -888,7 +907,7 @@ function renderTheory(ctx: Ctx, s: Scene, t: number, dur: number, timing: SceneT
   const gap = 12;
   const cardPad = 30;
   const fit = (sz: number) => {
-    const blks = s.steps.map((st) => layoutText(ctx, st, w - 120, sz, FONT.sans, {weight: 500, lineHeightMul: 1.28}));
+    const blks = s.steps.map((st) => cachedLayout(ctx, st, w - 120, sz, FONT.sans, 500, 1.28));
     const total = blks.reduce((a, b) => a + b.height + cardPad + gap, 0);
     return {blks, total};
   };
