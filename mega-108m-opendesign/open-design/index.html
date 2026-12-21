@@ -1,0 +1,996 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>OpenDesign Hyperframes Preview — Ôn thi Cuối HKI Lớp 10 (2026-2027) · 108 phút</title>
+<style>
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{background:#050814;color:#f8fafc;font-family:"Noto Sans","DejaVu Sans",system-ui,sans-serif;overflow:hidden;height:100vh}
+  .frame{position:absolute;inset:0;display:none;flex-direction:column;justify-content:center;padding:88px 110px;background:linear-gradient(135deg,var(--bg1),var(--bg2));animation:in .5s ease}
+  .frame.active{display:flex}
+  @keyframes in{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:none}}
+  .pill{display:inline-flex;align-self:flex-start;padding:10px 22px;border-radius:999px;border:1.5px solid var(--primary);color:var(--primary);font-weight:800;font-size:15px;margin-bottom:28px;letter-spacing:.04em}
+  h1{font-size:clamp(38px,5.2vw,76px);line-height:1.12;font-weight:800;max-width:1400px;margin-bottom:24px}
+  .sub{font-size:clamp(20px,2.2vw,30px);line-height:1.45;color:#cbd5e1;max-width:1280px;margin-bottom:32px}
+  .meta{font-family:monospace;color:var(--secondary);font-size:18px;font-weight:700}
+  .hud{position:fixed;bottom:24px;left:48px;right:48px;display:flex;align-items:center;gap:16px;z-index:10}
+  .bar{flex:1;height:6px;background:rgba(255,255,255,.15);border-radius:999px;overflow:hidden}
+  .bar>i{display:block;height:100%;background:#38bdf8;width:0;transition:width .25s}
+  button{background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.28);color:#fff;padding:8px 16px;border-radius:999px;cursor:pointer;font-weight:700}
+</style>
+</head>
+<body>
+  <section class="frame" data-subject="intro" style="--primary:#38BDF8;--secondary:#FBBF24;--bg1:#070B18;--bg2:#101B3B;">
+    <div class="pill">TỔNG QUAN &amp; MA TRẬN · Shard 00</div>
+    <h1>Bứt Phá Điểm 10
+4 Môn Trọng Tâm</h1>
+    <p class="sub">Tổng hợp đầy đủ 4 Ma trận chính thức, bộ đề thực chiến VietJack &amp; Loigiaihay 2026–2027, hoạt hình trực quan từng giây và nhạc nền biên soạn riêng bằng TypeScript + OpenDesign.</p>
+    <div class="meta">SIÊU VIDEO ÔN THI CUỐI HKI LỚP 10 · 2026–2027 · 40s </div>
+  </section>
+  <!-- frame:1 duration:40000 transition:fade -->
+  <section class="frame" data-subject="intro" style="--primary:#38BDF8;--secondary:#FBBF24;--bg1:#070B18;--bg2:#101B3B;">
+    <div class="pill">TỔNG QUAN &amp; MA TRẬN · Shard 00</div>
+    <h1>Lộ Trình 108 Phút — Phân Bổ Chuẩn Xác</h1>
+    <p class="sub">Phần 1 (04:00 – 28:00): Ngữ văn 10 — Đọc hiểu thơ trữ tình hiện đại (60%) &amp; Viết thuyết phục (40%) · Phần 2 (28:00 – 58:00): Toán 10 KNTT — 12 TNKQ + 4 Đúng/Sai (16 ý) + 6 Trả lời ngắn (34 câu/ý)</p>
+    <div class="meta">BẢN ĐỒ TỔNG QUAN · 45s · Chiến lược</div>
+  </section>
+  <!-- frame:2 duration:45000 transition:fade -->
+  <section class="frame" data-subject="intro" style="--primary:#38BDF8;--secondary:#FBBF24;--bg1:#070B18;--bg2:#101B3B;">
+    <div class="pill">TỔNG QUAN &amp; MA TRẬN · Shard 00</div>
+    <h1>Ngữ Văn 10: 90 Phút · 100% Tự Luận</h1>
+    <p class="sub">Đọc hiểu (6,0đ = 60%): Văn bản thơ trữ tình hiện đại — 6 câu Biết (3,0đ), 3 câu Hiểu (2,0đ), 1 câu Vận dụng (1,0đ). · Viết (4,0đ = 40%): Bài văn thuyết phục người khác từ bỏ một thói quen hay một quan niệm.</p>
+    <div class="meta">MA TRẬN #1 · NGỮ VĂN 10 · 40s · Chiến lược</div>
+  </section>
+  <!-- frame:3 duration:40000 transition:fade -->
+  <section class="frame" data-subject="intro" style="--primary:#38BDF8;--secondary:#FBBF24;--bg1:#070B18;--bg2:#101B3B;">
+    <div class="pill">TỔNG QUAN &amp; MA TRẬN · Shard 00</div>
+    <h1>Toán 10 KNTT: 90 Phút · 3 Dạng Thức Mới</h1>
+    <p class="sub">Chương 1: Mệnh đề (0,25đ) &amp; Tập hợp (0,5đ) — Chú ý phủ định ∀↔∃ và công thức hợp/giao. · Chương 2: Hệ bất phương trình bậc nhất 2 ẩn (1,5đ) — Miền nghiệm đa giác &amp; tối ưu F(x;y)=ax+by.</p>
+    <div class="meta">MA TRẬN #2 · TOÁN 10 KNTT · 40s · Chiến lược</div>
+  </section>
+  <!-- frame:4 duration:40000 transition:fade -->
+  <section class="frame" data-subject="intro" style="--primary:#38BDF8;--secondary:#FBBF24;--bg1:#070B18;--bg2:#101B3B;">
+    <div class="pill">TỔNG QUAN &amp; MA TRẬN · Shard 00</div>
+    <h1>Vật Lý 10: 50 Phút · 70% TN + 30% Tự Luận</h1>
+    <p class="sub">Chủ đề 1 — Động học (1.1 → 1.9): Độ dịch chuyển, tốc độ/vận tốc, đồ thị d-t, gia tốc, rơi tự do, chuyển động ném. · Chủ đề 2 — Động lực học (2.1 → 2.8): Tổng hợp lực, 3 định luật Newton, trọng lực, lực căng, ma sát, lực cản/lực nâng, mặt phẳng ngang &amp; nghiêng.</p>
+    <div class="meta">MA TRẬN #3 · VẬT LÝ 10 · 40s · Chiến lược</div>
+  </section>
+  <!-- frame:5 duration:40000 transition:fade -->
+  <section class="frame" data-subject="intro" style="--primary:#38BDF8;--secondary:#FBBF24;--bg1:#070B18;--bg2:#101B3B;">
+    <div class="pill">TỔNG QUAN &amp; MA TRẬN · Shard 00</div>
+    <h1>Tiếng Anh 10: Toàn Diện 5 Kĩ Năng × 20%</h1>
+    <p class="sub">Listening (20%): 5 câu Đúng/Sai + 5 câu Trắc nghiệm 4 lựa chọn (hội thoại 200–230 từ). · Language (20%): 5 câu Từ vựng + 5 câu Ngữ pháp (Tenses, Passive Voice, Compound sentences, To-V/V-ing).</p>
+    <div class="meta">MA TRẬN #4 · TIẾNG ANH 10 · 35s · Chiến lược</div>
+  </section>
+  <!-- frame:6 duration:35000 transition:fade -->
+  <section class="frame" data-subject="van" style="--primary:#F5C678;--secondary:#F472B6;--bg1:#1A0D12;--bg2:#2B151B;">
+    <div class="pill">NGỮ VĂN 10 · TỰ LUẬN 100% · Shard 01</div>
+    <h1>Chinh Phục Đọc Hiểu
+Thơ Trữ Tình Hiện Đại</h1>
+    <p class="sub">Làm chủ 4 nhóm câu hỏi Nhận biết (3,0đ), 3 kĩ năng Thông hiểu (2,0đ) và công thức viết đoạn Vận dụng (1,0đ) đạt trọn 6,0/6,0.</p>
+    <div class="meta">MÔN 1 / 4 · NGỮ VĂN 10 (TỰ LUẬN 100%) · 40s </div>
+  </section>
+  <!-- frame:7 duration:40000 transition:fade -->
+  <section class="frame" data-subject="van" style="--primary:#F5C678;--secondary:#F472B6;--bg1:#1A0D12;--bg2:#2B151B;">
+    <div class="pill">NGỮ VĂN 10 · TỰ LUẬN 100% · Shard 01</div>
+    <h1>Nhận Diện Nhanh Thể Thơ Trong 5 Giây</h1>
+    <p class="sub">Đếm số tiếng (chữ) trên MỖI dòng thơ — không chỉ đếm 1 dòng mà đếm cả khổ! · Thơ lục bát: Dòng 6 – dòng 8 xen kẽ đều đặn (vần chân tiếng 6 nối tiếng 6).</p>
+    <div class="meta">NHẬN BIẾT #1 · THỂ THƠ &amp; BỐ CỤC · 55s · Biết</div>
+  </section>
+  <!-- frame:8 duration:55000 transition:fade -->
+  <section class="frame" data-subject="van" style="--primary:#F5C678;--secondary:#F472B6;--bg1:#1A0D12;--bg2:#2B151B;">
+    <div class="pill">NGỮ VĂN 10 · TỰ LUẬN 100% · Shard 01</div>
+    <h1>Phân Biệt Vần Chân/Lưng &amp; Chủ Thể Trữ Tình</h1>
+    <p class="sub">Vần chân: Chữ cuối dòng hiệp vần (nhai – dài, hồng – đồng). Vần lưng: Chữ cuối dòng vần với chữ giữa dòng sau. · Vần liền (AABB): Hai câu liền kề vần nhau. Vần cách (ABAB): Cách 1 dòng mới hiệp vần (phổ biến trong Thơ Mới).</p>
+    <div class="meta">NHẬN BIẾT #2 · VẦN, NHỊP &amp; CHỦ THỂ TRỮ TÌNH · 55s · Biết</div>
+  </section>
+  <!-- frame:9 duration:55000 transition:fade -->
+  <section class="frame" data-subject="van" style="--primary:#F5C678;--secondary:#F472B6;--bg1:#1A0D12;--bg2:#2B151B;">
+    <div class="pill">NGỮ VĂN 10 · TỰ LUẬN 100% · Shard 01</div>
+    <h1>Công Thức 3 Tầng Phân Tích Biện Pháp Tu Từ (1,0đ)</h1>
+    <p class="sub">So sánh (như, tựa, là): Gợi hình cụ thể, nhấn mạnh đặc điểm nổi bật của sự vật. · Nhân hóa (&quot;quả chín bâng khuâng&quot;, &quot;nắng tưới&quot;): Thổi hồn cho thiên nhiên trở nên gần gũi, sinh động.</p>
+    <div class="meta">THÔNG HIỂU #1 · 8 BIỆN PHÁP TU TỪ ĐỈNH CAO · 60s · Hiểu</div>
+  </section>
+  <!-- frame:10 duration:60000 transition:fade -->
+  <section class="frame" data-subject="van" style="--primary:#F5C678;--secondary:#F472B6;--bg1:#1A0D12;--bg2:#2B151B;">
+    <div class="pill">NGỮ VĂN 10 · TỰ LUẬN 100% · Shard 01</div>
+    <h1>Cách Rút Ra Cảm Hứng Chủ Đạo &amp; Chủ Đề</h1>
+    <p class="sub">Cảm hứng chủ đạo: Trạng thái tình cảm, cảm xúc xuyên suốt bài thơ (yêu mến, tự hào, xót xa, bâng khuâng, khát vọng...). · Chủ đề: Vấn đề cốt lõi được tác phẩm đặt ra (vd: Vẻ đẹp bình yên làng quê Việt Nam).</p>
+    <div class="meta">THÔNG HIỂU #2 · CẢM HỨNG CHỦ ĐẠO &amp; THÔNG ĐIỆP · 50s · Hiểu</div>
+  </section>
+  <!-- frame:11 duration:50000 transition:fade -->
+  <section class="frame" data-subject="van" style="--primary:#F5C678;--secondary:#F472B6;--bg1:#1A0D12;--bg2:#2B151B;">
+    <div class="pill">NGỮ VĂN 10 · TỰ LUẬN 100% · Shard 01</div>
+    <h1>Bí Quyết Ăn Trọn 1,0đ Câu Vận Dụng</h1>
+    <p class="sub">Dạng 1 — Bài học bản thân (5–7 dòng): Nêu 1 bài học cụ thể → Giải thích vì sao có ý nghĩa (2 câu) → Liên hệ hành động thực tế của học sinh lớp 10. · Dạng 2 — So sánh liên hệ Bài 2: Tìm điểm TƯƠNG ĐỒNG (cùng yêu thiên nhiên, nhịp điệu trầm lắng...) và điểm KHÁC BIỆT (bút pháp, thể thơ, cảm xúc).</p>
+    <div class="meta">VẬN DỤNG #1 · LIÊN HỆ SO SÁNH &amp; BÀI HỌC BẢN THÂN · 50s · Vận dụng</div>
+  </section>
+  <!-- frame:12 duration:50000 transition:fade -->
+  <section class="frame" data-subject="van" style="--primary:#F5C678;--secondary:#F472B6;--bg1:#1A0D12;--bg2:#2B151B;">
+    <div class="pill">NGỮ VĂN 10 · TỰ LUẬN 100% · Shard 01</div>
+    <h1>Kiểm Tra Nhanh Nhận Diện Biện Pháp Đảo Ngữ</h1>
+    <p class="sub">Trong câu thơ &quot;Còm cõi vai gầy gánh nặng&quot;, biện pháp tu từ đảo ngữ có tác dụng chính là gì?</p>
+    <div class="meta">LUYỆN TẬP NHANH · VĂN 10 · 50s · Hiểu</div>
+  </section>
+  <!-- frame:13 duration:50000 transition:fade -->
+  <section class="frame" data-subject="van" style="--primary:#F5C678;--secondary:#F472B6;--bg1:#1A0D12;--bg2:#2B151B;">
+    <div class="pill">NGỮ VĂN 10 · TỰ LUẬN 100% · Shard 02</div>
+    <h1>Đọc Chậm &amp; Cảm Nhận: &quot;TRƯA HÈ&quot; (Khổ 1–3)</h1>
+    <p class="sub">VIETJACK 2026-2027 · ĐỀ SỐ 2 · NGỮ LIỆU CHÍNH</p>
+    <div class="meta">VIETJACK 2026-2027 · ĐỀ SỐ 2 · NGỮ LIỆU CHÍNH · 60s · Biết</div>
+  </section>
+  <!-- frame:14 duration:60000 transition:fade -->
+  <section class="frame" data-subject="van" style="--primary:#F5C678;--secondary:#F472B6;--bg1:#1A0D12;--bg2:#2B151B;">
+    <div class="pill">NGỮ VĂN 10 · TỰ LUẬN 100% · Shard 02</div>
+    <h1>Khổ 4–5: Nhân Hóa Đỉnh Cao &amp; Nhịp Sống Làng Quê</h1>
+    <p class="sub">VIETJACK 2026-2027 · ĐỀ SỐ 2 · KHỔ 4–5</p>
+    <div class="meta">VIETJACK 2026-2027 · ĐỀ SỐ 2 · KHỔ 4–5 · 45s · Hiểu</div>
+  </section>
+  <!-- frame:15 duration:45000 transition:fade -->
+  <section class="frame" data-subject="van" style="--primary:#F5C678;--secondary:#F472B6;--bg1:#1A0D12;--bg2:#2B151B;">
+    <div class="pill">NGỮ VĂN 10 · TỰ LUẬN 100% · Shard 02</div>
+    <h1>Chủ Thể Trữ Tình &amp; Cách Gieo Vần &quot;Trưa Hè&quot;</h1>
+    <p class="sub">VIETJACK ĐỀ 2 · CÂU 1 &amp; CÂU 2 (BIẾT)</p>
+    <div class="meta">VIETJACK ĐỀ 2 · CÂU 1 &amp; CÂU 2 (BIẾT) · 50s · Biết</div>
+  </section>
+  <!-- frame:16 duration:50000 transition:fade -->
+  <section class="frame" data-subject="van" style="--primary:#F5C678;--secondary:#F472B6;--bg1:#1A0D12;--bg2:#2B151B;">
+    <div class="pill">NGỮ VĂN 10 · TỰ LUẬN 100% · Shard 02</div>
+    <h1>Tình Cảm Chủ Thể &amp; Tác Dụng Phép Nhân Hóa</h1>
+    <p class="sub">VIETJACK ĐỀ 2 · CÂU 3 &amp; CÂU 4 (HIỂU)</p>
+    <div class="meta">VIETJACK ĐỀ 2 · CÂU 3 &amp; CÂU 4 (HIỂU) · 55s · Hiểu</div>
+  </section>
+  <!-- frame:17 duration:55000 transition:fade -->
+  <section class="frame" data-subject="van" style="--primary:#F5C678;--secondary:#F472B6;--bg1:#1A0D12;--bg2:#2B151B;">
+    <div class="pill">NGỮ VĂN 10 · TỰ LUẬN 100% · Shard 02</div>
+    <h1>Giá Trị Những Khoảnh Khắc Bình Yên Hôm Nay</h1>
+    <p class="sub">VIETJACK ĐỀ 2 · CÂU 5 (VẬN DỤNG)</p>
+    <div class="meta">VIETJACK ĐỀ 2 · CÂU 5 (VẬN DỤNG) · 50s · Vận dụng</div>
+  </section>
+  <!-- frame:18 duration:50000 transition:fade -->
+  <section class="frame" data-subject="van" style="--primary:#F5C678;--secondary:#F472B6;--bg1:#1A0D12;--bg2:#2B151B;">
+    <div class="pill">NGỮ VĂN 10 · TỰ LUẬN 100% · Shard 02</div>
+    <h1>Luyện Thêm Thơ Hiện Đại: &quot;Con Đường Quê Hương&quot;</h1>
+    <p class="sub">Hai câu thơ &quot;Ôi những con đường hẹp ngày xưa / Cùng ruộng nhỏ ao con bó luôn tầm mắt / Khiến lòng người nhiều khi cũng chật…&quot; được hiểu như thế nào?</p>
+    <div class="meta">LOIGIAIHAY · ĐỀ 4 VĂN 10 KNTT · 50s · Hiểu</div>
+  </section>
+  <!-- frame:19 duration:50000 transition:fade -->
+  <section class="frame" data-subject="van" style="--primary:#F5C678;--secondary:#F472B6;--bg1:#1A0D12;--bg2:#2B151B;">
+    <div class="pill">NGỮ VĂN 10 · TỰ LUẬN 100% · Shard 02</div>
+    <h1>Xác Định Cảm Xúc Chủ Đạo Trong Đoạn Thơ</h1>
+    <p class="sub">Trong đoạn thơ có hình ảnh &quot;xóm nghèo mái rạ&quot;, &quot;đom đóm lập lòe&quot;, &quot;bờ tre hun hút&quot; và người bà lam lũ, cảm xúc chủ đạo là gì?</p>
+    <div class="meta">LOIGIAIHAY · ĐỀ 4 · CẢM XÚC CHỦ ĐẠO · 50s · Biết</div>
+  </section>
+  <!-- frame:20 duration:50000 transition:fade -->
+  <section class="frame" data-subject="van" style="--primary:#F5C678;--secondary:#F472B6;--bg1:#1A0D12;--bg2:#2B151B;">
+    <div class="pill">NGỮ VĂN 10 · TỰ LUẬN 100% · Shard 03</div>
+    <h1>Đọc Hiểu Sử Thi: &quot;Xing Nhã Múa Khiên&quot;</h1>
+    <p class="sub">VIETJACK 2026-2027 · ĐỀ SỐ 1 · SỬ THI TÂY NGUYÊN</p>
+    <div class="meta">VIETJACK 2026-2027 · ĐỀ SỐ 1 · SỬ THI TÂY NGUYÊN · 55s · Biết</div>
+  </section>
+  <!-- frame:21 duration:55000 transition:fade -->
+  <section class="frame" data-subject="van" style="--primary:#F5C678;--secondary:#F472B6;--bg1:#1A0D12;--bg2:#2B151B;">
+    <div class="pill">NGỮ VĂN 10 · TỰ LUẬN 100% · Shard 03</div>
+    <h1>Chìa Khóa 5,0/5,0 Phần Đọc Hiểu &quot;Xing Nhã&quot;</h1>
+    <p class="sub">VIETJACK ĐỀ 1 · CÂU 1–6 TRỌN BỘ</p>
+    <div class="meta">VIETJACK ĐỀ 1 · CÂU 1–6 TRỌN BỘ · 50s · Hiểu</div>
+  </section>
+  <!-- frame:22 duration:50000 transition:fade -->
+  <section class="frame" data-subject="van" style="--primary:#F5C678;--secondary:#F472B6;--bg1:#1A0D12;--bg2:#2B151B;">
+    <div class="pill">NGỮ VĂN 10 · TỰ LUẬN 100% · Shard 03</div>
+    <h1>Dàn Ý Phân Tích 3 Khổ Đầu &quot;Trưa Hè&quot; (600 Chữ)</h1>
+    <p class="sub">VIETJACK ĐỀ 1 · PHẦN VIẾT (5,0đ)</p>
+    <div class="meta">VIETJACK ĐỀ 1 · PHẦN VIẾT (5,0đ) · 55s · Vận dụng</div>
+  </section>
+  <!-- frame:23 duration:55000 transition:fade -->
+  <section class="frame" data-subject="van" style="--primary:#F5C678;--secondary:#F472B6;--bg1:#1A0D12;--bg2:#2B151B;">
+    <div class="pill">NGỮ VĂN 10 · TỰ LUẬN 100% · Shard 03</div>
+    <h1>Văn Bản &quot;Sự Trung Thực Của Trí Thức&quot;: Thao Tác Lập Luận</h1>
+    <p class="sub">Việc tác giả kể câu chuyện thầy Chu Văn An và anh em thái sử Bá thời Xuân Thu thuộc thao tác lập luận nào?</p>
+    <div class="meta">LOIGIAIHAY · ĐỀ 6 VĂN 10 KNTT · 50s · Biết</div>
+  </section>
+  <!-- frame:24 duration:50000 transition:fade -->
+  <section class="frame" data-subject="van" style="--primary:#F5C678;--secondary:#F472B6;--bg1:#1A0D12;--bg2:#2B151B;">
+    <div class="pill">NGỮ VĂN 10 · TỰ LUẬN 100% · Shard 03</div>
+    <h1>Thông Điệp Từ &quot;Sự Trung Thực Của Trí Thức&quot;</h1>
+    <p class="sub">Hội chứng &quot;bằng thật, người giả&quot; mà tác giả cảnh báo trong văn bản được hiểu đúng nhất là gì?</p>
+    <div class="meta">LOIGIAIHAY · ĐỀ 6 · NỘI DUNG CHÍNH · 50s · Hiểu</div>
+  </section>
+  <!-- frame:25 duration:50000 transition:fade -->
+  <section class="frame" data-subject="van" style="--primary:#F5C678;--secondary:#F472B6;--bg1:#1A0D12;--bg2:#2B151B;">
+    <div class="pill">NGỮ VĂN 10 · TỰ LUẬN 100% · Shard 03</div>
+    <h1>Đề Ôn Mở Rộng &quot;Tự Tình II&quot; (Hồ Xuân Hương) — Nhịp &amp; Đối</h1>
+    <p class="sub">Thể thơ thất ngôn bát cú Đường luật — ngắt nhịp 4/3 hoặc 2/5, đối cực chặt ở 2 cặp câu thực và luận. · Từ láy &quot;văng vẳng&quot; gợi không gian rộng lớn, tĩnh mịch và thời gian khuya khoắt, cô đơn.</p>
+    <div class="meta">ĐỀ MẪU KHỚP 100% MA TRẬN VĂN 10 · 50s · Hiểu</div>
+  </section>
+  <!-- frame:26 duration:50000 transition:fade -->
+  <section class="frame" data-subject="van" style="--primary:#F5C678;--secondary:#F472B6;--bg1:#1A0D12;--bg2:#2B151B;">
+    <div class="pill">NGỮ VĂN 10 · TỰ LUẬN 100% · Shard 03</div>
+    <h1>Phân Biệt Phương Thức Biểu Đạt Chính</h1>
+    <p class="sub">Đề bài trích bức thư UPU (&quot;Cha thân yêu nhất của con&quot;) kể về người cha đưa thư và bộc lộ lòng biết ơn. Phương thức biểu đạt CHÍNH là gì?</p>
+    <div class="meta">ÔN TẬP MA TRẬN · NHẬN BIẾT · 50s · Biết</div>
+  </section>
+  <!-- frame:27 duration:50000 transition:fade -->
+  <section class="frame" data-subject="van" style="--primary:#F5C678;--secondary:#F472B6;--bg1:#1A0D12;--bg2:#2B151B;">
+    <div class="pill">NGỮ VĂN 10 · TỰ LUẬN 100% · Shard 04</div>
+    <h1>Viết Bài Văn Thuyết Phục
+Từ Bỏ Thói Quen / Quan Niệm</h1>
+    <p class="sub">Bí quyết giọng điệu cảm thông, lí lẽ sắc bén, bằng chứng xác thực và giải pháp khả thi — chiếm trọn 4,0/4,0 điểm.</p>
+    <div class="meta">PHẦN II · VIẾT (4,0 ĐIỂM = 40% ĐỀ THI) · 35s </div>
+  </section>
+  <!-- frame:28 duration:35000 transition:fade -->
+  <section class="frame" data-subject="van" style="--primary:#F5C678;--secondary:#F472B6;--bg1:#1A0D12;--bg2:#2B151B;">
+    <div class="pill">NGỮ VĂN 10 · TỰ LUẬN 100% · Shard 04</div>
+    <h1>Điểm Cộng 2,0đ Vận Dụng Nằm Ở Đâu?</h1>
+    <p class="sub">TRÁNH hô hào, ra lệnh, mắng mỏ người đọc! Phải bắt đầu bằng sự CẢM THÔNG vì sao họ mắc thói quen ấy. · Dự đoán và hóa giải tâm lí e ngại: &quot;Nhiều bạn nghĩ bỏ túi ni lông bất tiện, nhưng chỉ cần…&quot;</p>
+    <div class="meta">TIÊU CHÍ CHẤM BẮT BUỘC · MA TRẬN 2026-2027 · 50s · Vận dụng</div>
+  </section>
+  <!-- frame:29 duration:50000 transition:fade -->
+  <section class="frame" data-subject="van" style="--primary:#F5C678;--secondary:#F472B6;--bg1:#1A0D12;--bg2:#2B151B;">
+    <div class="pill">NGỮ VĂN 10 · TỰ LUẬN 100% · Shard 04</div>
+    <h1>Thuyết Phục Từ Bỏ Thói Quen Dùng Túi Ni Lông</h1>
+    <p class="sub">ĐỀ TÀI #1 · VIETJACK 2026-2027 ĐỀ 2</p>
+    <div class="meta">ĐỀ TÀI #1 · VIETJACK 2026-2027 ĐỀ 2 · 65s · Vận dụng</div>
+  </section>
+  <!-- frame:30 duration:65000 transition:fade -->
+  <section class="frame" data-subject="van" style="--primary:#F5C678;--secondary:#F472B6;--bg1:#1A0D12;--bg2:#2B151B;">
+    <div class="pill">NGỮ VĂN 10 · TỰ LUẬN 100% · Shard 04</div>
+    <h1>Thuyết Phục Từ Bỏ Thói Quen Thức Khuya</h1>
+    <p class="sub">ĐỀ TÀI #2 · KHOAHOC.VIETJACK.COM</p>
+    <div class="meta">ĐỀ TÀI #2 · KHOAHOC.VIETJACK.COM · 60s · Vận dụng</div>
+  </section>
+  <!-- frame:31 duration:60000 transition:fade -->
+  <section class="frame" data-subject="van" style="--primary:#F5C678;--secondary:#F472B6;--bg1:#1A0D12;--bg2:#2B151B;">
+    <div class="pill">NGỮ VĂN 10 · TỰ LUẬN 100% · Shard 04</div>
+    <h1>Thuyết Phục Từ Bỏ Thói Quen Đi Trễ (Hoặc Đổ Lỗi)</h1>
+    <p class="sub">ĐỀ TÀI #3 · NGÂN HÀNG ĐỀ THÓI QUEN &amp; QUAN NIỆM</p>
+    <div class="meta">ĐỀ TÀI #3 · NGÂN HÀNG ĐỀ THÓI QUEN &amp; QUAN NIỆM · 55s · Vận dụng</div>
+  </section>
+  <!-- frame:32 duration:55000 transition:fade -->
+  <section class="frame" data-subject="van" style="--primary:#F5C678;--secondary:#F472B6;--bg1:#1A0D12;--bg2:#2B151B;">
+    <div class="pill">NGỮ VĂN 10 · TỰ LUẬN 100% · Shard 04</div>
+    <h1>5 Lỗi Chính Tả &amp; Liên Kết Khiến Văn Mất 0,5đ Oan</h1>
+    <p class="sub">Lỗi lặp từ / thiếu từ nối giữa hai đoạn thân bài → luôn dùng: &quot;Trước hết…&quot;, &quot;Hơn thế nữa…&quot;, &quot;Tuy nhiên…&quot;, &quot;Có người e ngại rằng…&quot;. · Viết tắt &quot;ko, đc, mn, ntn&quot; hoặc ngôn ngữ mạng trong bài nghị luận — tuyệt đối CẤM.</p>
+    <div class="meta">MỞ RỘNG BẮT BUỘC · CHỐT CHÍNH TẢ &amp; LIÊN KẾT · 45s · Hiểu</div>
+  </section>
+  <!-- frame:33 duration:45000 transition:fade -->
+  <section class="frame" data-subject="van" style="--primary:#F5C678;--secondary:#F472B6;--bg1:#1A0D12;--bg2:#2B151B;">
+    <div class="pill">NGỮ VĂN 10 · TỰ LUẬN 100% · Shard 04</div>
+    <h1>Câu Chốt 10/10 Phần Viết Thuyết Phục</h1>
+    <p class="sub">Giọng điệu nào được đánh giá CAO NHẤT khi viết bài thuyết phục người khác từ bỏ một thói quen?</p>
+    <div class="meta">TỔNG KẾT MÔN 1 · NGỮ VĂN 10 · 50s · Vận dụng</div>
+  </section>
+  <!-- frame:34 duration:50000 transition:fade -->
+  <section class="frame" data-subject="toan" style="--primary:#38BDF8;--secondary:#FBBF24;--bg1:#071019;--bg2:#0D1E2E;">
+    <div class="pill">TOÁN 10 · KẾT NỐI TRI THỨC · Shard 05</div>
+    <h1>Làm Chủ Toán 10 HKI
+Ch.1 &amp; Ch.2: Logic – Miền Nghiệm</h1>
+    <p class="sub">Mệnh đề ∀/∃, phép toán tập hợp trên biểu đồ Ven, và giải bài toán tối ưu lợi nhuận F(x; y) = ax + by trên miền đa giác.</p>
+    <div class="meta">MÔN 2 / 4 · TOÁN 10 KẾT NỐI TRI THỨC (30 PHÚT) · 35s </div>
+  </section>
+  <!-- frame:35 duration:35000 transition:fade -->
+  <section class="frame" data-subject="toan" style="--primary:#38BDF8;--secondary:#FBBF24;--bg1:#071019;--bg2:#0D1E2E;">
+    <div class="pill">TOÁN 10 · KẾT NỐI TRI THỨC · Shard 05</div>
+    <h1>Nhận Diện Mệnh Đề &amp; Phủ Định ∀ / ∃</h1>
+    <p class="sub">Trong các câu sau, câu nào KHÔNG phải là mệnh đề? (Và hãy phủ định nhanh &quot;∀x ∈ ℝ, x² &gt; 0&quot;!)</p>
+    <div class="meta">VIETJACK 2026-2027 · ĐỀ 1 C1 &amp; C3 · 40s · Biết</div>
+  </section>
+  <!-- frame:36 duration:40000 transition:fade -->
+  <section class="frame" data-subject="toan" style="--primary:#38BDF8;--secondary:#FBBF24;--bg1:#071019;--bg2:#0D1E2E;">
+    <div class="pill">TOÁN 10 · KẾT NỐI TRI THỨC · Shard 05</div>
+    <h1>Phép Hiệu Hai Tập Hợp Trên Trục Số</h1>
+    <p class="sub">Cho A = (−5; 4) và B = (0; 5]. Khi đó tập hợp A \ B là?</p>
+    <div class="meta">VIETJACK 2026-2027 · ĐỀ 1 C10 &amp; ĐỀ 2 C11 · 38s · Biết</div>
+  </section>
+  <!-- frame:37 duration:38000 transition:fade -->
+  <section class="frame" data-subject="toan" style="--primary:#38BDF8;--secondary:#FBBF24;--bg1:#071019;--bg2:#0D1E2E;">
+    <div class="pill">TOÁN 10 · KẾT NỐI TRI THỨC · Shard 05</div>
+    <h1>Bài Toán Thực Tế Tập Hợp (Biểu Đồ Ven)</h1>
+    <p class="sub">VIETJACK 2026-2027 · ĐỀ 3 TLN C1 &amp; ĐỀ 1 TL C3</p>
+    <div class="meta">VIETJACK 2026-2027 · ĐỀ 3 TLN C1 &amp; ĐỀ 1 TL C3 · 45s · Hiểu</div>
+  </section>
+  <!-- frame:38 duration:45000 transition:fade -->
+  <section class="frame" data-subject="toan" style="--primary:#38BDF8;--secondary:#FBBF24;--bg1:#071019;--bg2:#0D1E2E;">
+    <div class="pill">TOÁN 10 · KẾT NỐI TRI THỨC · Shard 05</div>
+    <h1>Phân Tích Hệ Bất Phương Trình Bậc Nhất 2 Ẩn</h1>
+    <p class="sub">VIETJACK 2026-2027 · ĐỀ 3 P.II C1 (ĐÚNG/SAI)</p>
+    <div class="meta">VIETJACK 2026-2027 · ĐỀ 3 P.II C1 (ĐÚNG/SAI) · 52s · Hiểu</div>
+  </section>
+  <!-- frame:39 duration:52000 transition:fade -->
+  <section class="frame" data-subject="toan" style="--primary:#38BDF8;--secondary:#FBBF24;--bg1:#071019;--bg2:#0D1E2E;">
+    <div class="pill">TOÁN 10 · KẾT NỐI TRI THỨC · Shard 05</div>
+    <h1>Tối Ưu Lợi Nhuận: Vẽ Thiệp Xuân Bán Hội Chợ</h1>
+    <p class="sub">VIETJACK 2026-2027 · ĐỀ 1 TLN C3</p>
+    <div class="meta">VIETJACK 2026-2027 · ĐỀ 1 TLN C3 · 50s · Vận dụng</div>
+  </section>
+  <!-- frame:40 duration:50000 transition:fade -->
+  <section class="frame" data-subject="toan" style="--primary:#38BDF8;--secondary:#FBBF24;--bg1:#071019;--bg2:#0D1E2E;">
+    <div class="pill">TOÁN 10 · KẾT NỐI TRI THỨC · Shard 05</div>
+    <h1>Tối Ưu Lợi Nhuận: Gấu Bông &amp; Túi Len</h1>
+    <p class="sub">VIETJACK 2026-2027 · ĐỀ 2 TL C1</p>
+    <div class="meta">VIETJACK 2026-2027 · ĐỀ 2 TL C1 · 50s · Vận dụng</div>
+  </section>
+  <!-- frame:41 duration:50000 transition:fade -->
+  <section class="frame" data-subject="toan" style="--primary:#38BDF8;--secondary:#FBBF24;--bg1:#071019;--bg2:#0D1E2E;">
+    <div class="pill">TOÁN 10 · KẾT NỐI TRI THỨC · Shard 05</div>
+    <h1>Tối Ưu Lợi Nhuận: Android TV &amp; Tizen OS</h1>
+    <p class="sub">VIETJACK 2026-2027 · ĐỀ 3 TL C1</p>
+    <div class="meta">VIETJACK 2026-2027 · ĐỀ 3 TL C1 · 50s · Vận dụng</div>
+  </section>
+  <!-- frame:42 duration:50000 transition:fade -->
+  <section class="frame" data-subject="toan" style="--primary:#38BDF8;--secondary:#FBBF24;--bg1:#071019;--bg2:#0D1E2E;">
+    <div class="pill">TOÁN 10 · KẾT NỐI TRI THỨC · Shard 06</div>
+    <h1>Công Thức Hệ Thức Lượng Không Bao Giờ Quên</h1>
+    <p class="sub">Hai góc bù nhau (α và 180°−α): sin bằng nhau; cos, tan, cot ĐỐI DẤU! · Diện tích tam giác: S = ½ab·sinC = ½ah = abc/(4R) = pr = √(p(p−a)(p−b)(p−c)).</p>
+    <div class="meta">LÍ THUYẾT CỐT LÕI · CHƯƠNG 3 · 45s · Biết</div>
+  </section>
+  <!-- frame:43 duration:45000 transition:fade -->
+  <section class="frame" data-subject="toan" style="--primary:#38BDF8;--secondary:#FBBF24;--bg1:#071019;--bg2:#0D1E2E;">
+    <div class="pill">TOÁN 10 · KẾT NỐI TRI THỨC · Shard 06</div>
+    <h1>Giá Trị Lượng Giác Hai Góc Bù Nhau</h1>
+    <p class="sub">Khẳng định nào sau đây ĐÚNG? (Bonus: Với cosx = ½, tính P = 3sin²x + 4cos²x)</p>
+    <div class="meta">VIETJACK 2026-2027 · ĐỀ 2 C7 &amp; ĐỀ 3 C3 · 40s · Biết</div>
+  </section>
+  <!-- frame:44 duration:40000 transition:fade -->
+  <section class="frame" data-subject="toan" style="--primary:#38BDF8;--secondary:#FBBF24;--bg1:#071019;--bg2:#0D1E2E;">
+    <div class="pill">TOÁN 10 · KẾT NỐI TRI THỨC · Shard 06</div>
+    <h1>Tính cosα Khi Biết sinα &amp; Góc Tù</h1>
+    <p class="sub">VIETJACK 2026-2027 · ĐỀ 2 TLN C1</p>
+    <div class="meta">VIETJACK 2026-2027 · ĐỀ 2 TLN C1 · 45s · Hiểu</div>
+  </section>
+  <!-- frame:45 duration:45000 transition:fade -->
+  <section class="frame" data-subject="toan" style="--primary:#38BDF8;--secondary:#FBBF24;--bg1:#071019;--bg2:#0D1E2E;">
+    <div class="pill">TOÁN 10 · KẾT NỐI TRI THỨC · Shard 06</div>
+    <h1>Bộ Ba Công Thức Diện Tích · Côsin · Sin</h1>
+    <p class="sub">Tam giác ABC có ∠B = 60°, ∠C = 45°, AB = 5. Độ dài cạnh AC bằng?</p>
+    <div class="meta">VIETJACK 2026-2027 · ĐỀ 1 C6, C11 &amp; ĐỀ 2 C8 · 45s · Hiểu</div>
+  </section>
+  <!-- frame:46 duration:45000 transition:fade -->
+  <section class="frame" data-subject="toan" style="--primary:#38BDF8;--secondary:#FBBF24;--bg1:#071019;--bg2:#0D1E2E;">
+    <div class="pill">TOÁN 10 · KẾT NỐI TRI THỨC · Shard 06</div>
+    <h1>Đo Chiều Cao Tòa Nhà Bằng Giác Kế (32° &amp; 42°)</h1>
+    <p class="sub">VIETJACK 2026-2027 · ĐỀ 1 TLN C1</p>
+    <div class="meta">VIETJACK 2026-2027 · ĐỀ 1 TLN C1 · 55s · Vận dụng</div>
+  </section>
+  <!-- frame:47 duration:55000 transition:fade -->
+  <section class="frame" data-subject="toan" style="--primary:#38BDF8;--secondary:#FBBF24;--bg1:#071019;--bg2:#0D1E2E;">
+    <div class="pill">TOÁN 10 · KẾT NỐI TRI THỨC · Shard 06</div>
+    <h1>Bài Toán Thực Tế: Xe Cứu Hỏa Tiếp Cận Đám Cháy</h1>
+    <p class="sub">VIETJACK 2026-2027 · ĐỀ 2 TLN C4</p>
+    <div class="meta">VIETJACK 2026-2027 · ĐỀ 2 TLN C4 · 65s · Vận dụng</div>
+  </section>
+  <!-- frame:48 duration:65000 transition:fade -->
+  <section class="frame" data-subject="toan" style="--primary:#38BDF8;--secondary:#FBBF24;--bg1:#071019;--bg2:#0D1E2E;">
+    <div class="pill">TOÁN 10 · KẾT NỐI TRI THỨC · Shard 06</div>
+    <h1>Bài Toán Thực Tế: Khoảng Cách Hai Ghe Đua Trên Sông</h1>
+    <p class="sub">VIETJACK 2026-2027 · ĐỀ 3 TLN C4</p>
+    <div class="meta">VIETJACK 2026-2027 · ĐỀ 3 TLN C4 · 65s · Vận dụng</div>
+  </section>
+  <!-- frame:49 duration:65000 transition:fade -->
+  <section class="frame" data-subject="toan" style="--primary:#38BDF8;--secondary:#FBBF24;--bg1:#071019;--bg2:#0D1E2E;">
+    <div class="pill">TOÁN 10 · KẾT NỐI TRI THỨC · Shard 07</div>
+    <h1>4 Quy Tắc Vectơ &quot;Sống Còn&quot; Lớp 10</h1>
+    <p class="sub">Quy tắc ba điểm (cộng): Đuôi vectơ sau nối đầu vectơ trước → AB⃗ + BC⃗ = AC⃗. · Quy tắc hiệu (chung gốc): OB⃗ − OA⃗ = AB⃗ (nhớ mẹo: NGỌN sau trừ NGỌN trước → lấy sau về trước!).</p>
+    <div class="meta">TRỌNG TÂM 45% ĐỀ THI · CHƯƠNG 4A · 45s · Biết</div>
+  </section>
+  <!-- frame:50 duration:45000 transition:fade -->
+  <section class="frame" data-subject="toan" style="--primary:#38BDF8;--secondary:#FBBF24;--bg1:#071019;--bg2:#0D1E2E;">
+    <div class="pill">TOÁN 10 · KẾT NỐI TRI THỨC · Shard 07</div>
+    <h1>Thực Hành Cộng – Trừ Vectơ Tốc Độ Cao</h1>
+    <p class="sub">Cho hình bình hành ABCD. Tổng hai vectơ DA⃗ + DC⃗ bằng vectơ nào? (Bonus: hình vuông cạnh a thì |AB⃗+AD⃗|=?)</p>
+    <div class="meta">VIETJACK 2026-2027 · ĐỀ 1 C7, ĐỀ 2 C5 &amp; ĐỀ 3 C8 · 40s · Hiểu</div>
+  </section>
+  <!-- frame:51 duration:40000 transition:fade -->
+  <section class="frame" data-subject="toan" style="--primary:#38BDF8;--secondary:#FBBF24;--bg1:#071019;--bg2:#0D1E2E;">
+    <div class="pill">TOÁN 10 · KẾT NỐI TRI THỨC · Shard 07</div>
+    <h1>Khái Niệm Vectơ &amp; Tỉ Số Đoạn Thẳng</h1>
+    <p class="sub">Cho đoạn thẳng BC = 5. Gọi I nằm giữa B và C sao cho BI = 2 (nên IC = 3). Đẳng thức vectơ nào ĐÚNG?</p>
+    <div class="meta">VIETJACK 2026-2027 · ĐỀ 3 C4 &amp; C9 · 40s · Hiểu</div>
+  </section>
+  <!-- frame:52 duration:40000 transition:fade -->
+  <section class="frame" data-subject="toan" style="--primary:#38BDF8;--secondary:#FBBF24;--bg1:#071019;--bg2:#0D1E2E;">
+    <div class="pill">TOÁN 10 · KẾT NỐI TRI THỨC · Shard 07</div>
+    <h1>Kiểm Chứng Độ Dài Tổng/Hiệu Vectơ Tam Giác</h1>
+    <p class="sub">VIETJACK 2026-2027 · ĐỀ 2 P.II C1 (ĐÚNG/SAI)</p>
+    <div class="meta">VIETJACK 2026-2027 · ĐỀ 2 P.II C1 (ĐÚNG/SAI) · 55s · Hiểu</div>
+  </section>
+  <!-- frame:53 duration:55000 transition:fade -->
+  <section class="frame" data-subject="toan" style="--primary:#38BDF8;--secondary:#FBBF24;--bg1:#071019;--bg2:#0D1E2E;">
+    <div class="pill">TOÁN 10 · KẾT NỐI TRI THỨC · Shard 07</div>
+    <h1>Biểu Diễn Điểm M Theo Hai Vectơ Không Cùng Phương</h1>
+    <p class="sub">VIETJACK 2026-2027 · ĐỀ 3 P.II C2 (ĐÚNG/SAI)</p>
+    <div class="meta">VIETJACK 2026-2027 · ĐỀ 3 P.II C2 (ĐÚNG/SAI) · 60s · Vận dụng</div>
+  </section>
+  <!-- frame:54 duration:60000 transition:fade -->
+  <section class="frame" data-subject="toan" style="--primary:#38BDF8;--secondary:#FBBF24;--bg1:#071019;--bg2:#0D1E2E;">
+    <div class="pill">TOÁN 10 · KẾT NỐI TRI THỨC · Shard 07</div>
+    <h1>Tổng Hợp 3 Lực Cân Bằng Lên Ô Tô Đứng Yên</h1>
+    <p class="sub">VIETJACK 2026-2027 · ĐỀ 1 TLN C2</p>
+    <div class="meta">VIETJACK 2026-2027 · ĐỀ 1 TLN C2 · 55s · Vận dụng</div>
+  </section>
+  <!-- frame:55 duration:55000 transition:fade -->
+  <section class="frame" data-subject="toan" style="--primary:#38BDF8;--secondary:#FBBF24;--bg1:#071019;--bg2:#0D1E2E;">
+    <div class="pill">TOÁN 10 · KẾT NỐI TRI THỨC · Shard 07</div>
+    <h1>Phân Tích Vectơ &amp; Quỹ Tích Điểm M</h1>
+    <p class="sub">VIETJACK 2026-2027 · ĐỀ 2 TL C2 &amp; ĐỀ 3 TL C2</p>
+    <div class="meta">VIETJACK 2026-2027 · ĐỀ 2 TL C2 &amp; ĐỀ 3 TL C2 · 65s · Vận dụng</div>
+  </section>
+  <!-- frame:56 duration:65000 transition:fade -->
+  <section class="frame" data-subject="toan" style="--primary:#38BDF8;--secondary:#FBBF24;--bg1:#071019;--bg2:#0D1E2E;">
+    <div class="pill">TOÁN 10 · KẾT NỐI TRI THỨC · Shard 08</div>
+    <h1>Tất Cả Biểu Thức Tọa Độ Trong 1 Màn Hình</h1>
+    <p class="sub">Vectơ AB⃗ = (xB − xA ; yB − yA). Độ dài |AB⃗| = √((xB−xA)² + (yB−yA)²). · Trung điểm M của AB: M = ((xA+xB)/2 ; (yA+yB)/2). Trọng tâm G: cộng 3 đỉnh chia 3.</p>
+    <div class="meta">CÔNG THỨC VÀNG OXY · CHƯƠNG 4B · 45s · Biết</div>
+  </section>
+  <!-- frame:57 duration:45000 transition:fade -->
+  <section class="frame" data-subject="toan" style="--primary:#38BDF8;--secondary:#FBBF24;--bg1:#071019;--bg2:#0D1E2E;">
+    <div class="pill">TOÁN 10 · KẾT NỐI TRI THỨC · Shard 08</div>
+    <h1>Tìm Đỉnh Tam Giác Từ 3 Trung Điểm &amp; Tính Góc</h1>
+    <p class="sub">M(2;0), N(2;2), P(−1;3) lần lượt là trung điểm BC, CA, AB của △ABC. Tọa độ B? (Bonus: góc giữa (4;3) và (1;7)?)</p>
+    <div class="meta">VIETJACK 2026-2027 · ĐỀ 2 C1, C2 &amp; ĐỀ 3 C5, C7 · 40s · Hiểu</div>
+  </section>
+  <!-- frame:58 duration:40000 transition:fade -->
+  <section class="frame" data-subject="toan" style="--primary:#38BDF8;--secondary:#FBBF24;--bg1:#071019;--bg2:#0D1E2E;">
+    <div class="pill">TOÁN 10 · KẾT NỐI TRI THỨC · Shard 08</div>
+    <h1>Chứng Minh Vuông Góc Bằng Tích Vô Hướng</h1>
+    <p class="sub">VIETJACK 2026-2027 · ĐỀ 1 P.II C1 (ĐÚNG/SAI)</p>
+    <div class="meta">VIETJACK 2026-2027 · ĐỀ 1 P.II C1 (ĐÚNG/SAI) · 55s · Vận dụng</div>
+  </section>
+  <!-- frame:59 duration:55000 transition:fade -->
+  <section class="frame" data-subject="toan" style="--primary:#38BDF8;--secondary:#FBBF24;--bg1:#071019;--bg2:#0D1E2E;">
+    <div class="pill">TOÁN 10 · KẾT NỐI TRI THỨC · Shard 08</div>
+    <h1>Tìm Tâm Đường Tròn Ngoại Tiếp Tam Giác Trong Oxy</h1>
+    <p class="sub">VIETJACK 2026-2027 · ĐỀ 3 TLN C2</p>
+    <div class="meta">VIETJACK 2026-2027 · ĐỀ 3 TLN C2 · 55s · Vận dụng</div>
+  </section>
+  <!-- frame:60 duration:55000 transition:fade -->
+  <section class="frame" data-subject="toan" style="--primary:#38BDF8;--secondary:#FBBF24;--bg1:#071019;--bg2:#0D1E2E;">
+    <div class="pill">TOÁN 10 · KẾT NỐI TRI THỨC · Shard 08</div>
+    <h1>Hình Vuông Cạnh 3: Tìm k Để BE ⊥ AM</h1>
+    <p class="sub">VIETJACK 2026-2027 · ĐỀ 1 TL C1</p>
+    <div class="meta">VIETJACK 2026-2027 · ĐỀ 1 TL C1 · 55s · Vận dụng</div>
+  </section>
+  <!-- frame:61 duration:55000 transition:fade -->
+  <section class="frame" data-subject="toan" style="--primary:#38BDF8;--secondary:#FBBF24;--bg1:#071019;--bg2:#0D1E2E;">
+    <div class="pill">TOÁN 10 · KẾT NỐI TRI THỨC · Shard 08</div>
+    <h1>Tìm Chân Đường Cao H Hạ Từ A Xuống BC</h1>
+    <p class="sub">VIETJACK 2026-2027 · ĐỀ 1 TL C2a</p>
+    <div class="meta">VIETJACK 2026-2027 · ĐỀ 1 TL C2a · 60s · Vận dụng</div>
+  </section>
+  <!-- frame:62 duration:60000 transition:fade -->
+  <section class="frame" data-subject="toan" style="--primary:#38BDF8;--secondary:#FBBF24;--bg1:#071019;--bg2:#0D1E2E;">
+    <div class="pill">TOÁN 10 · KẾT NỐI TRI THỨC · Shard 08</div>
+    <h1>Cực Trị Hình Học: Min Chu Vi △AMB Với M ∈ Ox</h1>
+    <p class="sub">VIETJACK 2026-2027 · ĐỀ 1 TL C2b</p>
+    <div class="meta">VIETJACK 2026-2027 · ĐỀ 1 TL C2b · 50s · Vận dụng</div>
+  </section>
+  <!-- frame:63 duration:50000 transition:fade -->
+  <section class="frame" data-subject="toan" style="--primary:#38BDF8;--secondary:#FBBF24;--bg1:#071019;--bg2:#0D1E2E;">
+    <div class="pill">TOÁN 10 · KẾT NỐI TRI THỨC · Shard 09</div>
+    <h1>Khoảng Biến Thiên, Tứ Phân Vị &amp; Phương Sai</h1>
+    <p class="sub">LUÔN sắp xếp mẫu số liệu TĂNG DẦN trước khi tìm trung vị Me (= Q₂), Q₁, Q₃! · Giá trị bất thường (ngoại lệ): nhỏ hơn Q₁ − 1,5·ΔQ hoặc lớn hơn Q₃ + 1,5·ΔQ.</p>
+    <div class="meta">CÔNG THỨC THỐNG KÊ · CHƯƠNG 5 (2,5đ) · 45s · Biết</div>
+  </section>
+  <!-- frame:64 duration:45000 transition:fade -->
+  <section class="frame" data-subject="toan" style="--primary:#38BDF8;--secondary:#FBBF24;--bg1:#071019;--bg2:#0D1E2E;">
+    <div class="pill">TOÁN 10 · KẾT NỐI TRI THỨC · Shard 09</div>
+    <h1>Điểm Trung Bình Có Tần Số (100 Học Sinh)</h1>
+    <p class="sub">Bảng điểm thi Hóa của 100 HS: 9(1), 10(1), 11(3), 12(5), 13(8), 14(13), 15(19), 16(24), 17(14), 18(10), 19(2). Điểm trung bình x̄ = ?</p>
+    <div class="meta">VIETJACK 2026-2027 · ĐỀ 1 C9 &amp; LOIGIAIHAY ĐỀ 1 C2 · 45s · Biết</div>
+  </section>
+  <!-- frame:65 duration:45000 transition:fade -->
+  <section class="frame" data-subject="toan" style="--primary:#38BDF8;--secondary:#FBBF24;--bg1:#071019;--bg2:#0D1E2E;">
+    <div class="pill">TOÁN 10 · KẾT NỐI TRI THỨC · Shard 09</div>
+    <h1>Tính Phương Sai Mức Lương Công Nhân</h1>
+    <p class="sub">Mẫu số liệu lương (triệu đồng): 2; 9; 9; 8; 10; 9; 9; 11; 9. Phương sai s² bằng phân số nào?</p>
+    <div class="meta">VIETJACK 2026-2027 · ĐỀ 1 C12 · 45s · Hiểu</div>
+  </section>
+  <!-- frame:66 duration:45000 transition:fade -->
+  <section class="frame" data-subject="toan" style="--primary:#38BDF8;--secondary:#FBBF24;--bg1:#071019;--bg2:#0D1E2E;">
+    <div class="pill">TOÁN 10 · KẾT NỐI TRI THỨC · Shard 09</div>
+    <h1>Khoảng Biến Thiên R &amp; Trung Vị Me</h1>
+    <p class="sub">Tìm trung vị Me của mẫu: 2, 5, 8, 1, 4, 10, 3. (Và R của dãy chiều cao 158..170)</p>
+    <div class="meta">VIETJACK 2026-2027 · ĐỀ 3 C2 &amp; C6 · 40s · Biết</div>
+  </section>
+  <!-- frame:67 duration:40000 transition:fade -->
+  <section class="frame" data-subject="toan" style="--primary:#38BDF8;--secondary:#FBBF24;--bg1:#071019;--bg2:#0D1E2E;">
+    <div class="pill">TOÁN 10 · KẾT NỐI TRI THỨC · Shard 09</div>
+    <h1>Chiều Cao 12 Học Sinh Lớp 10C (Full 4 Ý)</h1>
+    <p class="sub">VIETJACK 2026-2027 · ĐỀ 2 P.II C2 (ĐÚNG/SAI)</p>
+    <div class="meta">VIETJACK 2026-2027 · ĐỀ 2 P.II C2 (ĐÚNG/SAI) · 55s · Vận dụng</div>
+  </section>
+  <!-- frame:68 duration:55000 transition:fade -->
+  <section class="frame" data-subject="toan" style="--primary:#38BDF8;--secondary:#FBBF24;--bg1:#071019;--bg2:#0D1E2E;">
+    <div class="pill">TOÁN 10 · KẾT NỐI TRI THỨC · Shard 09</div>
+    <h1>Khoảng Tứ Phân Vị Nhiệt Độ Hà Nội 10 Ngày</h1>
+    <p class="sub">VIETJACK 2026-2027 · ĐỀ 3 TLN C3</p>
+    <div class="meta">VIETJACK 2026-2027 · ĐỀ 3 TLN C3 · 45s · Hiểu</div>
+  </section>
+  <!-- frame:69 duration:45000 transition:fade -->
+  <section class="frame" data-subject="toan" style="--primary:#38BDF8;--secondary:#FBBF24;--bg1:#071019;--bg2:#0D1E2E;">
+    <div class="pill">TOÁN 10 · KẾT NỐI TRI THỨC · Shard 09</div>
+    <h1>So Sánh Độ Ổn Định: Hùng vs Trung Nhảy Xa</h1>
+    <p class="sub">VIETJACK 2026-2027 · ĐỀ 1 TLN C4</p>
+    <div class="meta">VIETJACK 2026-2027 · ĐỀ 1 TLN C4 · 45s · Vận dụng</div>
+  </section>
+  <!-- frame:70 duration:45000 transition:fade -->
+  <section class="frame" data-subject="toan" style="--primary:#38BDF8;--secondary:#FBBF24;--bg1:#071019;--bg2:#0D1E2E;">
+    <div class="pill">TOÁN 10 · KẾT NỐI TRI THỨC · Shard 09</div>
+    <h1>Sẵn Sàng 10/10
+Toán 10 Cuối HKI!</h1>
+    <p class="sub">Đã quét trọn bộ 3 đề VietJack 2026-2027, Loigiaihay và kiểm chứng Python 100%. Chuyển ngay sang Vật Lý 10!</p>
+    <div class="meta">HOÀN THÀNH MÔN 2 / 4 · TOÁN 10 KNTT · 40s </div>
+  </section>
+  <!-- frame:71 duration:40000 transition:fade -->
+  <section class="frame" data-subject="ly" style="--primary:#FB923C;--secondary:#2DD4BF;--bg1:#0C0920;--bg2:#1A1238;">
+    <div class="pill">VẬT LÝ 10 · ĐỘNG HỌC &amp; ĐỘNG LỰC HỌC · Shard 10</div>
+    <h1>Động Học Trực Quan
+Phân Biệt Mọi Bẫy Đề Thi</h1>
+    <p class="sub">Mô phỏng chuyển động, đồ thị d-t/v-t, cổng quang điện và toàn bộ câu hỏi VietJack 2026-2027 Đề 1 &amp; Đề 2!</p>
+    <div class="meta">MÔN 3 / 4 · VẬT LÝ 10 (50 PHÚT) · 35s </div>
+  </section>
+  <!-- frame:72 duration:35000 transition:fade -->
+  <section class="frame" data-subject="ly" style="--primary:#FB923C;--secondary:#2DD4BF;--bg1:#0C0920;--bg2:#1A1238;">
+    <div class="pill">VẬT LÝ 10 · ĐỘNG HỌC &amp; ĐỘNG LỰC HỌC · Shard 10</div>
+    <h1>Quãng Đường vs Độ Dịch Chuyển (Pythagore 2D)</h1>
+    <p class="sub">Xe máy đi 6 km về Đông, rẽ Bắc 3 km, quay Tây 3 km. Quãng đường đi được và độ lớn độ dịch chuyển lần lượt là?</p>
+    <div class="meta">VIETJACK 2026-2027 · ĐỀ 1 C4, C12 &amp; ĐỀ 2 C6 · 45s · Hiểu</div>
+  </section>
+  <!-- frame:73 duration:45000 transition:fade -->
+  <section class="frame" data-subject="ly" style="--primary:#FB923C;--secondary:#2DD4BF;--bg1:#0C0920;--bg2:#1A1238;">
+    <div class="pill">VẬT LÝ 10 · ĐỘNG HỌC &amp; ĐỘNG LỰC HỌC · Shard 10</div>
+    <h1>Súng Bắn Tốc Độ · Đơn Vị SI · Vận Tốc Tương Đối</h1>
+    <p class="sub">Cảnh sát giao thông dùng súng bắn tốc độ đo được đại lượng nào của xe? (Và đơn vị SI là gì?)</p>
+    <div class="meta">VIETJACK 2026-2027 · ĐỀ 2 C12, C18 &amp; C11 · 40s · Biết</div>
+  </section>
+  <!-- frame:74 duration:40000 transition:fade -->
+  <section class="frame" data-subject="ly" style="--primary:#FB923C;--secondary:#2DD4BF;--bg1:#0C0920;--bg2:#1A1238;">
+    <div class="pill">VẬT LÝ 10 · ĐỘNG HỌC &amp; ĐỘNG LỰC HỌC · Shard 10</div>
+    <h1>Thực Hành Đo Tốc Độ &amp; Sai Số Phép Đo</h1>
+    <p class="sub">Trong thí nghiệm đo tốc độ / gia tốc rơi tự do, cổng quang điện kết nối đồng hồ đo hiện số có ưu điểm chính gì?</p>
+    <div class="meta">VIETJACK 2026-2027 · ĐỀ 2 C5 &amp; C10 · 45s · Biết</div>
+  </section>
+  <!-- frame:75 duration:45000 transition:fade -->
+  <section class="frame" data-subject="ly" style="--primary:#FB923C;--secondary:#2DD4BF;--bg1:#0C0920;--bg2:#1A1238;">
+    <div class="pill">VẬT LÝ 10 · ĐỘNG HỌC &amp; ĐỘNG LỰC HỌC · Shard 10</div>
+    <h1>Đọc Chuẩn Đồ Thị Độ Dịch Chuyển (d–t)</h1>
+    <p class="sub">Trên đồ thị d–t thẳng: tại t₁ = 1h có d₁ = 30 km; tại t₂ = 5h có d₂ = 150 km. Vận tốc xe là?</p>
+    <div class="meta">VIETJACK 2026-2027 · ĐỀ 1 C14 &amp; ĐỀ 2 C17 · 45s · Hiểu</div>
+  </section>
+  <!-- frame:76 duration:45000 transition:fade -->
+  <section class="frame" data-subject="ly" style="--primary:#FB923C;--secondary:#2DD4BF;--bg1:#0C0920;--bg2:#1A1238;">
+    <div class="pill">VẬT LÝ 10 · ĐỘNG HỌC &amp; ĐỘNG LỰC HỌC · Shard 10</div>
+    <h1>Độ Dốc Đồ Thị v–t &amp; Dấu Gia Tốc</h1>
+    <p class="sub">Xe máy chuyển động thẳng có phương trình v = 5 − 0,2t (m/s). Gia tốc và tính chất ban đầu là?</p>
+    <div class="meta">VIETJACK 2026-2027 · ĐỀ 1 C8 &amp; ĐỀ 2 C14, C15 · 45s · Hiểu</div>
+  </section>
+  <!-- frame:77 duration:45000 transition:fade -->
+  <section class="frame" data-subject="ly" style="--primary:#FB923C;--secondary:#2DD4BF;--bg1:#0C0920;--bg2:#1A1238;">
+    <div class="pill">VẬT LÝ 10 · ĐỘNG HỌC &amp; ĐỘNG LỰC HỌC · Shard 10</div>
+    <h1>Tàu Xuôi Dòng &amp; Ngược Dòng (Cộng Vận Tốc)</h1>
+    <p class="sub">VIETJACK 2026-2027 · ĐỀ 1 P.III C1</p>
+    <div class="meta">VIETJACK 2026-2027 · ĐỀ 1 P.III C1 · 50s · Vận dụng</div>
+  </section>
+  <!-- frame:78 duration:50000 transition:fade -->
+  <section class="frame" data-subject="ly" style="--primary:#FB923C;--secondary:#2DD4BF;--bg1:#0C0920;--bg2:#1A1238;">
+    <div class="pill">VẬT LÝ 10 · ĐỘNG HỌC &amp; ĐỘNG LỰC HỌC · Shard 10</div>
+    <h1>Ô Tô Tăng Tốc Từ Đứng Yên (100 Giây)</h1>
+    <p class="sub">VIETJACK 2026-2027 · ĐỀ 2 P.II C1</p>
+    <div class="meta">VIETJACK 2026-2027 · ĐỀ 2 P.II C1 · 55s · Hiểu</div>
+  </section>
+  <!-- frame:79 duration:55000 transition:fade -->
+  <section class="frame" data-subject="ly" style="--primary:#FB923C;--secondary:#2DD4BF;--bg1:#0C0920;--bg2:#1A1238;">
+    <div class="pill">VẬT LÝ 10 · ĐỘNG HỌC &amp; ĐỘNG LỰC HỌC · Shard 11</div>
+    <h1>Ném Ngang &amp; Ném Xiên Chỉ Trong 2 Trục Độc Lập</h1>
+    <p class="sub">Trục ngang Ox: Chuyển động THẲNG ĐỀU (vₓ = v₀ không đổi, aₓ = 0). · Trục đứng Oy (ném ngang): RƠI TỰ DO từ độ cao H ⇒ t_bay = √(2H/g), tầm xa L = v₀·√(2H/g).</p>
+    <div class="meta">PHƯƠNG TRÌNH VÀNG · ĐỘNG HỌC 1.6 → 1.9 · 45s · Biết</div>
+  </section>
+  <!-- frame:80 duration:45000 transition:fade -->
+  <section class="frame" data-subject="ly" style="--primary:#FB923C;--secondary:#2DD4BF;--bg1:#0C0920;--bg2:#1A1238;">
+    <div class="pill">VẬT LÝ 10 · ĐỘNG HỌC &amp; ĐỘNG LỰC HỌC · Shard 11</div>
+    <h1>Nhận Diện Rơi Tự Do &amp; Phương Trình Quỹ Đạo</h1>
+    <p class="sub">Chuyển động nào sau đây là RƠI TỰ DO chuẩn nhất? (Và công thức quỹ đạo ném ngang là?)</p>
+    <div class="meta">VIETJACK 2026-2027 · ĐỀ 2 C1, C2, C8 &amp; C16 · 40s · Biết</div>
+  </section>
+  <!-- frame:81 duration:40000 transition:fade -->
+  <section class="frame" data-subject="ly" style="--primary:#FB923C;--secondary:#2DD4BF;--bg1:#0C0920;--bg2:#1A1238;">
+    <div class="pill">VẬT LÝ 10 · ĐỘNG HỌC &amp; ĐỘNG LỰC HỌC · Shard 11</div>
+    <h1>Ném Ngang Từ Máy Bay &amp; Ném Xiên Góc 30°</h1>
+    <p class="sub">Vật ném ngang với v₀ = 50 m/s chạm đất sau 10 s. Tầm xa L bằng? (Bonus: Máy bay 150 m/s, h=490m)</p>
+    <div class="meta">VIETJACK 2026-2027 · ĐỀ 1 C11 &amp; KẾT NỐI ĐỀ KHÁC · 40s · Hiểu</div>
+  </section>
+  <!-- frame:82 duration:40000 transition:fade -->
+  <section class="frame" data-subject="ly" style="--primary:#FB923C;--secondary:#2DD4BF;--bg1:#0C0920;--bg2:#1A1238;">
+    <div class="pill">VẬT LÝ 10 · ĐỘNG HỌC &amp; ĐỘNG LỰC HỌC · Shard 11</div>
+    <h1>Ném Xiên Lên Góc 30° Với v₀ = 40 m/s</h1>
+    <p class="sub">Từ mặt đất ném xiên vật với v₀ = 40 m/s hợp phương ngang 30° (g = 10 m/s²). Thời gian lên đỉnh &amp; độ cao cực đại là?</p>
+    <div class="meta">VIETJACK 2026-2027 · TỔNG HỢP NÉM XIÊN 30° · 45s · Vận dụng</div>
+  </section>
+  <!-- frame:83 duration:45000 transition:fade -->
+  <section class="frame" data-subject="ly" style="--primary:#FB923C;--secondary:#2DD4BF;--bg1:#0C0920;--bg2:#1A1238;">
+    <div class="pill">VẬT LÝ 10 · ĐỘNG HỌC &amp; ĐỘNG LỰC HỌC · Shard 11</div>
+    <h1>Chung Kết Bóng Chuyền 10A2 vs 10A9: Qua Lưới Không?</h1>
+    <p class="sub">VIETJACK 2026-2027 · ĐỀ 2 P.II C2 (ĐÚNG/SAI)</p>
+    <div class="meta">VIETJACK 2026-2027 · ĐỀ 2 P.II C2 (ĐÚNG/SAI) · 58s · Vận dụng</div>
+  </section>
+  <!-- frame:84 duration:58000 transition:fade -->
+  <section class="frame" data-subject="ly" style="--primary:#FB923C;--secondary:#2DD4BF;--bg1:#0C0920;--bg2:#1A1238;">
+    <div class="pill">VẬT LÝ 10 · ĐỘNG HỌC &amp; ĐỘNG LỰC HỌC · Shard 11</div>
+    <h1>Combo 3 Câu Trả Lời Ngắn Động Học</h1>
+    <p class="sub">VIETJACK 2026-2027 · ĐỀ 2 P.III C1, C2, C3</p>
+    <div class="meta">VIETJACK 2026-2027 · ĐỀ 2 P.III C1, C2, C3 · 45s · Hiểu</div>
+  </section>
+  <!-- frame:85 duration:45000 transition:fade -->
+  <section class="frame" data-subject="ly" style="--primary:#FB923C;--secondary:#2DD4BF;--bg1:#0C0920;--bg2:#1A1238;">
+    <div class="pill">VẬT LÝ 10 · ĐỘNG HỌC &amp; ĐỘNG LỰC HỌC · Shard 11</div>
+    <h1>Ô Tô Đồ Chơi Tăng Tốc Rồi Tắt Máy Dừng Lại</h1>
+    <p class="sub">VIETJACK 2026-2027 · ĐỀ 2 P.III C6 (MẸO HAY)</p>
+    <div class="meta">VIETJACK 2026-2027 · ĐỀ 2 P.III C6 (MẸO HAY) · 45s · Vận dụng</div>
+  </section>
+  <!-- frame:86 duration:45000 transition:fade -->
+  <section class="frame" data-subject="ly" style="--primary:#FB923C;--secondary:#2DD4BF;--bg1:#0C0920;--bg2:#1A1238;">
+    <div class="pill">VẬT LÝ 10 · ĐỘNG HỌC &amp; ĐỘNG LỰC HỌC · Shard 11</div>
+    <h1>Tỉ Lệ Tầm Xa Khi Thay Đổi Độ Cao H</h1>
+    <p class="sub">LOIGIAIHAY · ĐỀ SỐ 6 &amp; ĐỀ GIỮA/CUỐI HK1</p>
+    <div class="meta">LOIGIAIHAY · ĐỀ SỐ 6 &amp; ĐỀ GIỮA/CUỐI HK1 · 42s · Hiểu</div>
+  </section>
+  <!-- frame:87 duration:42000 transition:fade -->
+  <section class="frame" data-subject="ly" style="--primary:#FB923C;--secondary:#2DD4BF;--bg1:#0C0920;--bg2:#1A1238;">
+    <div class="pill">VẬT LÝ 10 · ĐỘNG HỌC &amp; ĐỘNG LỰC HỌC · Shard 12</div>
+    <h1>3 Định Luật Newton — Nền Tảng Vật Lý Hiện Đại</h1>
+    <p class="sub">Định luật I (Quán tính): Lực KHÔNG cần thiết để duy trì chuyển động! Khối lượng m đo mức quán tính. · Định luật II: a⃗ cùng hướng HỢP LỰC F⃗. Đơn vị lực: 1 N = 1 kg·m/s².</p>
+    <div class="meta">ĐỘNG LỰC HỌC 2.1 → 2.4 · 45s · Biết</div>
+  </section>
+  <!-- frame:88 duration:45000 transition:fade -->
+  <section class="frame" data-subject="ly" style="--primary:#FB923C;--secondary:#2DD4BF;--bg1:#0C0920;--bg2:#1A1238;">
+    <div class="pill">VẬT LÝ 10 · ĐỘNG HỌC &amp; ĐỘNG LỰC HỌC · Shard 12</div>
+    <h1>Vận Dụng Nhanh F = ma (Tỉ Lệ Thuận)</h1>
+    <p class="sub">Lực 20 N làm vật có gia tốc 0,4 m/s². Nếu tăng lực lên 50 N (giữ nguyên m) thì gia tốc mới là?</p>
+    <div class="meta">VIETJACK 2026-2027 · ĐỀ 1 C2, C3, C6, C7 &amp; C10 · 40s · Biết</div>
+  </section>
+  <!-- frame:89 duration:40000 transition:fade -->
+  <section class="frame" data-subject="ly" style="--primary:#FB923C;--secondary:#2DD4BF;--bg1:#0C0920;--bg2:#1A1238;">
+    <div class="pill">VẬT LÝ 10 · ĐỘNG HỌC &amp; ĐỘNG LỰC HỌC · Shard 12</div>
+    <h1>Cùng Một Lực F Cho Hai Vật Ghép Lại (m₁ + m₂)</h1>
+    <p class="sub">Lực F truyền cho m₁ gia tốc 2 m/s², cho m₂ gia tốc 6 m/s². Vậy lực F truyền cho m = m₁ + m₂ gia tốc?</p>
+    <div class="meta">VIETJACK 2026-2027 · ĐỀ 1 C18 · 45s · Vận dụng</div>
+  </section>
+  <!-- frame:90 duration:45000 transition:fade -->
+  <section class="frame" data-subject="ly" style="--primary:#FB923C;--secondary:#2DD4BF;--bg1:#0C0920;--bg2:#1A1238;">
+    <div class="pill">VẬT LÝ 10 · ĐỘNG HỌC &amp; ĐỘNG LỰC HỌC · Shard 12</div>
+    <h1>Quán Tính Của Hành Khách Trên Ô Tô</h1>
+    <p class="sub">VIETJACK 2026-2027 · ĐỀ 1 P.II C1</p>
+    <div class="meta">VIETJACK 2026-2027 · ĐỀ 1 P.II C1 · 50s · Biết</div>
+  </section>
+  <!-- frame:91 duration:50000 transition:fade -->
+  <section class="frame" data-subject="ly" style="--primary:#FB923C;--secondary:#2DD4BF;--bg1:#0C0920;--bg2:#1A1238;">
+    <div class="pill">VẬT LÝ 10 · ĐỘNG HỌC &amp; ĐỘNG LỰC HỌC · Shard 12</div>
+    <h1>Kiểm Chứng Phát Biểu 3 Định Luật Newton</h1>
+    <p class="sub">VIETJACK 2026-2027 · ĐỀ 2 P.II C3</p>
+    <div class="meta">VIETJACK 2026-2027 · ĐỀ 2 P.II C3 · 50s · Hiểu</div>
+  </section>
+  <!-- frame:92 duration:50000 transition:fade -->
+  <section class="frame" data-subject="ly" style="--primary:#FB923C;--secondary:#2DD4BF;--bg1:#0C0920;--bg2:#1A1238;">
+    <div class="pill">VẬT LÝ 10 · ĐỘNG HỌC &amp; ĐỘNG LỰC HỌC · Shard 12</div>
+    <h1>Đẩy Thùng Hàng Trên Mặt Phẳng Nhẵn (F = 12 N)</h1>
+    <p class="sub">VIETJACK 2026-2027 · ĐỀ 2 P.II C4</p>
+    <div class="meta">VIETJACK 2026-2027 · ĐỀ 2 P.II C4 · 55s · Hiểu</div>
+  </section>
+  <!-- frame:93 duration:55000 transition:fade -->
+  <section class="frame" data-subject="ly" style="--primary:#FB923C;--secondary:#2DD4BF;--bg1:#0C0920;--bg2:#1A1238;">
+    <div class="pill">VẬT LÝ 10 · ĐỘNG HỌC &amp; ĐỘNG LỰC HỌC · Shard 12</div>
+    <h1>Phanh Gấp Ô Tô 1,5 Tấn (Đề 1 P.II C4)</h1>
+    <p class="sub">VIETJACK 2026-2027 · ĐỀ 1 P.II C4</p>
+    <div class="meta">VIETJACK 2026-2027 · ĐỀ 1 P.II C4 · 55s · Vận dụng</div>
+  </section>
+  <!-- frame:94 duration:55000 transition:fade -->
+  <section class="frame" data-subject="ly" style="--primary:#FB923C;--secondary:#2DD4BF;--bg1:#0C0920;--bg2:#1A1238;">
+    <div class="pill">VẬT LÝ 10 · ĐỘNG HỌC &amp; ĐỘNG LỰC HỌC · Shard 12</div>
+    <h1>Tìm Hợp Lực Từ d = 0,4t²</h1>
+    <p class="sub">TỔNG KẾT ĐỀ 2 C13</p>
+    <div class="meta">TỔNG KẾT ĐỀ 2 C13 · 20s · Hiểu</div>
+  </section>
+  <!-- frame:95 duration:20000 transition:fade -->
+  <section class="frame" data-subject="ly" style="--primary:#FB923C;--secondary:#2DD4BF;--bg1:#0C0920;--bg2:#1A1238;">
+    <div class="pill">VẬT LÝ 10 · ĐỘNG HỌC &amp; ĐỘNG LỰC HỌC · Shard 13</div>
+    <h1>Bản Đồ Các Lực Đặc Biệt Lớp 10</h1>
+    <p class="sub">Trọng lực đặt tại TRỌNG TÂM vật (không nhất thiết là trung điểm hình học!), hướng thẳng đứng xuống. · Lực căng dây T: dọc theo sợi dây, hướng vào dây; chỉ bằng mg khi treo vật cân bằng thẳng đứng.</p>
+    <div class="meta">ĐỘNG LỰC HỌC 2.5 → 2.8 · 45s · Biết</div>
+  </section>
+  <!-- frame:96 duration:45000 transition:fade -->
+  <section class="frame" data-subject="ly" style="--primary:#FB923C;--secondary:#2DD4BF;--bg1:#0C0920;--bg2:#1A1238;">
+    <div class="pill">VẬT LÝ 10 · ĐỘNG HỌC &amp; ĐỘNG LỰC HỌC · Shard 13</div>
+    <h1>Quét Sạch 4 Bẫy Lý Thuyết Trong Đề 1</h1>
+    <p class="sub">Phát biểu nào sau đây SAI về lực ma sát trượt?</p>
+    <div class="meta">VIETJACK 2026-2027 · ĐỀ 1 C1, C5, C16, C17 &amp; P.II C2 · 40s · Biết</div>
+  </section>
+  <!-- frame:97 duration:40000 transition:fade -->
+  <section class="frame" data-subject="ly" style="--primary:#FB923C;--secondary:#2DD4BF;--bg1:#0C0920;--bg2:#1A1238;">
+    <div class="pill">VẬT LÝ 10 · ĐỘNG HỌC &amp; ĐỘNG LỰC HỌC · Shard 13</div>
+    <h1>Tính Lực Kéo Trên Mặt Phẳng Ngang Có Ma Sát</h1>
+    <p class="sub">VIETJACK 2026-2027 · ĐỀ 1 P.III C2</p>
+    <div class="meta">VIETJACK 2026-2027 · ĐỀ 1 P.III C2 · 50s · Vận dụng</div>
+  </section>
+  <!-- frame:98 duration:50000 transition:fade -->
+  <section class="frame" data-subject="ly" style="--primary:#FB923C;--secondary:#2DD4BF;--bg1:#0C0920;--bg2:#1A1238;">
+    <div class="pill">VẬT LÝ 10 · ĐỘNG HỌC &amp; ĐỘNG LỰC HỌC · Shard 13</div>
+    <h1>Bắt Bóng Chày Bằng Găng Tay (Lực Hãm)</h1>
+    <p class="sub">VIETJACK 2026-2027 · ĐỀ 2 P.III C4 &amp; C5</p>
+    <div class="meta">VIETJACK 2026-2027 · ĐỀ 2 P.III C4 &amp; C5 · 50s · Vận dụng</div>
+  </section>
+  <!-- frame:99 duration:50000 transition:fade -->
+  <section class="frame" data-subject="ly" style="--primary:#FB923C;--secondary:#2DD4BF;--bg1:#0C0920;--bg2:#1A1238;">
+    <div class="pill">VẬT LÝ 10 · ĐỘNG HỌC &amp; ĐỘNG LỰC HỌC · Shard 13</div>
+    <h1>Phân Tích Trọng Lực Trên Mặt Phẳng Nghiêng 60°</h1>
+    <p class="sub">VIETJACK 2026-2027 · TỰ LUẬN MẶT PHẲNG NGHIÊNG</p>
+    <div class="meta">VIETJACK 2026-2027 · TỰ LUẬN MẶT PHẲNG NGHIÊNG · 55s · Vận dụng</div>
+  </section>
+  <!-- frame:100 duration:55000 transition:fade -->
+  <section class="frame" data-subject="ly" style="--primary:#FB923C;--secondary:#2DD4BF;--bg1:#0C0920;--bg2:#1A1238;">
+    <div class="pill">VẬT LÝ 10 · ĐỘNG HỌC &amp; ĐỘNG LỰC HỌC · Shard 13</div>
+    <h1>Viên Bi Thép Rơi Trong Dầu (Lực Cản + F_A)</h1>
+    <p class="sub">Bi thép 1 g = 0,001 kg ⇒ trọng lượng P = mg = 9,8×10⁻³ N. · Lực đẩy Archimedes F_A = 1,2×10⁻³ N (không đổi suốt quá trình rơi).</p>
+    <div class="meta">CHỦ ĐỀ 2.7 · LỰC CẢN &amp; LỰC NÂNG ARCHIMEDES · 45s · Vận dụng</div>
+  </section>
+  <!-- frame:101 duration:45000 transition:fade -->
+  <section class="frame" data-subject="ly" style="--primary:#FB923C;--secondary:#2DD4BF;--bg1:#0C0920;--bg2:#1A1238;">
+    <div class="pill">VẬT LÝ 10 · ĐỘNG HỌC &amp; ĐỘNG LỰC HỌC · Shard 13</div>
+    <h1>Quy Trình 5 Bước Giải Mọi Bài Tự Luận Động Lực Học</h1>
+    <p class="sub">CHUẨN TỰ LUẬN 30% MA TRẬN VẬT LÝ 10</p>
+    <div class="meta">CHUẨN TỰ LUẬN 30% MA TRẬN VẬT LÝ 10 · 45s · Vận dụng</div>
+  </section>
+  <!-- frame:102 duration:45000 transition:fade -->
+  <section class="frame" data-subject="ly" style="--primary:#FB923C;--secondary:#2DD4BF;--bg1:#0C0920;--bg2:#1A1238;">
+    <div class="pill">VẬT LÝ 10 · ĐỘNG HỌC &amp; ĐỘNG LỰC HỌC · Shard 13</div>
+    <h1>Chinh Phục 10/10
+Vật Lý 10 HKI!</h1>
+    <p class="sub">Chuyển ngay sang Môn 4 cuối cùng: Tiếng Anh 10 Global Success — trọn bộ 5 kĩ năng!</p>
+    <div class="meta">HOÀN THÀNH MÔN 3 / 4 · VẬT LÝ 10 · 30s </div>
+  </section>
+  <!-- frame:103 duration:30000 transition:fade -->
+  <section class="frame" data-subject="anh" style="--primary:#34D399;--secondary:#FACC15;--bg1:#071619;--bg2:#0E2A2D;">
+    <div class="pill">TIẾNG ANH 10 · GLOBAL SUCCESS · Shard 14</div>
+    <h1>Master All 5 Skills
+English 10 Final Term 1</h1>
+    <p class="sub">Listening (20%) · Language (20%) · Reading (20%) · Writing (20%) · Speaking (20%) across 5 core Units.</p>
+    <div class="meta">MÔN 4 / 4 · TIẾNG ANH 10 GLOBAL SUCCESS · 40s </div>
+  </section>
+  <!-- frame:104 duration:40000 transition:fade -->
+  <section class="frame" data-subject="anh" style="--primary:#34D399;--secondary:#FACC15;--bg1:#071619;--bg2:#0E2A2D;">
+    <div class="pill">TIẾNG ANH 10 · GLOBAL SUCCESS · Shard 14</div>
+    <h1>5 Golden Tricks For True/False &amp; MCQ Listening</h1>
+    <p class="sub">Read ALL statements BEFORE the audio starts and circle traps: numbers (second vs third), places (beach vs park), negatives (haven't finished). · Watch out for synonyms/paraphrasing: &quot;free of charge&quot; ↔ &quot;no ticket fee&quot;; &quot;in advance&quot; ↔ &quot;before the event&quot;.</p>
+    <div class="meta">LISTENING STRATEGY · _K10_MA TRẬN CK1.docx · 50s · Chiến lược</div>
+  </section>
+  <!-- frame:105 duration:50000 transition:fade -->
+  <section class="frame" data-subject="anh" style="--primary:#34D399;--secondary:#FACC15;--bg1:#071619;--bg2:#0E2A2D;">
+    <div class="pill">TIẾNG ANH 10 · GLOBAL SUCCESS · Shard 14</div>
+    <h1>International Youth Music Festival (T/F + Transcript)</h1>
+    <p class="sub">VIETJACK 2026-2027 · ĐỀ 1 · LISTENING Q1–Q5</p>
+    <div class="meta">VIETJACK 2026-2027 · ĐỀ 1 · LISTENING Q1–Q5 · 75s · Hiểu</div>
+  </section>
+  <!-- frame:106 duration:75000 transition:fade -->
+  <section class="frame" data-subject="anh" style="--primary:#34D399;--secondary:#FACC15;--bg1:#071619;--bg2:#0E2A2D;">
+    <div class="pill">TIẾNG ANH 10 · GLOBAL SUCCESS · Shard 14</div>
+    <h1>Unit 5 Inventions: Future Smart Home (T/F)</h1>
+    <p class="sub">LOIGIAIHAY · ĐỀ SỐ 7 · SMART HOME LISTENING</p>
+    <div class="meta">LOIGIAIHAY · ĐỀ SỐ 7 · SMART HOME LISTENING · 65s · Biết</div>
+  </section>
+  <!-- frame:107 duration:65000 transition:fade -->
+  <section class="frame" data-subject="anh" style="--primary:#34D399;--secondary:#FACC15;--bg1:#071619;--bg2:#0E2A2D;">
+    <div class="pill">TIẾNG ANH 10 · GLOBAL SUCCESS · Shard 14</div>
+    <h1>Unit 1 Family Life: Changing Roles (T/F)</h1>
+    <p class="sub">VIETJACK UNIT 1 · EQUALLY SHARED PARENTING</p>
+    <div class="meta">VIETJACK UNIT 1 · EQUALLY SHARED PARENTING · 65s · Hiểu</div>
+  </section>
+  <!-- frame:108 duration:65000 transition:fade -->
+  <section class="frame" data-subject="anh" style="--primary:#34D399;--secondary:#FACC15;--bg1:#071619;--bg2:#0E2A2D;">
+    <div class="pill">TIẾNG ANH 10 · GLOBAL SUCCESS · Shard 14</div>
+    <h1>Unit 4 Community: Karen &amp; Martin Interview</h1>
+    <p class="sub">In the interview (&quot;I feed the pigs and chickens and collect eggs… I am passionate about the environment and responsible farming&quot;), WHY does Martin volunteer?</p>
+    <div class="meta">LOIGIAIHAY · ĐỀ SỐ 1 · VOLUNTEERING (MCQ) · 60s · Hiểu</div>
+  </section>
+  <!-- frame:109 duration:60000 transition:fade -->
+  <section class="frame" data-subject="anh" style="--primary:#34D399;--secondary:#FACC15;--bg1:#071619;--bg2:#0E2A2D;">
+    <div class="pill">TIẾNG ANH 10 · GLOBAL SUCCESS · Shard 14</div>
+    <h1>Listening Recap: Unit 2 Environment Day (Pauline &amp; Jack)</h1>
+    <p class="sub">Project timing: &quot;on Thursday&quot; in the local park — always write down days, numbers, and colors! · Key verbs: pick up rubbish · clean up the park · recycle old clothes · plant flowers/trees.</p>
+    <div class="meta">LOIGIAIHAY · ĐỀ SỐ 3 · ENVIRONMENT DAY CHECK · 65s · Biết</div>
+  </section>
+  <!-- frame:110 duration:65000 transition:fade -->
+  <section class="frame" data-subject="anh" style="--primary:#34D399;--secondary:#FACC15;--bg1:#071619;--bg2:#0E2A2D;">
+    <div class="pill">TIẾNG ANH 10 · GLOBAL SUCCESS · Shard 15</div>
+    <h1>The 4 Grammar Pillars You MUST Master</h1>
+    <p class="sub">Past Continuous + Past Simple: While + S + was/were V-ing, S + V2/ed (ongoing interrupted by sudden action). · Present Simple vs Continuous: habits/facts vs happening NOW (currently, right now, at the moment).</p>
+    <div class="meta">GRAMMAR BLUEPRINT · _K10_MA TRẬN CK1.docx · 55s · Biết</div>
+  </section>
+  <!-- frame:111 duration:55000 transition:fade -->
+  <section class="frame" data-subject="anh" style="--primary:#34D399;--secondary:#FACC15;--bg1:#071619;--bg2:#0E2A2D;">
+    <div class="pill">TIẾNG ANH 10 · GLOBAL SUCCESS · Shard 15</div>
+    <h1>Unit 4 &amp; 3 Vocabulary In Context</h1>
+    <p class="sub">The charity announced that all ______ collected during the appeal would build a new community center.</p>
+    <div class="meta">VIETJACK 2026-2027 · ĐỀ 1 Q11 &amp; Q12 · 45s · Biết</div>
+  </section>
+  <!-- frame:112 duration:45000 transition:fade -->
+  <section class="frame" data-subject="anh" style="--primary:#34D399;--secondary:#FACC15;--bg1:#071619;--bg2:#0E2A2D;">
+    <div class="pill">TIẾNG ANH 10 · GLOBAL SUCCESS · Shard 15</div>
+    <h1>Word Form Mastery (Noun / Adj / Adv)</h1>
+    <p class="sub">The studio requested that the director meet with the new executive ______ before finalizing the cast list.</p>
+    <div class="meta">VIETJACK 2026-2027 · ĐỀ 1 Q13 &amp; Q16 · 45s · Hiểu</div>
+  </section>
+  <!-- frame:113 duration:45000 transition:fade -->
+  <section class="frame" data-subject="anh" style="--primary:#34D399;--secondary:#FACC15;--bg1:#071619;--bg2:#0E2A2D;">
+    <div class="pill">TIẾNG ANH 10 · GLOBAL SUCCESS · Shard 15</div>
+    <h1>To-Infinitive &amp; Panel Of Judges</h1>
+    <p class="sub">We would have missed our flight if my friend hadn’t managed ______ a shortcut through busy traffic.</p>
+    <div class="meta">VIETJACK 2026-2027 · ĐỀ 1 Q14 &amp; Q15 · 45s · Hiểu</div>
+  </section>
+  <!-- frame:114 duration:45000 transition:fade -->
+  <section class="frame" data-subject="anh" style="--primary:#34D399;--secondary:#FACC15;--bg1:#071619;--bg2:#0E2A2D;">
+    <div class="pill">TIẾNG ANH 10 · GLOBAL SUCCESS · Shard 15</div>
+    <h1>Drill 4 Verb Tense &amp; Infinitive Questions</h1>
+    <p class="sub">VIETJACK 2026-2027 · ĐỀ 1 Q17–Q20 (VERB FORMS)</p>
+    <div class="meta">VIETJACK 2026-2027 · ĐỀ 1 Q17–Q20 (VERB FORMS) · 60s · Hiểu</div>
+  </section>
+  <!-- frame:115 duration:60000 transition:fade -->
+  <section class="frame" data-subject="anh" style="--primary:#34D399;--secondary:#FACC15;--bg1:#071619;--bg2:#0E2A2D;">
+    <div class="pill">TIẾNG ANH 10 · GLOBAL SUCCESS · Shard 15</div>
+    <h1>Synonyms, Word Choice &amp; Collocations (Units 1–5)</h1>
+    <p class="sub">Volunteers for Peace (VPV) is a ______, non-governmental organization founded to help disadvantaged people.</p>
+    <div class="meta">LOIGIAIHAY · ĐỀ SỐ 4 &amp; ĐỀ SỐ 7 VOCAB · 50s · Biết</div>
+  </section>
+  <!-- frame:116 duration:50000 transition:fade -->
+  <section class="frame" data-subject="anh" style="--primary:#34D399;--secondary:#FACC15;--bg1:#071619;--bg2:#0E2A2D;">
+    <div class="pill">TIẾNG ANH 10 · GLOBAL SUCCESS · Shard 15</div>
+    <h1>5 High-Yield Word Forms Across Units 1–5</h1>
+    <p class="sub">LOIGIAIHAY · ĐỀ SỐ 7 · WORD FORMATION (Q16–Q20)</p>
+    <div class="meta">LOIGIAIHAY · ĐỀ SỐ 7 · WORD FORMATION (Q16–Q20) · 60s · Hiểu</div>
+  </section>
+  <!-- frame:117 duration:60000 transition:fade -->
+  <section class="frame" data-subject="anh" style="--primary:#34D399;--secondary:#FACC15;--bg1:#071619;--bg2:#0E2A2D;">
+    <div class="pill">TIẾNG ANH 10 · GLOBAL SUCCESS · Shard 15</div>
+    <h1>Classic Unit 1 Trap: Breadwinner vs Homemaker</h1>
+    <p class="sub">My father is the ______ of my family (earns money) and my mother is the homemaker.</p>
+    <div class="meta">VIETJACK CƯƠNG ÔN · UNIT 1–5 CHECK · 60s · Biết</div>
+  </section>
+  <!-- frame:118 duration:60000 transition:fade -->
+  <section class="frame" data-subject="anh" style="--primary:#34D399;--secondary:#FACC15;--bg1:#071619;--bg2:#0E2A2D;">
+    <div class="pill">TIẾNG ANH 10 · GLOBAL SUCCESS · Shard 16</div>
+    <h1>Cloze Passage: History of Blues Music (Unit 3)</h1>
+    <p class="sub">VIETJACK 2026-2027 · READING CLOZE #1 (Q6–Q10)</p>
+    <div class="meta">VIETJACK 2026-2027 · READING CLOZE #1 (Q6–Q10) · 60s · Hiểu</div>
+  </section>
+  <!-- frame:119 duration:60000 transition:fade -->
+  <section class="frame" data-subject="anh" style="--primary:#34D399;--secondary:#FACC15;--bg1:#071619;--bg2:#0E2A2D;">
+    <div class="pill">TIẾNG ANH 10 · GLOBAL SUCCESS · Shard 16</div>
+    <h1>Cloze Passage: Living Green &amp; The 3Rs (Unit 2)</h1>
+    <p class="sub">VIETJACK 2026-2027 · READING CLOZE #2 (Q21–Q25)</p>
+    <div class="meta">VIETJACK 2026-2027 · READING CLOZE #2 (Q21–Q25) · 55s · Hiểu</div>
+  </section>
+  <!-- frame:120 duration:55000 transition:fade -->
+  <section class="frame" data-subject="anh" style="--primary:#34D399;--secondary:#FACC15;--bg1:#071619;--bg2:#0E2A2D;">
+    <div class="pill">TIẾNG ANH 10 · GLOBAL SUCCESS · Shard 16</div>
+    <h1>Reading: &quot;The Importance of Family&quot; (Unit 1)</h1>
+    <p class="sub">In the passage, &quot;The good name of the whole family can be RUINED by a single member.&quot; What is the CLOSEST meaning of &quot;ruined&quot;?</p>
+    <div class="meta">VIETJACK 2026-2027 · READING COMP (Q26–Q30) · 55s · Hiểu</div>
+  </section>
+  <!-- frame:121 duration:55000 transition:fade -->
+  <section class="frame" data-subject="anh" style="--primary:#34D399;--secondary:#FACC15;--bg1:#071619;--bg2:#0E2A2D;">
+    <div class="pill">TIẾNG ANH 10 · GLOBAL SUCCESS · Shard 16</div>
+    <h1>Logical Ordering: Letter, Paragraph &amp; UNICEF</h1>
+    <p class="sub">Order Q32 (Music Education): (a) small tasks share ideas · (b) These friendships… · (c) Music education develops teamwork… · (d) It also builds friendships… · (e) Learning music from cultures…</p>
+    <div class="meta">VIETJACK 2026-2027 · WRITING #1 ARRANGEMENT (Q31–Q34) · 65s · Hiểu</div>
+  </section>
+  <!-- frame:122 duration:65000 transition:fade -->
+  <section class="frame" data-subject="anh" style="--primary:#34D399;--secondary:#FACC15;--bg1:#071619;--bg2:#0E2A2D;">
+    <div class="pill">TIẾNG ANH 10 · GLOBAL SUCCESS · Shard 16</div>
+    <h1>Compound Sentences · Passive Voice · Infinitive</h1>
+    <p class="sub">VIETJACK 2026-2027 · WRITING TRANSFORMATIONS (Q35–Q40)</p>
+    <div class="meta">VIETJACK 2026-2027 · WRITING TRANSFORMATIONS (Q35–Q40) · 60s · Vận dụng</div>
+  </section>
+  <!-- frame:123 duration:60000 transition:fade -->
+  <section class="frame" data-subject="anh" style="--primary:#34D399;--secondary:#FACC15;--bg1:#071619;--bg2:#0E2A2D;">
+    <div class="pill">TIẾNG ANH 10 · GLOBAL SUCCESS · Shard 16</div>
+    <h1>Model Structure: Application Letter / Topic Essay</h1>
+    <p class="sub">VIETJACK &amp; _K10_MA TRẬN · WRITING #2 (150–180 WORDS)</p>
+    <div class="meta">VIETJACK &amp; _K10_MA TRẬN · WRITING #2 (150–180 WORDS) · 65s · Vận dụng</div>
+  </section>
+  <!-- frame:124 duration:65000 transition:fade -->
+  <section class="frame" data-subject="anh" style="--primary:#34D399;--secondary:#FACC15;--bg1:#071619;--bg2:#0E2A2D;">
+    <div class="pill">TIẾNG ANH 10 · GLOBAL SUCCESS · Shard 16</div>
+    <h1>Speaking 10/10 Templates For All 5 Units</h1>
+    <p class="sub">Part 1 (Personal Qs — 2–3 sentences each): Direct answer + Reason (&quot;because…&quot;) + Short example (&quot;For instance,…&quot;). · Part 2 (Topic — 90 seconds): Hook → Point 1 (Unit vocab!) → Point 2 → Personal takeaway.</p>
+    <div class="meta">SKILL 5: SPEAKING (20%) — PERSONAL &amp; TOPIC · 60s · Vận dụng</div>
+  </section>
+  <!-- frame:125 duration:60000 transition:fade -->
+  <section class="frame" data-subject="finale" style="--primary:#FBBF24;--secondary:#38BDF8;--bg1:#100B04;--bg2:#1E1608;">
+    <div class="pill">VỀ ĐÍCH 10/10 · TỔNG ÔN THẦN TỐC · Shard 17</div>
+    <h1>BOSS RUSH 10/10
+Thử Thách Tổng Hợp!</h1>
+    <p class="sub">6 câu hỏi phản xạ tốc độ cao quét qua cả 4 môn: Ngữ văn, Toán, Vật lý và Tiếng Anh trước giờ G!</p>
+    <div class="meta">CHẶNG CUỐI · PHÚT 103 → 108 · 30s </div>
+  </section>
+  <!-- frame:126 duration:30000 transition:fade -->
+  <section class="frame" data-subject="finale" style="--primary:#FBBF24;--secondary:#38BDF8;--bg1:#100B04;--bg2:#1E1608;">
+    <div class="pill">VỀ ĐÍCH 10/10 · TỔNG ÔN THẦN TỐC · Shard 17</div>
+    <h1>Phủ Định Mệnh Đề Với Lượng Từ</h1>
+    <p class="sub">Phủ định của &quot;∀x ∈ ℝ, x² &gt; 0&quot; là mệnh đề nào?</p>
+    <div class="meta">BOSS #1 · TOÁN 10 · 30s · Biết</div>
+  </section>
+  <!-- frame:127 duration:30000 transition:fade -->
+  <section class="frame" data-subject="finale" style="--primary:#FBBF24;--secondary:#38BDF8;--bg1:#100B04;--bg2:#1E1608;">
+    <div class="pill">VỀ ĐÍCH 10/10 · TỔNG ÔN THẦN TỐC · Shard 17</div>
+    <h1>Phanh Gấp Ô Tô 1,5 Tấn</h1>
+    <p class="sub">Ô tô m = 1,5 tấn, v₀ = 54 km/h (15 m/s), lực hãm 3000 N. Quãng đường đi thêm đến khi dừng là?</p>
+    <div class="meta">BOSS #2 · VẬT LÝ 10 · 30s · Vận dụng</div>
+  </section>
+  <!-- frame:128 duration:30000 transition:fade -->
+  <section class="frame" data-subject="finale" style="--primary:#FBBF24;--secondary:#38BDF8;--bg1:#100B04;--bg2:#1E1608;">
+    <div class="pill">VỀ ĐÍCH 10/10 · TỔNG ÔN THẦN TỐC · Shard 17</div>
+    <h1>Định Lí Cô-sin Trong Tam Giác</h1>
+    <p class="sub">Tam giác ABC có AB = 5, AC = 8, góc A = 60°. Cạnh BC bằng?</p>
+    <div class="meta">BOSS #3 · TOÁN 10 · 30s · Hiểu</div>
+  </section>
+  <!-- frame:129 duration:30000 transition:fade -->
+  <section class="frame" data-subject="finale" style="--primary:#FBBF24;--secondary:#38BDF8;--bg1:#100B04;--bg2:#1E1608;">
+    <div class="pill">VỀ ĐÍCH 10/10 · TỔNG ÔN THẦN TỐC · Shard 17</div>
+    <h1>Ngữ Pháp Kết Hợp Thì &amp; Động Từ</h1>
+    <p class="sub">We would have missed our flight if my friend hadn't managed ______ a shortcut.</p>
+    <div class="meta">BOSS #4 · TIẾNG ANH 10 · 30s · Hiểu</div>
+  </section>
+  <!-- frame:130 duration:30000 transition:fade -->
+  <section class="frame" data-subject="finale" style="--primary:#FBBF24;--secondary:#38BDF8;--bg1:#100B04;--bg2:#1E1608;">
+    <div class="pill">VỀ ĐÍCH 10/10 · TỔNG ÔN THẦN TỐC · Shard 17</div>
+    <h1>Lực Tác Dụng Lên Hai Vật Ghép Lại</h1>
+    <p class="sub">Cùng lực F truyền cho m₁ gia tốc 2 m/s², m₂ gia tốc 6 m/s². Vậy m₁ + m₂ thu gia tốc?</p>
+    <div class="meta">BOSS #5 · VẬT LÝ 10 · 30s · Vận dụng</div>
+  </section>
+  <!-- frame:131 duration:30000 transition:fade -->
+  <section class="frame" data-subject="finale" style="--primary:#FBBF24;--secondary:#38BDF8;--bg1:#100B04;--bg2:#1E1608;">
+    <div class="pill">VỀ ĐÍCH 10/10 · TỔNG ÔN THẦN TỐC · Shard 17</div>
+    <h1>Chiến Thuật Trọn Điểm 10 Ngữ Văn</h1>
+    <p class="sub">Cấu trúc chuẩn 100% của bài thơ &quot;Trưa hè&quot; (Bàng Bá Lân) trong Đề 2 VietJack gồm những yếu tố nào?</p>
+    <div class="meta">BOSS #6 · NGỮ VĂN 10 · 30s · Tổng hợp</div>
+  </section>
+  <!-- frame:132 duration:30000 transition:fade -->
+  <section class="frame" data-subject="finale" style="--primary:#FBBF24;--secondary:#38BDF8;--bg1:#100B04;--bg2:#1E1608;">
+    <div class="pill">VỀ ĐÍCH 10/10 · TỔNG ÔN THẦN TỐC · Shard 17</div>
+    <h1>7 Nguyên Tắc Vàng Trước Khi Nộp Bài</h1>
+    <p class="sub">Ngữ văn: Đủ 3 phần, không sót câu hỏi phụ, đọc lại chính tả 5 phút cuối. · Toán: Kiểm tra dấu bất phương trình, đơn vị làm tròn hàng phần chục/đơn vị, thay thử nghiệm vào đề.</p>
+    <div class="meta">CHECKLIST PHÒNG THI ĐẠT 10/10 · 45s · Chiến lược</div>
+  </section>
+  <!-- frame:133 duration:45000 transition:fade -->
+  <section class="frame" data-subject="finale" style="--primary:#FBBF24;--secondary:#38BDF8;--bg1:#100B04;--bg2:#1E1608;">
+    <div class="pill">VỀ ĐÍCH 10/10 · TỔNG ÔN THẦN TỐC · Shard 17</div>
+    <h1>Credits · Tài Liệu &amp; OpenDesign Pipeline</h1>
+    <p class="sub">NGUỒN DỮ LIỆU &amp; CÔNG NGHỆ SẢN XUẤT</p>
+    <div class="meta">NGUỒN DỮ LIỆU &amp; CÔNG NGHỆ SẢN XUẤT · 45s </div>
+  </section>
+  <!-- frame:134 duration:45000 transition:fade -->
+<div class="hud">
+  <button id="prev">←</button>
+  <button id="toggle">Pause</button>
+  <button id="next">→</button>
+  <div class="bar"><i id="fill"></i></div>
+  <span id="cnt" style="font-family:monospace;font-size:14px">1 / 134</span>
+</div>
+<script>
+  const frames=[...document.querySelectorAll('.frame')];
+  let idx=0, playing=true;
+  function show(i){
+    idx=(i+frames.length)%frames.length;
+    frames.forEach((f,k)=>f.classList.toggle('active',k===idx));
+    document.getElementById('cnt').textContent=(idx+1)+' / '+frames.length;
+    document.getElementById('fill').style.width=((idx+1)/frames.length*100)+'%';
+  }
+  show(0);
+  let timer=setInterval(()=>{if(playing)show(idx+1)},3000);
+  document.getElementById('prev').onclick=()=>show(idx-1);
+  document.getElementById('next').onclick=()=>show(idx+1);
+  document.getElementById('toggle').onclick=(e)=>{playing=!playing;e.target.textContent=playing?'Pause':'Play'};
+  addEventListener('keydown',e=>{if(e.key==='ArrowRight')show(idx+1);if(e.key==='ArrowLeft')show(idx-1);if(e.key===' '){playing=!playing}});
+</script>
+<!-- HYPERFRAMES_META: {"source":"https://github.com/nexu-io/open-design","totalDurationSec":6480,"totalScenes":134,"shards":18,"frames":[{"frame":1,"shard":"00","subject":"intro","duration":40000,"transition":"fade","sceneSummary":"SIÊU VIDEO ÔN THI CUỐI HKI LỚP 10 · 2026–2027: Bứt Phá Điểm 10\n4 Môn Trọng Tâm"},{"frame":2,"shard":"00","subject":"intro","duration":45000,"transition":"fade","sceneSummary":"BẢN ĐỒ TỔNG QUAN: Lộ Trình 108 Phút — Phân Bổ Chuẩn Xác"},{"frame":3,"shard":"00","subject":"intro","duration":40000,"transition":"fade","sceneSummary":"MA TRẬN #1 · NGỮ VĂN 10: Ngữ Văn 10: 90 Phút · 100% Tự Luận"},{"frame":4,"shard":"00","subject":"intro","duration":40000,"transition":"fade","sceneSummary":"MA TRẬN #2 · TOÁN 10 KNTT: Toán 10 KNTT: 90 Phút · 3 Dạng Thức Mới"},{"frame":5,"shard":"00","subject":"intro","duration":40000,"transition":"fade","sceneSummary":"MA TRẬN #3 · VẬT LÝ 10: Vật Lý 10: 50 Phút · 70% TN + 30% Tự Luận"},{"frame":6,"shard":"00","subject":"intro","duration":35000,"transition":"fade","sceneSummary":"MA TRẬN #4 · TIẾNG ANH 10: Tiếng Anh 10: Toàn Diện 5 Kĩ Năng × 20%"},{"frame":7,"shard":"01","subject":"van","duration":40000,"transition":"fade","sceneSummary":"MÔN 1 / 4 · NGỮ VĂN 10 (TỰ LUẬN 100%): Chinh Phục Đọc Hiểu\nThơ Trữ Tình Hiện Đại"},{"frame":8,"shard":"01","subject":"van","duration":55000,"transition":"fade","sceneSummary":"NHẬN BIẾT #1 · THỂ THƠ & BỐ CỤC: Nhận Diện Nhanh Thể Thơ Trong 5 Giây"},{"frame":9,"shard":"01","subject":"van","duration":55000,"transition":"fade","sceneSummary":"NHẬN BIẾT #2 · VẦN, NHỊP & CHỦ THỂ TRỮ TÌNH: Phân Biệt Vần Chân/Lưng & Chủ Thể Trữ Tình"},{"frame":10,"shard":"01","subject":"van","duration":60000,"transition":"fade","sceneSummary":"THÔNG HIỂU #1 · 8 BIỆN PHÁP TU TỪ ĐỈNH CAO: Công Thức 3 Tầng Phân Tích Biện Pháp Tu Từ (1,0đ)"},{"frame":11,"shard":"01","subject":"van","duration":50000,"transition":"fade","sceneSummary":"THÔNG HIỂU #2 · CẢM HỨNG CHỦ ĐẠO & THÔNG ĐIỆP: Cách Rút Ra Cảm Hứng Chủ Đạo & Chủ Đề"},{"frame":12,"shard":"01","subject":"van","duration":50000,"transition":"fade","sceneSummary":"VẬN DỤNG #1 · LIÊN HỆ SO SÁNH & BÀI HỌC BẢN THÂN: Bí Quyết Ăn Trọn 1,0đ Câu Vận Dụng"},{"frame":13,"shard":"01","subject":"van","duration":50000,"transition":"fade","sceneSummary":"LUYỆN TẬP NHANH · VĂN 10: Kiểm Tra Nhanh Nhận Diện Biện Pháp Đảo Ngữ"},{"frame":14,"shard":"02","subject":"van","duration":60000,"transition":"fade","sceneSummary":"VIETJACK 2026-2027 · ĐỀ SỐ 2 · NGỮ LIỆU CHÍNH: Đọc Chậm & Cảm Nhận: \"TRƯA HÈ\" (Khổ 1–3)"},{"frame":15,"shard":"02","subject":"van","duration":45000,"transition":"fade","sceneSummary":"VIETJACK 2026-2027 · ĐỀ SỐ 2 · KHỔ 4–5: Khổ 4–5: Nhân Hóa Đỉnh Cao & Nhịp Sống Làng Quê"},{"frame":16,"shard":"02","subject":"van","duration":50000,"transition":"fade","sceneSummary":"VIETJACK ĐỀ 2 · CÂU 1 & CÂU 2 (BIẾT): Chủ Thể Trữ Tình & Cách Gieo Vần \"Trưa Hè\""},{"frame":17,"shard":"02","subject":"van","duration":55000,"transition":"fade","sceneSummary":"VIETJACK ĐỀ 2 · CÂU 3 & CÂU 4 (HIỂU): Tình Cảm Chủ Thể & Tác Dụng Phép Nhân Hóa"},{"frame":18,"shard":"02","subject":"van","duration":50000,"transition":"fade","sceneSummary":"VIETJACK ĐỀ 2 · CÂU 5 (VẬN DỤNG): Giá Trị Những Khoảnh Khắc Bình Yên Hôm Nay"},{"frame":19,"shard":"02","subject":"van","duration":50000,"transition":"fade","sceneSummary":"LOIGIAIHAY · ĐỀ 4 VĂN 10 KNTT: Luyện Thêm Thơ Hiện Đại: \"Con Đường Quê Hương\""},{"frame":20,"shard":"02","subject":"van","duration":50000,"transition":"fade","sceneSummary":"LOIGIAIHAY · ĐỀ 4 · CẢM XÚC CHỦ ĐẠO: Xác Định Cảm Xúc Chủ Đạo Trong Đoạn Thơ"},{"frame":21,"shard":"03","subject":"van","duration":55000,"transition":"fade","sceneSummary":"VIETJACK 2026-2027 · ĐỀ SỐ 1 · SỬ THI TÂY NGUYÊN: Đọc Hiểu Sử Thi: \"Xing Nhã Múa Khiên\""},{"frame":22,"shard":"03","subject":"van","duration":50000,"transition":"fade","sceneSummary":"VIETJACK ĐỀ 1 · CÂU 1–6 TRỌN BỘ: Chìa Khóa 5,0/5,0 Phần Đọc Hiểu \"Xing Nhã\""},{"frame":23,"shard":"03","subject":"van","duration":55000,"transition":"fade","sceneSummary":"VIETJACK ĐỀ 1 · PHẦN VIẾT (5,0đ): Dàn Ý Phân Tích 3 Khổ Đầu \"Trưa Hè\" (600 Chữ)"},{"frame":24,"shard":"03","subject":"van","duration":50000,"transition":"fade","sceneSummary":"LOIGIAIHAY · ĐỀ 6 VĂN 10 KNTT: Văn Bản \"Sự Trung Thực Của Trí Thức\": Thao Tác Lập Luận"},{"frame":25,"shard":"03","subject":"van","duration":50000,"transition":"fade","sceneSummary":"LOIGIAIHAY · ĐỀ 6 · NỘI DUNG CHÍNH: Thông Điệp Từ \"Sự Trung Thực Của Trí Thức\""},{"frame":26,"shard":"03","subject":"van","duration":50000,"transition":"fade","sceneSummary":"ĐỀ MẪU KHỚP 100% MA TRẬN VĂN 10: Đề Ôn Mở Rộng \"Tự Tình II\" (Hồ Xuân Hương) — Nhịp & Đối"},{"frame":27,"shard":"03","subject":"van","duration":50000,"transition":"fade","sceneSummary":"ÔN TẬP MA TRẬN · NHẬN BIẾT: Phân Biệt Phương Thức Biểu Đạt Chính"},{"frame":28,"shard":"04","subject":"van","duration":35000,"transition":"fade","sceneSummary":"PHẦN II · VIẾT (4,0 ĐIỂM = 40% ĐỀ THI): Viết Bài Văn Thuyết Phục\nTừ Bỏ Thói Quen / Quan Niệm"},{"frame":29,"shard":"04","subject":"van","duration":50000,"transition":"fade","sceneSummary":"TIÊU CHÍ CHẤM BẮT BUỘC · MA TRẬN 2026-2027: Điểm Cộng 2,0đ Vận Dụng Nằm Ở Đâu?"},{"frame":30,"shard":"04","subject":"van","duration":65000,"transition":"fade","sceneSummary":"ĐỀ TÀI #1 · VIETJACK 2026-2027 ĐỀ 2: Thuyết Phục Từ Bỏ Thói Quen Dùng Túi Ni Lông"},{"frame":31,"shard":"04","subject":"van","duration":60000,"transition":"fade","sceneSummary":"ĐỀ TÀI #2 · KHOAHOC.VIETJACK.COM: Thuyết Phục Từ Bỏ Thói Quen Thức Khuya"},{"frame":32,"shard":"04","subject":"van","duration":55000,"transition":"fade","sceneSummary":"ĐỀ TÀI #3 · NGÂN HÀNG ĐỀ THÓI QUEN & QUAN NIỆM: Thuyết Phục Từ Bỏ Thói Quen Đi Trễ (Hoặc Đổ Lỗi)"},{"frame":33,"shard":"04","subject":"van","duration":45000,"transition":"fade","sceneSummary":"MỞ RỘNG BẮT BUỘC · CHỐT CHÍNH TẢ & LIÊN KẾT: 5 Lỗi Chính Tả & Liên Kết Khiến Văn Mất 0,5đ Oan"},{"frame":34,"shard":"04","subject":"van","duration":50000,"transition":"fade","sceneSummary":"TỔNG KẾT MÔN 1 · NGỮ VĂN 10: Câu Chốt 10/10 Phần Viết Thuyết Phục"},{"frame":35,"shard":"05","subject":"toan","duration":35000,"transition":"fade","sceneSummary":"MÔN 2 / 4 · TOÁN 10 KẾT NỐI TRI THỨC (30 PHÚT): Làm Chủ Toán 10 HKI\nCh.1 & Ch.2: Logic – Miền Nghiệm"},{"frame":36,"shard":"05","subject":"toan","duration":40000,"transition":"fade","sceneSummary":"VIETJACK 2026-2027 · ĐỀ 1 C1 & C3: Nhận Diện Mệnh Đề & Phủ Định ∀ / ∃"},{"frame":37,"shard":"05","subject":"toan","duration":38000,"transition":"fade","sceneSummary":"VIETJACK 2026-2027 · ĐỀ 1 C10 & ĐỀ 2 C11: Phép Hiệu Hai Tập Hợp Trên Trục Số"},{"frame":38,"shard":"05","subject":"toan","duration":45000,"transition":"fade","sceneSummary":"VIETJACK 2026-2027 · ĐỀ 3 TLN C1 & ĐỀ 1 TL C3: Bài Toán Thực Tế Tập Hợp (Biểu Đồ Ven)"},{"frame":39,"shard":"05","subject":"toan","duration":52000,"transition":"fade","sceneSummary":"VIETJACK 2026-2027 · ĐỀ 3 P.II C1 (ĐÚNG/SAI): Phân Tích Hệ Bất Phương Trình Bậc Nhất 2 Ẩn"},{"frame":40,"shard":"05","subject":"toan","duration":50000,"transition":"fade","sceneSummary":"VIETJACK 2026-2027 · ĐỀ 1 TLN C3: Tối Ưu Lợi Nhuận: Vẽ Thiệp Xuân Bán Hội Chợ"},{"frame":41,"shard":"05","subject":"toan","duration":50000,"transition":"fade","sceneSummary":"VIETJACK 2026-2027 · ĐỀ 2 TL C1: Tối Ưu Lợi Nhuận: Gấu Bông & Túi Len"},{"frame":42,"shard":"05","subject":"toan","duration":50000,"transition":"fade","sceneSummary":"VIETJACK 2026-2027 · ĐỀ 3 TL C1: Tối Ưu Lợi Nhuận: Android TV & Tizen OS"},{"frame":43,"shard":"06","subject":"toan","duration":45000,"transition":"fade","sceneSummary":"LÍ THUYẾT CỐT LÕI · CHƯƠNG 3: Công Thức Hệ Thức Lượng Không Bao Giờ Quên"},{"frame":44,"shard":"06","subject":"toan","duration":40000,"transition":"fade","sceneSummary":"VIETJACK 2026-2027 · ĐỀ 2 C7 & ĐỀ 3 C3: Giá Trị Lượng Giác Hai Góc Bù Nhau"},{"frame":45,"shard":"06","subject":"toan","duration":45000,"transition":"fade","sceneSummary":"VIETJACK 2026-2027 · ĐỀ 2 TLN C1: Tính cosα Khi Biết sinα & Góc Tù"},{"frame":46,"shard":"06","subject":"toan","duration":45000,"transition":"fade","sceneSummary":"VIETJACK 2026-2027 · ĐỀ 1 C6, C11 & ĐỀ 2 C8: Bộ Ba Công Thức Diện Tích · Côsin · Sin"},{"frame":47,"shard":"06","subject":"toan","duration":55000,"transition":"fade","sceneSummary":"VIETJACK 2026-2027 · ĐỀ 1 TLN C1: Đo Chiều Cao Tòa Nhà Bằng Giác Kế (32° & 42°)"},{"frame":48,"shard":"06","subject":"toan","duration":65000,"transition":"fade","sceneSummary":"VIETJACK 2026-2027 · ĐỀ 2 TLN C4: Bài Toán Thực Tế: Xe Cứu Hỏa Tiếp Cận Đám Cháy"},{"frame":49,"shard":"06","subject":"toan","duration":65000,"transition":"fade","sceneSummary":"VIETJACK 2026-2027 · ĐỀ 3 TLN C4: Bài Toán Thực Tế: Khoảng Cách Hai Ghe Đua Trên Sông"},{"frame":50,"shard":"07","subject":"toan","duration":45000,"transition":"fade","sceneSummary":"TRỌNG TÂM 45% ĐỀ THI · CHƯƠNG 4A: 4 Quy Tắc Vectơ \"Sống Còn\" Lớp 10"},{"frame":51,"shard":"07","subject":"toan","duration":40000,"transition":"fade","sceneSummary":"VIETJACK 2026-2027 · ĐỀ 1 C7, ĐỀ 2 C5 & ĐỀ 3 C8: Thực Hành Cộng – Trừ Vectơ Tốc Độ Cao"},{"frame":52,"shard":"07","subject":"toan","duration":40000,"transition":"fade","sceneSummary":"VIETJACK 2026-2027 · ĐỀ 3 C4 & C9: Khái Niệm Vectơ & Tỉ Số Đoạn Thẳng"},{"frame":53,"shard":"07","subject":"toan","duration":55000,"transition":"fade","sceneSummary":"VIETJACK 2026-2027 · ĐỀ 2 P.II C1 (ĐÚNG/SAI): Kiểm Chứng Độ Dài Tổng/Hiệu Vectơ Tam Giác"},{"frame":54,"shard":"07","subject":"toan","duration":60000,"transition":"fade","sceneSummary":"VIETJACK 2026-2027 · ĐỀ 3 P.II C2 (ĐÚNG/SAI): Biểu Diễn Điểm M Theo Hai Vectơ Không Cùng Phương"},{"frame":55,"shard":"07","subject":"toan","duration":55000,"transition":"fade","sceneSummary":"VIETJACK 2026-2027 · ĐỀ 1 TLN C2: Tổng Hợp 3 Lực Cân Bằng Lên Ô Tô Đứng Yên"},{"frame":56,"shard":"07","subject":"toan","duration":65000,"transition":"fade","sceneSummary":"VIETJACK 2026-2027 · ĐỀ 2 TL C2 & ĐỀ 3 TL C2: Phân Tích Vectơ & Quỹ Tích Điểm M"},{"frame":57,"shard":"08","subject":"toan","duration":45000,"transition":"fade","sceneSummary":"CÔNG THỨC VÀNG OXY · CHƯƠNG 4B: Tất Cả Biểu Thức Tọa Độ Trong 1 Màn Hình"},{"frame":58,"shard":"08","subject":"toan","duration":40000,"transition":"fade","sceneSummary":"VIETJACK 2026-2027 · ĐỀ 2 C1, C2 & ĐỀ 3 C5, C7: Tìm Đỉnh Tam Giác Từ 3 Trung Điểm & Tính Góc"},{"frame":59,"shard":"08","subject":"toan","duration":55000,"transition":"fade","sceneSummary":"VIETJACK 2026-2027 · ĐỀ 1 P.II C1 (ĐÚNG/SAI): Chứng Minh Vuông Góc Bằng Tích Vô Hướng"},{"frame":60,"shard":"08","subject":"toan","duration":55000,"transition":"fade","sceneSummary":"VIETJACK 2026-2027 · ĐỀ 3 TLN C2: Tìm Tâm Đường Tròn Ngoại Tiếp Tam Giác Trong Oxy"},{"frame":61,"shard":"08","subject":"toan","duration":55000,"transition":"fade","sceneSummary":"VIETJACK 2026-2027 · ĐỀ 1 TL C1: Hình Vuông Cạnh 3: Tìm k Để BE ⊥ AM"},{"frame":62,"shard":"08","subject":"toan","duration":60000,"transition":"fade","sceneSummary":"VIETJACK 2026-2027 · ĐỀ 1 TL C2a: Tìm Chân Đường Cao H Hạ Từ A Xuống BC"},{"frame":63,"shard":"08","subject":"toan","duration":50000,"transition":"fade","sceneSummary":"VIETJACK 2026-2027 · ĐỀ 1 TL C2b: Cực Trị Hình Học: Min Chu Vi △AMB Với M ∈ Ox"},{"frame":64,"shard":"09","subject":"toan","duration":45000,"transition":"fade","sceneSummary":"CÔNG THỨC THỐNG KÊ · CHƯƠNG 5 (2,5đ): Khoảng Biến Thiên, Tứ Phân Vị & Phương Sai"},{"frame":65,"shard":"09","subject":"toan","duration":45000,"transition":"fade","sceneSummary":"VIETJACK 2026-2027 · ĐỀ 1 C9 & LOIGIAIHAY ĐỀ 1 C2: Điểm Trung Bình Có Tần Số (100 Học Sinh)"},{"frame":66,"shard":"09","subject":"toan","duration":45000,"transition":"fade","sceneSummary":"VIETJACK 2026-2027 · ĐỀ 1 C12: Tính Phương Sai Mức Lương Công Nhân"},{"frame":67,"shard":"09","subject":"toan","duration":40000,"transition":"fade","sceneSummary":"VIETJACK 2026-2027 · ĐỀ 3 C2 & C6: Khoảng Biến Thiên R & Trung Vị Me"},{"frame":68,"shard":"09","subject":"toan","duration":55000,"transition":"fade","sceneSummary":"VIETJACK 2026-2027 · ĐỀ 2 P.II C2 (ĐÚNG/SAI): Chiều Cao 12 Học Sinh Lớp 10C (Full 4 Ý)"},{"frame":69,"shard":"09","subject":"toan","duration":45000,"transition":"fade","sceneSummary":"VIETJACK 2026-2027 · ĐỀ 3 TLN C3: Khoảng Tứ Phân Vị Nhiệt Độ Hà Nội 10 Ngày"},{"frame":70,"shard":"09","subject":"toan","duration":45000,"transition":"fade","sceneSummary":"VIETJACK 2026-2027 · ĐỀ 1 TLN C4: So Sánh Độ Ổn Định: Hùng vs Trung Nhảy Xa"},{"frame":71,"shard":"09","subject":"toan","duration":40000,"transition":"fade","sceneSummary":"HOÀN THÀNH MÔN 2 / 4 · TOÁN 10 KNTT: Sẵn Sàng 10/10\nToán 10 Cuối HKI!"},{"frame":72,"shard":"10","subject":"ly","duration":35000,"transition":"fade","sceneSummary":"MÔN 3 / 4 · VẬT LÝ 10 (50 PHÚT): Động Học Trực Quan\nPhân Biệt Mọi Bẫy Đề Thi"},{"frame":73,"shard":"10","subject":"ly","duration":45000,"transition":"fade","sceneSummary":"VIETJACK 2026-2027 · ĐỀ 1 C4, C12 & ĐỀ 2 C6: Quãng Đường vs Độ Dịch Chuyển (Pythagore 2D)"},{"frame":74,"shard":"10","subject":"ly","duration":40000,"transition":"fade","sceneSummary":"VIETJACK 2026-2027 · ĐỀ 2 C12, C18 & C11: Súng Bắn Tốc Độ · Đơn Vị SI · Vận Tốc Tương Đối"},{"frame":75,"shard":"10","subject":"ly","duration":45000,"transition":"fade","sceneSummary":"VIETJACK 2026-2027 · ĐỀ 2 C5 & C10: Thực Hành Đo Tốc Độ & Sai Số Phép Đo"},{"frame":76,"shard":"10","subject":"ly","duration":45000,"transition":"fade","sceneSummary":"VIETJACK 2026-2027 · ĐỀ 1 C14 & ĐỀ 2 C17: Đọc Chuẩn Đồ Thị Độ Dịch Chuyển (d–t)"},{"frame":77,"shard":"10","subject":"ly","duration":45000,"transition":"fade","sceneSummary":"VIETJACK 2026-2027 · ĐỀ 1 C8 & ĐỀ 2 C14, C15: Độ Dốc Đồ Thị v–t & Dấu Gia Tốc"},{"frame":78,"shard":"10","subject":"ly","duration":50000,"transition":"fade","sceneSummary":"VIETJACK 2026-2027 · ĐỀ 1 P.III C1: Tàu Xuôi Dòng & Ngược Dòng (Cộng Vận Tốc)"},{"frame":79,"shard":"10","subject":"ly","duration":55000,"transition":"fade","sceneSummary":"VIETJACK 2026-2027 · ĐỀ 2 P.II C1: Ô Tô Tăng Tốc Từ Đứng Yên (100 Giây)"},{"frame":80,"shard":"11","subject":"ly","duration":45000,"transition":"fade","sceneSummary":"PHƯƠNG TRÌNH VÀNG · ĐỘNG HỌC 1.6 → 1.9: Ném Ngang & Ném Xiên Chỉ Trong 2 Trục Độc Lập"},{"frame":81,"shard":"11","subject":"ly","duration":40000,"transition":"fade","sceneSummary":"VIETJACK 2026-2027 · ĐỀ 2 C1, C2, C8 & C16: Nhận Diện Rơi Tự Do & Phương Trình Quỹ Đạo"},{"frame":82,"shard":"11","subject":"ly","duration":40000,"transition":"fade","sceneSummary":"VIETJACK 2026-2027 · ĐỀ 1 C11 & KẾT NỐI ĐỀ KHÁC: Ném Ngang Từ Máy Bay & Ném Xiên Góc 30°"},{"frame":83,"shard":"11","subject":"ly","duration":45000,"transition":"fade","sceneSummary":"VIETJACK 2026-2027 · TỔNG HỢP NÉM XIÊN 30°: Ném Xiên Lên Góc 30° Với v₀ = 40 m/s"},{"frame":84,"shard":"11","subject":"ly","duration":58000,"transition":"fade","sceneSummary":"VIETJACK 2026-2027 · ĐỀ 2 P.II C2 (ĐÚNG/SAI): Chung Kết Bóng Chuyền 10A2 vs 10A9: Qua Lưới Không?"},{"frame":85,"shard":"11","subject":"ly","duration":45000,"transition":"fade","sceneSummary":"VIETJACK 2026-2027 · ĐỀ 2 P.III C1, C2, C3: Combo 3 Câu Trả Lời Ngắn Động Học"},{"frame":86,"shard":"11","subject":"ly","duration":45000,"transition":"fade","sceneSummary":"VIETJACK 2026-2027 · ĐỀ 2 P.III C6 (MẸO HAY): Ô Tô Đồ Chơi Tăng Tốc Rồi Tắt Máy Dừng Lại"},{"frame":87,"shard":"11","subject":"ly","duration":42000,"transition":"fade","sceneSummary":"LOIGIAIHAY · ĐỀ SỐ 6 & ĐỀ GIỮA/CUỐI HK1: Tỉ Lệ Tầm Xa Khi Thay Đổi Độ Cao H"},{"frame":88,"shard":"12","subject":"ly","duration":45000,"transition":"fade","sceneSummary":"ĐỘNG LỰC HỌC 2.1 → 2.4: 3 Định Luật Newton — Nền Tảng Vật Lý Hiện Đại"},{"frame":89,"shard":"12","subject":"ly","duration":40000,"transition":"fade","sceneSummary":"VIETJACK 2026-2027 · ĐỀ 1 C2, C3, C6, C7 & C10: Vận Dụng Nhanh F = ma (Tỉ Lệ Thuận)"},{"frame":90,"shard":"12","subject":"ly","duration":45000,"transition":"fade","sceneSummary":"VIETJACK 2026-2027 · ĐỀ 1 C18: Cùng Một Lực F Cho Hai Vật Ghép Lại (m₁ + m₂)"},{"frame":91,"shard":"12","subject":"ly","duration":50000,"transition":"fade","sceneSummary":"VIETJACK 2026-2027 · ĐỀ 1 P.II C1: Quán Tính Của Hành Khách Trên Ô Tô"},{"frame":92,"shard":"12","subject":"ly","duration":50000,"transition":"fade","sceneSummary":"VIETJACK 2026-2027 · ĐỀ 2 P.II C3: Kiểm Chứng Phát Biểu 3 Định Luật Newton"},{"frame":93,"shard":"12","subject":"ly","duration":55000,"transition":"fade","sceneSummary":"VIETJACK 2026-2027 · ĐỀ 2 P.II C4: Đẩy Thùng Hàng Trên Mặt Phẳng Nhẵn (F = 12 N)"},{"frame":94,"shard":"12","subject":"ly","duration":55000,"transition":"fade","sceneSummary":"VIETJACK 2026-2027 · ĐỀ 1 P.II C4: Phanh Gấp Ô Tô 1,5 Tấn (Đề 1 P.II C4)"},{"frame":95,"shard":"12","subject":"ly","duration":20000,"transition":"fade","sceneSummary":"TỔNG KẾT ĐỀ 2 C13: Tìm Hợp Lực Từ d = 0,4t²"},{"frame":96,"shard":"13","subject":"ly","duration":45000,"transition":"fade","sceneSummary":"ĐỘNG LỰC HỌC 2.5 → 2.8: Bản Đồ Các Lực Đặc Biệt Lớp 10"},{"frame":97,"shard":"13","subject":"ly","duration":40000,"transition":"fade","sceneSummary":"VIETJACK 2026-2027 · ĐỀ 1 C1, C5, C16, C17 & P.II C2: Quét Sạch 4 Bẫy Lý Thuyết Trong Đề 1"},{"frame":98,"shard":"13","subject":"ly","duration":50000,"transition":"fade","sceneSummary":"VIETJACK 2026-2027 · ĐỀ 1 P.III C2: Tính Lực Kéo Trên Mặt Phẳng Ngang Có Ma Sát"},{"frame":99,"shard":"13","subject":"ly","duration":50000,"transition":"fade","sceneSummary":"VIETJACK 2026-2027 · ĐỀ 2 P.III C4 & C5: Bắt Bóng Chày Bằng Găng Tay (Lực Hãm)"},{"frame":100,"shard":"13","subject":"ly","duration":55000,"transition":"fade","sceneSummary":"VIETJACK 2026-2027 · TỰ LUẬN MẶT PHẲNG NGHIÊNG: Phân Tích Trọng Lực Trên Mặt Phẳng Nghiêng 60°"},{"frame":101,"shard":"13","subject":"ly","duration":45000,"transition":"fade","sceneSummary":"CHỦ ĐỀ 2.7 · LỰC CẢN & LỰC NÂNG ARCHIMEDES: Viên Bi Thép Rơi Trong Dầu (Lực Cản + F_A)"},{"frame":102,"shard":"13","subject":"ly","duration":45000,"transition":"fade","sceneSummary":"CHUẨN TỰ LUẬN 30% MA TRẬN VẬT LÝ 10: Quy Trình 5 Bước Giải Mọi Bài Tự Luận Động Lực Học"},{"frame":103,"shard":"13","subject":"ly","duration":30000,"transition":"fade","sceneSummary":"HOÀN THÀNH MÔN 3 / 4 · VẬT LÝ 10: Chinh Phục 10/10\nVật Lý 10 HKI!"},{"frame":104,"shard":"14","subject":"anh","duration":40000,"transition":"fade","sceneSummary":"MÔN 4 / 4 · TIẾNG ANH 10 GLOBAL SUCCESS: Master All 5 Skills\nEnglish 10 Final Term 1"},{"frame":105,"shard":"14","subject":"anh","duration":50000,"transition":"fade","sceneSummary":"LISTENING STRATEGY · _K10_MA TRẬN CK1.docx: 5 Golden Tricks For True/False & MCQ Listening"},{"frame":106,"shard":"14","subject":"anh","duration":75000,"transition":"fade","sceneSummary":"VIETJACK 2026-2027 · ĐỀ 1 · LISTENING Q1–Q5: International Youth Music Festival (T/F + Transcript)"},{"frame":107,"shard":"14","subject":"anh","duration":65000,"transition":"fade","sceneSummary":"LOIGIAIHAY · ĐỀ SỐ 7 · SMART HOME LISTENING: Unit 5 Inventions: Future Smart Home (T/F)"},{"frame":108,"shard":"14","subject":"anh","duration":65000,"transition":"fade","sceneSummary":"VIETJACK UNIT 1 · EQUALLY SHARED PARENTING: Unit 1 Family Life: Changing Roles (T/F)"},{"frame":109,"shard":"14","subject":"anh","duration":60000,"transition":"fade","sceneSummary":"LOIGIAIHAY · ĐỀ SỐ 1 · VOLUNTEERING (MCQ): Unit 4 Community: Karen & Martin Interview"},{"frame":110,"shard":"14","subject":"anh","duration":65000,"transition":"fade","sceneSummary":"LOIGIAIHAY · ĐỀ SỐ 3 · ENVIRONMENT DAY CHECK: Listening Recap: Unit 2 Environment Day (Pauline & Jack)"},{"frame":111,"shard":"15","subject":"anh","duration":55000,"transition":"fade","sceneSummary":"GRAMMAR BLUEPRINT · _K10_MA TRẬN CK1.docx: The 4 Grammar Pillars You MUST Master"},{"frame":112,"shard":"15","subject":"anh","duration":45000,"transition":"fade","sceneSummary":"VIETJACK 2026-2027 · ĐỀ 1 Q11 & Q12: Unit 4 & 3 Vocabulary In Context"},{"frame":113,"shard":"15","subject":"anh","duration":45000,"transition":"fade","sceneSummary":"VIETJACK 2026-2027 · ĐỀ 1 Q13 & Q16: Word Form Mastery (Noun / Adj / Adv)"},{"frame":114,"shard":"15","subject":"anh","duration":45000,"transition":"fade","sceneSummary":"VIETJACK 2026-2027 · ĐỀ 1 Q14 & Q15: To-Infinitive & Panel Of Judges"},{"frame":115,"shard":"15","subject":"anh","duration":60000,"transition":"fade","sceneSummary":"VIETJACK 2026-2027 · ĐỀ 1 Q17–Q20 (VERB FORMS): Drill 4 Verb Tense & Infinitive Questions"},{"frame":116,"shard":"15","subject":"anh","duration":50000,"transition":"fade","sceneSummary":"LOIGIAIHAY · ĐỀ SỐ 4 & ĐỀ SỐ 7 VOCAB: Synonyms, Word Choice & Collocations (Units 1–5)"},{"frame":117,"shard":"15","subject":"anh","duration":60000,"transition":"fade","sceneSummary":"LOIGIAIHAY · ĐỀ SỐ 7 · WORD FORMATION (Q16–Q20): 5 High-Yield Word Forms Across Units 1–5"},{"frame":118,"shard":"15","subject":"anh","duration":60000,"transition":"fade","sceneSummary":"VIETJACK CƯƠNG ÔN · UNIT 1–5 CHECK: Classic Unit 1 Trap: Breadwinner vs Homemaker"},{"frame":119,"shard":"16","subject":"anh","duration":60000,"transition":"fade","sceneSummary":"VIETJACK 2026-2027 · READING CLOZE #1 (Q6–Q10): Cloze Passage: History of Blues Music (Unit 3)"},{"frame":120,"shard":"16","subject":"anh","duration":55000,"transition":"fade","sceneSummary":"VIETJACK 2026-2027 · READING CLOZE #2 (Q21–Q25): Cloze Passage: Living Green & The 3Rs (Unit 2)"},{"frame":121,"shard":"16","subject":"anh","duration":55000,"transition":"fade","sceneSummary":"VIETJACK 2026-2027 · READING COMP (Q26–Q30): Reading: \"The Importance of Family\" (Unit 1)"},{"frame":122,"shard":"16","subject":"anh","duration":65000,"transition":"fade","sceneSummary":"VIETJACK 2026-2027 · WRITING #1 ARRANGEMENT (Q31–Q34): Logical Ordering: Letter, Paragraph & UNICEF"},{"frame":123,"shard":"16","subject":"anh","duration":60000,"transition":"fade","sceneSummary":"VIETJACK 2026-2027 · WRITING TRANSFORMATIONS (Q35–Q40): Compound Sentences · Passive Voice · Infinitive"},{"frame":124,"shard":"16","subject":"anh","duration":65000,"transition":"fade","sceneSummary":"VIETJACK & _K10_MA TRẬN · WRITING #2 (150–180 WORDS): Model Structure: Application Letter / Topic Essay"},{"frame":125,"shard":"16","subject":"anh","duration":60000,"transition":"fade","sceneSummary":"SKILL 5: SPEAKING (20%) — PERSONAL & TOPIC: Speaking 10/10 Templates For All 5 Units"},{"frame":126,"shard":"17","subject":"finale","duration":30000,"transition":"fade","sceneSummary":"CHẶNG CUỐI · PHÚT 103 → 108: BOSS RUSH 10/10\nThử Thách Tổng Hợp!"},{"frame":127,"shard":"17","subject":"finale","duration":30000,"transition":"fade","sceneSummary":"BOSS #1 · TOÁN 10: Phủ Định Mệnh Đề Với Lượng Từ"},{"frame":128,"shard":"17","subject":"finale","duration":30000,"transition":"fade","sceneSummary":"BOSS #2 · VẬT LÝ 10: Phanh Gấp Ô Tô 1,5 Tấn"},{"frame":129,"shard":"17","subject":"finale","duration":30000,"transition":"fade","sceneSummary":"BOSS #3 · TOÁN 10: Định Lí Cô-sin Trong Tam Giác"},{"frame":130,"shard":"17","subject":"finale","duration":30000,"transition":"fade","sceneSummary":"BOSS #4 · TIẾNG ANH 10: Ngữ Pháp Kết Hợp Thì & Động Từ"},{"frame":131,"shard":"17","subject":"finale","duration":30000,"transition":"fade","sceneSummary":"BOSS #5 · VẬT LÝ 10: Lực Tác Dụng Lên Hai Vật Ghép Lại"},{"frame":132,"shard":"17","subject":"finale","duration":30000,"transition":"fade","sceneSummary":"BOSS #6 · NGỮ VĂN 10: Chiến Thuật Trọn Điểm 10 Ngữ Văn"},{"frame":133,"shard":"17","subject":"finale","duration":45000,"transition":"fade","sceneSummary":"CHECKLIST PHÒNG THI ĐẠT 10/10: 7 Nguyên Tắc Vàng Trước Khi Nộp Bài"},{"frame":134,"shard":"17","subject":"finale","duration":45000,"transition":"fade","sceneSummary":"NGUỒN DỮ LIỆU & CÔNG NGHỆ SẢN XUẤT: Credits · Tài Liệu & OpenDesign Pipeline"}]} -->
+</body>
+</html>

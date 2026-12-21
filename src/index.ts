@@ -3,8 +3,8 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { SUBJECTS } from './content';
-import { generateMusic } from './music';
-import { render } from './render';
+import { generateMusic } from './video-music';
+import { render } from './video-render';
 import { buildTimeline } from './timeline';
 
 function arg(name: string, dflt?: string): string | undefined {

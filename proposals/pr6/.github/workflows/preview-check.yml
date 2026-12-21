@@ -1,0 +1,45 @@
+name: Preview check (PR)
+
+on:
+  pull_request:
+    branches: [main]
+  push:
+    branches: ["arena/**"]
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+          cache: npm
+      - name: Cài font tiếng Việt + ffmpeg
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq fonts-noto-core ffmpeg
+      - name: Cài dependencies
+        run: npm ci --ignore-scripts --no-audit --no-fund
+      - name: Kiểm tra TypeScript
+        run: npx tsc --noEmit
+      - name: Kiểm định kho câu hỏi (thời lượng >90 phút, đáp án hợp lệ)
+        run: npm run validate
+      - name: Render bản xem trước ngắn
+        run: npm run render:preview
+      - name: Kiểm tra MP4 xem trước
+        run: |
+          DUR=$(ffprobe -v error -show_entries format=duration -of csv=p=0 dist-preview/preview.mp4)
+          echo "Thời lượng preview: $DUR giây"
+          python3 -c "import sys; sys.exit(0 if float('$DUR') >= 160 else 1)"
+          ls -lh dist-preview/preview.mp4
+      - name: Lưu bản xem trước (artifact)
+        uses: actions/upload-artifact@v4
+        with:
+          name: preview-mp4
+          path: dist-preview/preview.mp4
+          retention-days: 7

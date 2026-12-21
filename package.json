@@ -1,10 +1,14 @@
 {
-  "name": "video",
+  "name": "video-on-thi-cuoi-hk1-lop10-2026-2027",
   "version": "1.0.0",
-  "description": "",
-  "main": "index.js",
+  "private": true,
+  "description": "Video ôn thi cuối HK1 lớp 10 (Văn-Toán-Lý-Anh) bằng TypeScript: renderer canvas từng frame, nhạc tổng hợp gốc, GitHub Actions render MP4 >90 phút lên một Release duy nhất.",
+  "type": "module",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1",
+    "validate": "tsx src/validate.ts",
+    "render:preview": "tsx src/render.ts --preview",
+    "render:full": "tsx src/render.ts",
+    "music": "tsx src/music.ts",
     "render": "tsx src/index.ts",
     "render:quick": "tsx src/index.ts --quick 45",
     "typecheck": "tsc --noEmit",
@@ -14,19 +18,16 @@
     "type": "git",
     "url": "git+https://github.com/johnlikescarrot/video.git"
   },
-  "keywords": [],
-  "author": "",
   "license": "ISC",
-  "bugs": {
-    "url": "https://github.com/johnlikescarrot/video/issues"
-  },
-  "homepage": "https://github.com/johnlikescarrot/video#readme",
   "dependencies": {
     "@expo-google-fonts/be-vietnam-pro": "^0.4.1",
     "@ffmpeg-installer/ffmpeg": "^1.1.0",
     "@napi-rs/canvas": "^1.2.1",
     "tsx": "^4.23.16",
     "typescript": "^7.1.2"
+  },
+  "overrides": {
+    "semver": "^7.8.6"
   },
   "devDependencies": {
     "@types/node": "^26.6.12"

@@ -2,8 +2,10 @@
 // design-systems/duolingo: https://github.com/nexu-io/open-design
 import fs from 'node:fs';
 import path from 'node:path';
+import { fileURLToPath } from 'node:url';
 
-const TOKENS_CSS = path.resolve(__dirname, '../assets/open-design/duolingo/tokens.css');
+const HERE = path.dirname(fileURLToPath(import.meta.url));
+const TOKENS_CSS = path.resolve(HERE, '../assets/open-design/duolingo/tokens.css');
 
 function loadTokens(): Record<string, string> {
   const raw = fs.readFileSync(TOKENS_CSS, 'utf8');
