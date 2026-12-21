@@ -143,7 +143,15 @@ jobs:
         uses: actions/download-artifact@v4
         with:
           name: prep
-          path: .
+          path: prep-art
+
+      - name: Restore prep artifacts into out/
+        run: |
+          mkdir -p out
+          if [ -d prep-art/out ]; then cp -r prep-art/out/. out/; else cp -r prep-art/. out/; fi
+          ls -la out | head -20
+          ls out/tts | head -3
+          test -f out/timeline.json
 
       - name: Render shard (full)
         if: env.MODE == 'full'
@@ -198,7 +206,13 @@ jobs:
         uses: actions/download-artifact@v4
         with:
           name: prep
-          path: .
+          path: prep-art
+
+      - name: Restore prep artifacts into out/
+        run: |
+          mkdir -p out
+          if [ -d prep-art/out ]; then cp -r prep-art/out/. out/; else cp -r prep-art/. out/; fi
+          test -f out/timeline.json
 
       - name: Download rendered segments (all shards)
         uses: actions/download-artifact@v4
