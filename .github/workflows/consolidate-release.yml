@@ -1,10 +1,15 @@
 name: Consolidate ONE release (all MP4s → single release)
 
+# Hợp nhất MỌI asset từ MỌI release của repo vào MỘT release duy nhất.
+# - Query lại danh sách release/asset sau mỗi vòng (chống race với upload song song)
+# - Không abort giữa chừng; lỗi từng asset được ghi vào job summary
+# - Giữ lại release đích, xóa release rỗng khác
+
 on:
   workflow_dispatch:
     inputs:
       target_tag:
-        description: "Release tag đích (giữ nguyên asset đã có)"
+        description: "Release tag đích"
         required: false
         default: "on-thi-cuoi-ky-I-lop-10-2026-2027"
 
@@ -14,49 +19,98 @@ permissions:
 jobs:
   consolidate:
     runs-on: ubuntu-latest
-    timeout-minutes: 120
+    timeout-minutes: 180
     steps:
       - name: Move every release asset into the single target release
         env:
           GH_TOKEN: ${{ github.token }}
           TARGET: ${{ inputs.target_tag }}
         run: |
-          set -euo pipefail
-          gh api "repos/${GITHUB_REPOSITORY}/releases?per_page=100" > /tmp/releases.json
-          python3 - <<'PY' > /tmp/plan.sh
-          import json, shlex
-          target = __import__('os').environ['TARGET']
-          rels = json.load(open('/tmp/releases.json'))
-          print(f'TARGET={shlex.quote(target)}')
-          for r in rels:
+          set -u
+          SUMMARY="$GITHUB_STEP_SUMMARY"
+          mkdir -p /tmp/assets
+          echo "## Consolidate → \`$TARGET\`" >> "$SUMMARY"
+
+          for pass in 1 2 3; do
+            echo "### Pass $pass" >> "$SUMMARY"
+            moved=0
+            failed=0
+            gh api "repos/${GITHUB_REPOSITORY}/releases?per_page=100" > /tmp/rels.json
+            # Mỗi dòng: <tag> <asset_id> <state> <name...>
+            python3 - <<'PY' > /tmp/assets.tsv
+          import json, os
+          target = os.environ['TARGET']
+          for r in json.load(open('/tmp/rels.json')):
               if r['tag_name'] == target or r['draft']:
                   continue
               for a in r['assets']:
-                  print('MOVE ' + shlex.quote(r['tag_name']) + ' ' + shlex.quote(a['name']) + ' ' + shlex.quote(str(a['id'])))
+                  print(r['tag_name'], a['id'], a['state'], a['name'], sep='\t')
           PY
-          mkdir -p /tmp/assets
-          while read -r op tag name aid; do
-            [ "$op" = "MOVE" ] || continue
-            echo "::group::Move $name from $tag"
-            gh release download "$tag" -p "$name" -R "$GITHUB_REPOSITORY" -D /tmp/assets || { echo "download failed"; continue; }
-            dest="/tmp/assets/$name"
-            if [ -e "/tmp/assets/.taken-$name" ] || gh release view "$TARGET" -R "$GITHUB_REPOSITORY" --json assets -q ".assets[].name" | grep -Fxq "$name"; then
-              dest="/tmp/assets/${tag}__${name}"
-              mv "/tmp/assets/$name" "$dest"
-            fi
-            touch "/tmp/assets/.taken-$(basename "$dest")"
-            gh release upload "$TARGET" "$dest" -R "$GITHUB_REPOSITORY" --clobber
-            gh api -X DELETE "repos/${GITHUB_REPOSITORY}/releases/assets/$aid"
-            rm -f "$dest"
-            echo "::endgroup::"
-          done < /tmp/plan.sh
-          # Xóa các release rỗng còn lại (giữ target)
+            while IFS=$'\t' read -r tag aid state name; do
+              [ -n "${tag:-}" ] || continue
+              if [ "$state" != "uploaded" ]; then
+                echo "- skip (state=$state) \`$name\` @ $tag" >> "$SUMMARY"
+                continue
+              fi
+              safe=$(echo "$name" | tr ' /' '__')
+              dest="/tmp/assets/${safe}"
+              rm -f "$dest"
+              if ! gh release download "$tag" -R "$GITHUB_REPOSITORY" -p "$name" -D /tmp/assets --clobber 2>>"$SUMMARY"; then
+                # -p là glob: thử lại bằng asset id qua api
+                if ! gh api "repos/${GITHUB_REPOSITORY}/releases/assets/${aid}" -H "Accept: application/octet-stream" > "$dest" 2>>"$SUMMARY"; then
+                  echo "- FAIL download \`$name\` @ $tag" >> "$SUMMARY"
+                  failed=$((failed+1)); continue
+                fi
+              fi
+              # gh release download giữ tên gốc; nếu khác tên an toàn thì đổi lại
+              if [ ! -e "$dest" ] && [ -e "/tmp/assets/$name" ]; then
+                mv "/tmp/assets/$name" "$dest"
+              fi
+              if [ ! -e "$dest" ]; then
+                echo "- FAIL file missing after download \`$name\`" >> "$SUMMARY"
+                failed=$((failed+1)); continue
+              fi
+              # Đổi tên nếu đích đã có (trùng tên giữa các release)
+              final_name="$name"
+              if gh release view "$TARGET" -R "$GITHUB_REPOSITORY" --json assets -q '.assets[].name' | grep -Fxq "$name"; then
+                final_name="${tag}__${name}"
+                dest2="/tmp/assets/$(echo "$final_name" | tr ' /' '__')"
+                mv "$dest" "$dest2"; dest="$dest2"
+              fi
+              if gh release upload "$TARGET" "$dest" -R "$GITHUB_REPOSITORY" --clobber 2>>"$SUMMARY"; then
+                if gh api -X DELETE "repos/${GITHUB_REPOSITORY}/releases/assets/${aid}" 2>>"$SUMMARY"; then
+                  echo "- moved \`$final_name\` ($(stat -c%s "$dest") B) ← $tag" >> "$SUMMARY"
+                  moved=$((moved+1))
+                else
+                  echo "- uploaded but source delete FAILED \`$name\` @ $tag (sẽ dọn pass sau)" >> "$SUMMARY"
+                  failed=$((failed+1))
+                fi
+              else
+                echo "- FAIL upload \`$name\` ← $tag" >> "$SUMMARY"
+                failed=$((failed+1))
+              fi
+              rm -f "$dest"
+            done < /tmp/assets.tsv
+            echo "- pass $pass: moved=$moved failed=$failed" >> "$SUMMARY"
+            [ "$moved" -eq 0 ] && break
+          done
+
+          # Xóa release rỗng (trừ đích)
           gh api "repos/${GITHUB_REPOSITORY}/releases?per_page=100" | python3 -c "
           import json,sys,os
           target=os.environ['TARGET']
           for r in json.load(sys.stdin):
               if r['tag_name']!=target and not r['draft'] and len(r['assets'])==0:
                   print(r['id'])
-          " | while read -r rid; do gh api -X DELETE "repos/${GITHUB_REPOSITORY}/releases/$rid"; done
-          echo "=== Final state ==="
-          gh release view "$TARGET" -R "$GITHUB_REPOSITORY" --json assets -q '.assets[] | "\(.size_in_bytes) \(.name)"' | sort -rn
+          " > /tmp/empty.txt
+          while read -r rid; do
+            [ -n "${rid:-}" ] || continue
+            if gh api -X DELETE "repos/${GITHUB_REPOSITORY}/releases/$rid" 2>>"$SUMMARY"; then
+              echo "- deleted empty release id=$rid" >> "$SUMMARY"
+            fi
+          done < /tmp/empty.txt
+
+          echo "### Final state" >> "$SUMMARY"
+          gh release view "$TARGET" -R "$GITHUB_REPOSITORY" --json assets -q '.assets[] | "- \(.size) \(.name)"' | sort -rn >> "$SUMMARY"
+          echo "### Remaining releases" >> "$SUMMARY"
+          gh release list -R "$GITHUB_REPOSITORY" >> "$SUMMARY"
