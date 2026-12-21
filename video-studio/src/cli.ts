@@ -4,6 +4,7 @@ import * as os from 'os';
 import * as path from 'path';
 import * as ffmpegInstaller from '@ffmpeg-installer/ffmpeg';
 import { buildTimelineFull, ALL_QUESTIONS, ALL_SECTIONS } from './timeline';
+import { renderFrameJpeg } from './render/frame';
 import { FPS } from './theme';
 import { SUBJECTS, SubjectId } from './types';
 import { ensureMusic } from './audio/music';
@@ -110,6 +111,62 @@ async function cmdInfo() {
     throw new Error(`THỜI LƯỢNG ${tl.total.toFixed(0)}s < 90 PHÚT - phải tăng TARGET_SECONDS!`);
   }
   console.log('✓ Đáp ứng yêu cầu: DÀI HƠN 90 PHÚT ✓');
+}
+
+/** Kiểm định QA cho CI: thời lượng, nội dung, render từng cảnh, hoạt hình mỗi giây. */
+async function cmdValidate() {
+  const tl = buildTimelineFull();
+  let fail = 0;
+  const err = (m: string) => {
+    console.error('✗ ' + m);
+    fail++;
+  };
+
+  // 1) thời lượng & cấu trúc
+  if (tl.total < 90 * 60) err(`thời lượng ${tl.total.toFixed(0)}s < 5400s`);
+  if (ALL_QUESTIONS.length < 90) err(`chỉ ${ALL_QUESTIONS.length} câu hỏi (cần ≥ 90)`);
+  if (tl.scenes.length < 100) err(`chỉ ${tl.scenes.length} cảnh (cần ≥ 100)`);
+  for (const q of ALL_QUESTIONS) {
+    if (!q.answer || !q.answer.trim()) err(`câu ${q.id} thiếu đáp án`);
+    const solText = (q.solution || []).join(' ').trim();
+    if (solText.length < 20) err(`câu ${q.id} thiếu lời giải (${solText.length} ký tự)`);
+    if (!q.tip || q.tip.length < 10) err(`câu ${q.id} thiếu mẹo`);
+  }
+
+  // 2) render 1 frame giữa mỗi cảnh — không lỗi, không ảnh rỗng
+  for (let i = 0; i < tl.scenes.length; i++) {
+    const mid = Math.floor((tl.cum[i] + tl.scenes[i].duration * 0.6) * FPS);
+    try {
+      const b = renderFrameJpeg(tl, mid, 0.85);
+      if (b.length < 3000) err(`scene ${i} (${tl.scenes[i].kind}) frame quá nhỏ: ${b.length}B`);
+    } catch (e) {
+      err(`scene ${i} (${tl.scenes[i].kind}) render lỗi: ${(e as Error).message}`);
+    }
+  }
+
+  // 3) hoạt hình MỌI GIÂY: so sánh 2 frame cách nhau đúng 1 giây tại các vị trí chủ đích
+  const diffs: number[] = [];
+  for (let s = 0; s < tl.scenes.length; s += 4) {
+    for (const t of [5, tl.scenes[s].duration * 0.5]) {
+      const f = Math.floor((tl.cum[s] + t) * FPS);
+      const a = renderFrameJpeg(tl, f, 0.85);
+      const b = renderFrameJpeg(tl, f + FPS, 0.85);
+      let d = 0;
+      const n = Math.min(a.length, b.length);
+      for (let i = 0; i < n; i += 97) if (a[i] !== b[i]) d++;
+      diffs.push(d / (n / 97));
+    }
+  }
+  const avg = diffs.reduce((x, y) => x + y, 0) / diffs.length;
+  const min = Math.min(...diffs);
+  console.log(`animation diff avg=${avg.toFixed(3)} min=${min.toFixed(3)} (${diffs.length} mẫu)`);
+  if (min < 0.05) err('phát hiện cảnh đứng (diff < 0.05)');
+
+  if (fail) {
+    console.error(`QA FAIL (${fail} lỗi)`);
+    process.exit(1);
+  }
+  console.log(`QA PASS · ${tl.total.toFixed(0)}s · ${ALL_QUESTIONS.length} câu · ${tl.scenes.length} cảnh`);
 }
 
 interface RenderOpts {
@@ -225,11 +282,15 @@ async function main() {
     case 'preview':
       await cmdPreview();
       break;
+    case 'validate':
+    case 'qa':
+      await cmdValidate();
+      break;
     case 'pipeline':
       await cmdPipeline();
       break;
     default:
-      console.log('dùng: node dist/cli.js info|render|concat|mux|preview|pipeline');
+      console.log('dùng: node dist/cli.js info|validate|render|concat|mux|preview|pipeline');
       process.exit(cmd ? 1 : 0);
   }
 }
