@@ -213,7 +213,7 @@ function parseLoigiaiQuestions(html: string, url: string, title: string, subject
       }
       if (!q) continue;
       const om = line.match(/^([A-D])\s*[.:)]\s+(.*)$/);
-      if (om && mode !== 'explain') {
+      if (om && (mode as string) !== 'explain') {
         q.options.push(`${om[1]}. ${om[2]}`);
         mode = 'option';
         continue;
@@ -299,7 +299,6 @@ async function main() {
     }
     const links = extractLinks(html, seed.url);
     for (const l of links) {
-      const combined = `${l.url} ${l.text} ${extractTitleGuess(l.text)}`;
       const subj = classifySubject(l.url + ' ' + l.text, l.text);
       const isExam = /(\.jsp|\.html)$/.test(l.url) && KEY_EXAM.test(l.url + ' ' + l.text);
       const relevant = subj !== 'other' || seed.subject !== 'other';
