@@ -1,0 +1,10 @@
+{
+  "name": "lop-10-cuoi-hki-2026-2027",
+  "private": true,
+  "type": "module",
+  "description": "TypeScript + HyperFrames study-video source for Grade 10 end-of-semester revision.",
+  "scripts": {
+    "build:video": "node --experimental-strip-types scripts/build-video.ts",
+    "test:video": "node --experimental-strip-types scripts/build-video.ts --check-only"
+  }
+}

@@ -96,3 +96,9 @@ lỗi hình/âm trước khi hợp nhất — đúng quy trình "luôn đồng b
 - `lop10-hk1-2026-2027-full.mp4` — video đầy đủ 96 phút (720p24, H.264 + AAC, nhạc nền gốc)
 - `phu-de.srt` — phụ đề theo từng cảnh
 - `question-bank.json` — toàn bộ ma trận + 71 câu hỏi + storyboard (học lại ngoại tuyến)
+
+---
+
+## 🗂 Các pipeline song song khác đã hợp nhất vào kho
+
+Nhiều phiên làm việc đã cùng xây các pipeline render khác cho cùng yêu cầu và đã được merge vào `main` trước (xếp theo thứ tự merge, không theo dung lượng MP4): bản Remotion ở gốc được bảo toàn tại `proposals/pr1-root-remotion/`, pipeline `hk1-alt/`, pipeline `mega-typescript/` và các đề xuất trong `proposals/` (kèm tài liệu nghiên cứu trong `docs/`). Pipeline ở thư mục gốc của kho này là bản được kiểm chứng bằng workflow preview trên GitHub Actions và chịu trách nhiệm render MP4 96 phút vào Release duy nhất `v1.0.0-lop10-hk1-2026-2027`.
