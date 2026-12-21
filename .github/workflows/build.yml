@@ -224,6 +224,8 @@ jobs:
       - name: Collect segments
         run: |
           mkdir -p out/seg
+          PV=$(find out/segs-dl-raw -name 'preview.mp4' | head -1)
+          if [ -n "$PV" ]; then mv "$PV" out/preview.mp4; fi
           find out/segs-dl-raw -name '*.mp4' -exec cp {} out/seg/ \;
           ls -la out/seg | head -60
           ls -la out/preview.mp4 2>/dev/null || true
