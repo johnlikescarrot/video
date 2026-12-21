@@ -48,7 +48,15 @@ jobs:
 
       - name: Render preview 45s
         working-directory: video-studio
-        run: node dist/cli.js preview --seconds 45 --out dist/preview.mp4
+        run: |
+          set -o pipefail
+          if ! OUT=$(node dist/cli.js preview --seconds 45 --out dist/preview.mp4 2>&1); then
+            echo "$OUT" | tail -30
+            # bắt lỗi dạng annotation để đọc qua API (log runner bị chặn)
+            echo "::error::preview FAILED :: $(echo "$OUT" | grep -E 'Error|error|LỖI|ffmpeg|EACCES|ENOENT|exit' | tail -8 | tr '\n' '|' | cut -c1-1500)"
+            exit 1
+          fi
+          echo "$OUT" | tail -5
 
       - name: Tải lên artifact preview
         uses: actions/upload-artifact@v4
