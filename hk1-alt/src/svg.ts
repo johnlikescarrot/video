@@ -99,6 +99,9 @@ export function sceneToSvg(scene: Scene, opts: SvgOptions): string {
 
   const titleLines = wrapText(scene.title, 52, 2);
   const kickerLines = wrapText(scene.kicker, 86, 1);
+  const kickerText = kickerLines[0] ?? scene.kicker;
+  const kickerFont = kickerText.length > 64 ? 12.5 : kickerText.length > 48 ? 14 : 16;
+  const kickerW = Math.min(920, Math.round(34 + kickerText.length * kickerFont * 0.66));
   let y = 214 + titleLines.length * 40 + 8;
   const bodySvg: string[] = [];
   for (const lines of finalWrapped) {
@@ -134,8 +137,8 @@ export function sceneToSvg(scene: Scene, opts: SvgOptions): string {
 ${decor.join("")}
 <text x="1160" y="112" text-anchor="end" font-family="${FONT}" font-size="46" font-weight="800" fill="#ffffff" opacity="0.16">${{ van: "NGỮ VĂN", toan: "TOÁN", ly: "VẬT LÝ", anh: "TIẾNG ANH" }[scene.subject]}</text>
 <g filter="url(#shadow)"><rect x="64" y="120" width="1152" height="488" rx="30" fill="#ffffff" opacity="0.97"/></g>
-<rect x="96" y="140" width="${Math.min(880, 30 + (kickerLines[0] ?? "").length * 9.2)}" height="32" rx="16" fill="${p.chip}"/>
-<text x="112" y="162" font-family="${FONT}" font-size="16" font-weight="700" fill="#ffffff">${esc(kickerLines[0] ?? scene.kicker)}</text>
+<rect x="96" y="140" width="${kickerW}" height="32" rx="16" fill="${p.chip}"/>
+<text x="112" y="162" font-family="${FONT}" font-size="${kickerFont}" font-weight="700" fill="#ffffff">${esc(kickerText)}</text>
 <text x="1152" y="172" text-anchor="end" font-family="${FONT}" font-size="17" font-weight="600" fill="#6b7280">${esc(scene.id)}</text>
 ${titleLines.map((l, i) => `<text x="104" y="${214 + i * 40}" font-family="${FONT}" font-size="33" font-weight="800" fill="#111827">${esc(l)}</text>`).join("")}
 ${bodySvg.join("")}
