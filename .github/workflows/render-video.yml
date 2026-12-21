@@ -1,0 +1,221 @@
+name: Render video ôn tập >90 phút (TypeScript/Remotion)
+
+# Render toàn bộ video bằng GitHub Actions:
+#  prepare — manifest thuyết minh + TTS (edge-tts, dự phòng espeak-ng) + nhạc nền gốc
+#  render  — 4 job song song, mỗi môn một composition Remotion (720p30 H.264)
+#  mux     — ghép thuyết minh + nhạc vào từng MP4, nối thành bản MEGA duy nhất,
+#            tải TẤT CẢ lên MỘT GitHub Release duy nhất, sắp xếp theo dung lượng giảm dần
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  # Every ref writes the same stable Release tag, so serialize render-and-publish runs globally.
+  group: render-video-single-release
+  cancel-in-progress: false
+
+jobs:
+  prepare:
+    name: Chuẩn bị thuyết minh + nhạc
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - name: Checkout repo video
+        uses: actions/checkout@v4
+
+      - name: Checkout OpenDesign (nguồn design-system & template)
+        uses: actions/checkout@v4
+        with:
+          repository: nexu-io/open-design
+          path: .opendesign
+          fetch-depth: 1
+          sparse-checkout: |
+            craft
+            design-templates
+          sparse-checkout-cone-mode: false
+
+      - name: Liệt kê craft docs và design templates từ OpenDesign
+        run: |
+          echo "OpenDesign craft guidance:"
+          ls .opendesign/craft 2>/dev/null | head -20 || true
+          echo "Design templates có sẵn trong OpenDesign:"
+          ls .opendesign/design-templates 2>/dev/null | head -20 || true
+
+      - name: Cài Node + Python + ffmpeg/espeak + font tiếng Việt
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y ffmpeg espeak-ng fonts-noto-core fonts-liberation2 jq
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Cài dependencies
+        run: npm ci
+
+      - name: Kiểm tra TypeScript
+        run: npm run typecheck
+
+      - name: Sinh manifest thuyết minh (kiểm tra >90 phút)
+        run: npm run manifest
+
+      - name: Sinh nhạc nền gốc (work royalty-free, loop 120 giây)
+        run: npm run music
+
+      - name: Đọc thuyết minh bằng giọng đọc (edge-tts → dự phòng espeak-ng)
+        run: |
+          pip install --quiet edge-tts
+          mkdir -p audio-scenes narration-wav audio
+          jq -c '.[]' out-manifest/manifest.json | while IFS= read -r row; do
+            id=$(echo "$row" | jq -r .id)
+            secs=$(echo "$row" | jq -r .seconds)
+            lang=$(echo "$row" | jq -r .lang)
+            if [ "$lang" = "en" ]; then voice="en-US-AriaNeural"; evoice="en"; else voice="vi-VN-HoaiMyNeural"; evoice="vi"; fi
+            rm -f "audio-scenes/$id.mp3" "audio-scenes/$id.wav"
+            edge-tts --voice "$voice" --file "out-manifest/narration/$id.txt" --write-media "audio-scenes/$id.mp3" \
+              || espeak-ng -v "$evoice" -f "out-manifest/narration/$id.txt" -w "audio-scenes/$id.wav"
+            src="audio-scenes/$id.mp3"; [ -f "$src" ] || src="audio-scenes/$id.wav"
+            dur=$(ffprobe -v error -show_entries format=duration -of csv=p=0 "$src")
+            tempo=$(awk -v d="$dur" -v s="$secs" 'BEGIN{t=d/s; if(t>1.4)t=1.4; if(t<0.75)t=0.75; print t}')
+            ffmpeg -y -v error -i "$src" -filter:a "atempo=$tempo,apad,atrim=0:${secs}" -ar 48000 -ac 2 "narration-wav/$id.wav"
+            echo "OK $id (${secs}s, tempo=$tempo)"
+          done
+
+      - name: Nối thuyết minh theo từng môn
+        run: |
+          for subj in toan vatli nguvan tienganh; do
+            : > "concat-$subj.txt"
+            jq -r --arg s "$subj" '.[] | select(.subject==$s) | .id' out-manifest/manifest.json | while IFS= read -r id; do
+              echo "file '$PWD/narration-wav/$id.wav'" >> "concat-$subj.txt"
+            done
+            ffmpeg -y -v error -f concat -safe 0 -i "concat-$subj.txt" -c:a pcm_s16le "audio/narration-$subj.wav"
+            echo "audio/narration-$subj.wav xong"
+          done
+
+      - name: Upload artifact âm thanh
+        uses: actions/upload-artifact@v4
+        with:
+          name: audio
+          path: |
+            audio/narration-*.wav
+            public/music.wav
+          retention-days: 7
+
+  render:
+    name: Render ${{ matrix.subject }}
+    needs: prepare
+    runs-on: ubuntu-latest
+    timeout-minutes: 330
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - subject: toan
+            comp: Toan10
+          - subject: vatli
+            comp: VatLi10
+          - subject: nguvan
+            comp: NguVan10
+          - subject: tienganh
+            comp: TiengAnh10
+    steps:
+      - uses: actions/checkout@v4
+      - name: Cài ffmpeg + font tiếng Việt
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y ffmpeg fonts-noto-core fonts-liberation2
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - name: Tải browser cho Remotion
+        run: npx remotion browser ensure
+      - name: Render composition ${{ matrix.comp }} (720p30 H.264, tối ưu dung lượng; sẽ mix tiếng sau)
+        run: npx remotion render src/index.ts ${{ matrix.comp }} out/${{ matrix.subject }}.mp4 --codec=h264 --pixel-format=yuv420p --image-format=jpeg --crf=27 --concurrency=50%
+      - name: Upload video ${{ matrix.subject }}
+        uses: actions/upload-artifact@v4
+        with:
+          name: video-${{ matrix.subject }}
+          path: out/${{ matrix.subject }}.mp4
+          retention-days: 7
+
+  mux-release:
+    name: Mix nhạc + thuyết minh → 1 Release duy nhất
+    needs: [prepare, render]
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    steps:
+      - uses: actions/checkout@v4
+      - name: Cài ffmpeg + jq
+        run: sudo apt-get update && sudo apt-get install -y ffmpeg jq
+      - name: Tải thuyết minh + nhạc (giữ nguyên đường dẫn audio/ và public/)
+        uses: actions/download-artifact@v4
+        with:
+          name: audio
+          path: .
+      - name: Tải 4 video
+        uses: actions/download-artifact@v4
+        with:
+          pattern: video-*
+          merge-multiple: true
+          path: videos
+      - name: Mix từng môn (thuyết minh + nhạc nền loop, nhạc nhỏ nền)
+        run: |
+          mkdir -p final
+          for subj in toan vatli nguvan tienganh; do
+            dur=$(ffprobe -v error -show_entries format=duration -of csv=p=0 "videos/$subj.mp4")
+            ffmpeg -y -v error -i "videos/$subj.mp4" -i "audio/narration-$subj.wav" -stream_loop -1 -i public/music.wav \
+              -filter_complex "[1:a]volume=1.0[nar];[2:a]volume=0.13,atrim=0:${dur}[mus];[nar][mus]amix=inputs=2:duration=first:normalize=0[aout]" \
+              -map 0:v -map "[aout]" -c:v copy -c:a aac -b:a 160k -t "$dur" "final/$subj-10.mp4"
+            echo "final/$subj-10.mp4 xong"
+          done
+      - name: Nối bản MEGA duy nhất (4 môn liên tục)
+        run: |
+          : > concat-final.txt
+          for subj in toan vatli nguvan tienganh; do echo "file '$PWD/final/$subj-10.mp4'" >> concat-final.txt; done
+          ffmpeg -y -v error -f concat -safe 0 -i concat-final.txt -c copy "final/mega-on-tap-cuoi-hki-lop10.mp4"
+          for f in final/*.mp4; do
+            d=$(ffprobe -v error -show_entries format=duration -of csv=p=0 "$f")
+            size=$(stat -c%s "$f")
+            if [ "$size" -ge 2147483648 ]; then echo "GitHub Release asset is over 2 GiB: $f" >&2; exit 1; fi
+            echo "$f — $(printf '%.0f' "$d") giây — $(numfmt --to=iec "$size")"
+          done
+      - name: Ghi chú phát hành sắp xếp theo dung lượng MP4 giảm dần
+        run: |
+          {
+            echo "## Video ôn tập cuối HKI lớp 10 (2026–2027)"
+            echo ""
+            echo "Bản tổng hợp khoảng 140 phút · 82 cảnh · Toán — Vật lí — Ngữ văn — Tiếng Anh."
+            echo ""
+            echo "Câu hỏi và ví dụ tự biên soạn theo các ma trận đính kèm; không phải đề chính thức hay bản chép câu hỏi từ VietJack/Loigiaihay. Xem README và docs/phan-tich-ma-tran.md để biết giới hạn nguồn. Không đảm bảo kết quả thi."
+            echo ""
+            echo "| Thứ tự theo dung lượng MP4 | File | Dung lượng | Thời lượng |"
+            echo "|---|---|---|---|"
+            n=1
+            ls -S final/*.mp4 | while IFS= read -r f; do
+              d=$(ffprobe -v error -show_entries format=duration -of csv=p=0 "$f")
+              printf "| %s | %s | %s | %.0f giây |\n" "$n" "$(basename "$f")" "$(numfmt --to=iec $(stat -c%s "$f"))" "$d"
+              n=$((n+1))
+            done
+          } > release-notes.md
+          cat release-notes.md
+      - name: Đăng tất cả MP4 vào một GitHub Release duy nhất
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          TAG="on-tap-cuoi-hki-lop10-2026-2027"
+          mapfile -t ASSETS < <(ls -S final/*.mp4)
+          TITLE="On tap cuoi HKI Lop 10 (2026-2027) — Mega Video >90 phut"
+          if gh release view "$TAG" >/dev/null 2>&1; then
+            gh release upload "$TAG" "${ASSETS[@]}" --clobber
+            gh release edit "$TAG" --title "$TITLE" --notes-file release-notes.md
+          else
+            gh release create "$TAG" "${ASSETS[@]}" --title "$TITLE" --notes-file release-notes.md
+          fi
+          echo "Đã tải các MP4 lên release $TAG; ghi chú liệt kê file theo dung lượng giảm dần."
