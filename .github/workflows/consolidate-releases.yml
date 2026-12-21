@@ -28,6 +28,9 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 180
     steps:
+      # BẮT BUỘC: `gh` xác định repo từ git remote — không có checkout thì
+      # `gh release list` chết với "fatal: not a git repository".
+      - uses: actions/checkout@v4
       - name: Tải → gộp → dọn release → ghi chú theo dung lượng
         env:
           GH_TOKEN: ${{ github.token }}
