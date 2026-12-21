@@ -1,32 +1,31 @@
 {
-  "name": "on-tap-cuoi-hki-lop10-2026-2027",
+  "name": "lop10-hk1-2026-2027-video",
   "version": "1.0.0",
   "private": true,
-  "description": "Video ôn tập cuối HKI lớp 10 (Toán - Lý - Văn - Anh) dài hơn 90 phút, render bằng TypeScript/Remotion trên GitHub Actions. Câu hỏi tự soạn bám ma trận đề 2026-2027 và phạm vi luyện tập của VietJack / Loigiaihay.",
+  "description": "Video ôn thi cuối HK1 lớp 10 năm 2026-2027 (Ngữ văn, Toán KNTT, Tiếng Anh, Vật Lý) — TypeScript + OpenDesign/HyperFrames pattern + GitHub Actions render MP4.",
+  "type": "module",
+  "engines": { "node": ">=20" },
   "scripts": {
-    "typecheck": "tsc --noEmit",
-    "manifest": "tsx scripts/manifest.ts",
-    "music": "node scripts/gen-music.mjs",
-    "studio": "remotion studio src/index.ts",
-    "render:preview": "remotion render src/index.ts Preview60 out/preview-60s.mp4 --codec=h264",
-    "render:toan": "remotion render src/index.ts Toan10 out/toan10.mp4 --codec=h264",
-    "render:vatli": "remotion render src/index.ts VatLi10 out/vatli10.mp4 --codec=h264",
-    "render:văn": "remotion render src/index.ts NguVan10 out/nguvan10.mp4 --codec=h264",
-    "render:anh": "remotion render src/index.ts TiengAnh10 out/tienganh10.mp4 --codec=h264",
-    "render:mega": "remotion render src/index.ts MegaAll out/mega-all.mp4 --codec=h264"
-  },
-  "dependencies": {
-    "@remotion/cli": "^4.0.0",
-    "react": "^18.3.1",
-    "react-dom": "^18.3.1",
-    "remotion": "^4.0.0"
-  },
-  "overrides": {
-    "semver": "^7.8.6"
+    "build": "tsc -p tsconfig.json",
+    "validate": "node dist/validate.js",
+    "plan": "node dist/cli.js plan",
+    "chunks": "node dist/cli.js chunks",
+    "html": "node dist/cli.js html dist/preview.html",
+    "srt": "node dist/cli.js srt dist/phu-de.srt",
+    "preview:html": "npm run build && npm run html && npm run srt",
+    "serve": "node scripts/preview-server.mjs",
+    "render:preview": "npm run build && node dist/render/render.js --preview 75 --out dist/preview-75s.mp4",
+    "render:chunk": "npm run build && node dist/render/render.js",
+    "render:full": "npm run build && node dist/render/render.js --full --out dist/lop10-hk1-2026-2027-full.mp4",
+    "assemble": "npm run build && node dist/render/assemble.js",
+    "typecheck": "tsc -p tsconfig.json --noEmit"
   },
   "devDependencies": {
-    "@types/react": "^18.3.3",
-    "tsx": "^4.19.0",
-    "typescript": "^5.6.0"
+    "@types/node": "^22.10.0",
+    "puppeteer": "^23.11.1",
+    "typescript": "^5.7.2"
+  },
+  "dependencies": {
+    "ffmpeg-static": "^5.2.0"
   }
 }
