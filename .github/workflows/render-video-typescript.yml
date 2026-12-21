@@ -43,8 +43,10 @@ jobs:
           node-version: '20'
           cache: 'npm'
           cache-dependency-path: mega-typescript/package-lock.json
-      - name: Cai dat ffmpeg (runner da co san, kiem tra lai cho chac)
-        run: ffmpeg -version | head -1
+      - name: Cai dat ffmpeg (runner hien tai khong co san)
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+          ffmpeg -version | head -1
       - run: npm ci
       - name: Kiem tra tong thoi luong > 90 phut va dap an day du
         run: npm run check
@@ -76,6 +78,8 @@ jobs:
           node-version: '20'
           cache: 'npm'
           cache-dependency-path: mega-typescript/package-lock.json
+      - name: Cai dat ffmpeg
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
       - run: npm ci
       - run: npm run build
       - uses: actions/download-artifact@v4
@@ -127,6 +131,8 @@ jobs:
           node-version: '20'
           cache: 'npm'
           cache-dependency-path: mega-typescript/package-lock.json
+      - name: Cai dat ffmpeg
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
       - run: npm ci
       - run: npm run build
       - uses: actions/download-artifact@v4
@@ -174,6 +180,8 @@ jobs:
           node-version: '20'
           cache: 'npm'
           cache-dependency-path: mega-typescript/package-lock.json
+      - name: Cai dat ffmpeg
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
       - run: npm ci
       - run: npm run build
       - uses: actions/download-artifact@v4
