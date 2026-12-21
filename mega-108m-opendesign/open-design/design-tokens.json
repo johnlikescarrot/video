@@ -1,0 +1,120 @@
+{
+  "source": "https://github.com/nexu-io/open-design",
+  "adaptedFrom": [
+    "skills/motion-design/SKILL.md",
+    "skills/video-hyperframes/SKILL.md",
+    "skills/frame-data-chart-nyt",
+    "skills/remotion/SKILL.md",
+    "design-templates/motion-frames"
+  ],
+  "canvas": {
+    "width": 1920,
+    "height": 1080,
+    "fps": 24,
+    "safeMarginX": 88,
+    "safeMarginTop": 92,
+    "safeMarginBottom": 76
+  },
+  "typography": {
+    "sans": "\"Noto Sans\", \"DejaVu Sans\", \"Liberation Sans\", sans-serif",
+    "serif": "\"DejaVu Serif\", \"Noto Serif\", Georgia, serif",
+    "mono": "\"DejaVu Sans Mono\", \"Liberation Mono\", monospace"
+  },
+  "motion": {
+    "entranceMs": 520,
+    "exitMs": 320,
+    "beatPulseEverySec": 1,
+    "ambientContinuity": "every-frame-24fps",
+    "curves": {
+      "easeOutExpo": [0.16, 1, 0.3, 1],
+      "easeInOutCubic": [0.65, 0, 0.35, 1],
+      "springGentle": { "stiffness": 180, "damping": 22 }
+    }
+  },
+  "subjects": {
+    "intro": {
+      "label": "TỔNG QUAN & MA TRẬN",
+      "bgTop": "#070B18",
+      "bgBottom": "#101B3B",
+      "surface": "rgba(18, 28, 58, 0.86)",
+      "border": "rgba(125, 211, 252, 0.28)",
+      "primary": "#38BDF8",
+      "secondary": "#FBBF24",
+      "accent": "#A78BFA",
+      "text": "#F8FAFC",
+      "muted": "#94A3B8",
+      "bpm": 110,
+      "musicalKey": "D Major"
+    },
+    "van": {
+      "label": "NGỮ VĂN 10 · TỰ LUẬN 100%",
+      "bgTop": "#1A0D12",
+      "bgBottom": "#2B151B",
+      "surface": "rgba(42, 20, 26, 0.88)",
+      "border": "rgba(245, 198, 120, 0.32)",
+      "primary": "#F5C678",
+      "secondary": "#F472B6",
+      "accent": "#FDA4AF",
+      "text": "#FFFBEB",
+      "muted": "#D6B8B8",
+      "bpm": 84,
+      "musicalKey": "G Major"
+    },
+    "toan": {
+      "label": "TOÁN 10 · KẾT NỐI TRI THỨC",
+      "bgTop": "#071019",
+      "bgBottom": "#0D1E2E",
+      "surface": "rgba(13, 30, 46, 0.88)",
+      "border": "rgba(56, 189, 248, 0.32)",
+      "primary": "#38BDF8",
+      "secondary": "#FBBF24",
+      "accent": "#34D399",
+      "text": "#F0F9FF",
+      "muted": "#93B4C9",
+      "bpm": 104,
+      "musicalKey": "C Major"
+    },
+    "ly": {
+      "label": "VẬT LÝ 10 · ĐỘNG HỌC & ĐỘNG LỰC HỌC",
+      "bgTop": "#0C0920",
+      "bgBottom": "#1A1238",
+      "surface": "rgba(26, 18, 56, 0.88)",
+      "border": "rgba(251, 146, 60, 0.34)",
+      "primary": "#FB923C",
+      "secondary": "#2DD4BF",
+      "accent": "#F43F5E",
+      "text": "#FFF7ED",
+      "muted": "#B8A9D4",
+      "bpm": 116,
+      "musicalKey": "F Major"
+    },
+    "anh": {
+      "label": "TIẾNG ANH 10 · GLOBAL SUCCESS",
+      "bgTop": "#071619",
+      "bgBottom": "#0E2A2D",
+      "surface": "rgba(14, 42, 45, 0.88)",
+      "border": "rgba(52, 211, 153, 0.32)",
+      "primary": "#34D399",
+      "secondary": "#FACC15",
+      "accent": "#60A5FA",
+      "text": "#ECFDF5",
+      "muted": "#9AC7BE",
+      "bpm": 98,
+      "musicalKey": "Bb Major"
+    },
+    "finale": {
+      "label": "VỀ ĐÍCH 10/10 · TỔNG ÔN THẦN TỐC",
+      "bgTop": "#100B04",
+      "bgBottom": "#1E1608",
+      "surface": "rgba(32, 23, 8, 0.88)",
+      "border": "rgba(251, 191, 36, 0.4)",
+      "primary": "#FBBF24",
+      "secondary": "#38BDF8",
+      "accent": "#34D399",
+      "text": "#FFFBEB",
+      "muted": "#CFC39B",
+      "bpm": 124,
+      "musicalKey": "D Major"
+    }
+  }
+}

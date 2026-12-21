@@ -1,0 +1,23 @@
+{
+  "name": "lop10-hki-2026-2027-mega-video",
+  "version": "1.0.0",
+  "private": true,
+  "description": "108-minute 1080p animated Grade 10 Cuối HKI 2026-2027 mastery video built in TypeScript with OpenDesign motion system & GitHub Actions",
+  "type": "module",
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "verify": "tsx src/verify-manifest.ts",
+    "build:hyperframes": "tsx src/build-hyperframes.ts",
+    "render:shard": "tsx src/renderer/render-shard.ts",
+    "render:preview": "tsx src/renderer/render-shard.ts --preview",
+    "render:stills": "tsx src/renderer/render-shard.ts --stills"
+  },
+  "dependencies": {
+    "@napi-rs/canvas": "^0.1.68"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "tsx": "^4.19.2",
+    "typescript": "^5.7.2"
+  }
+}
