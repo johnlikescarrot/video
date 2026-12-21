@@ -1,7 +1,7 @@
 /** Xây dựng timeline: danh sách cảnh + thời lượng, đảm bảo video > 90 phút. */
 import { FPS, MIN_SECONDS, SubjectId, SUBJECTS, TARGET_SECONDS } from './config';
 import type { Question, Scene, Timeline } from './types';
-import { ALL_QUESTIONS, QUESTIONS, SCOREBOARDS, SECTION_INTROS, TIPS } from './data';
+import { ALL_QUESTIONS, QUESTIONS, SCOREBOARDS, SECTION_INTROS, TIPS } from './data/index';
 
 /** Thời lượng một câu hỏi: phụ thuộc độ dài đề + lời giải + lựa chọn. */
 export function questionDuration(q: Question): number {
