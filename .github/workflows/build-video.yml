@@ -1,0 +1,80 @@
+name: Build exam video (TypeScript)
+
+# Xây dựng video ôn thi cuối kỳ I lớp 10 (2026-2027) bằng TypeScript:
+#   npm ci → typecheck → synth nhạc nền → render 1080p @15fps → verify ≥90 phút
+#   → upload artifact → gắn vào MỘT bản phát hành (release) duy nhất.
+# Thiết kế CI tham khảo quy trình của nexu-io/open-design (GitHub Actions + TypeScript).
+on:
+  push:
+    branches: [main, 'arena/**']
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    name: Render MP4 (93 phút, 1080p)
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+
+      - name: Install fonts + ffmpeg
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq fonts-dejavu-core ffmpeg
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Typecheck
+        run: npm run typecheck
+
+      - name: Build timeline (báo cáo cảnh / câu hỏi)
+        run: npx tsx -e "
+          import { SUBJECTS } from './src/content';
+          import { buildTimeline } from './src/timeline';
+          const tl = buildTimeline(SUBJECTS);
+          const nQ = SUBJECTS.reduce((a, s) => a + s.sections.reduce((b, sec) => b + sec.items.filter((i) => i.t !== 'pass').length, 0), 0);
+          console.log(`scenes=${tl.scenes.length} minutes=${(tl.total / 60).toFixed(1)} questions=${nQ}`);
+          if (tl.total < 5400) { console.error('Timeline < 90 minutes!'); process.exit(1); }
+          "
+
+      - name: Generate music + render MP4
+        run: npx tsx src/index.ts --out dist/video.mp4 --crf 27
+
+      - name: Verify duration > 90 minutes
+        run: |
+          DUR=$(ffprobe -v error -show_entries format=duration -of default=noprint_wrappers=1:nokey=1 dist/video.mp4)
+          echo "Duration: ${DUR}s"
+          python3 -c "import sys; d=float('${DUR}'); assert d >= 5400, f'TOO SHORT: {d}s'; print(f'OK: {d/60:.1f} minutes')"
+
+      - name: Upload artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: exam-video-mp4
+          path: dist/video.mp4
+          retention-days: 30
+          if-no-files-found: error
+
+      - name: Attach to the single GitHub Release
+        if: github.event_name != 'pull_request'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          TAG="on-thi-cuoi-ky-I-lop-10-2026-2027"
+          gh release view "$TAG" >/dev/null 2>&1 || \
+            gh release create "$TAG" \
+              --title "Video ôn thi cuối kỳ I lớp 10 – Năm học 2026-2027 (4 môn, >90 phút)" \
+              --notes "Video MP4 1080p xây bằng TypeScript qua GitHub Actions. Nguồn: vietjack.com, loigiaihay.com và 4 ma trận CK1 (Ngữ Văn, Toán, Vật Lí, Tiếng Anh). Tất cả video của dự án được tải lên release duy nhất này."
+          cp dist/video.mp4 "dist/video-ci-run-${{ github.run_id }}.mp4"
+          gh release upload "$TAG" "dist/video-ci-run-${{ github.run_id }}.mp4" --clobber
