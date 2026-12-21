@@ -1,0 +1,23 @@
+{
+  "name": "video-studio",
+  "version": "1.0.0",
+  "description": "Ôn thi cuối kỳ I 2026-2027 - video lớn nhất, hay nhất, nhiều hiệu ứng nhất (TypeScript + GitHub Actions)",
+  "license": "MIT",
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "info": "node dist/cli.js info",
+    "preview": "node dist/cli.js preview",
+    "render": "node dist/cli.js render",
+    "concat": "node dist/cli.js concat",
+    "mux": "node dist/cli.js mux",
+    "full": "node dist/cli.js pipeline"
+  },
+  "dependencies": {
+    "@ffmpeg-installer/ffmpeg": "^1.1.0",
+    "@napi-rs/canvas": "^1.2.1"
+  },
+  "devDependencies": {
+    "@types/node": "^22.20.8",
+    "typescript": "^5.9.3"
+  }
+}

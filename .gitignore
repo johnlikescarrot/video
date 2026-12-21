@@ -22,3 +22,6 @@ __pycache__/
 # Pipeline TypeScript o mega-typescript/
 mega-typescript/out/
 mega-typescript/dist/
+*.mov
+test-font.png
+*.log

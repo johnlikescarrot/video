@@ -1,45 +1,52 @@
-export type Subject = "Ngữ Văn" | "Toán" | "Vật Lý" | "Tiếng Anh" | "Tổng quan";
-export type Level = "Biết" | "Hiểu" | "Vận dụng";
-export type QType = "Trắc nghiệm" | "Đúng – Sai" | "Trả lời ngắn" | "Tự luận";
-export type Diagram =
-  | "none" | "sets" | "axes" | "triangle" | "vector"
-  | "trig" | "motion" | "graph" | "forces" | "incline";
+import type { SubjectId } from './config';
+
+export type Level = 'Nhận biết' | 'Thông hiểu' | 'Vận dụng' | 'Vận dụng cao';
+
+export type QuestionKind = 'mcq' | 'tf' | 'short' | 'essay' | 'reading' | 'speaking';
 
 export interface Question {
-  kind: "question";
   id: string;
-  subject: Exclude<Subject, "Tổng quan">;
-  chapter: string;
+  subject: SubjectId;
+  kind: QuestionKind;
+  /** Tiêu đề nhỏ phía trên đề bài, ví dụ "Phần I - Trắc nghiệm nhiều lựa chọn" */
+  part?: string;
+  topic: string;
   level: Level;
-  qtype: QType;
-  prompt: string;
-  options?: string[];
-  answer: string; // text đáp án đúng / đáp án Đ-S / đáp án ngắn
-  explain: string[];
-  formula?: string;
-  diagram?: Diagram;
+  /** Dòng đề bài (đã tách dòng để hiển thị) */
+  prompt: string[];
+  /** Các phương án lựa chọn (nếu có) */
+  choices?: string[];
+  /** Đáp án: index đáp án đúng (mcq) hoặc chuỗi đáp án */
+  answer: string | number;
+  /** Các bước lời giải / đáp án chi tiết hiển thị lần lượt */
+  solution: string[];
+  /** Điểm câu này (hiển thị chip điểm) */
+  points?: string;
 }
 
-export interface Lesson {
-  kind: "lesson";
-  subject: Subject;
-  chapter: string;
+export interface SectionIntro {
+  kind: 'section';
+  subject: SubjectId;
   title: string;
+  subtitle: string;
+  /** Các dòng "ma trận" hiển thị dạng bảng */
   bullets: string[];
-  formula?: string;
-  diagram?: Diagram;
+  duration: number;
 }
 
-export type Scene = Question | Lesson;
+export type Scene =
+  | { kind: 'intro'; start: number; duration: number }
+  | { kind: 'section'; start: number; duration: number; data: SectionIntro }
+  | { kind: 'question'; start: number; duration: number; q: Question; index: number; total: number }
+  | { kind: 'tip'; start: number; duration: number; title: string; lines: string[] }
+  | { kind: 'scoreboard'; start: number; duration: number; subject: SubjectId; rows: string[] }
+  | { kind: 'transition'; start: number; duration: number; from: SubjectId; to: SubjectId }
+  | { kind: 'outro'; start: number; duration: number };
 
-export function sceneDuration(s: Scene): number {
-  if (s.kind === "lesson") return 20;
-  switch (s.qtype) {
-    case "Trắc nghiệm": return 28;
-    case "Đúng – Sai": return 28;
-    case "Trả lời ngắn": return 32;
-    case "Tự luận": return 36;
-  }
+export interface Timeline {
+  scenes: Scene[];
+  totalFrames: number;
+  totalSeconds: number;
 }
 
 export const SUBJECT_COLORS: Record<string, { main: string; glow: string; soft: string }> = {

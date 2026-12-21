@@ -1,82 +1,72 @@
-# Video ôn thi cuối HK1 lớp 10 — 2026-2027 (TypeScript)
+# Video ôn thi cuối kì 1 – Lớp 10 (Năm học 2026–2027)
 
-Video học tập **MP4 dài hơn 90 phút** (kế hoạch: **97,9 phút** — kiểm chứng bằng
-`npm run validate`) covering **toàn bộ bốn ma trận cuối HK1** trong repo:
-Ngữ Văn, Toán (KNTT), Vật Lý và Tiếng Anh. Video được dựng hoàn toàn bằng **TypeScript**
-trên GitHub Actions: mỗi cảnh (205 cảnh — 180 câu hỏi + 25 bài học khung) được vẽ từng
-frame bằng canvas, ghép bằng FFmpeg, kèm nhạc nền tổng hợp gốc do mã tự sinh.
+Video MP4 **dài hơn 90 phút** (95.9 phút), **hoạt hình MỖI GIÂY**, có **nhạc nền** tự sinh,
+bao gồm **TẤT CẢ câu hỏi** theo ma trận đề kiểm tra cuối học kì I 2026–2027 của **4 môn**,
+dựng hoàn toàn bằng **TypeScript** và build tự động qua **GitHub Actions**.
 
-> Chỉ có **một** bản phát hành GitHub duy nhất (`v2026-hk1-final`), chứa MP4 mới nhất.
-> Mỗi lần render lại, file trong Release được cập nhật tại chỗ — không tạo release trùng lặp.
+## Nguồn nghiên cứu
 
-## Xem video
+| Nguồn | Nội dung dùng |
+|---|---|
+| [vietjack.com](https://vietjack.com) | Dạng đề, câu hỏi mẫu Toán 10 / Văn 10 HK1 2026–2027, hướng dẫn chấm nghị luận |
+| [loigiaihay.com](https://loigiaihay.com) | Cấu trúc đề, dạng bài trắc nghiệm & tự luận các môn lớp 10 |
+| `MA TRẬN CUỐI HKI NGỮ VĂN 10 NĂM 2026-2027.docx` | Ma trận Văn 10: Đọc hiểu 6,0đ (60%) + Viết 4,0đ (40%), tỉ lệ 40–30–30 |
+| `MA-TRẬN-ĐỀ-KIỂM-TRA-TOÁN-10-CUỐI-HỌC-KỲ-I-2026-2027.docx` | Ma trận Toán 10 KNTT: 12 TN + 2 Đ/S (16 ý) + 6 TLN = 34 câu |
+| `Ma_tran_cuoi_HK1_L10_-_2026-2027_61e22.pdf` | Ma trận Vật lí 10: 18 câu TN (70%) + 2×4 ý + 2 câu vận dụng (30%) |
+| `_K10_MA TRẬN CK1.docx` | Ma trận Tiếng Anh 10: Nghe–Đọc–Viết–Nói, 5 chủ đề, ngữ pháp trọng tâm |
+| [nexu-io/open-design](https://github.com/nexu-io/open-design) | Thiết kế giao diện/ hiệu ứng theo phong cách design workspace hiện đại |
 
-- Bản đầy đủ: mở tab **Releases** của repo → `v2026-hk1-final` → tải file
-  `on-thi-cuoi-HK1-lop10-2026-2027.mp4` (1280×720, 24fps, H.264 + AAC).
-- Bản xem trước 2,9 phút (đoạn mẫu mỗi môn): artifact `preview-mp4` của workflow
-  *Preview check*, hoặc render cục bộ bằng `npm run render:preview`.
+## Cấu trúc video (114 cảnh, 98 câu hỏi)
 
-## Cách học với video để đạt điểm tối đa
+1. **Intro** (32s) – 4 môn, cam kết "mọi giây đều có hoạt hình"
+2. **Ngữ Văn 10** – Đọc hiểu "Tây Tiến" (10 câu: 6 Biết + 3 Hiểu + 1 Vận dụng) + Nghị luận thuyết phục (4 phần: đề bài → bố cục → lí lẽ → tiêu chí 10 điểm → bài mẫu)
+3. **Toán 10 KNTT** – 12 câu TN 4 lựa chọn + 2 câu Đúng/Sai (4 ý mỗi câu) + 6 câu trả lời ngắn
+4. **Vật lí 10** – 18 câu TN (Động học + Động lực học) + 2 câu×4 ý + 2 câu tự luận vận dụng
+5. **Tiếng Anh 10** – Nghe hiểu (2 dạng) + Từ vựng + Ngữ pháp + Đọc hiểu (2 dạng) + Viết (sắp xếp, đoạn văn mẫu) + Nói (mẫu trả lời)
+6. Sau mỗi môn: **bảng điểm 10/10** + **mẹo ôn tập**; xen kẽ **chuyển cảnh wipe**
+7. **Outro** – pháo hoa, chúc thi tốt
 
-Mỗi câu hỏi đi qua 3 nhịp: (1) hiện đề + **đồng hồ suy nghĩ**, (2) **chốt đáp án**,
-(3) **giải thích từng bước**. Hãy bấm dừng ở nhịp 1, tự chọn/ghi đáp án ra giấy, rồi mới xem tiếp.
-Phần cuối video là 4 flashcard công thức + dàn ý — xem lại mỗi tối trước ngày thi.
+Mỗi câu hỏi có: đề bài typewriter → phương án xuất hiện lần lượt → **đồng hồ đếm ngược "SUY NGHĨ"** →
+lộ đáp án (pháo hoa) → **lời giải chi tiết** từng dòng → chip điểm.
 
-Hiệu ứng hoạt hình **mỗi giây** (không có giây chết): thẻ lựa chọn luân phiên phát sáng,
-vòng đếm ngược trên thẻ đang sáng, linh vật nhảy theo chu kỳ 1 giây và nhìn theo chuyển động,
-huy hiệu sao xoay 60°/giây, hạt bay, đốm sáng trôi, thanh tiến trình có vạch từng giây,
-các bước giải thích và bullet kiến thức lần lượt xuất hiện.
+## Kỹ thuật
 
-## Nội dung theo ma trận
+- **TypeScript** + `@napi-rs/canvas` (Skia) render từng frame 1280×720 @ 24fps → rawvideo → `libx264` (MP4)
+- **138,048 frames**, render **2 đoạn song song** rồi ghép (concat) + trộn nhạc AAC
+- **Nhạc nền lo-fi** sinh 100% bằng code: hợp âm I–V–vi–IV, pad/bass/kick/hat/melody/arp, fade in/out → AAC 192kbps
+- Font DejaVu Sans (phủ đầy đủ dấu tiếng Việt + ký hiệu toán √ ∀ ∈ ℝ …)
+- Timeline tự động đảm bảo **> 90 phút** (mục tiêu 96 phút)
 
-| Môn | Ma trận | Phủ trong video |
-| --- | --- | --- |
-| Ngữ Văn (90', 100% tự luận) | Đọc hiểu thơ trữ tình hiện đại 6đ; Viết thuyết phục từ bỏ thói quen/quan niệm 4đ | Khung đọc thơ, *Tự tình I*, *Chân quê*, dàn ý + mẫu thân bài viết thuyết phục |
-| Toán KNTT (90') | Mệnh đề–Tập hợp; BPT hai ẩn; Hệ thức lượng; Vectơ; Số gần đúng & Thống kê | Trắc nghiệm + Đúng–Sai + Trả lời ngắn theo từng chương, gồm bài toán tối ưu & thực tế |
-| Vật Lý (50', 70/30) | Phần I 18 TN; Phần II 2×4 Đ/S; Phần III 2 tự luận | Động học 1.1–1.9, Động lực học 2.1–2.8 với đồ thị/hình lực vẽ minh họa |
-| Tiếng Anh | Nghe, Từ vựng–Ngữ pháp Units 1–5, Đọc, Viết, Nói | Script nghe hiện lần lượt, điền từ, đọc hiểu, sắp xếp đoạn, mẫu nói |
-
-Chi tiết đối chiếu từng tài liệu: **[docs/RESEARCH.md](docs/RESEARCH.md)**.
-
-## Chạy và render
-
-Yêu cầu: Node ≥ 22. Local không có sẵn FFmpeg cũng chạy được nhờ
-`@ffmpeg-installer/ffmpeg` (binary kèm theo qua npm). Cần font hỗ trợ tiếng Việt
-(DejaVu/Noto Sans).
+## Build locally
 
 ```bash
-npm install --ignore-scripts   # bỏ qua postinstall tải binary ngoài (đã có qua npm)
-npm run validate               # kiểm định: >90 phút, đáp án trắc nghiệm hợp lệ, không trùng ID
-npm run render:preview         # bản mẫu ~3 phút -> dist-preview/preview.mp4
-npm run render:full            # bản đầy đủ ~98 phút -> dist/*.mp4 + nhạc nền gốc
-npm run music                  # chỉ xuất nhạc nền music-loop.wav (4 phút, lặp khi ghép)
+npm ci
+npm run typecheck      # kiểm tra kiểu
+npm run build:video    # sinh nhạc + render + trộn → dist/video.mp4 (~30-60 phút trên 2 nhân)
 ```
 
-### GitHub Actions
+Chạy từng phần:
 
-- **`Preview check`** — chạy trên mọi PR và push lên nhánh `arena/**`: type-check,
-  kiểm định kho câu hỏi, render bản mẫu và kiểm tra MP4.
-- **`Render video full`** — chạy khi push code nguồn lên nhánh `arena/**` hoặc bấm
-  *Run workflow* thủ công: render bản đầy đủ (>90 phút, có bước kiểm tra ffprobe),
-  rồi tải MP4 lên **Release duy nhất** `v2026-hk1-final` (cập nhật asset tại chỗ).
-
-Nhánh làm việc hiện tại: `arena/ba5dce1e-video`. Mọi thay đổi đi qua Pull Request vào
-`main`; sau khi *Preview check* xanh, PR được hợp nhất và video đầy đủ nằm ở Release trên.
-
-## Cấu trúc mã nguồn
-
-```
-src/types.ts     # kiểu Scene/Question/Lesson, thời lượng từng cảnh, màu theo môn
-src/data.ts      # kho câu hỏi gốc + biến thể sinh bằng mã (có tính toán đáp án) theo 4 ma trận
-src/render.ts    # renderer canvas từng frame: hình vẽ minh họa, hiệu ứng mỗi giây, ghép FFmpeg
-src/music.ts     # tổng hợp nhạc nền Am–F–C–G 112 BPM bằng TypeScript thuần (WAV)
-src/validate.ts  # kiểm định đáp án/thời lượng/độ phủ ma trận
-docs/RESEARCH.md # nghiên cứu nguồn VietJack, Lời Giải Hay và đối chiếu ma trận
+```bash
+npm run build:audio                    # chỉ nhạc → dist/music.m4a
+FRAMES=0-240 npx tsx src/main.ts       # render thử 10 giây đầu
+ONLY=render npx tsx src/main.ts        # chỉ render (bỏ qua nhạc)
+SEGMENTS=4 npx tsx src/main.ts         # render 4 đoạn song song
 ```
 
-## Lưu ý bản quyền và phạm vi
+## CI/CD (GitHub Actions)
 
-Câu hỏi trong video là **luyện tập gốc** bám đơn vị kiến thức của ma trận (nhiều câu sinh từ
-biến thể số liệu có đáp án tính tự động), dùng để xác định dạng bài/bẫy sai từ các nguồn tham
-khảo công khai — xem mục 3 của [docs/RESEARCH.md](docs/RESEARCH.md). Nhạc nền do mã tổng hợp,
-không dùng tác phẩm có bản quyền.
+Workflow `.github/workflows/build-video.yml`:
+
+- **Pull Request** → typecheck + smoke render 2 giây (không bao giờ merge code lỗi)
+- **Push main / workflow_dispatch** → build full MP4 → upload artifact
+- **workflow_dispatch** → tự động tải `dist/video.mp4` + `dist/music.m4a` lên
+  **bản phát hành GitHub duy nhất** (`video-hk1-lop10-2026-2027`)
+
+## Quy trình PR
+
+```bash
+git push origin arena/e2655481-video
+gh pr create --title "Video ôn thi cuối kì 1 lớp 10 - 96 phút" --body "..."
+gh pr merge <số> --merge    # luôn sync mọi thứ qua PR
+```

@@ -1,0 +1,23 @@
+{
+  "name": "hk1-lop10-video",
+  "version": "1.0.0",
+  "description": "Video ôn thi cuối HK1 lớp 10 (2026-2027) dài 90+ phút, TypeScript + GitHub Actions, lấy cảm hứng từ nexu-io/open-design",
+  "type": "commonjs",
+  "scripts": {
+    "build": "tsc",
+    "build:video": "npm run build && node dist/index.js --full",
+    "build:preview": "npm run build && node dist/index.js --preview",
+    "build:slides": "npm run build && node dist/index.js --slides-only",
+    "check": "npm run build && node dist/index.js --check",
+    "merge:prs": "bash scripts/merge-prs-by-size.sh",
+    "sync:pr": "bash scripts/sync-pr.sh"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {},
+  "devDependencies": {
+    "@types/node": "^20.12.0",
+    "typescript": "^5.4.0"
+  }
+}

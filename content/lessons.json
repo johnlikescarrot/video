@@ -1,0 +1,219 @@
+[
+  {
+    "subject": "TOÁN · MỆNH ĐỀ & TẬP HỢP",
+    "unit": "LẬP LUẬN CHUẨN, KÝ HIỆU ĐÚNG",
+    "concept": "Phủ định mệnh đề P: “mọi x đều P(x)” là “tồn tại x sao cho không P(x)”. Khi đếm hai tập hợp: |A ∪ B| = |A| + |B| − |A ∩ B|.",
+    "question": "Một lớp có 18 bạn thích Toán, 15 bạn thích Văn; 7 bạn thích cả hai. Có bao nhiêu bạn thích ít nhất một môn?",
+    "answer": "Áp dụng nguyên lý cộng có bù giao: 18 + 15 − 7 = 26 bạn. Trừ 7 vì các bạn ấy đã bị đếm hai lần."
+  },
+  {
+    "subject": "TOÁN · BẤT PHƯƠNG TRÌNH HAI ẨN",
+    "unit": "ĐỌC MIỀN NGHIỆM TRÊN MẶT PHẲNG",
+    "concept": "Đường thẳng ax + by = c chia mặt phẳng thành hai nửa. Thử một điểm, thường là O(0;0), để chọn nửa mặt phẳng thỏa bất phương trình; dấu có gạch lấy cả biên.",
+    "question": "Điểm O(0;0) có thuộc miền nghiệm x + 2y ≤ 6 không? Điểm A(7;0) thì sao?",
+    "answer": "Thay tọa độ: O cho 0 ≤ 6 nên thuộc miền nghiệm; A cho 7 ≤ 6 sai nên không thuộc. Đường biên x + 2y = 6 được lấy."
+  },
+  {
+    "subject": "TOÁN · TỐI ƯU TUYẾN TÍNH",
+    "unit": "THỬ CÁC ĐỈNH CỦA MIỀN ĐA GIÁC",
+    "concept": "Miền nghiệm hệ bất phương trình bậc nhất hai ẩn là một miền lồi. Nếu miền đa giác bị chặn, giá trị lớn nhất/nhỏ nhất của biểu thức tuyến tính đạt tại ít nhất một đỉnh.",
+    "question": "Miền khả thi có các đỉnh (0;0), (4;0), (0;3). Tìm giá trị lớn nhất F = 2x + y.",
+    "answer": "Tính F ở các đỉnh: 0, 8, 3. Vậy F lớn nhất bằng 8 tại (4;0). Luôn kiểm tra tất cả các đỉnh, không đoán từ hình."
+  },
+  {
+    "subject": "TOÁN · GIÁ TRỊ LƯỢNG GIÁC",
+    "unit": "GÓC TỪ 0° ĐẾN 180°",
+    "concept": "sin(180° − α) = sin α; cos(180° − α) = −cos α. Sin không âm trên [0°;180°], còn cos đổi dấu sau 90°.",
+    "question": "Tính sin 150° và cos 150° dựa vào góc 30°.",
+    "answer": "150° = 180° − 30°. Do đó sin 150° = 1/2 và cos 150° = −√3/2. Nhớ phân biệt dấu của sin và cos ở góc tù."
+  },
+  {
+    "subject": "TOÁN · HỆ THỨC LƯỢNG TAM GIÁC",
+    "unit": "SIN, COSIN VÀ DIỆN TÍCH",
+    "concept": "Định lí cosin: a² = b² + c² − 2bc cos A. Định lí sin: a/sin A = 2R. Diện tích: S = ½bc sin A.",
+    "question": "Hai cạnh kề dài 5 và 7, góc xen giữa 60°. Tính cạnh đối diện góc đó.",
+    "answer": "a² = 5² + 7² − 2·5·7·cos60° = 39, nên a = √39. Kiểm tra đơn vị và chỉ lấy căn dương vì đây là độ dài."
+  },
+  {
+    "subject": "TOÁN · VECTƠ CƠ BẢN",
+    "unit": "QUY TẮC BA ĐIỂM & HÌNH BÌNH HÀNH",
+    "concept": "Với ba điểm A, B, C: AB⃗ + BC⃗ = AC⃗. Trong hình bình hành ABCD: AB⃗ = DC⃗ và AC⃗ = AB⃗ + AD⃗.",
+    "question": "Cho AB⃗ = (2;−1), BC⃗ = (−3;4). Tìm AC⃗ và độ dài AC.",
+    "answer": "AC⃗ = AB⃗ + BC⃗ = (−1;3). Độ dài là √((-1)² + 3²) = √10. Cộng tọa độ theo từng thành phần."
+  },
+  {
+    "subject": "TOÁN · TỌA ĐỘ & TÍCH VÔ HƯỚNG",
+    "unit": "TÍNH GÓC BẰNG TỌA ĐỘ",
+    "concept": "Nếu u⃗=(x₁;y₁), v⃗=(x₂;y₂), thì u⃗·v⃗=x₁x₂+y₁y₂ và |u⃗|=√(x₁²+y₁²). u⃗·v⃗=0 khi hai vectơ vuông góc.",
+    "question": "u⃗=(1;2), v⃗=(2;−1). Hai vectơ có vuông góc không?",
+    "answer": "u⃗·v⃗ = 1·2 + 2·(−1) = 0. Cả hai đều khác vectơ-không nên chúng vuông góc."
+  },
+  {
+    "subject": "TOÁN · SỐ GẦN ĐÚNG & SAI SỐ",
+    "unit": "LÀM TRÒN CÓ CĂN CỨ",
+    "concept": "Sai số tuyệt đối là |a − ā| giữa giá trị đúng a và số gần đúng ā. Khi làm tròn, dùng độ chính xác yêu cầu và ghi đơn vị phù hợp.",
+    "question": "Một chiều dài đo được 12,347 m, cần làm tròn đến 0,01 m. Kết quả là bao nhiêu?",
+    "answer": "Làm tròn đến hàng phần trăm: chữ số kế tiếp là 7 nên tăng hàng phần trăm lên 1. Kết quả 12,35 m."
+  },
+  {
+    "subject": "TOÁN · THỐNG KÊ MÔ TẢ",
+    "unit": "TRUNG BÌNH, TRUNG VỊ, MỐT",
+    "concept": "Trung bình nhạy với ngoại lệ; trung vị là giá trị giữa sau khi sắp xếp; mốt xuất hiện nhiều nhất. Chọn số đặc trưng theo câu hỏi và hình dạng dữ liệu.",
+    "question": "Dữ liệu đã sắp xếp: 2, 3, 3, 4, 18. Tìm trung vị và mốt.",
+    "answer": "Giá trị giữa là 3 nên trung vị bằng 3; số xuất hiện nhiều nhất cũng là 3 nên mốt bằng 3. Giá trị 18 kéo trung bình lên rõ rệt."
+  },
+  {
+    "subject": "TOÁN · ĐỘ PHÂN TÁN & NGOẠI LỆ",
+    "unit": "TỨ PHÂN VỊ, IQR, ĐỘ LỆCH CHUẨN",
+    "concept": "Khoảng biến thiên R = max − min; khoảng tứ phân vị IQR = Q₃ − Q₁. Theo quy tắc 1,5 IQR, điểm ngoài [Q₁−1,5IQR; Q₃+1,5IQR] có thể là ngoại lệ.",
+    "question": "Q₁=10, Q₃=18. Tính IQR và hai ngưỡng kiểm tra ngoại lệ.",
+    "answer": "IQR = 8. Hai ngưỡng là 10−12 = −2 và 18+12 = 30. Điểm dưới −2 hoặc trên 30 cần được xem xét là ngoại lệ."
+  },
+  {
+    "subject": "NGỮ VĂN · ĐỌC HIỂU THƠ",
+    "unit": "NHẬN DIỆN THỂ THƠ & CẤU TỨ",
+    "concept": "Khi đọc thơ trữ tình hiện đại, quan sát số tiếng mỗi dòng, nhịp, vần, cách chia mạch cảm xúc và sự chuyển đổi hình ảnh; không kết luận thể thơ chỉ từ một dòng.",
+    "question": "Một bài thơ có số tiếng mỗi dòng không đều. Em cần nêu những căn cứ nào khi xác định thể thơ và bố cục?",
+    "answer": "Dẫn chứng số tiếng thay đổi để nhận diện thơ tự do; chỉ ra nhịp/vần nếu nổi bật. Chia bố cục theo chuyển ý hoặc chuyển cảm xúc, rồi trích từ ngữ/hình ảnh làm căn cứ."
+  },
+  {
+    "subject": "NGỮ VĂN · HÌNH ẢNH & BIỆN PHÁP TU TỪ",
+    "unit": "TÁC DỤNG PHẢI GẮN VỚI NGỮ CẢNH",
+    "concept": "Không dừng ở gọi tên ẩn dụ, so sánh hay điệp từ. Nêu từ ngữ cụ thể, hiệu quả gợi hình/gợi cảm và ý nghĩa của nó trong mạch cảm xúc bài thơ.",
+    "question": "Một hình ảnh thiên nhiên được lặp lại ở đầu và cuối bài thơ. Hãy lập khung phân tích tác dụng.",
+    "answer": "Trích hình ảnh lặp; giải thích sắc thái mỗi lần xuất hiện; chỉ ra tác dụng liên kết kết cấu, nhấn mạnh chủ đề hoặc cho thấy cảm xúc đã biến chuyển."
+  },
+  {
+    "subject": "NGỮ VĂN · CHỦ THỂ TRỮ TÌNH",
+    "unit": "GIỌNG ĐIỆU, CẢM XÚC, THÔNG ĐIỆP",
+    "concept": "Phân biệt tác giả ngoài đời với chủ thể đang bộc lộ cảm xúc trong văn bản. Suy luận tâm trạng từ đại từ, động từ, hình ảnh, nhịp và giọng điệu.",
+    "question": "Viết một câu nêu cảm hứng chủ đạo, có bằng chứng thay vì khẳng định chung chung.",
+    "answer": "Khung: “Qua các hình ảnh … và giọng điệu …, bài thơ khơi gợi …, từ đó gửi gắm …”. Thay dấu ba chấm bằng dẫn chứng thực tế của văn bản đề cho."
+  },
+  {
+    "subject": "NGỮ VĂN · VIẾT BÀI THUYẾT PHỤC",
+    "unit": "TỪ BỎ MỘT THÓI QUEN / QUAN NIỆM",
+    "concept": "Bài viết cần xác định người đọc, nêu vấn đề và biểu hiện; giải thích vì sao cần thay đổi; đưa bằng chứng; đề xuất bước thay thế khả thi; kết thúc bằng lời mời gọi tôn trọng.",
+    "question": "Lập dàn ý ngắn để thuyết phục bạn giảm thói quen trì hoãn việc học.",
+    "answer": "Mở: tình huống đồng cảm. Thân: biểu hiện → hệ quả cụ thể → nguyên nhân → giải pháp nhỏ (chia việc, hẹn giờ, theo dõi). Kết: khích lệ thử một tuần, không phán xét."
+  },
+  {
+    "subject": "NGỮ VĂN · LẬP LUẬN & DIỄN ĐẠT",
+    "unit": "LUẬN ĐIỂM RÕ, DẪN CHỨNG THẬT",
+    "concept": "Mỗi đoạn thân bài nên có một luận điểm, lí giải và dẫn chứng gần gũi. Thừa nhận khó khăn của người được thuyết phục giúp giọng văn đáng tin hơn áp đặt.",
+    "question": "Nêu một cách biến lời khuyên “đừng dùng điện thoại quá nhiều” thành đề xuất cụ thể, có thể làm ngay.",
+    "answer": "Đề xuất đặt điện thoại ngoài tầm với trong 25 phút học, tắt thông báo không cần thiết và dành khung giờ giải trí đã định. Nêu đây là thử nghiệm, điều chỉnh theo hoàn cảnh."
+  },
+  {
+    "subject": "ENGLISH · LISTENING FOR DETAIL",
+    "unit": "BẮT TỪ KHÓA, KHÔNG ĐOÁN THEO ÂM",
+    "concept": "Trước khi nghe, đọc câu hỏi và dự đoán loại thông tin (người, nơi, thời gian, con số). Khi nghe, ghi từ khóa ngắn; ở lượt hai kiểm tra phủ định và cách diễn đạt tương đương.",
+    "question": "In a dialogue, Maya says: “I used to volunteer on Fridays, but now I help at the community garden every Saturday.” When does she help now?",
+    "answer": "Every Saturday. The phrase “used to … on Fridays” describes the past; listen for the contrast marker “but now.”"
+  },
+  {
+    "subject": "ENGLISH · VOCABULARY IN CONTEXT",
+    "unit": "COLLOCATIONS & TOPIC WORDS",
+    "concept": "Học từ theo cụm và tình huống: do volunteer work, protect the environment, musical performance, household chores, useful invention. Kiểm tra từ loại và kết hợp từ.",
+    "question": "Choose the natural phrase: “Our class will (do / make) a clean-up activity in the park.”",
+    "answer": "“Do a clean-up activity” is natural here. Learn the verb with its noun partner, then read the whole sentence again for meaning."
+  },
+  {
+    "subject": "ENGLISH · TENSES & TIME CLUES",
+    "unit": "CHỌN THÌ THEO Ý NGHĨA",
+    "concept": "Present simple: routines/facts; present continuous: happening now or arranged plans; past simple: finished past time. Time expressions help but meaning is decisive.",
+    "question": "Complete: “Our group ___ (meet) the residents last Sunday.”",
+    "answer": "“Met” — “last Sunday” marks a completed past event. Check that the subject and verb form agree."
+  },
+  {
+    "subject": "ENGLISH · PASSIVE VOICE",
+    "unit": "NHẤN MẠNH VIỆC / ĐỐI TƯỢNG",
+    "concept": "Basic passive: object + be (in the needed tense) + past participle. Keep the original tense: “They clean the river” → “The river is cleaned.”",
+    "question": "Change into the passive: “Students collected the bottles yesterday.”",
+    "answer": "“The bottles were collected by students yesterday.” Use “were” to preserve past simple and the plural subject. The agent phrase can be omitted if unimportant."
+  },
+  {
+    "subject": "ENGLISH · COMPOUND SENTENCES",
+    "unit": "LINK IDEAS LOGICALLY",
+    "concept": "Use and for addition, but for contrast, so for result, and or for alternatives. A comma often separates two independent clauses joined by a coordinating conjunction.",
+    "question": "Join the ideas with a suitable conjunction: “The device saves energy. It is expensive.”",
+    "answer": "“The device saves energy, but it is expensive.” “But” signals contrast. Choose a connector based on the relationship, not sentence length."
+  },
+  {
+    "subject": "ENGLISH · TO-INFINITIVE & GERUND",
+    "unit": "NHỚ MẪU ĐỘNG TỪ",
+    "concept": "Common patterns: want/hope/plan + to-infinitive; enjoy/avoid/finish + gerund (-ing). Learn the governing verb together with the pattern.",
+    "question": "Complete: “Lan enjoys ___ (sing) with her friends.”",
+    "answer": "“Singing.” The verb “enjoy” is followed by a gerund. Read aloud to check the sentence sounds complete."
+  },
+  {
+    "subject": "ENGLISH · READING & TEXT ORDER",
+    "unit": "MAIN IDEA, DETAILS, COHESION",
+    "concept": "Skim for the main idea; scan for names, numbers, and reasons. For ordering, track pronouns, time markers, topic sentences, and connectors such as first, however, and finally.",
+    "question": "A paragraph begins “This small change…” Which clue can help locate the sentence it refers back to?",
+    "answer": "Look immediately before it for a singular idea or action that “this small change” can summarize. Confirm with the logical link and time sequence."
+  },
+  {
+    "subject": "ENGLISH · PARAGRAPH & SPEAKING",
+    "unit": "150–180 TỪ, CÓ MỞ–THÂN–KẾT",
+    "concept": "Organize one clear topic sentence, two or three connected supporting points, and a closing sentence. Speaking answers can follow: answer → reason → short example.",
+    "question": "Give a three-part plan for a short paragraph about helping your community.",
+    "answer": "Opening: state one way to help. Body: explain two actions and who benefits, with a concrete example. Closing: describe the positive result and invite others to join."
+  },
+  {
+    "subject": "VẬT LÝ · ĐỘ DỊCH CHUYỂN & QUÃNG ĐƯỜNG",
+    "unit": "PHÂN BIỆT ĐỘ DÀI HÀNH TRÌNH VÀ ĐỘ DỜI",
+    "concept": "Quãng đường là tổng độ dài đường đi, luôn không âm. Độ dịch chuyển là vectơ từ vị trí đầu đến vị trí cuối; độ lớn của nó không vượt quãng đường.",
+    "question": "Bạn đi 3 m về phía đông rồi 4 m về phía tây. Quãng đường và độ dịch chuyển là bao nhiêu?",
+    "answer": "Quãng đường = 3 + 4 = 7 m. Độ dịch chuyển = 1 m về phía tây. Luôn xác định chiều dương trước khi cộng đại lượng có hướng."
+  },
+  {
+    "subject": "VẬT LÝ · TỐC ĐỘ & VẬN TỐC",
+    "unit": "TỐC ĐỘ TRUNG BÌNH VÀ VẬN TỐC CÓ HƯỚNG",
+    "concept": "Tốc độ trung bình = tổng quãng đường / tổng thời gian. Vận tốc trung bình = độ dịch chuyển / thời gian và có hướng; không lấy trung bình cộng tốc độ nếu thời gian các chặng khác nhau.",
+    "question": "Một bạn chạy 100 m trong 20 s. Tốc độ trung bình là bao nhiêu?",
+    "answer": "v_tb = 100/20 = 5 m/s. Đây là tốc độ trung bình; muốn xác định vận tốc cần biết thêm hướng và độ dịch chuyển."
+  },
+  {
+    "subject": "VẬT LÝ · ĐỒ THỊ & GIA TỐC",
+    "unit": "ĐỘ DỐC ĐỒ THỊ ĐỘ DỊCH CHUYỂN–THỜI GIAN",
+    "concept": "Trên đồ thị độ dịch chuyển–thời gian, độ dốc biểu thị vận tốc. Gia tốc a = (v − v₀)/t; dấu của gia tốc cần được xét cùng chiều vận tốc để nhận biết nhanh dần/chậm dần.",
+    "question": "Vận tốc tăng từ 2 m/s lên 14 m/s trong 4 s. Tính gia tốc trung bình.",
+    "answer": "a = (14 − 2)/4 = 3 m/s². Kiểm tra đơn vị là mét trên giây bình phương và nêu rõ khoảng thời gian xét."
+  },
+  {
+    "subject": "VẬT LÝ · RƠI TỰ DO & CHUYỂN ĐỘNG NÉM",
+    "unit": "TÁCH THÀNH PHẦN, GHI RÕ GIẢ THIẾT",
+    "concept": "Bỏ qua sức cản không khí, rơi tự do có gia tốc g hướng xuống. Với ném ngang, chuyển động ngang đều và chuyển động thẳng đứng rơi tự do độc lập với nhau.",
+    "question": "Vật rơi tự do từ trạng thái nghỉ trong 2 s, lấy g = 10 m/s². Vật đi được bao xa?",
+    "answer": "s = ½gt² = ½·10·2² = 20 m. Ghi rõ giả thiết ban đầu đứng yên và bỏ qua lực cản không khí."
+  },
+  {
+    "subject": "VẬT LÝ · ĐỊNH LUẬT NEWTON",
+    "unit": "VẼ LỰC TRƯỚC, VIẾT ΣF = ma SAU",
+    "concept": "Định luật I: hợp lực bằng không thì vận tốc không đổi. Định luật II: ΣF⃗ = m a⃗. Hai lực tương tác theo định luật III bằng độ lớn, ngược chiều, tác dụng lên hai vật khác nhau.",
+    "question": "Một vật 2 kg chịu hợp lực 6 N theo chiều đông. Tính gia tốc.",
+    "answer": "Theo định luật II: a = F/m = 6/2 = 3 m/s² về phía đông. Trước khi tính, cần chọn vật xét và vẽ các lực tác dụng lên đúng vật đó."
+  },
+  {
+    "subject": "VẬT LÝ · TỔNG HỢP LỰC",
+    "unit": "QUY TẮC HÌNH BÌNH HÀNH & CÂN BẰNG",
+    "concept": "Cộng lực theo vectơ. Hai lực cùng phương cùng chiều cộng độ lớn; ngược chiều lấy hiệu; vuông góc dùng định lí Pythagore. Cân bằng khi tổng vectơ lực bằng không.",
+    "question": "Hai lực vuông góc có độ lớn 3 N và 4 N. Độ lớn hợp lực là bao nhiêu?",
+    "answer": "R = √(3² + 4²) = 5 N. Hướng của hợp lực nằm giữa hai lực; có thể xác định góc bằng tanθ = 4/3 nếu đề yêu cầu."
+  },
+  {
+    "subject": "VẬT LÝ · TRỌNG LỰC & LỰC MA SÁT",
+    "unit": "NHẬN DIỆN CẶP LỰC VÀ ĐIỀU KIỆN ÁP DỤNG",
+    "concept": "Gần mặt đất, trọng lực có độ lớn P = mg. Ma sát trượt thường có độ lớn F_ms = μN trong mô hình cơ bản và hướng ngược chuyển động tương đối; cần kiểm tra vật có đang trượt hay không.",
+    "question": "Vật 3 kg trên mặt phẳng ngang, lấy g = 10 m/s². Trọng lượng bằng bao nhiêu?",
+    "answer": "P = mg = 3·10 = 30 N, hướng thẳng đứng xuống. Trên mặt phẳng ngang cân bằng theo phương thẳng đứng thì phản lực có độ lớn 30 N."
+  },
+  {
+    "subject": "VẬT LÝ · THỰC HÀNH ĐO & KIỂM TRA SAI SỐ",
+    "unit": "ĐO LẶP, GHI ĐƠN VỊ, ĐÁNH GIÁ ĐỘ TIN CẬY",
+    "concept": "Khi đo tốc độ, đo quãng đường và thời gian bằng dụng cụ phù hợp, lặp phép đo rồi tính giá trị trung bình. Nêu sai số/độ phân giải thiết bị; không báo nhiều chữ số hơn độ chính xác cho phép.",
+    "question": "Quãng đường 1,20 m đi hết 0,40 s. Tốc độ tính được là bao nhiêu?",
+    "answer": "v = 1,20/0,40 = 3,0 m/s. Báo cáo kèm đơn vị và số chữ số có nghĩa phù hợp với độ chính xác của phép đo."
+  }
+]

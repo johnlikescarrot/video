@@ -1,25 +1,29 @@
 {
-  "name": "video-on-thi-cuoi-hk1-lop10-2026-2027",
+  "name": "lop10-hk1-review-video",
   "version": "1.0.0",
+  "description": "Video ôn thi cuối kì 1 lớp 10 năm học 2026-2027 (Ngữ Văn, Toán, Vật lý, Tiếng Anh) - generated with TypeScript",
   "private": true,
-  "description": "Video ôn thi cuối HK1 lớp 10 (Văn-Toán-Lý-Anh) bằng TypeScript: renderer canvas từng frame, nhạc tổng hợp gốc, GitHub Actions render MP4 >90 phút lên một Release duy nhất.",
-  "type": "module",
+  "type": "commonjs",
   "scripts": {
-    "validate": "tsx src/validate.ts",
-    "render:preview": "tsx src/render.ts --preview",
-    "render:full": "tsx src/render.ts",
-    "music": "tsx src/music.ts"
+    "typecheck": "tsc --noEmit",
+    "build:audio": "tsx src/music.ts",
+    "build:video": "tsx src/main.ts",
+    "build": "npm run typecheck && npm run build:video"
   },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/johnlikescarrot/video.git"
+  },
+  "license": "ISC",
   "dependencies": {
+    "@expo-google-fonts/be-vietnam-pro": "^0.4.1",
     "@ffmpeg-installer/ffmpeg": "^1.1.0",
-    "@napi-rs/canvas": "^0.1.65"
-  },
-  "overrides": {
-    "semver": "^7.8.6"
+    "@napi-rs/canvas": "^1.1.0"
   },
   "devDependencies": {
-    "@types/node": "^22.0.0",
-    "tsx": "^4.19.0",
+    "@types/node": "^22.10.0",
+    "js-yaml": "^5.6.1",
+    "tsx": "^4.23.16",
     "typescript": "^5.7.0"
   }
 }
