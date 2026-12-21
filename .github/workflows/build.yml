@@ -148,25 +148,26 @@ jobs:
       - name: Render shard (full)
         if: env.MODE == 'full'
         timeout-minutes: 240
-        run: npx tsx scripts/render-segment.ts --shard ${{ matrix.shard }}/${{ matrix.total }}
+        run: |
+          set -o pipefail
+          npx tsx scripts/render-segment.ts --shard ${{ matrix.shard }}/${{ matrix.total }} 2>&1 | tee out/render.log
 
       - name: Render shard (preview)
-        if: env.MODE != 'full'
+        if: env.MODE != 'full' && matrix.shard == 0
         timeout-minutes: 60
         run: |
-          if [ "${{ matrix.shard }}" = "0" ]; then
-            npx tsx scripts/render-segment.ts --preview ${{ inputs.preview_seconds || 45 }} --from ${{ inputs.preview_from || 0 }}
-          else
-            echo "preview chỉ chạy ở shard 0"
-          fi
+          set -o pipefail
+          npx tsx scripts/render-segment.ts --preview ${{ inputs.preview_seconds || 45 }} --from ${{ inputs.preview_from || 0 }} 2>&1 | tee out/render.log
 
       - name: Upload rendered segments
         uses: actions/upload-artifact@v4
+        if: always()
         with:
           name: segs-${{ matrix.shard }}
           path: |
             out/seg/*.mp4
             out/preview.mp4
+            out/render.log
           if-no-files-found: ignore
           retention-days: 7
 
