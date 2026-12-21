@@ -272,7 +272,7 @@ export const ANH10: QuestionCluster[] = [
       "Hoạt động mẫu: “I help elderly people read books, and I sometimes clean the park with my friends.”",
       "Kết mẫu: “Small actions can create a big change. Thank you for listening.”",
     ],
-    trap: "Đọc thuộc lòng dài nhưng lạc chủ đề, không có câu kết rõ ràng.", 
+    trap: "Đọc thuộc lòng dài nhưng lạc chủ đề, không có câu kết rõ ràng.",
     memory: "Nói theo chủ đề: dàn ý 4 bước viết sẵn đầu câu mỗi phần — tự tin và không lạc đề.",
   },
 ];
