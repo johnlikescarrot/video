@@ -84,16 +84,16 @@ jobs:
       - uses: actions/checkout@v4
       - name: Cai ffmpeg
         run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
-      - uses: actions/download-artifact@v4
+      - name: Tai tat ca artifact (8 chunk + bank)
+        uses: actions/download-artifact@v4
         with:
-          name: bank
-          path: dist-artifact
+          path: artifacts
       - name: Tai 8 chunk va ghep thu tu
         run: |
           mkdir -p chunks
           for i in 0 1 2 3 4 5 6 7; do
-            test -s "chunk-$i/chunk-$i.mp4" || { echo "Thieu chunk $i"; exit 1; }
-            cp "chunk-$i/chunk-$i.mp4" "chunks/chunk-$i.mp4"
+            test -s "artifacts/chunk-$i/chunk-$i.mp4" || { echo "Thieu chunk $i"; exit 1; }
+            cp "artifacts/chunk-$i/chunk-$i.mp4" "chunks/chunk-$i.mp4"
           done
           for f in chunks/chunk-*.mp4; do echo "file '$f'"; done > concat.txt
           cat concat.txt
@@ -112,7 +112,7 @@ jobs:
           echo "Thoi luong MP4 cuoi (giay): $DUR"
           DUR_INT=$(printf "%.0f" "$DUR")
           if [ "$DUR_INT" -le 5400 ]; then echo "LOI: MP4 phai dai hon 90 phut (5400s), hien tai $DURs"; exit 1; fi
-          ls -lh ON-TAP-CUOI-HK1-LOP10-2026-2027.mp4 dist-artifact/
+          ls -lh ON-TAP-CUOI-HK1-LOP10-2026-2027.mp4 artifacts/bank/
       - name: Dang len MOT Release duy nhat (xoa ban cu neu ton tai)
         env:
           GH_TOKEN: ${{ github.token }}
@@ -139,8 +139,8 @@ jobs:
           fi
           gh release create "$TAG" \
             ON-TAP-CUOI-HK1-LOP10-2026-2027.mp4 \
-            dist-artifact/NGAN_HANG_CAU_HOI.md \
-            dist-artifact/phu-de.srt \
+            artifacts/bank/NGAN_HANG_CAU_HOI.md \
+            artifacts/bank/phu-de.srt \
             --title "Video ôn tập cuối HK1 Lớp 10 2026–2027 — Bản MP4 duy nhất (hơn 90 phút)" \
             --notes-file release-notes.md
           gh release view "$TAG" --json url,tagName,assets --jq '{url, tag: .tagName, assets: [.assets[] | {name, size}]}'
