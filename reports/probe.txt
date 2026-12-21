@@ -1,0 +1,28 @@
+== ENV
+4
+               total        used        free      shared  buff/cache   available
+Mem:            15Gi       1.3Gi        13Gi        39Mi       1.6Gi        14Gi
+/dev/root       145G   59G   86G  41% /
+v24.24.0
+11.21.3
+Python 3.14.4
+pip 25.1.1 from /usr/lib/python3/dist-packages/pip (python 3.14)
+tools/probe.sh: line 7: ffmpeg: command not found
+== SITES
+STATUS=200 SIZE=230570 URL=https://vietjack.com/de-kiem-tra-lop-10/de-thi-cuoi-ki-1-toan-10-nam-2026-2027-co-loi-giai-de-1.jsp
+STATUS=200 SIZE=214851 URL=https://vietjack.com/de-kiem-tra-lop-10/de-thi-ngu-van-lop-10-hoc-ki-1.jsp
+STATUS=200 SIZE=487144 URL=https://loigiaihay.com/de-thi-hoc-ki-1-toan-10-ket-noi-tri-thuc-de-so-1-a124204.html
+== PIP edge-tts
+edge_tts import ok
+== TTS try
+-rw-r--r-- 1 runner runner 31680 Dec 21 05:02 /tmp/t.mp3
+tools/probe.sh: line 23: ffprobe: command not found
+== NPM check
+1.2.1
+1.1.0
+5.3.0
+== WHISPER try
+faster_whisper ok
+== PY figs
+mpl ok 3.11.2
+== DONE
