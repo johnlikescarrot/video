@@ -1,6 +1,13 @@
 name: Build Mega Video (TS pipeline)
 
 on:
+  push:
+    branches: [main, arena/0d75edbb-video]
+    paths:
+      - 'src/**'
+      - 'scripts/**'
+      - 'package.json'
+      - '.github/workflows/build.yml'
   workflow_dispatch:
     inputs:
       mode:
@@ -26,6 +33,8 @@ permissions:
   contents: write
 
 env:
+  # push (không có inputs) → chạy preview ngắn; dispatch mode=full → build toàn bộ
+  MODE: ${{ inputs.mode || 'preview' }}
   TAG: on-tap-cuoi-hki-lop10-2026-2027
   RELEASE_TITLE: "Ôn Thi Cuối HKI Lớp 10 (2026–2027) · Siêu Video 4 Môn Full HD 1080p"
   NODE_OPTIONS: "--max-old-space-size=6144"
@@ -137,16 +146,16 @@ jobs:
           path: .
 
       - name: Render shard (full)
-        if: ${{ inputs.mode == 'full' }}
+        if: env.MODE == 'full'
         timeout-minutes: 240
         run: npx tsx scripts/render-segment.ts --shard ${{ matrix.shard }}/${{ matrix.total }}
 
       - name: Render shard (preview)
-        if: ${{ inputs.mode == 'preview' }}
+        if: env.MODE != 'full'
         timeout-minutes: 60
         run: |
           if [ "${{ matrix.shard }}" = "0" ]; then
-            npx tsx scripts/render-segment.ts --preview ${{ inputs.preview_seconds }} --from ${{ inputs.preview_from }}
+            npx tsx scripts/render-segment.ts --preview ${{ inputs.preview_seconds || 45 }} --from ${{ inputs.preview_from || 0 }}
           else
             echo "preview chỉ chạy ở shard 0"
           fi
@@ -205,20 +214,22 @@ jobs:
           ls -la out/preview.mp4 2>/dev/null || true
 
       - name: Assemble videos (full)
-        if: ${{ inputs.mode == 'full' }}
+        if: env.MODE == 'full'
         run: npx tsx scripts/assemble.ts
 
       - name: Assemble preview manifest
-        if: ${{ inputs.mode == 'preview' }}
+        if: env.MODE != 'full'
         run: |
+          SECS=${{ inputs.preview_seconds || 45 }}
           node -e '
             const fs = require("fs");
+            const secs = Number(process.argv[1]);
             const st = fs.statSync("out/preview.mp4");
-            const m = [{file: "out/preview.mp4", label: "Preview " + process.argv[1] + " giây", seconds: Number(process.argv[1]), sizeMB: Math.round(st.size / 1e5) / 10}];
+            const m = [{file: "out/preview.mp4", label: "Preview " + secs + " giây (bản xem trước của siêu video)", seconds: secs, sizeMB: Math.round(st.size / 1e5) / 10}];
             fs.mkdirSync("out/final", {recursive: true});
             fs.writeFileSync("out/final/manifest.json", JSON.stringify(m, null, 1));
             console.log(m);
-          ' "${{ inputs.preview_seconds }}"
+          ' "$SECS"
 
       - name: Ensure release exists (single release for all videos)
         env:
