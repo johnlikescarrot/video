@@ -101,7 +101,8 @@ async function main(): Promise<void> {
   const silent = `${OUTPUT_DIR}/video_silent.mp4`;
   if (!(existsSync(silent) && only !== 'render')) {
     const listFile = `${SEGMENTS_DIR}/concat.txt`;
-    writeFileSync(listFile, segList.map((p) => `file '${p.replace(/'/g, "'\\''")}'`).join('\n') + '\n');
+    const { resolve } = await import('path');
+    writeFileSync(listFile, segList.map((p) => `file '${resolve(p).replace(/'/g, "'\\''")}'`).join('\n') + '\n');
     console.log(`[concat] ghép ${segList.length} đoạn...`);
     await run(ffmpegPath(), ['-y', '-f', 'concat', '-safe', '0', '-i', listFile, '-c', 'copy', silent]);
     console.log(`[concat] xong → ${silent} (${statSync(silent).size} bytes)`);
