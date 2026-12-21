@@ -88,7 +88,6 @@ export const Scene: React.FC<Props> = ({item, index, total, startOffsetSec}) => 
           position: 'absolute', width: 560, height: 560, borderRadius: '50%',
           left: blob1x - 280, top: blob1y - 280,
           background: `radial-gradient(circle, ${theme.from}55 0%, transparent 65%)`,
-          filter: 'blur(6px)',
         }}
       />
       <div
@@ -96,7 +95,6 @@ export const Scene: React.FC<Props> = ({item, index, total, startOffsetSec}) => 
           position: 'absolute', width: 640, height: 640, borderRadius: '50%',
           left: blob2x - 320, top: blob2y - 320,
           background: `radial-gradient(circle, ${theme.to}4d 0%, transparent 65%)`,
-          filter: 'blur(6px)',
         }}
       />
       {/* Hạt trôi — chuyển động từng frame */}
@@ -118,6 +116,26 @@ export const Scene: React.FC<Props> = ({item, index, total, startOffsetSec}) => 
           />
         );
       })}
+
+      {/* Hiệu ứng ánh sáng quét MỖI GIÂY (chu kỳ 30 frame = 1 giây @30fps) */}
+      <div
+        style={{
+          position: 'absolute', top: 0, bottom: 0, width: 300,
+          left: ((frame % 30) / 30) * (width + 300) - 300,
+          background:
+            'linear-gradient(90deg, transparent, rgba(255,255,255,0.055), rgba(255,255,255,0.02), transparent)',
+          pointerEvents: 'none',
+        }}
+      />
+      {/* Chấm nháy kim đồng hồ mỗi giây ở góc trên trái */}
+      <div
+        style={{
+          position: 'absolute', top: 92, left: 44, width: 10, height: 10,
+          borderRadius: '50%', background: COLORS.gold,
+          opacity: frame % 30 < 15 ? 1 : 0.25,
+          boxShadow: frame % 30 < 6 ? '0 0 14px 4px rgba(251,191,36,0.55)' : 'none',
+        }}
+      />
 
       {/* Thanh tiến trình môn */}
       <div style={{position: 'absolute', top: 0, left: 0, right: 0, height: 8, background: 'rgba(255,255,255,0.08)'}}>

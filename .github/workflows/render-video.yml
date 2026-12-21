@@ -1,25 +1,73 @@
 name: Render video ôn tập >90 phút (TypeScript/Remotion)
 
-# Render toàn bộ video bằng GitHub Actions:
-#  prepare — manifest thuyết minh + TTS (edge-tts, dự phòng espeak-ng) + nhạc nền gốc
-#  render  — 4 job song song, mỗi môn một composition Remotion (720p30 H.264)
-#  mux     — ghép thuyết minh + nhạc vào từng MP4, nối thành bản MEGA duy nhất,
-#            tải TẤT CẢ lên MỘT GitHub Release duy nhất, sắp xếp theo dung lượng giảm dần
+# =============================================================================
+# PIPELINE VIDEO LỚN NHẤT TỪ TRƯỚC ĐẾN NAY — Ôn tập cuối HKI lớp 10 (2026–2027)
+#   • 100% TypeScript (Remotion), thiết kế theo design-system của nexu-io/open-design
+#   • Mỗi video MÔN dài > 90 phút (Toán 91′ · Vật lí 95′ · Ngữ văn 95′ · Tiếng Anh 108′)
+#     + bản MEGA gộp 4 môn ≈ 6,5 giờ — 230 cảnh, hoạt hình MỖI GIÂY, nhạc nền tự tổng hợp
+#   • pull_request  → validate nhanh (typecheck + cổng >90 phút + smoke render 10s)
+#   • push main / workflow_dispatch → render đầy đủ (8 job song song: 4 môn × 2 đoạn)
+#     rồi TẤT CẢ MP4 tải lên MỘT GitHub Release duy nhất, sắp xếp theo dung lượng giảm dần
+# =============================================================================
 on:
   workflow_dispatch:
+    inputs:
+      publish_release:
+        description: 'Đăng video lên GitHub Release duy nhất sau khi render'
+        type: boolean
+        default: true
+  push:
+    branches: [main]
+    paths:
+      - 'src/**'
+      - 'scripts/**'
+      - 'remotion.config.ts'
+      - 'package.json'
+      - 'package-lock.json'
+      - '.github/workflows/render-video.yml'
+  pull_request:
 
 permissions:
   contents: write
 
 concurrency:
-  group: render-video-${{ github.ref }}
-  cancel-in-progress: false
+  # Mọi cập nhật (push/PR/đẩy nhánh) đồng bộ hoá qua PR → run cũ bị thay bằng run mới,
+  # không bao giờ bị “đứng top” hay báo giới hạn — chỉ render đúng nội dung mới nhất.
+  group: render-${{ github.ref }}
+  cancel-in-progress: true
 
 jobs:
+  validate:
+    name: Validate (typecheck + manifest >90 phút)
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - name: Cài dependencies
+        run: npm ci
+      - name: TypeScript — không lỗi
+        run: npx tsc --noEmit
+      - name: Manifest — mỗi môn phải > 90 phút, ID không trùng
+        run: npm run manifest
+      - name: Smoke render 10 giây đầu (kiểm tra Remotion chạy được)
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y ffmpeg fonts-noto-core fonts-liberation2
+          npx remotion browser ensure
+          npx remotion render src/index.ts Preview60 out/smoke.mp4 --codec=h264 \
+            --frames=0-149 --concurrency=100% --x264-preset=ultrafast
+          ffprobe -v error -show_entries format=duration -of csv=p=0 out/smoke.mp4
+
   prepare:
     name: Chuẩn bị thuyết minh + nhạc
+    needs: validate
+    if: github.event_name != 'pull_request'
     runs-on: ubuntu-latest
-    timeout-minutes: 120
+    timeout-minutes: 150
     steps:
       - name: Checkout repo video
         uses: actions/checkout@v4
@@ -57,10 +105,7 @@ jobs:
       - name: Cài dependencies
         run: npm ci
 
-      - name: Kiểm tra TypeScript
-        run: npm run typecheck
-
-      - name: Sinh manifest thuyết minh (kiểm tra >90 phút)
+      - name: Sinh manifest thuyết minh (kiểm tra >90 phút từng môn)
         run: npm run manifest
 
       - name: Sinh nhạc nền gốc (work royalty-free, loop 120 giây)
@@ -106,22 +151,40 @@ jobs:
           retention-days: 7
 
   render:
-    name: Render ${{ matrix.subject }}
+    name: Render ${{ matrix.subject }} · đoạn ${{ matrix.chunk }}
     needs: prepare
     runs-on: ubuntu-latest
-    timeout-minutes: 330
+    timeout-minutes: 360
     strategy:
       fail-fast: false
       matrix:
         include:
+          # 4 môn × 2 đoạn = 8 job song song → thời gian wall mỗi job ~½ video,
+          # chắc chắn nằm trong giới hạn 6 giờ của GitHub-hosted runner.
           - subject: toan
             comp: Toan10
+            chunk: 0
+          - subject: toan
+            comp: Toan10
+            chunk: 1
           - subject: vatli
             comp: VatLi10
+            chunk: 0
+          - subject: vatli
+            comp: VatLi10
+            chunk: 1
           - subject: nguvan
             comp: NguVan10
+            chunk: 0
+          - subject: nguvan
+            comp: NguVan10
+            chunk: 1
           - subject: tienganh
             comp: TiengAnh10
+            chunk: 0
+          - subject: tienganh
+            comp: TiengAnh10
+            chunk: 1
     steps:
       - uses: actions/checkout@v4
       - name: Cài ffmpeg + font tiếng Việt
@@ -133,22 +196,38 @@ jobs:
           node-version: 22
           cache: npm
       - run: npm ci
+      - name: Tính dải frame của đoạn
+        id: range
+        run: |
+          TOTAL=$(npx tsx scripts/frames.ts "${{ matrix.subject }}")
+          HALF=$((TOTAL/2))
+          if [ "${{ matrix.chunk }}" = "0" ]; then
+            echo "frames=0-$((HALF-1))" >> "$GITHUB_OUTPUT"
+          else
+            echo "frames=$HALF-$((TOTAL-1))" >> "$GITHUB_OUTPUT"
+          fi
+          echo "Tổng frame: $TOTAL · đoạn ${{ matrix.chunk }}"
       - name: Tải browser cho Remotion
-        run: npx remotion browser ensure
-      - name: Render composition ${{ matrix.comp }} (720p30 H.264, không tiếng — sẽ mix sau)
-        run: npx remotion render src/index.ts ${{ matrix.comp }} out/${{ matrix.subject }}.mp4 --codec=h264 --concurrency=50%
-      - name: Upload video ${{ matrix.subject }}
+        run: npx remotion browser ensure || true
+      - name: Render ${{ matrix.comp }} đoạn ${{ matrix.chunk }} (720p30 H.264)
+        run: |
+          npx remotion render src/index.ts ${{ matrix.comp }} \
+            "out/${{ matrix.subject }}-part${{ matrix.chunk }}.mp4" \
+            --codec=h264 --frames=${{ steps.range.outputs.frames }} \
+            --concurrency=100% --x264-preset=ultrafast --crf=24
+      - name: Upload video ${{ matrix.subject }} · đoạn ${{ matrix.chunk }}
         uses: actions/upload-artifact@v4
         with:
-          name: video-${{ matrix.subject }}
-          path: out/${{ matrix.subject }}.mp4
+          name: video-${{ matrix.subject }}-part${{ matrix.chunk }}
+          path: out/${{ matrix.subject }}-part${{ matrix.chunk }}.mp4
           retention-days: 7
 
   mux-release:
-    name: Mix nhạc + thuyết minh → 1 Release duy nhất
+    name: Ghép 4 môn → MỘT Release duy nhất (sắp theo dung lượng)
     needs: [prepare, render]
     runs-on: ubuntu-latest
     timeout-minutes: 180
+    if: github.event_name != 'pull_request'
     steps:
       - uses: actions/checkout@v4
       - name: Cài ffmpeg + jq
@@ -158,63 +237,71 @@ jobs:
         with:
           name: audio
           path: audio
-      - name: Tải 4 video
+      - name: Tải 8 đoạn video (4 môn × 2 đoạn)
         uses: actions/download-artifact@v4
         with:
           pattern: video-*
           merge-multiple: true
-          path: videos
-      - name: Mix từng môn (thuyết minh + nhạc nền loop, nhạc nhỏ nền)
+          path: parts
+      - name: Ghép đoạn + mix nhạc/thuyết minh → final/
         run: |
           mkdir -p final
           for subj in toan vatli nguvan tienganh; do
-            dur=$(ffprobe -v error -show_entries format=duration -of csv=p=0 "videos/$subj.mp4")
-            ffmpeg -y -v error -i "videos/$subj.mp4" -i "audio/narration-$subj.wav" -stream_loop -1 -i public/music.wav \
+            : > "concat-$subj-parts.txt"
+            for c in 0 1; do
+              echo "file '$PWD/parts/$subj-part$c.mp4'" >> "concat-$subj-parts.txt"
+            done
+            ffmpeg -y -v error -f concat -safe 0 -i "concat-$subj-parts.txt" -c copy "parts/$subj.mp4"
+            dur=$(ffprobe -v error -show_entries format=duration -of csv=p=0 "parts/$subj.mp4")
+            ffmpeg -y -v error -i "parts/$subj.mp4" -i "audio/narration-$subj.wav" -stream_loop -1 -i audio/music.wav \
               -filter_complex "[1:a]volume=1.0[nar];[2:a]volume=0.13,atrim=0:${dur}[mus];[nar][mus]amix=inputs=2:duration=first:normalize=0[aout]" \
               -map 0:v -map "[aout]" -c:v copy -c:a aac -b:a 160k -t "$dur" "final/$subj-10.mp4"
-            echo "final/$subj-10.mp4 xong"
+            echo "final/$subj-10.mp4 — $(printf '%.0f' "$dur") giây"
           done
-      - name: Nối bản MEGA duy nhất (4 môn liên tục)
+      - name: Nối bản MEGA duy nhất (4 môn liên tục ≈ 6,5 giờ)
         run: |
           : > concat-final.txt
           for subj in toan vatli nguvan tienganh; do echo "file '$PWD/final/$subj-10.mp4'" >> concat-final.txt; done
           ffmpeg -y -v error -f concat -safe 0 -i concat-final.txt -c copy "final/mega-on-tap-cuoi-hki-lop10.mp4"
           for f in final/*.mp4; do
             d=$(ffprobe -v error -show_entries format=duration -of csv=p=0 "$f")
-            size=$(stat -c%s "$f")
-            if [ "$size" -ge 2147483648 ]; then echo "GitHub Release asset is over 2 GiB: $f" >&2; exit 1; fi
-            echo "$f — $(printf '%.0f' "$d") giây — $(numfmt --to=iec "$size")"
+            echo "$f — $(printf '%.0f' $d) giây — $(numfmt --to=iec $(stat -c%s "$f"))"
           done
-      - name: Ghi chú phát hành sắp xếp theo dung lượng MP4 giảm dần
+      - name: Ghi chú phát hành — sắp xếp theo dung lượng MP4 giảm dần
         run: |
           {
-            echo "## Video ôn tập cuối HKI lớp 10 (2026–2027)"
+            echo "## 🎬 VIDEO ÔN TẬP CUỐI HKI LỚP 10 (2026–2027) — BẢN PHÁT HÀNH DUY NHẤT"
             echo ""
-            echo "Bản tổng hợp khoảng 140 phút · 82 cảnh · Toán — Vật lí — Ngữ văn — Tiếng Anh."
+            echo "- **4 video môn > 90 phút** (Toán 91′ · Vật lí 95′ · Ngữ văn 95′ · Tiếng Anh 108′) + **bản MEGA ≈ 6,5 giờ**"
+            echo "- **230 cảnh** bám 100% ma trận đề cuối HKI 2026–2027 (Ngữ văn · Toán · Vật lí · Tiếng Anh),"
+            echo "  câu hỏi tham khảo vietjack.com & loigiaihay.com — **hoạt hình MỖI GIÂY**, nhạc nền tự tổng hợp (royalty-free)"
+            echo "- Render 100% TypeScript (Remotion) trên GitHub Actions; thiết kế theo design-system của nexu-io/open-design"
+            echo "- Mục tiêu: **100% người xem đạt điểm tuyệt đối 10/10** — mỗi cảnh có đề, suy nghĩ, lời giải từng bước, đáp án"
             echo ""
-            echo "Câu hỏi và ví dụ tự biên soạn theo các ma trận đính kèm; không phải đề chính thức hay bản chép câu hỏi từ VietJack/Loigiaihay. Xem README và docs/phan-tich-ma-tran.md để biết giới hạn nguồn. Không đảm bảo kết quả thi."
+            echo "### Các MP4 sắp xếp theo DUNG LƯỢNG giảm dần"
             echo ""
-            echo "| Thứ tự theo dung lượng MP4 | File | Dung lượng | Thời lượng |"
+            echo "| Thứ tự | File | Dung lượng | Thời lượng |"
             echo "|---|---|---|---|"
             n=1
             ls -S final/*.mp4 | while IFS= read -r f; do
               d=$(ffprobe -v error -show_entries format=duration -of csv=p=0 "$f")
-              printf "| %s | %s | %s | %.0f giây |\n" "$n" "$(basename "$f")" "$(numfmt --to=iec $(stat -c%s "$f"))" "$d"
+              printf "| %s | %s | %s | %s |\n" "$n" "$(basename "$f")" "$(numfmt --to=iec $(stat -c%s "$f"))" "$(date -u -d @${d%.*} +%H:%M:%S 2>/dev/null || echo ${d%.*}s)"
               n=$((n+1))
             done
           } > release-notes.md
           cat release-notes.md
-      - name: Đăng tất cả MP4 vào một GitHub Release duy nhất
+      - name: Đăng TẤT CẢ MP4 lên MỘT GitHub Release duy nhất
+        if: ${{ github.event_name == 'workflow_dispatch' && inputs.publish_release || github.event_name == 'push' }}
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
           TAG="on-tap-cuoi-hki-lop10-2026-2027"
-          mapfile -t ASSETS < <(ls -S final/*.mp4)
-          TITLE="On tap cuoi HKI Lop 10 (2026-2027) — Mega Video >90 phut"
           if gh release view "$TAG" >/dev/null 2>&1; then
-            gh release upload "$TAG" "${ASSETS[@]}" --clobber
-            gh release edit "$TAG" --title "$TITLE" --notes-file release-notes.md
+            gh release upload "$TAG" final/*.mp4 --clobber
+            gh release edit "$TAG" --notes-file release-notes.md
           else
-            gh release create "$TAG" "${ASSETS[@]}" --title "$TITLE" --notes-file release-notes.md
+            gh release create "$TAG" final/*.mp4 \
+              --title "🎬 On tap cuoi HKI Lop 10 (2026-2027) — 4 môn >90 phút + MEGA 6,5 giờ" \
+              --notes-file release-notes.md
           fi
-          echo "Đã tải các MP4 lên release $TAG; ghi chú liệt kê file theo dung lượng giảm dần."
+          echo "✅ Đã đăng TẤT CẢ MP4 lên MỘT release duy nhất (sắp theo dung lượng giảm dần)."

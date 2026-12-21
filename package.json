@@ -11,7 +11,7 @@
     "render:preview": "remotion render src/index.ts Preview60 out/preview-60s.mp4 --codec=h264",
     "render:toan": "remotion render src/index.ts Toan10 out/toan10.mp4 --codec=h264",
     "render:vatli": "remotion render src/index.ts VatLi10 out/vatli10.mp4 --codec=h264",
-    "render:văn": "remotion render src/index.ts NguVan10 out/nguvan10.mp4 --codec=h264",
+    "render:nguvan": "remotion render src/index.ts NguVan10 out/nguvan10.mp4 --codec=h264",
     "render:anh": "remotion render src/index.ts TiengAnh10 out/tienganh10.mp4 --codec=h264",
     "render:mega": "remotion render src/index.ts MegaAll out/mega-all.mp4 --codec=h264"
   },

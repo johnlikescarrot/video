@@ -1,0 +1,205 @@
+pages: 5
+--- page 1 ---
+MA TRẬN ĐẶC TẢ ĐỀ KIỂM TRA CUỐI HỌC KÌ I  MÔN VẬT LÝ LỚP 10  
+NĂM HỌC 2026-2027 
+I. Hình thức: 70% trắc nghiệm + 30% tự luận 
+II. Thời gian làm bài: 50 phút 
+ 
+CHỦ ĐỀ ĐƠN VỊ KIẾN THỨC 
+TRẮC NGHIỆM 
+TỰ 
+LUẬN PHẦN 1  
+(18 câu) 
+PHẦN II  
+(2 câu, mỗi câu 4 ý) 
+PHẦN III  
+(2 câu) 
+Biết Hiểu Vận dụng Biết Hiểu Vận dụng Biết Hiểu Vận dụng Vận dụng 
+Động 
+học 
+1.1. Độ dịch chuyển và quãng đường đi được  1         
+1.2. Tốc độ và vận tốc 1          
+1.3. Thực hành đo tốc độ của vật chuyển động 1          
+1.4. Đồ thị độ dịch chuyển – thời gian  1         
+1.5. Chuyển động biến đổi. Gia tốc 1 1         
+1.6. Chuyển động thẳng biến đổi đều 1       III.1   
+1.7. Sự rơi tự do  1         
+1.8. Thực hành: Đo gia tốc rơi tự do           
+1.9. Chuyển động ném 1   I.1,2, I.3,4      
+Động lực 
+học 
+2.1. Tổng hợp và phân tích lực. 1         1 
+2.2. Định luật I Newton 1   II.1       
+2.3. Định luật II Newton 1 1  II.2,3       
+2.4. Định luật III Newton 1    II.4      
+2.5. Trọng lực và lực căng 1         1 
+2.6. Lực ma sát 1 1         
+2.7. Lực cản và lực nâng 1          
+2.8. Một số bài toán thuộc phần Động lực học        III.2  1 
+Tổng 12 6  5 3   2  3 
+--- page 2 ---
+ 
+III - BẢN ĐẶC TẢ ĐỀ KIỂM TRA  
+ 
+TT Chủ đề Đơn vị kiến thức, kĩ năng Mức độ kiến thức, kĩ năng cần kiểm tra, đánh giá 
+1 Động học 
+1.1. Độ dịch 
+chuyển và quãng 
+đường đi được 
+Nhận biết: 
+- Nêu được độ dịch chuyển là gì? 
+- So sánh được độ dịch chuyển và quãng đường đi được. 
+Thông hiểu: 
+- Xác định được độ dịch chuyển và quãng đường đi được 
+1.2. Tốc độ và vận 
+tốc 
+Nhận biết: 
+- Biết được ý nghĩa và công thức của tốc độ trung bình. 
+- Biết tốc độ tức thời.  
+- Biết cách đo tốc độ trong cuộc sống và trong phòng thí nghiệm. 
+- Nêu được định nghĩa vận tốc và viết được công thức tính vận tốc 
+- Biết được công thức cộng vận tốc. 
+Thông hiểu: 
+- Tính được tốc độ trung bình. 
+- Phân biệt được tốc độ và vận tốc. 
+- Xác định được vectơ vận tốc. 
+Vận dụng: 
+Giải được các bài toán về tổng hợp hai vận tốc cùng phương và hai vận tốc vuông góc với nhau 
+1.3. Thực hành đo 
+tốc độ của vật 
+chuyển động 
+Nhận biết 
+- Nêu được ưu điểm và nhược điểm khi sử dụng đồng hồ đo thời gian hiện số và cổng quang điện 
+- Ý nghĩa của việc sử dụng hai cổng quang điện 
+Thông hiểu: 
+- Đo được tốc độ bằng dụng cụ thực hành. 
+1.4. Đồ thị độ 
+dịch chuyển – thời 
+gian 
+Nhận biết:  
+-  Mô tả được chuyển động của vật dựa vào đồ thị dịch chuyển – thời gian. 
+Thông hiểu: 
+– Tính được tốc độ từ độ dốc của đồ thị độ dịch chuyển – thời gian. 
+- Xác định được vị trí và vận tốc của vật ở bất kì thời điểm nào dựa vào đồ thị 
+Vận dụng: 
+--- page 3 ---
+– Vẽ được đồ thị độ dịch chuyển – thời gian trong chuyển động thẳng. 
+– Xác định được quãng đường đi được và độ dịch chuyển của vật. 
+1.5. Chuyển động 
+biến đổi. Gia tốc 
+Nhận biết: 
+- Biết được thế nào là chuyển động biến đổi. 
+- Biết được khái niệm gia tốc, công thức tính gia tốc và đơn vị của gia tốc. 
+Thông hiểu: 
+- Tính được độ biến thiên vận tốc, gia tốc của chuyển động 
+- Phân biệt được chuyển động nhanh dần và chậm dần dựa vào vận tốc và gia tốc. 
+1.6. Chuyển động 
+thẳng biến đổi đều 
+Nhận biết 
+- Biết được định nghĩa của chuyển động thẳng biến đổi đều. 
+- Biết được định nghĩa chuyển động nhanh dần đều  và chuyển động chậm dần đều. 
+- Biết được các công thức của chuyển động thẳng biến đổi đều. 
+Thông hiểu 
+- Sử dụng được các công thức để tính được vận tốc, gia tốc, độ dịch chuyển của vật. 
+- Vận dụng cao 
+Vận dụng giải các bài toán nâng cao về chuyển động thẳng biến đổi đều. 
+1.7. Sự rơi tự do 
+Nhận biết: 
+Nêu được sự rơi tự do là gì và tính chất của chuyển động rơi tự do. 
+- Viết được công thức tính vận tốc và quãng đường đi của chuyển động rơi tự do. 
+- Nêu được đặc điểm về gia tốc rơi tự do. 
+Thông hiểu: 
+Xác định được vận tốc và gia tốc và quãng đường đi của chuyển động rơi tự do. 
+Vận dụng:  
+Vận dụng giải các bài toán nâng cao về chuyển động rơi tự do. 
+1.8 Thực hành: 
+Đo gia tốc rơi tự 
+do 
+Thông hiểu: 
+ – Thiết kế phương án hoặc lựa chọn phương án và thực hiện phương án, đo được gia tốc rơi tự do của 
+thanh trụ thép hoặc viên bi thép bằng đồng hồ đo thời gian hiện số và cổng quang điện. 
+Vận dụng: 
+– Lắp ráp được dụng cụ thí nghiệm để đo gia tốc rơi tự do của viên bi thép.  
+– Tiến hành thí nghiệm nhanh, chính xác.  
+– Xác định được sai số của phép đo. 
+1.9 Chuyển động 
+ném 
+Nhận biết: 
+Biết cách phân tích chuyển động ném (nén ngang và nén xiên) thành hai chuyển động thành phần vuông 
+--- page 4 ---
+góc với nhau.  
+Vận dụng: 
+- Vận dụng được các kiến thức đã học vào việc tìm hiểu các chuyển động thành phần của chuyển động 
+ném.  
+– Viết được các phương trình của các chuyển động thành phần.  
+– Vận dụng được kiến thức về chuyển động ném để ứng dụng vào một số tình huống đơn giản có liên 
+quan, vào hoạt động trải nghiệm của bài này. 
+Vận dụng cao: 
+giải toán về ném xiên, ném ngang. 
+2 Động lực học 
+2.1. Tổng hợp và 
+phân tích lực. Cân 
+bằng lực 
+Nhận biết:  
+– Phát biểu được quy tắc hình bình hành lực. Vẽ được hình vẽ thể hiện quy tắc này.  
+– Nêu được khái niệm về các lực cân bằng, không cân bằng. 
+Thông hiểu: 
+– Dùng hình vẽ tổng hợp được các lực tác dụng trên cùng một đường thẳng.  
+– Dùng hình vẽ phân tích được một lực thành các lực thành phần vuông góc.  
+Vận dụng 
+Vận dụng kiến thức về tổng hợp và phân tích lực giải quyết các bài tập liên quan. 
+2.2. Định luật I 
+Newton 
+Nhận biết: 
+- Nhận biết được rằng lực không phải là yếu tố cần thiết để duy trì chuyển động của các vật. 
+- Phát biểu được định luật 1 Newton. 
+- Nhận biết được quán tính là gì. 
+Thông hiểu: 
+- Vận dụng định luật 1 Newton và quán tính để giải thích một số hiện tượng liên quan. 
+2.3. Định luật II 
+Newton 
+Thông hiểu: 
+- Hiểu được biểu thức định luật 2 Newton để giải thích sự phụ thuộc của gia tốc vào lực tác dụng và 
+khối lượng của vật. 
+- Hiểu được mối quan hệ giữa khối lượng và quán tính của vật. 
+Vận dụng:  
+- Vận dụng biểu thức định luật 2 Newton để giải các bài toán đơn giản. 
+2.4. Định luật III 
+Newton 
+Nhận biết: 
+- Phát biểu được định luật 3 Newton 
+- Nêu được đặc điểm của lực và phản lực. 
+Thông hiểu: 
+--- page 5 ---
+- Vận dụng định luật 3 Newton để giải thích một số hiện tượng thực tế. 
+2.5. Trọng lực và 
+lực căng 
+Nhận biết 
+- Nêu được định nghĩa trọng lực, trọng lượng. 
+- Nêu được đặc điểm của trọng lực. 
+- Nêu được đặc điểm của lực căng. 
+Thông hiểu 
+Tính toán được trọng lực trong các trường hợp cơ bản 
+2.6. Lực ma sát 
+Nhận biết 
+- Biết được lực ma sát nghỉ và ma sát trượt xuất hiện khi nào. 
+- Nêu được các đặc điểm của lực ma sát nghỉ và ma sát trượt. 
+- Viết được công thức tính lực ma sát trượt. 
+Thông hiểu:  
+- Hiểu được hệ số ma sát trượt phụ thuộc vào yếu tố nào. 
+- Hiểu được tác dụng có lợi, có hại của lực ma sát trong đời sống và kĩ thuật. 
+2.7. Lực cản và 
+lực nâng 
+Nhận biết 
+- Nhận biết được hướng của lực cản và các yếu tố ảnh hưởng đến độ lớn của lực cản. 
+- Nhận biết được tác dụng của lực cản. 
+- Biết được lực nâng của chất lưu xuất hiện khi nào và tác dụng của nó. 
+Thông hiểu:  
+- Phân biệt được lực đẩy Acsimet và lực nâng mà chất lưu tác dụng lên vật chuyển động. 
+- Hiểu được ảnh hưởng của lực nâng và lực cản trong các chuyển động thực tế. 
+2.8. Một số bài 
+toán Động lực học 
+Vận dụng: Sử dụng phương pháp động lực học khảo sát chuyển động của một vật trên mặt phẳng 
+ngang, mặt phẳng nghiêng. 
+ 
+ 
