@@ -6,10 +6,10 @@ on:
     branches:
       - arena/8d9e4715-video
     paths:
-      - 'src/**'
-      - 'open-design/design-tokens.json'
-      - 'package.json'
-      - 'tsconfig.json'
+      - 'mega-108m-opendesign/src/**'
+      - 'mega-108m-opendesign/open-design/design-tokens.json'
+      - 'mega-108m-opendesign/package.json'
+      - 'mega-108m-opendesign/tsconfig.json'
       - '.github/workflows/build-mega-video.yml'
 
 permissions:
@@ -27,6 +27,9 @@ jobs:
   validate:
     name: Typecheck, Verify 108m Manifest & Build OpenDesign Hyperframes
     runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: mega-108m-opendesign
     steps:
       - uses: actions/checkout@v4
 
@@ -34,6 +37,7 @@ jobs:
         with:
           node-version: '22'
           cache: 'npm'
+          cache-dependency-path: mega-108m-opendesign/package-lock.json
 
       - name: Install dependencies
         run: npm install --no-audit --no-fund
@@ -51,7 +55,7 @@ jobs:
         uses: actions/upload-artifact@v4
         with:
           name: open-design-hyperframes-preview
-          path: open-design/index.html
+          path: mega-108m-opendesign/open-design/index.html
           retention-days: 7
 
       - name: Ensure single GitHub Release exists
@@ -73,6 +77,9 @@ jobs:
     needs: validate
     runs-on: ubuntu-latest
     timeout-minutes: 90
+    defaults:
+      run:
+        working-directory: mega-108m-opendesign
     strategy:
       fail-fast: false
       max-parallel: 18
@@ -85,6 +92,7 @@ jobs:
         with:
           node-version: '22'
           cache: 'npm'
+          cache-dependency-path: mega-108m-opendesign/package-lock.json
 
       - name: Install FFmpeg & Vietnamese/Math Fonts
         run: |
@@ -107,7 +115,7 @@ jobs:
         uses: actions/upload-artifact@v4
         with:
           name: shard-${{ matrix.shard }}
-          path: out/shard-${{ matrix.shard }}-*.mp4
+          path: mega-108m-opendesign/out/shard-${{ matrix.shard }}-*.mp4
           compression-level: 0
           retention-days: 3
 
