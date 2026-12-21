@@ -1,0 +1,144 @@
+name: Render & Publish Final HK1 Video (MP4) [final-hk1-video]
+
+# Quy trinh: 8 job render song song (moi chunk ~12 phut video) -> ghep 1 MP4 duy nhat
+# -> dang len MOT Release duy nhat (tag final-hk1-2026-2027), kem ngan hang cau hoi + phu de SRT.
+# Chay thu cong: Actions -> "Render & Publish Final HK1 Video (MP4)" -> Run workflow.
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: render-final-hk1
+  cancel-in-progress: false
+
+jobs:
+  plan:
+    name: Kiem tra ma tran & xuat ngan hang cau hoi
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    defaults:
+      run:
+        working-directory: final-hk1-video
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: npm
+      - run: npm ci
+      - run: npx tsx src/check.ts
+      - run: npx tsx src/export.ts
+      - name: Hien tong thoi luong va cach chia chunk
+        run: |
+          cat dist/chunks.txt
+          grep -m1 "Tổng thời lượng" dist/NGAN_HANG_CAU_HOI.md || true
+      - uses: actions/upload-artifact@v4
+        with:
+          name: bank
+          path: dist/
+          retention-days: 7
+
+  render:
+    name: Render chunk ${{ matrix.chunk }}/8
+    needs: plan
+    runs-on: ubuntu-latest
+    timeout-minutes: 360
+    strategy:
+      fail-fast: false
+      matrix:
+        chunk: [0, 1, 2, 3, 4, 5, 6, 7]
+    defaults:
+      run:
+        working-directory: final-hk1-video
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: npm
+      - name: Cai ffmpeg va font du phong
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg fonts-noto-core
+      - run: npm ci
+      - name: Render chunk ${{ matrix.chunk }} bang TypeScript (canvas -> PNG pipe -> ffmpeg)
+        run: |
+          mkdir -p out
+          npx tsx src/render.ts --chunk ${{ matrix.chunk }} --preset fast --crf 20 --out out/chunk-${{ matrix.chunk }}.mp4
+          ffprobe -v error -show_entries format=duration,size -of default=noprint_wrappers=1 out/chunk-${{ matrix.chunk }}.mp4
+      - uses: actions/upload-artifact@v4
+        with:
+          name: chunk-${{ matrix.chunk }}
+          path: out/chunk-${{ matrix.chunk }}.mp4
+          retention-days: 7
+
+  merge-and-publish:
+    name: Ghep MP4 & dang MOT Release duy nhat
+    needs: render
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    steps:
+      - uses: actions/checkout@v4
+      - name: Cai ffmpeg
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+      - uses: actions/download-artifact@v4
+        with:
+          name: bank
+          path: dist-artifact
+      - name: Tai 8 chunk va ghep thu tu
+        run: |
+          mkdir -p chunks
+          for i in 0 1 2 3 4 5 6 7; do
+            test -s "chunk-$i/chunk-$i.mp4" || { echo "Thieu chunk $i"; exit 1; }
+            cp "chunk-$i/chunk-$i.mp4" "chunks/chunk-$i.mp4"
+          done
+          for f in chunks/chunk-*.mp4; do echo "file '$f'"; done > concat.txt
+          cat concat.txt
+          ffmpeg -y -f concat -safe 0 -i concat.txt -c:v libx264 -preset fast -crf 19 -pix_fmt yuv420p -c:a aac -b:a 128k -movflags +faststart ON-TAP-CUOI-HK1-LOP10-2026-2027.mp4
+          ffprobe -v error -show_entries format=duration,size -of default=noprint_wrappers=1 ON-TAP-CUOI-HK1-LOP10-2026-2027.mp4
+      - name: Bao ve gioi han 2GB cua GitHub Release (re-encode neu can)
+        run: |
+          SIZE=$(stat -c%s ON-TAP-CUOI-HK1-LOP10-2026-2027.mp4)
+          echo "Kich thuoc MP4 ghep: $SIZE bytes"
+          if [ "$SIZE" -gt 1850000000 ]; then
+            echo "Vuot nguong an toan 1,85GB -> re-encode CRF 24"
+            ffmpeg -y -i ON-TAP-CUOI-HK1-LOP10-2026-2027.mp4 -c:v libx264 -preset fast -crf 24 -pix_fmt yuv420p -c:a aac -b:a 112k -movflags +faststart ON-TAP-CUOI-HK1-LOP10-2026-2027.small.mp4
+            mv ON-TAP-CUOI-HK1-LOP10-2026-2027.small.mp4 ON-TAP-CUOI-HK1-LOP10-2026-2027.mp4
+          fi
+          DUR=$(ffprobe -v error -show_entries format=duration -of csv=p=0 ON-TAP-CUOI-HK1-LOP10-2026-2027.mp4)
+          echo "Thoi luong MP4 cuoi (giay): $DUR"
+          DUR_INT=$(printf "%.0f" "$DUR")
+          if [ "$DUR_INT" -le 5400 ]; then echo "LOI: MP4 phai dai hon 90 phut (5400s), hien tai $DURs"; exit 1; fi
+          ls -lh ON-TAP-CUOI-HK1-LOP10-2026-2027.mp4 dist-artifact/
+      - name: Dang len MOT Release duy nhat (xoa ban cu neu ton tai)
+        env:
+          GH_TOKEN: ${{ github.token }}
+          TAG: final-hk1-2026-2027
+        run: |
+          DUR=$(ffprobe -v error -show_entries format=duration -of csv=p=0 ON-TAP-CUOI-HK1-LOP10-2026-2027.mp4)
+          SIZE=$(stat -c%s ON-TAP-CUOI-HK1-LOP10-2026-2027.mp4)
+          {
+            echo "# Video ôn tập cuối HK1 Lớp 10 — 2026–2027 (bản MP4 duy nhất, dài nhất)"
+            echo ""
+            echo "- **Thể loại:** MP4 (H.264 + AAC), 1280×720, 30 fps, nhạc nền gốc tự sinh bằng thuật toán"
+            echo "- **Thời lượng:** ${DUR} giây (hơn 90 phút)"
+            echo "- **Kích thước:** ${SIZE} bytes"
+            echo "- **Nội dung:** Ngữ Văn 10 (thơ trữ tình hiện đại + nghị luận thuyết phục), Toán 10 KNTT (5 chương), Vật Lý 10 (Động học + Động lực học), Tiếng Anh 10 (Nghe/Ngôn ngữ/Đọc/Viết/Nói) — bao phủ 100% đơn vị kiến thức trong 4 ma trận đính kèm repo, đúng định dạng đề thi (TNKQ, Đúng–Sai, Trả lời ngắn, tự luận)."
+            echo "- **Kèm theo:** file NGAN_HANG_CAU_HOI.md (toàn bộ câu hỏi + đáp án + lời giải để tự luyện trên giấy) và phu-de.srt (phụ đề)."
+            echo ""
+            echo "> Lưu ý trung thực: video bao phủ toàn bộ dạng câu theo ma trận và tham khảo dạng bài trên VietJack/Lời Giải Hay; không có video nào chứa nguyên văn đề thi chính thức chưa công bố. Hãy dừng video ở mỗi câu hỏi và tự làm trước khi xem đáp án để đạt hiệu quả cao nhất."
+            echo ""
+            echo "Dựng bằng TypeScript + GitHub Actions (render 8 chunk song song rồi ghép) — mã nguồn trong repo."
+          } > release-notes.md
+          if gh release view "$TAG" >/dev/null 2>&1; then
+            echo "Xoa release cu $TAG (chi giu MOT ban phat hanh duy nhat)"
+            gh release delete "$TAG" --yes --cleanup-tag
+          fi
+          gh release create "$TAG" \
+            ON-TAP-CUOI-HK1-LOP10-2026-2027.mp4 \
+            dist-artifact/NGAN_HANG_CAU_HOI.md \
+            dist-artifact/phu-de.srt \
+            --title "Video ôn tập cuối HK1 Lớp 10 2026–2027 — Bản MP4 duy nhất (hơn 90 phút)" \
+            --notes-file release-notes.md
+          gh release view "$TAG" --json url,tagName,assets --jq '{url, tag: .tagName, assets: [.assets[] | {name, size}]}'

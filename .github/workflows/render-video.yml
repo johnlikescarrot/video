@@ -1,208 +1,79 @@
-name: Render video ôn thi HK1 lớp 10 (96 phút)
-
-# Đồng bộ với PR & Release theo yêu cầu:
-#  - Mỗi Pull Request: validate + render thử 75 giây đầu (preview) làm artifact để soát lỗi trước khi merge.
-#  - Merge vào main (hoặc bấm chạy thủ công ở chế độ full): render toàn bộ 96 phút bằng 16 job song song,
-#    ghép thành MỘT file MP4 duy nhất và tải lên MỘT Bản phát hành GitHub duy nhất (tag cố định bên dưới).
-#  - Chạy lại workflow full không tạo release mới: asset được ghi đè (--clobber) trong cùng một release.
+name: Render video full >90 phút -> Một Release duy nhất
 
 on:
-  pull_request:
-    paths-ignore: ["**.md"]
-  push:
-    branches: ["main"]
-    paths-ignore: ["**.md"]
   workflow_dispatch:
-    inputs:
-      mode:
-        description: "full = render toàn bộ 96 phút + phát hành MP4 vào Release duy nhất; preview = chỉ 75 giây đầu"
-        type: choice
-        options: ["full", "preview"]
-        default: "preview"
+  push:
+    branches: ["arena/**"]
+    paths:
+      - "src/**"
+      - ".github/workflows/render-video.yml"
+      - "package.json"
+      - "package-lock.json"
 
 permissions:
   contents: write
 
 concurrency:
-  group: render-${{ github.ref }}
+  group: render-video-full
   cancel-in-progress: false
 
-env:
-  RELEASE_TAG: v1.0.0-lop10-hk1-2026-2027
-  FPS: "24"
-  WIDTH: "1280"
-  HEIGHT: "720"
-
 jobs:
-  validate:
-    name: Validate (ma trận · câu hỏi · storyboard 96 phút)
+  render:
     runs-on: ubuntu-latest
+    timeout-minutes: 300
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
         with:
           node-version: "22"
           cache: npm
-      - name: Cài dependencies (gồm Chromium cho Puppeteer)
-        run: npm ci --no-audit --no-fund
-      - name: Build TypeScript
-        run: npm run build
-      - name: Kiểm chứng toàn bộ ràng buộc
-        run: npm run validate
-      - name: Sinh preview HTML động + phụ đề + ngân hàng câu hỏi JSON
+      - name: Cài font tiếng Việt + ffmpeg
         run: |
-          npm run preview:html
-          node dist/cli.js bank dist/question-bank.json
-      - name: Tải lên artifact preview (HTML xem ngay trong trình duyệt)
-        uses: actions/upload-artifact@v4
-        with:
-          name: preview-html
-          path: |
-            dist/preview.html
-            dist/phu-de.srt
-            dist/question-bank.json
-          retention-days: 14
-
-  preview-render:
-    name: Render thử 75 giây (soát lỗi trước khi merge PR)
-    needs: [validate]
-    if: github.event_name == 'pull_request' || (github.event_name == 'workflow_dispatch' && inputs.mode == 'preview')
-    runs-on: ubuntu-latest
-    steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-node@v4
-        with:
-          node-version: "22"
-          cache: npm
-      - name: Cài dependencies + thư viện cho Chromium (best-effort)
-        continue-on-error: true
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq fonts-noto-core ffmpeg
+      - name: Cài dependencies
+        run: npm ci --ignore-scripts --no-audit --no-fund
+      - name: Kiểm định kho câu hỏi
         run: |
-          sudo apt-get update -y && sudo apt-get install -y --no-install-recommends libnss3 libatk1.0-0 libatk-bridge2.0-0 libcups2 libdrm2 libxkbcommon0 libxcomposite1 libxdamage1 libxfixes3 libxrandr2 libgbm1 libasound2 fonts-noto-core ffmpeg || true
-          npm ci --no-audit --no-fund
-      - name: Dựng phần mềm render
-        run: npm run build
-      - name: Render 75 giây đầu (kiểm chứng renderer + hiệu ứng mỗi giây + thời lượng)
-        run: node dist/render/render.js --preview 75 --out dist/preview-75s.mp4
-      - name: Kiểm tra MP4 preview
+          npx tsc --noEmit
+          npm run validate | tee validate.txt
+      - name: Render MP4 đầy đủ (hơn 90 phút, 720p24, nhạc nền gốc)
+        run: npm run render:full
+      - name: Kiểm tra thời lượng và dung lượng MP4
         run: |
-          command -v ffprobe >/dev/null 2>&1 || sudo apt-get install -y ffmpeg
-          ffprobe -v error -show_entries format=duration,size -of default=noprint_wrappers=1 dist/preview-75s.mp4
-          DUR=$(ffprobe -v error -show_entries format=duration -of csv=p=0 dist/preview-75s.mp4)
-          echo "Preview duration=$DUR giây" >> "$GITHUB_STEP_SUMMARY"
-      - name: Tải MP4 preview
-        uses: actions/upload-artifact@v4
-        with:
-          name: preview-75s-mp4
-          path: dist/preview-75s.mp4
-          retention-days: 14
-
-  prepare-chunks:
-    name: Chia 96 phút thành 16 đoạn render song song
-    needs: [validate]
-    if: github.event_name == 'push' || (github.event_name == 'workflow_dispatch' && inputs.mode == 'full')
-    runs-on: ubuntu-latest
-    outputs:
-      matrix: ${{ steps.plan.outputs.matrix }}
-    steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-node@v4
-        with:
-          node-version: "22"
-          cache: npm
-      - run: npm ci --no-audit --no-fund
-      - run: npm run build
-      - id: plan
+          DUR=$(ffprobe -v error -show_entries format=duration -of csv=p=0 dist/on-thi-cuoi-HK1-lop10-2026-2027.mp4)
+          echo "Thời lượng MP4 đầy đủ: $DUR giây"
+          python3 -c "import sys; sys.exit(0 if float('$DUR') >= 5400 else 1)"
+          ls -lh dist/on-thi-cuoi-HK1-lop10-2026-2027.mp4
+          echo "DURATION=$DUR" >> "$GITHUB_ENV"
+      - name: Tạo ghi chú Release
         run: |
-          echo "matrix=$(node dist/cli.js chunks | tail -1)" >> "$GITHUB_OUTPUT"
-          node dist/cli.js plan >> "$GITHUB_STEP_SUMMARY"
+          cat > release-body.md <<EOF
+          # Video ôn thi cuối HK1 lớp 10 — 2026-2027 (bản MP4 duy nhất, mới nhất)
 
-  render-chunk:
-    name: Render đoạn song song
-    needs: [prepare-chunks]
-    if: github.event_name == 'push' || (github.event_name == 'workflow_dispatch' && inputs.mode == 'full')
-    runs-on: ubuntu-latest
-    strategy:
-      fail-fast: false
-      max-parallel: 16
-      matrix: ${{ fromJSON(needs.prepare-chunks.outputs.matrix) }}
-    steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-node@v4
-        with:
-          node-version: "22"
-          cache: npm
-      - name: Cài dependencies + thư viện cho Chromium (best-effort)
-        continue-on-error: true
-        run: |
-          sudo apt-get update -y && sudo apt-get install -y --no-install-recommends libnss3 libatk1.0-0 libatk-bridge2.0-0 libcups2 libdrm2 libxkbcommon0 libxcomposite1 libxdamage1 libxfixes3 libxrandr2 libgbm1 libasound2 fonts-noto-core ffmpeg || true
-          npm ci --no-audit --no-fund
-      - run: npm run build
-      - name: Chụp frame + mã hoá đoạn ${{ matrix.start }}s–${{ matrix.end }}s
-        env:
-          REGEN_HTML: "1"
-        run: node dist/render/render.js --start ${{ matrix.start }} --end ${{ matrix.end }} --out dist/segments/seg-${{ matrix.start }}.mp4
-      - uses: actions/upload-artifact@v4
-        with:
-          name: segment-${{ matrix.index }}
-          path: dist/segments/seg-${{ matrix.start }}.mp4
-          retention-days: 3
+          - Môn: Ngữ Văn • Toán • Vật Lý • Tiếng Anh — bám ma trận cuối HK1 2026-2027 trong repo.
+          - Thời lượng: xem báo cáo ffprobe ở log của workflow (mục tiêu > 90 phút).
+          - Định dạng: MP4 (H.264, 1280x720, 24fps) + nhạc nền tổng hợp gốc do TypeScript tạo.
+          - Hiệu ứng hoạt hình MỖI GIÂY: thẻ đáp án phát sáng luân phiên, linh vật nhảy theo nhịp 1 giây, huy hiệu xoay, hạt bay, thanh tiến trình theo giây, bước giải thích xuất hiện tuần tự.
+          - Render bằng TypeScript trên GitHub Actions (xem workflow \`render-video.yml\`).
+          - Release này là BẢN PHÁT HÀNH DUY NHẤT: mỗi lần render lại, file MP4 được cập nhật ngay tại đây (không tạo release mới).
 
-  assemble-and-release:
-    name: Ghép MP4 96 phút + nhạc nền → một Release duy nhất
-    needs: [render-chunk]
-    if: github.event_name == 'push' || (github.event_name == 'workflow_dispatch' && inputs.mode == 'full')
-    runs-on: ubuntu-latest
-    steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-node@v4
-        with:
-          node-version: "22"
-          cache: npm
-      - run: npm ci --no-audit --no-fund
-      - run: npm run build
-      - name: Thu thập 16 đoạn
-        uses: actions/download-artifact@v4
-        with:
-          pattern: segment-*
-          path: dist/segments
-          merge-multiple: true
-      - name: Ghép video + trộn nhạc nền gốc + ép dung lượng an toàn cho Release
-        run: node dist/render/assemble.js
-      - name: Sinh phụ đề SRT + ngân hàng câu hỏi JSON
-        run: |
-          node dist/cli.js srt dist/phu-de.srt
-          node dist/cli.js bank dist/question-bank.json
-      - name: Kiểm tra sản phẩm cuối (thời lượng phải > 90 phút)
-        run: |
-          command -v ffprobe >/dev/null 2>&1 || sudo apt-get install -y ffmpeg
-          ffprobe -v error -show_entries format=duration,size -of default=noprint_wrappers=1 dist/lop10-hk1-2026-2027-full.mp4
-          DUR=$(ffprobe -v error -show_entries format=duration -of csv=p=0 dist/lop10-hk1-2026-2027-full.mp4)
-          python3 -c "import sys; d=float('$DUR'); assert d>5400, f'Thời lượng {d}s không vượt 90 phút'; print(f'OK: {d:.1f}s = {d/60:.2f} phút')"
-      - name: Viết ghi chú phát hành
-        run: |
-          cat > RELEASE_NOTES.md <<EOF
-          # Video ôn thi cuối HK1 Lớp 10 năm học 2026–2027 — bản MP4 đầy đủ (96 phút)
-
-          Một video MP4 duy nhất ôn đồng thời 4 môn theo đúng 4 ma trận/bản đặc tả trong kho:
-
-          - **Ngữ Văn 10** (00:00–24:00): Đọc hiểu thơ trữ tình hiện đại 6đ + Viết thuyết phục 4đ (tự luận 100%, tỉ lệ Biết 40% – Hiểu 30% – Vận dụng 30%).
-          - **Toán 10 KNTT** (24:00–52:00): 12 TNKQ + 4 câu Đúng–Sai (16 ý) + 6 Trả lời ngắn = 34 đơn vị.
-          - **Tiếng Anh 10** (52:00–74:00): Nghe · Ngôn ngữ · Đọc · Viết · Nói theo 5 chủ đề của đặc tả.
-          - **Vật Lý 10** (74:00–96:00): 18 TNKQ + 2 Đúng–Sai (8 ý) + 2 Tự luận (Động học & Động lực học).
-
-          Cách học lấy điểm cao nhất: dừng video ở mỗi câu hỏi rồi tự làm trước khi đáp án hiện; xem lại mục "Bẫy" sau mỗi đáp án; làm lại toàn bộ ngân hàng câu hỏi kèm theo (question-bank.json) và luyện thêm đề gốc trên VietJack / Lời Giải Hay (liên kết trong README của kho).
-
-          Phụ đề đồng bộ: phu-de.srt. Nhạc nền: sáng tác tổng hợp thủ tục bằng mã nguồn trong kho (đoạn nhạc Am–F–C–G, không bản quyền).
+          ## Kiểm định kho câu hỏi
+          \`\`\`
+          $(cat validate.txt)
+          \`\`\`
           EOF
-      - name: Tạo HOẶC cập nhật MỘT Bản phát hành duy nhất và tải MP4 lên đó
-        env:
-          GH_TOKEN: ${{ github.token }}
-        run: |
-          if gh release view "$RELEASE_TAG" >/dev/null 2>&1; then
-            echo "Release $RELEASE_TAG đã tồn tại — sẽ ghi đè asset trong cùng một release."
-          else
-            gh release create "$RELEASE_TAG" --title "Video ôn thi HK1 Lớp 10 2026-2027 — MP4 đầy đủ 96 phút" --notes-file RELEASE_NOTES.md
-          fi
-          gh release upload "$RELEASE_TAG" dist/lop10-hk1-2026-2027-full.mp4 dist/phu-de.srt dist/question-bank.json --clobber
-          echo "### Đã phát hành" >> "$GITHUB_STEP_SUMMARY"
-          echo "MP4 đầy đủ nằm trong Release duy nhất: $RELEASE_TAG (Repositories → Releases)" >> "$GITHUB_STEP_SUMMARY"
+      - name: Tải MP4 lên Release duy nhất (cập nhật asset tại chỗ)
+        uses: softprops/action-gh-release@v2
+        with:
+          tag_name: v2026-hk1-final
+          name: "Video ôn thi cuối HK1 lớp 10 2026-2027 — MP4 duy nhất (mới nhất)"
+          body_path: release-body.md
+          files: dist/on-thi-cuoi-HK1-lop10-2026-2027.mp4
+          fail_on_unmatched_files: true
+      - name: Sao lưu MP4 dạng artifact của workflow
+        uses: actions/upload-artifact@v4
+        with:
+          name: video-full-mp4
+          path: dist/on-thi-cuoi-HK1-lop10-2026-2027.mp4
+          retention-days: 3

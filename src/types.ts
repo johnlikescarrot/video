@@ -48,3 +48,11 @@ export interface Timeline {
   totalFrames: number;
   totalSeconds: number;
 }
+
+export const SUBJECT_COLORS: Record<string, { main: string; glow: string; soft: string }> = {
+  "Ngữ Văn": { main: "#a78bfa", glow: "#7c3aed", soft: "#2e1065" },
+  "Toán": { main: "#38bdf8", glow: "#0284c7", soft: "#082f49" },
+  "Vật Lý": { main: "#34d399", glow: "#059669", soft: "#022c22" },
+  "Tiếng Anh": { main: "#f472b6", glow: "#db2777", soft: "#500724" },
+  "Tổng quan": { main: "#fbbf24", glow: "#d97706", soft: "#451a03" },
+};

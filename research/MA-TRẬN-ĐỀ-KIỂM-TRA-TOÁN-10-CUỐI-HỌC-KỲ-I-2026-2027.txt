@@ -1,0 +1,619 @@
+
+ CẤU TRÚC MA TRẬN ĐỀ THI CUỐI KỲ I – NĂM HỌC 2026 – 2027
+Môn: Toán 10 KNTT - Thời gian làm bài : 90 phút 
+(Kiểm tra tập trung)
+Tiết : 32,33
+I. Mục tiêu
+1. Yêu cầu cần đạt:
+- Biết được mệnh đề phủ định; mệnh đề đảo; mệnh đề tương đương; mệnh đề có chứa kí hiệu ∀ , ∃; điều kiện cần, điều kiện đủ, điều kiện cần và đủ.
+- Xác định được tính đúng/sai của một mệnh đề toán học trong những trường hợp đơn giản.
+-  Biết thực hiện các phép toán trên tập hợp và giải quyết được một số vấn đề thực tiễn gắn với phép toán trên tập hợp (ví dụ: những bài toán liên quan đến đếm số phần tử của hợp các tập hợp,...).
+- Biểu diễn được miền nghiệm của bất phương trình, hệ bất phương trình bậc nhất hai ẩn trên mặt phẳng toạ độ.
+- Vận dụng được kiến thức về bất phương trình hai ẩn vào giải quyết bài toán thực tiễn (ví dụ: bài toán tìm cực trị của biểu thức F = ax + by trên một miền đa giác,...).
+ - Biết xác định số gần đúng với độ chính xác cho trước; biết xác định sai số tuyệt đối, sai số tương đối của số gần đúng và làm tròn số với độ chính xác cho trước. 
+- Biết xác định các số đặc trưng đo xu thế trung tâm của một mẫu số liệu và giải thích ý nghĩa, vai trò của nó trong thực tế.
+- Biết tính các số đặc trưng đo độ phân tán và ý nghĩa của nó; biết xác định số liệu bất thường hoặc không chính xác bằng biểu đồ hộp.
+- Nhận biết  được các hệ thức lượng cơ bản trong tam giác: định lí côsin, định lí sin, công thức tính diện tích tam giác. 
+- Biểu thị được cách giải tam giác 
+- Sử  dụng được vào việc giải một số bài toán có nội dung thực tiễn (ví dụ: xác định khoảng cách giữa hai địa điểm khi gặp vật cản, xác định chiều cao của vật khi không thể đo trực tiếp,...).
+- Nhận biết được giá trị lượng giác của một góc từ  đến 18.
+- Giải thích được hệ thức liên hệ giữa giá trị lượng giác của các góc phụ nhau, bù nhau.
+- Xác định được hai vectơ cùng phương, hai vectơ cùng hướng, ngược hướng, hai vec tơ bằng nhau. Tìm được tọa độ của một vec tơ, độ dài của một vec tơ khi biết tọa độ.
+- Thực hiện được các phép toán trên vectơ và sử dụng được biểu thức tọa độ của tổng và hiệu hai vectơ, tích một số với một vectơ. 
+-Mô tả được những tính chất hình học bằng phương pháp vectơ, tọa độ của vec tơ: ba điểm thẳng hàng, trung điểm của đoạn thẳng, trọng tâm của tam giác…
+- Sử dụng được vectơ và các phép toán trên vec tơ để giải thích một số hiện tượng có liên quan đến Vật lí: những vấn đề liên quan đến lực và chuyển động…
+- Vận dụng được kiến thức về vec tơ, tọa độ của vec tơ để giải một số bài toán hình học và một số bài toán liên quan đến thực tiễn.
+
+2. Năng lực 
+
+Năng lực
+ | Yêu cầu cần đạt
+ | NĂNG LỰC ĐẶC THÙ
+ | Năng lực tư duy và lập luận toán học
+ | - Thiết lập và phát biểu các mệnh đề toán học, bao gồm: mệnh đề phủ định; mệnh đề đảo; mệnh đề tương đương; mệnh đề có chứa kí hiệu ; điều kiện cẩn, điều kiện đủ, điều kiện cẩn và đủ.
+- Biểu diễn miền nghiệm của bất phương trình và hệ bất phương trình bậc nhất hai ẩn trên mặt phẳng toạ độ.
+- Tính giá trị lượng giác (đúng hoặc gần đúng) của một góc từ 0° đến 180° bằng máy tính cầm tay.
+- Giải thích hệ thức liên hệ giữa giá trị lượng giác của các góc phụ nhau, bù nhau.
+- Giải thích các hệ thức lượng cơ bản trong tam giác: định lí côsin, định lí sin, công thức tính diện tích tam giác
+ | Năng lực giải quyết vấn đề toán học
+ | Nhận biết các khái niệm cơ bản về tập hợp (tập con, hai tập hợp bằng nhau, tập rỗng) và biết sử dụng các kí hiệu .
+ | 
+ | Vận dụng kiến thức về bất phương trình, hệ bất phương trình bậc nhất hai ẩn vào giải quyết bài toán thực tiễn (ví dụ: bài toán tìm cực trị của biểu thức  trên một miền đa giác, …)
+ | 
+ | Mô tả cách giải tam giác và vận dụng được vào việc giải một số bài toán có nội dung thực tiễn (ví dụ: xác định khoảng cách giữa hai địa điểm khi gặp vật cản, xác định chiều cao của vật khi không thể đo trực tiếp,…)
+ | Năng lực mô hình hóa toán học.
+ | Các bài toán thực tế.
+ | NĂNG LỰC CHUNG
+ | Năng lực tự chủ và tự học
+ | Tự giải quyết các câu hỏi. 
+ | 
+Trách nhiệm
+ | Có ý thức làm bài nghiêm túc, trung thực, không quay cóp, trao đổi.
+ | II. MA TRẬN ĐỀ KIỂM TRA CUỐI HỌC KỲ I        MÔN: TOÁN, LỚP 10 – THỜI GIAN LÀM BÀI: 90 phút
+
+     TT
+ | Chương
+ | Chủ đề
+ | Năng lực toán học
+ | Tỷ lệ % điểm
+ | 
+ | 
+ | 
+ | Dạng 1. Trắc nghiệm 4 lựa chọn
+ | Dạng 2. Đúng - Sai
+ | Dạng 3. Trả lời ngắn
+ | 
+ | 
+ | 
+ | 
+ | NB
+ | TH
+ | VD
+ | NB
+ | TH
+ | VD
+ | NB
+ | TH
+ | VD
+ | 
+ |       1
+ | Chương 1
+ | Mệnh đề ( 4 tiết)
+
+ | Câu 1
+ | 
+ | 
+ | 
+ | 
+ | 
+ | 
+ | 
+ | 
+ | 0,25
+ | 
+ | 
+ | Tập hợp ( 4 tiết)
+ | 
+ | 
+ | 
+ | 
+ | 
+ | 
+ | 
+ | Câu 1
+ | 
+ | 0,5
+ |       2
+ | Chương 2
+ | Bất phương trình bậc nhất 2 ẩn (2 tiết)
+
+ |    
+ | 
+ | 
+ | 
+ | 
+ | 
+ | 
+ | 
+ | 
+ | 
+ | 
+ | 
+ | Hệ bất phương trình bậc nhất 2 ẩn   (4 tiết)
+ | 
+ | 
+ | 
+ | Câu 1a
+ | Câu 1b,c
+ | Câu 1d
+ | 
+ | 
+ | Câu 2
+ | 1,5
+ |      3
+ | Chương 3
+ | GTLG của góc từ 0o  - 1800 (2 tiết)
+
+ |    Câu 2
+ | 
+ | 
+ | 
+ | 
+ | 
+ | 
+ | 
+ | 
+ | 0,25
+ | 
+ | 
+ | Hệ thức lượng trong tam giác (4 tiết)
+
+ | 
+ | 
+ | 
+ | 
+ | 
+ | 
+ | 
+ | 
+ | Câu 3
+ | 0,5
+ |       4
+ | Chương 4
+ | Vectơ (2 tiết)
+
+ | Câu 3
+ | 
+ | 
+ | 
+ | 
+ | 
+ | 
+ | 
+ | 
+ | 0,25
+ | 
+ | 
+ | Cộng và trừ Vectơ (2 tiết)
+
+ | 
+ | Câu 4
+ | 
+ | Câu 2a
+ | Câu 2b
+ | 
+ | 
+ | 
+ | 
+ | 0,75
+ | 
+ | 
+ | Tích Vectơ và một số (2 tiết)
+ | 
+ | Câu 5
+ | 
+ | 
+ | Câu 2c
+ | Câu 2d
+ | 
+ | 
+ | Câu 4
+ | 0,75
+ | 
+ | 
+ | Vectơ trong mặt phẳng tọa độ (3 tiết)
+ | Câu 6
+ | 
+ | 
+ | Câu 3a
+ | Câu 3b
+ | 
+ | 
+ | 
+ | 
+ | 1,25
+ | 
+ | 
+ | Tích vô hướng (3 tiết)
+ | Câu 7
+ | Câu 8
+ | 
+ | 
+ | Câu 3c
+ | Câu 3d
+ | 
+ | 
+ | Câu 5
+ | 1,5
+ | 5
+ | Chương 4
+ | Số gần đúng, Sai số (2 tiết)
+ | Câu 9, 10
+ | 
+ | 
+ | 
+ | 
+ | 
+ | 
+ | 
+
+ | 
+ | 0,5
+ | 
+ | 
+ | Số đặc trưng đo xu thế trung tâm (2 tiết)
+ | Câu 11
+ | 
+ | 
+ | Câu 4a
+ | Câu 4b
+ | 
+ | 
+ | 
+ | 
+ | 0,75
+ | 
+ | 
+ | Số đặc trưng đo độ phân tán (3 tiết)
+
+ | 
+ | Câu 12
+ | 
+ | 
+ | Câu 4c Câu 4d
+ | 
+ | 
+ | Câu 6
+ | 
+ | 1,25
+ | TỔNG SỐ CÂU HỎI
+ | 8
+ | 4
+ | 0
+ | 4
+ | 9
+ | 3
+ | 0
+ | 2
+ | 4
+ | 
+ | TỔNG SỐ CÂU THEO DẠNG THỨC
+ | 12
+ | 16
+ | 6
+ | 
+ | 
+III. BẢNG ĐẶC TẢ ĐỀ KIỂM TRA HỌC KỲ I MÔN - TOÁN 10 
+
+STT
+ | Chương/ chủ đề
+ | Nôi dung
+ | Mức độ kiểm tra, đánh giá
+ | Số câu hỏi theo mức độ nhận thức
+ | 
+ | 
+ | 
+ | 
+ | Biết
+
+ | 
+Hiểu
+
+ | 
+Vận dụng
+
+ | Tổng
+ | 1
+ | Mệnhđề. Tậphợp
+ | Mệnh đề
+ | Biết : Câu 1 TNKQ
+– Phát biểu được các mệnh đề toán học, bao gồm: mệnh đề phủ định; mệnh đề đảo; mệnh đề tương đương; mệnh đề có chứa kí hiệu , ; điều kiện cần, điều kiện đủ, điều kiện cần và đủ.
+Hiểu:
+– Thiết lập được các mệnh đề toán học, bao gồm: mệnh đề phủ định; mệnh đề đảo; mệnh đề tương đương; mệnh đề có chứa kí hiệu , ; điều kiện cần, điều kiện đủ, điều kiện cần và đủ.
+– Xác định được tính đúng/sai của một mệnh đề toán học trong những trường hợp đơn giản.
+ | Câu 1 
+TNKQ
+ | 
+
+
+
+ | 
+ | 
+ | 
+ | 
+ | Các phép toán trên tập hợp 
+ | Biết :
+– Nhận biết được các khái niệm cơ bản về tập hợp (tập con, hai tập hợp bằng nhau, tập rỗng) và biết sử dụng các kí hiệu , , .
+Hiểu:
+– Thực hiện được phép toán trên các tập hợp (hợp, giao, hiệu của hai tập hợp, phần bù của một tập con) và biết dùng biểu đồ Ven để biểu diễn chúng trong những trường hợp cụ thể. 
+Vận dụng:
+– Giải quyết được một số vấn đề thực tiễn gắn với phép toán trên tập hợp (ví dụ: những bài toán liên quan đến đếm số phần tử của hợp các tập hợp,...).
+    Câu 1 TLN- Bài toán thực tế các phép toán tập hợp.
+ | 
+ |     Câu 1
+TLN 
+
+ | 
+
+
+     
+
+ | 
+ | 2
+ | Bất phương trình và hệ bất phương trình bậc nhất hai ẩn
+ | Bất phương trình, hệ 
+bất phương trình 
+bậc nhất hai ẩn và 
+ứng dụng
+ | Biết :
+– Nhận biết được bất phương trình và hệ bất phương trình bậc nhất hai ẩn.
+Hiểu:
+– Biểu diễn được miền nghiệm của bất phương trình và hệ bất phương trình bậc nhất hai ẩn trên mặt phẳng toạ độ.
+Vận dụng:
+– Vận dụng được kiến thức về bất phương trình, hệ bất phương trình bậc nhất hai ẩn vào giải quyết một số bài toán thực tiễn (đơn giản, quen thuộc) (ví dụ: bài toán tìm cực trị của biểu thức F = ax + by trên một miền đa giác,...).
+– Vận dụng được kiến thức về bất phương trình, hệ bất phương trình bậc nhất hai ẩn vào giải quyết một số bài toán thực tiễn (phức hợp, không quen thuộc).
+Câu 1a) Đ/S:  Thiết lập đúng các bất phương trình bậc nhất hai ẩn biểu thị các điều kiện ràng buộc từ dữ kiện bài toán thực tế (hoặc nhận diện được hệ BPT mô tả đúng bài toán).
+b) Kiểm tra được một cặp số (x₀; y₀) cho trước có phải là nghiệm của hệ BPT bậc nhất hai ẩn hay không (thay tọa độ vào kiểm tra tính thỏa mãn).
+c)Biểu diễn và xác định được miền nghiệm của hệ BPT trên mặt phẳng tọa độ Oxy (xác định đúng hình dạng miền đa giác nghiệm hoặc tọa độ các đỉnh của miền nghiệm).
+d) Tìm được GTLN hoặc GTNN của biểu thức lợi nhuận/chi phí F(x; y) = ax + by trên miền nghiệm để đưa ra phương án tối ưu 
+ Câu 2 TLN- Tìm được GTLN hoặc GTNN của biểu thức lợi nhuận/chi phí F(x; y) = ax + by trên miền nghiệm để đưa ra phương án tối ưu
+ | 
+Câu 1a 
+Đ-S
+
+ | Câu 1b,c 
+Đ-S
+ | Câu 2
+TLN
+  Câu 1d
+    Đ-S
+
+ | 
+ | 3
+ | Hệ thức lượng trong tam giác
+ | Giá trị lượng giác của một góc từ 0° đến 180°
+ | Nhận biết : Câu 2  TNKQ
+– Nhận biết được giá trị lượng giác của một góc từ  đến 18.
+- Nhận biết được giá trị lượng giác của một góc từ 0° đến 180°.- Tính được giá trị lượng giác của một góc bằng máy tính cầm tay; nhận biết hệ thức liên hệ giữa hai góc bù nhau, phụ nhau.
+Thông hiểu:
+– Tính được giá trị lượng giác (đúng hoặc gần đúng) của một góc từ  đến 18 bằng máy tính cầm tay.
+– Giải thích được hệ thức liên hệ giữa giá trị lượng giác của các góc phụ nhau, bù nhau. 
+ | Câu 2  TNKQ
+ | 
+ | 
+ | 
+ | 
+ | 
+ | Hệ thức lượng trong tam giác
+ | Biết:
+– Biết định lí cosin, định lí sin, công thức về độ dài đường trung tuyến trong một tam giác.
+– Biết các công thức tính diện tích tam giác.
+Hiểu:
+– Giải thích được các hệ thức lượng cơ bản trong tam giác: định lí côsin, định lí sin, công thức tính diện tích tam giác.
+Vận dụng:
+– Mô tả được cách giải tam giác và vận dụng được vào việc giải một số bài toán có nội dung thực tiễn (đơn giản, quen thuộc) (ví dụ: xác định khoảng cách giữa hai địa điểm khi gặp vật cản, xác định chiều cao của vật khi không thể đo trực tiếp,...).
+Câu  3 TLN- Sử dụng được các hệ thức lượng cơ bản trong tam giác: định lí côsin, định lí sin và công thức tính diện tích tam giác để tính các cạnh, các góc chưa biết và diện tích tam giác, ứng dụng giải bài toán thực tiễn đơn giản. (ví dụ: xác định khoảng cách giữa hai địa điểm khi gặp vật cản, xác định chiều cao của vật khi không thể đo trực tiếp,...).
+
+ | 
+ | 
+ | Câu  3
+TLN
+ | 
+ | 4
+ | Vectơ
+ | Các khái niệm mở đầu
+
+
+Tổng và hiệu của hai vectơ
+ | Biết : Câu 3 TNKQ
+-Biết các khái niệm và tính chất vectơ, vectơ-không, độ dài vectơ, hai vectơ cùng phương, cùng hướng, hai vectơ bằng nhau.
+-Biết được vectơ-không cùng phương và cùng hướng với mọi vectơ.
+
+Hiểu: Câu 4 TNKQ, Câu 5 TNKQ
+– Thực hiện được các phép toán trên vectơ (tổng và hiệu hai vectơ, tích của một số với vectơ, tích vô hướng của hai vectơ) 
+- Mô tả được những tính chất hình học (ba điểm thẳng hàng, trung điểm của đoạn thẳng, trọng tâm của tam giác,...) bằng vectơ.
+Vận dụng:
+– Sử dụng được vectơ và các phép toán trên vectơ để giải thích một số hiện tượng có liên quan đến Vật lí và Hoá học (ví dụ: những vấn đề liên quan đến lực, đến chuyển động,...).
+– Vận dụng được kiến thức về vectơ để giải một số bài toán hình học và một số bài toán liên quan đến thực tiễn (đơn giản, quen thuộc) (ví dụ: xác định lực tác dụng lên vật,...).
+– Vận dụng được kiến thức về vectơ để giải một số bài toán hình học và một số bài toán liên quan đến thực tiễn (phức hợp, không quen thuộc).
+Biết: Câu 6 TNKQ, Câu 7TNKQ
+_ Nhận biết được tọa độ vec tơ, biểu thức tọa độ của các phép toán vec tơ, độ dài vec tơ khi có tọa độ hai điểm.
+_ Tính được tích vô hướng của hai vec tơ bằng tọa độ.
+Hiểu Câu 8 TNKQ
+- Tính được tích vô hướng hoặc độ dài các đoạn thẳng AB, AC bằng biểu thức tọa độ.
+- Tính được số đo góc (hoặc cosA) của tam giác ABC, hoặc tìm tọa độ điểm D để tứ giác ABCD là hình bình hành / kiểm tra tam giác vuông
+Câu 2 a,b Đ/S: Áp dụng trực tiếp quy tắc ba điểm, quy tắc hiệu, quy tắc hình bình hành hoặc tính chất trung điểm, trọng tâm để xác định tính đúng/sai của đẳng thức vectơ đơn giản.
+c) Thực hiện phép cộng, trừ và nhân một số với một vectơ để biểu diễn một vectơ theo hai vectơ không cùng phương cho trước (hoặc tính độ dài vectơ tổng/hiệu).
+d) Sử dụng các phép toán vectơ để giải quyết bài toán hình học nâng cao (tỉ số đoạn thẳng, vị trí điểm thỏa mãn đẳng thức vectơ) hoặc tính độ lớn hợp lực.
+Câu 3 a) Đ/S: Xác định được tọa độ của các vectơ  hoặc tọa độ trung điểm đoạn thẳng, trọng tâm tam giác từ tọa độ 3 điểm A, B, C đã cho.
+b)Tính được tích vô hướng AB.AC hoặc độ dài các đoạn thẳng AB, AC bằng biểu thức tọa độ.
+c) Tính được số đo góc (hoặc cosA) của tam giác ABC, hoặc tìm tọa độ điểm D để tứ giác ABCD là hình bình hành / kiểm tra tam giác vuông.
+d) Tìm tọa độ điểm đặc biệt thỏa mãn điều kiện hình học phức tạp hơn (trực tâm, tâm đường tròn ngoại tiếp, hoặc điểm M thuộc trục/đường thẳng tối ưu độ dài, tích vô hướng).
+Câu 4 TLN – Bài toán thực tế về tổng hợp lực ( tính độ lớn của hợp lực).
+Câu 5 TLN- Tìm GTNN của biểu thức chứa bình phương độ dài
+
+ | Câu 3
+TNKQ
+
+
+Câu 2 a
+   Đ- S
+
+
+
+ | 
+
+
+
+
+Câu 2b
+Đ-S
+
+Câu 4 TNKQ
+
+
+ | 
+
+
+
+
+
+
+Câu 4 TLN
+
+
+
+
+
+Câu 2d
+   Đ-S
+
+
+
+
+
+
+ 
+      
+
+
+
+
+
+
+Câu 5 TLN
+Câu 3d
+   Đ-S
+
+ | 
+ | 
+ | 
+ | Tích của vectơ với một số
+ | 
+ | 
+
+ | Câu 5 TNKQ
+Câu 2c
+Đ- S
+
+
+ | 
+ | 
+ | 
+ | 
+ | Vectơ trong mặt phẳng tọa độ
+ | 
+ | Câu 6
+TNKQ
+Câu 3a 
+Đ- S
+ | 
+
+Câu 3b
+Đ-S
+
+ | 
+ | 
+ | 
+ | 
+ | Tích vô hướng của 2 vectơ 
+ | 
+ | Câu 7
+TNKQ
+
+
+ | Câu 8
+TNKQ
+Câu 3 c
+Đ-S
+ | 
+ | 
+ | 5
+ |  Các số đặc trưng của mẫu số liệu
+ | Số gần đúng và sai số
+ | Biết: Câu 9,10 TNKQ
+– Biết được khái niệm số gần đúng, sai số. 
+– Biết được số quy tròn của một số với độ chính xác cho trước.
+– Biết sử dụng máy tính bỏ túi để tính toán các số gần đúng.
+
+ | Câu 9,10
+TNKQ
+ | 
+ | 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+ | 
+ | 
+ | 
+ | Các số đặc trưng đo xu thế trung tâm
+ | Biết: Câu 11 TNKQ
+- Biết được một số đặc trưng của dãy số liệu: số trung bình, số trung vị, tứ phân vị, mốt  và ý nghĩa của chúng.
+Hiểu: 
+- Tìm được số trung bình, số trung vị, tứ phân vị, mốt.
+Vận dụng:
+- Tìm được số trung bình, số trung vị, tứ phân vị, mốt và ý nghĩa của chúng đối với bảng số liệu thống kê.
+Câu 4a) Tìm được khoảng biến thiên R hoặc mốt Mo của mẫu số liệu (hoặc làm tròn số trung bình với độ chính xác d cho trước).
+ b): Tìm được số trung bình cộng hoặc số trung vị Me của mẫu số liệu đã cho.
+ c): Tính được các tứ phân vị Q1, Q2, Q3, khoảng tứ phân vị hoặc phương sai, độ lệch chuẩn của mẫu số liệu.
+d): Dựa vào khoảng tứ phân vị để phát hiện giá trị bất thường (ngoại lệ), hoặc dùng độ lệch chuẩn đánh giá mức độ ổn định/đồng đều
+
+ |  Câu 11
+TNKQ
+Câu 4a 
+Đ- S
+ | 
+
+Câu 4b 
+Đ- S
+ | 
+ | 
+ | 
+ | 
+ | Các số đặc trưng đo độ phân tán
+ | Biết: Câu 12 TNKQ
+- Biết được một số đặc trưng của dãy số liệu: phương sai, độ lệch chuẩn và ý nghĩa của chúng.
+Hiểu: 
+- Tìm được 
+Vận dụng:
+- Tìm được số phương sai, độ lệch chuẩn, ý
+nghĩa của chúng đối với bảng số liệu thống kê
+Câu 6 TLN- Tính được các tứ phân vị Q1, Q2, Q3 hoặc phương sai, độ lệch chuẩn của mẫu số liệu
+
+ | Câu 12 TNKQ
+ | Câu 6 TLN
+Câu 4c,d
+Đ- S
+ | 
+ | 
+ | 
+ | 
+ | 
+ |                                                                                                    Tổng
+ | 13
+ | 14
+ | 7
+ | 34
+ | 
+
+
