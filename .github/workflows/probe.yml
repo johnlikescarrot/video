@@ -8,26 +8,37 @@ jobs:
   probe:
     runs-on: ubuntu-latest
     steps:
-      - name: env info
+      - name: all probes
         run: |
-          echo "cpu=$(nproc) mem=$(free -g | awk '/Mem:/{print $2}') disk=$(df -BG / | awk 'NR==2{print $4}')"
-          node -v; npm -v; python3 --version; ffmpeg -version | head -1 || echo "NO FFMPEG"
-          pip --version || true
-      - name: probe sites
-        run: |
+          exec > /tmp/report.txt 2>&1
+          echo "== ENV"; nproc; free -h | head -2; df -h / | tail -1; node -v; npm -v; python3 --version; ffmpeg -version 2>&1 | head -1 || echo NOFFMPEG; pip --version
+          echo "== SITES"
+          UA="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Safari/537.36"
           for u in \
             "https://vietjack.com/de-kiem-tra-lop-10/de-thi-toan-lop-10-hoc-ki-1.jsp" \
-            "https://vietjack.com/de-kiem-tra-lop-10/de-thi-hoc-ki-1-toan-lop-10-ket-noi.jsp" \
-            "https://vietjack.com/de-kiem-tra-lop-10/de-thi-ngu-van-lop-10-hoc-ki-1.jsp" \
-            "https://vietjack.com/de-kiem-tra-lop-10/de-thi-vat-li-lop-10-hoc-ki-1.jsp" \
-            "https://vietjack.com/de-kiem-tra-lop-10/de-thi-tieng-anh-lop-10-hoc-ki-1.jsp" \
+            "https://vietjack.com/de-kiem-tra-lop-10/de-thi-cuoi-ki-1-toan-10-nam-2026-2027-co-loi-giai-de-1.jsp" \
             "https://loigiaihay.com/tong-hop-de-thi-hoc-ki-1-lop-10-e30189.html" ; do
-            code=$(curl -sL --max-time 40 -A "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Safari/537.36" -o /tmp/page.html -w "%{http_code}" "$u" || echo ERR)
-            echo "STATUS=$code SIZE=$(stat -c%s /tmp/page.html 2>/dev/null) URL=$u"
-            head -c 300 /tmp/page.html | tr '\n' ' '; echo; echo "-----"
+            code=$(curl -sL --max-time 40 -A "$UA" -o /tmp/page.html -w "%{http_code}" "$u"); echo "STATUS=$code SIZE=$(stat -c%s /tmp/page.html 2>/dev/null) URL=$u"
           done
-      - name: probe pypi & npm & tts
-        run: |
-          pip install --quiet edge-tts 2>&1 | tail -2
+          echo "== PIP edge-tts"
+          pip install --quiet edge-tts 2>&1 | tail -3
+          python3 -c "import edge_tts; print('edge_tts ok', edge_tts.__version__ if hasattr(edge_tts,'__version__') else '')" 2>&1
+          echo "== TTS try"
           edge-tts --voice vi-VN-HoaiMyNeural --text "Xin chào các em học sinh lớp 10, chào mừng đến với video ôn thi học kì một." --write-media /tmp/t.mp3 2>&1 | tail -3
-          ls -la /tmp/t.mp3 && ffprobe -v error -show_entries format=duration -of default=nw=1:nk=1 /tmp/t.mp3
+          ls -la /tmp/t.mp3 2>&1 && ffprobe -v error -show_entries format=duration -of default=nw=1:nk=1 /tmp/t.mp3 2>&1
+          echo "== NPM check"
+          npm view remotion version 2>&1 | tail -2
+          npm view @remotion/cli version 2>&1 | tail -2
+          npm view puppeteer version 2>&1 | tail -1
+          echo "== WHISPER try"
+          pip install --quiet faster-whisper 2>&1 | tail -3
+          python3 -c "import faster_whisper; print('faster_whisper ok')" 2>&1
+          echo "== PY figs"
+          pip install --quiet matplotlib numpy sympy 2>&1 | tail -2
+          python3 -c "import matplotlib, numpy, sympy; print('mpl ok', matplotlib.__version__)" 2>&1
+          echo "== DONE"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: probe-report
+          path: /tmp/report.txt
