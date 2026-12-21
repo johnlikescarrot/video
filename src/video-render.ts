@@ -5,13 +5,12 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { createCanvas } from '@napi-rs/canvas';
 import { drawScene, type SceneData } from './scenes';
-import { buildTimeline, fmtClock, FPS_DEFAULT, type Timeline } from './timeline';
+import { buildTimeline, fmtClock, FPS_DEFAULT, type Timeline } from './timeline-hk1';
 import type { Subject } from './content/types';
 
-import { createRequire } from 'node:module';
 const ffmpegPath = (() => {
   try {
-    return createRequire(import.meta.url)('@ffmpeg-installer/ffmpeg').path as string;
+    return require('@ffmpeg-installer/ffmpeg').path as string;
   } catch {
     return 'ffmpeg';
   }

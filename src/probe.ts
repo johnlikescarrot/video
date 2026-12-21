@@ -3,9 +3,9 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { createCanvas } from '@napi-rs/canvas';
-import { SUBJECTS } from './content';
+import { SUBJECTS } from './content-hk1';
 import { drawScene } from './scenes';
-import { buildTimeline, fmtClock } from './timeline';
+import { buildTimeline, fmtClock } from './timeline-hk1';
 
 const times = process.argv.slice(2).map(Number).filter((n) => !isNaN(n));
 const tl = buildTimeline(SUBJECTS);
