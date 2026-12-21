@@ -2,24 +2,28 @@
   "name": "on-tap-cuoi-hki-lop10-2026-2027",
   "version": "1.0.0",
   "private": true,
-  "description": "Video on tap cuoi HKI lop 10 (Van-Toan-Ly-Anh) theo ma tran 2026-2027, render bang TypeScript + SVG + FFmpeg qua GitHub Actions.",
+  "description": "Video ôn tập cuối HKI lớp 10 (Toán - Lý - Văn - Anh) dài hơn 90 phút, render bằng TypeScript/Remotion trên GitHub Actions. Câu hỏi tự soạn bám ma trận đề 2026-2027 và phạm vi luyện tập của VietJack / Loigiaihay.",
   "scripts": {
-    "build": "tsc -p tsconfig.json",
-    "slides": "npm run build && node dist/build.js",
-    "check": "npm run build && node dist/build.js --check",
-    "render:sample": "npm run build && node dist/render.js --sample",
-    "render:subject": "npm run build && node dist/render.js",
-    "assemble": "npm run build && node dist/render.js --assemble"
-  },
-  "devDependencies": {
-    "@types/node": "^22.0.0",
-    "typescript": "^5.6.0"
+    "typecheck": "tsc --noEmit",
+    "manifest": "tsx scripts/manifest.ts",
+    "music": "node scripts/gen-music.mjs",
+    "studio": "remotion studio src/index.ts",
+    "render:preview": "remotion render src/index.ts Preview60 out/preview-60s.mp4 --codec=h264",
+    "render:toan": "remotion render src/index.ts Toan10 out/toan10.mp4 --codec=h264",
+    "render:vatli": "remotion render src/index.ts VatLi10 out/vatli10.mp4 --codec=h264",
+    "render:văn": "remotion render src/index.ts NguVan10 out/nguvan10.mp4 --codec=h264",
+    "render:anh": "remotion render src/index.ts TiengAnh10 out/tienganh10.mp4 --codec=h264",
+    "render:mega": "remotion render src/index.ts MegaAll out/mega-all.mp4 --codec=h264"
   },
   "dependencies": {
-    "@fontsource/noto-sans": "^5.2.0",
-    "@resvg/resvg-js": "^2.6.2"
+    "@remotion/cli": "^4.0.0",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "remotion": "^4.0.0"
   },
-  "engines": {
-    "node": ">=20"
+  "devDependencies": {
+    "@types/react": "^18.3.3",
+    "tsx": "^4.19.0",
+    "typescript": "^5.6.0"
   }
 }
