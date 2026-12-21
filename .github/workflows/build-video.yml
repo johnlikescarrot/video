@@ -13,6 +13,10 @@ on:
 permissions:
   contents: write
 
+concurrency:
+  group: build-video-${{ github.ref }}
+  cancel-in-progress: true
+
 jobs:
   build:
     name: Render MP4 (93 phút, 1080p)
