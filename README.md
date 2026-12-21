@@ -70,3 +70,33 @@ git push origin arena/e2655481-video
 gh pr create --title "Video ôn thi cuối kì 1 lớp 10 - 96 phút" --body "..."
 gh pr merge <số> --merge    # luôn sync mọi thứ qua PR
 ```
+
+---
+
+## 📦 Một release duy nhất (bắt buộc)
+
+**TẤT CẢ video của dự án phải nằm trong MỘT release duy nhất:**
+[`on-thi-cuoi-ky-I-lop-10-2026-2027`](https://github.com/johnlikescarrot/video/releases/tag/on-thi-cuoi-ky-I-lop-10-2026-2027)
+(hiện chứa toàn bộ MP4 của mọi pipeline, sắp xếp theo dung lượng giảm dần).
+
+- Workflow **`consolidate-release.yml`** (workflow_dispatch) tự động: tải mọi asset
+  từ mọi release khác → gắn vào release đích (đổi tên nếu trùng) → xóa release rỗng.
+  Chạy lại bất kỳ lúc nào sau khi có release mới:
+  `gh workflow run consolidate-release.yml`
+- **Không tạo release mới** khi render — hãy `gh release upload` vào release đích.
+
+## 🎬 Pipeline 93 phút (93 câu hỏi, 4 môn) — mã nguồn gốc
+
+```bash
+npm ci
+npx tsx src/index.ts                    # → dist/On-thi-cuoi-ky-I-lop-10-2026-2027.mp4
+npx tsx src/index.ts --quick 45         # bản xem trước 45 giây
+npx tsx src/probe.ts 70 1200 3000       # xuất PNG khung hình để QA
+```
+
+- Timeline: 155 cảnh · **93.0 phút** · 93 câu hỏi · 4 môn (`src/timeline-hk1.ts`,
+  nội dung trong `src/content-hk1/`) — cổng CI bắt buộc ≥ 90 phút.
+- Nhạc synth loop (`src/video-music.ts`), render canvas → rawvideo → libx264
+  (`src/video-render.ts`), hoạt hình mỗi giây (`src/scenes.ts`, `src/anim.ts`).
+- Workflow CI: `.github/workflows/build-video.yml` (typecheck → gate ≥90′ → render
+  1080p → ffprobe ≥5400s → artifact → upload release duy nhất).
