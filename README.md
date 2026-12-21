@@ -1,23 +1,23 @@
-# 🎬 Nguồn dựng video ôn tập cuối học kì I lớp 10 (2026–2027) — MEGA >90 phút
+# 🎬 Pipeline video ôn tập cuối học kì I lớp 10 (2026–2027) — MEGA >90 phút
 
-Repository chứa pipeline để render video MP4 ôn tập lớp 10 gồm **4 môn**, dựng bằng **TypeScript (Remotion) trên GitHub Actions** — **82 cảnh, khoảng 140 phút** (thời lượng dự kiến theo manifest; MP4 chỉ xuất hiện sau khi workflow chạy thành công):
+Pipeline TypeScript/Remotion để dựng video ôn tập cuối kì I lớp 10 gồm **4 môn**, dự kiến **82 cảnh, khoảng 140 phút**. MP4 chỉ được tạo sau khi workflow chạy thành công; chưa có tệp video đã render/kiểm định trong repository.
 
 | Môn | Số cảnh | Thời lượng | Cấu trúc đề bám theo |
 |---|---|---|---|
 | Toán 10 (KNTT) | 35 | 43′10″ | 12 TNKQ + 4 Đ-S + 6 TLN (34 đầu mục ma trận) + luyện tập biến thể |
 | Vật lí 10 | 22 | 30′00″ | Phần I 18 câu · Phần II Đ-S · Phần III tự luận (đơn vị 1.1–2.8) |
 | Ngữ văn 10 | 10 | 43′00″ | Đọc hiểu thơ trữ tình hiện đại 6-3-1 (60%) + Viết thuyết phục (40%) |
-| Tiếng Anh 10 | 15 | 23′05″ | Nghe 20% · Ngôn ngữ 20% · Đọc 20% · Viết 20% · Nói 20% |
+| Tiếng Anh 10 | 15 | 23′05″ | Nghe · ngôn ngữ · đọc · viết · nói (tỉ lệ/ô tổng cần giáo viên xác nhận) |
 
-## Nguồn đã nghiên cứu
+## Căn cứ nội dung và giới hạn nguồn
 
-- **4 tài liệu ma trận/bản đặc tả trong repo** (Văn: tự luận 100%; Toán KNTT: 34 câu; Lý: 70% TN + 30% TL; Anh: 5 kĩ năng × 20%).
-- **VietJack** — danh mục Ngữ văn 10 hiện có bộ đề cuối HKI 2026–2027; đây là tuyển tập nhiều đề/bộ sách, không phải một đề duy nhất trùng ma trận đầu vào. Xem phần URL và ghi chú truy cập tại `docs/nghien-cuu-ban-dau.md`.
-- **Loigiaihay** — khảo sát danh mục theo môn/bộ sách; chưa xác minh được một bộ toàn văn 2026–2027 khớp các ma trận này. Không xem các đề cũ hoặc danh mục chung là nội dung đề chính thức năm nay.
-- **Phân tích ma trận và nguồn công khai** — xem `docs/phan-tich-ma-tran.md` và `docs/nghien-cuu-ban-dau.md` để biết phạm vi, điểm cần xác minh và giới hạn sử dụng.
-- **OpenDesign (github.com/nexu-io/open-design)** — hệ thống design-system/design-template: workflow tự checkout hai thư mục này làm nguồn thiết kế; bộ token chuyển động trong `src/design/tokens.ts` được viết lại theo triết lý đó.
+- Bốn tệp đính kèm trong kho là **ma trận/bản đặc tả**, không phải đề thi đầy đủ; chúng xác định phạm vi và dạng năng lực. Tóm tắt, điểm cần xác minh và giới hạn trích xuất được ghi trong `docs/phan-tich-ma-tran.md`.
+- **VietJack** hiện liệt kê “30+” đề cuối kì 1 Ngữ văn 10 năm 2026–2027 cùng đề từ các năm trước; đây là tập hợp nhiều đề/bộ sách, không phải một đề duy nhất khớp ma trận. **Loigiaihay** có danh mục đề theo môn/bộ sách; chưa xác minh được một bộ toàn văn năm 2026–2027 khớp các ma trận này. URL, ngày truy cập và ghi chú cụ thể ở `docs/nghien-cuu-ban-dau.md`.
+- Các câu hỏi, ví dụ và bài thơ trong video là **nội dung tự biên soạn** theo ma trận, không phải câu hỏi chính thức hoặc bản sao của hai website. Không thể xác nhận đây là tất cả câu hỏi trên VietJack/Loigiaihay. Muốn thêm câu hỏi cụ thể cần URL, kiểm tra ngày và quyền sử dụng.
+- OpenDesign là workspace thiết kế; workflow kiểm tra các thư mục design-system/template nếu có và dự án dùng Remotion/TypeScript để render. Đây không phải tích hợp một API render OpenDesign.
+- Không cam kết đầy đủ mọi đề, kỷ lục “nhất từ trước đến nay” hay bảo đảm người xem đạt điểm 10.
 
-> ⚠️ 100% câu hỏi trong video là **đề tự soạn** cho mục đích ôn tập, bám từng ô của ma trận — không sao chép nguyên văn đề/bài giải có bản quyền từ bất kỳ nguồn nào. Bài thơ Ngữ văn cũng là sáng tác riêng cho video.
+Nhạc nền được tổng hợp bằng mã trong `scripts/gen-music.mjs`, không dùng bản ghi thương mại bên thứ ba. Workflow thử giọng edge-tts và dự phòng espeak-ng; dịch vụ giọng đọc có thể có điều khoản riêng.
 
 ## Hiệu ứng “mỗi giây”
 
@@ -41,4 +41,4 @@ scripts/         manifest.ts (thuyết minh), gen-music.mjs (nhạc nền gốc)
 .github/workflows/render-video.yml   Pipeline render → mix → 1 Release duy nhất
 ```
 
-**Tuyên bố trung thực:** câu hỏi trong video là bài tập tự biên soạn theo phạm vi ma trận; không phải toàn bộ câu hỏi trên VietJack/Loigiaihay hay đề chính thức, và không bảo đảm điểm 10. Video cần được render bằng workflow trước khi có MP4 để tải xuống.
+Video là tài liệu luyện tập, không thay thế đề cương/giáo viên, không bao gồm toàn bộ đề thi trên hai website và không thể bảo đảm điểm 10. MP4 chưa tồn tại trong repository; cần chạy workflow thành công và kiểm tra kết quả trước khi chia sẻ.
