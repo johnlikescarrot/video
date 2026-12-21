@@ -33,8 +33,8 @@ permissions:
   contents: write
 
 env:
-  # push (không có inputs) → chạy preview ngắn; dispatch mode=full → build toàn bộ
-  MODE: ${{ inputs.mode || 'preview' }}
+  # dispatch mode=full → build toàn bộ. Push: nếu commit message chứa [full-build] → full, còn lại → preview.
+  MODE: ${{ inputs.mode || (contains(github.event.head_commit.message, '[full-build]') && 'full' || 'preview') }}
   TAG: on-tap-cuoi-hki-lop10-2026-2027
   RELEASE_TITLE: "Ôn Thi Cuối HKI Lớp 10 (2026–2027) · Siêu Video 4 Môn Full HD 1080p"
   NODE_OPTIONS: "--max-old-space-size=6144"
