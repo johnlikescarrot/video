@@ -1,0 +1,21 @@
+{
+  "name": "final-hk1-lop10-video",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Video on tap dai hon 90 phut cho bai kiem tra cuoi HK1 lop 10 (Van-Toan-Ly-Anh) dua tren 4 ma tran 2026-2027. TypeScript canvas renderer -> MP4 qua GitHub Actions.",
+  "type": "commonjs",
+  "scripts": {
+    "export": "tsx src/export.ts",
+    "render": "tsx src/render.ts",
+    "check": "tsx src/check.ts"
+  },
+  "dependencies": {
+    "@ffmpeg-installer/ffmpeg": "^1.1.0",
+    "@napi-rs/canvas": "^0.1.65"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "tsx": "^4.19.2",
+    "typescript": "^5.7.2"
+  }
+}
