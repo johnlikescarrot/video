@@ -41,3 +41,15 @@ scripts/         manifest.ts (thuyết minh), gen-music.mjs (nhạc nền gốc)
 ```
 
 Video là tài liệu luyện tập, không thay thế đề cương/giáo viên và không thể bảo đảm kết quả thi. Hãy tự giải trước khi xem lời giải, rồi đối chiếu với tài liệu học chính thức.
+
+
+---
+
+## Pipeline TypeScript thứ hai: `mega-typescript/` (đã kiểm chứng encode mẫu)
+
+Bên cạnh pipeline Remotion ở root, repo còn có pipeline TypeScript độc lập trong thư mục
+[`mega-typescript/`](mega-typescript/README.md): slide SVG → PNG bằng resvg → MP4 bằng ffmpeg,
+78 mục luyện tập theo 4 ma trận (**5.560 giây ≈ 92,7 phút**, 341 slide, phụ đề SRT, nhạc nền tự sinh).
+Chạy workflow **"Render video TypeScript (mega-typescript)"** ở tab Actions với `mode=full` để render
+và tải video của pipeline này lên **cùng một Release duy nhất** `on-tap-cuoi-hki-lop10-2026-2027`.
+Các pipeline khác từ các PR song song được lưu nguyên vẹn tại [`proposals/`](proposals/README.md).
