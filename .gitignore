@@ -20,3 +20,8 @@ final/
 concat-*.txt
 release-notes.md
 __pycache__/
+
+# Pipeline TypeScript o mega-typescript/
+dist/
+mega-typescript/out/
+mega-typescript/dist/

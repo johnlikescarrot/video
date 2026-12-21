@@ -1,0 +1,5 @@
+# Generated course and render outputs
+/build-source/
+/build/
+/node_modules/
+/renders/

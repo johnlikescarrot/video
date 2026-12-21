@@ -45,3 +45,14 @@ Video là tài liệu luyện tập, không thay thế đề cương/giáo viên
 ## Pipeline bổ sung hk1-alt (TypeScript + resvg + ffmpeg)
 
 Repo còn chứa một pipeline render độc lập thứ hai trong thư mục `hk1-alt/` (291 cảnh, kế hoạch 112 phút, 93 lệnh hỏi: Văn 11 · Toán 22 · Lý 22 · Anh 38), dựng bằng SVG/resvg + ffmpeg zoompan, chạy mẫu trên mỗi PR và render full khi dispatch thủ công workflow `render-hk1-alt.yml`; MP4 của nó cũng tải lên **đúng Release duy nhất** `on-tap-cuoi-hki-lop10-2026-2027` của repo. Chi tiết: `hk1-alt/README.md`, nghiên cứu tại `docs/hk1-alt-research.md`.
+
+---
+
+## Pipeline TypeScript thứ hai: `mega-typescript/` (đã kiểm chứng encode mẫu)
+
+Bên cạnh pipeline Remotion ở root, repo còn có pipeline TypeScript độc lập trong thư mục
+[`mega-typescript/`](mega-typescript/README.md): slide SVG → PNG bằng resvg → MP4 bằng ffmpeg,
+78 mục luyện tập theo 4 ma trận (**5.560 giây ≈ 92,7 phút**, 341 slide, phụ đề SRT, nhạc nền tự sinh).
+Chạy workflow **"Render video TypeScript (mega-typescript)"** ở tab Actions với `mode=full` để render
+và tải video của pipeline này lên **cùng một Release duy nhất** `on-tap-cuoi-hki-lop10-2026-2027`.
+Các pipeline khác từ các PR song song được lưu nguyên vẹn tại [`proposals/`](proposals/README.md).
