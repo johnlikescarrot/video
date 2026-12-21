@@ -1,0 +1,62 @@
+name: Consolidate ONE release (all MP4s → single release)
+
+on:
+  workflow_dispatch:
+    inputs:
+      target_tag:
+        description: "Release tag đích (giữ nguyên asset đã có)"
+        required: false
+        default: "on-thi-cuoi-ky-I-lop-10-2026-2027"
+
+permissions:
+  contents: write
+
+jobs:
+  consolidate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - name: Move every release asset into the single target release
+        env:
+          GH_TOKEN: ${{ github.token }}
+          TARGET: ${{ inputs.target_tag }}
+        run: |
+          set -euo pipefail
+          gh api "repos/${GITHUB_REPOSITORY}/releases?per_page=100" > /tmp/releases.json
+          python3 - <<'PY' > /tmp/plan.sh
+          import json, shlex
+          target = __import__('os').environ['TARGET']
+          rels = json.load(open('/tmp/releases.json'))
+          print(f'TARGET={shlex.quote(target)}')
+          for r in rels:
+              if r['tag_name'] == target or r['draft']:
+                  continue
+              for a in r['assets']:
+                  print('MOVE ' + shlex.quote(r['tag_name']) + ' ' + shlex.quote(a['name']) + ' ' + shlex.quote(str(a['id'])))
+          PY
+          mkdir -p /tmp/assets
+          while read -r op tag name aid; do
+            [ "$op" = "MOVE" ] || continue
+            echo "::group::Move $name from $tag"
+            gh release download "$tag" -p "$name" -R "$GITHUB_REPOSITORY" -D /tmp/assets || { echo "download failed"; continue; }
+            dest="/tmp/assets/$name"
+            if [ -e "/tmp/assets/.taken-$name" ] || gh release view "$TARGET" -R "$GITHUB_REPOSITORY" --json assets -q ".assets[].name" | grep -Fxq "$name"; then
+              dest="/tmp/assets/${tag}__${name}"
+              mv "/tmp/assets/$name" "$dest"
+            fi
+            touch "/tmp/assets/.taken-$(basename "$dest")"
+            gh release upload "$TARGET" "$dest" -R "$GITHUB_REPOSITORY" --clobber
+            gh api -X DELETE "repos/${GITHUB_REPOSITORY}/releases/assets/$aid"
+            rm -f "$dest"
+            echo "::endgroup::"
+          done < /tmp/plan.sh
+          # Xóa các release rỗng còn lại (giữ target)
+          gh api "repos/${GITHUB_REPOSITORY}/releases?per_page=100" | python3 -c "
+          import json,sys,os
+          target=os.environ['TARGET']
+          for r in json.load(sys.stdin):
+              if r['tag_name']!=target and not r['draft'] and len(r['assets'])==0:
+                  print(r['id'])
+          " | while read -r rid; do gh api -X DELETE "repos/${GITHUB_REPOSITORY}/releases/$rid"; done
+          echo "=== Final state ==="
+          gh release view "$TARGET" -R "$GITHUB_REPOSITORY" --json assets -q '.assets[] | "\(.size_in_bytes) \(.name)"' | sort -rn

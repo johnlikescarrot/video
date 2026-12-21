@@ -1,0 +1,102 @@
+name: Render semester-one Grade 10 study film
+
+on:
+  workflow_dispatch:
+    inputs:
+      minutes:
+        description: "Film duration in minutes (must be greater than 90)"
+        required: true
+        default: "100"
+        type: string
+      fps:
+        description: "Render frame rate (12–60 fps)"
+        required: true
+        default: "24"
+        type: string
+
+permissions:
+  contents: write
+
+concurrency:
+  group: semester-one-study-film-release
+  cancel-in-progress: false
+
+jobs:
+  render:
+    name: Build and render MP4
+    runs-on: ubuntu-latest
+    timeout-minutes: 360
+    env:
+      VIDEO_MINUTES: ${{ inputs.minutes }}
+      VIDEO_FPS: ${{ inputs.fps }}
+      VIDEO_WIDTH: "1280"
+      VIDEO_HEIGHT: "720"
+      OUTPUT_DIR: build/video
+      GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+    steps:
+      - name: Check out the current branch
+        uses: actions/checkout@v4
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22.19"
+          cache: npm
+
+      - name: Install FFmpeg
+        run: |
+          sudo apt-get update
+          sudo apt-get install --yes ffmpeg
+
+      - name: Install dependencies and test the curriculum
+        run: |
+          npm ci
+          npm run build
+          npm test
+
+      - name: Generate HyperFrames composition and original ambient soundtrack
+        run: npm run generate
+
+      - name: Validate the HyperFrames composition
+        run: npx --yes hyperframes@0.10.58 lint build/video
+
+      - name: Render MP4
+        run: |
+          mkdir -p build/releases
+          OUTPUT="build/releases/grade10-semester1-study-${GITHUB_RUN_ID}-${GITHUB_RUN_ATTEMPT}.mp4"
+          npx --yes hyperframes@0.10.58 render build/video --output "$OUTPUT" --fps "$VIDEO_FPS" --quality looks
+          test -s "$OUTPUT"
+          ffprobe -v error -show_entries format=duration,size -of json "$OUTPUT" > "${OUTPUT}.probe.json"
+          node --input-type=module -e '
+            import fs from "node:fs";
+            const probe = JSON.parse(fs.readFileSync(process.argv[1], "utf8"));
+            const expected = Number(process.env.VIDEO_MINUTES) * 60;
+            const actual = Number(probe.format.duration);
+            if (!Number.isFinite(actual) || actual <= 90 * 60 || Math.abs(actual - expected) > 2) {
+              throw new Error(`Unexpected MP4 duration: expected ${expected}s, received ${actual}s`);
+            }
+            console.log(`Verified ${actual}s MP4 (${probe.format.size} bytes)`);
+          ' "${OUTPUT}.probe.json"
+
+      - name: Publish to the single study-film GitHub Release
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          TAG="grade10-semester1-study-films"
+          OUTPUT="build/releases/grade10-semester1-study-${GITHUB_RUN_ID}-${GITHUB_RUN_ATTEMPT}.mp4"
+          if ! gh release view "$TAG" >/dev/null 2>&1; then
+            gh release create "$TAG" \
+              --target "$GITHUB_SHA" \
+              --title "Ôn tập cuối học kì I · Lớp 10" \
+              --notes "MP4 được tạo tự động từ ma trận học tập đính kèm. Mỗi lần chạy thêm một MP4 mới vào release này. Các câu luyện tập là nội dung tự biên soạn; video không chép lại ngân hàng đề bên thứ ba và không bảo đảm điểm số." \
+              --latest
+          fi
+          gh release upload "$TAG" "$OUTPUT"
+
+      - name: Keep a downloadable build artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: grade10-study-film-${{ github.run_id }}-${{ github.run_attempt }}
+          path: build/releases/*.mp4
+          if-no-files-found: error
+          retention-days: 14

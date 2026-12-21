@@ -1,0 +1,83 @@
+name: Build video ôn thi cuối kì 1 (96 phút)
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'src/**'
+      - '.github/workflows/build-video.yml'
+      - 'package.json'
+      - 'package-lock.json'
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+    inputs:
+      upload_release:
+        description: 'Tải MP4 lên bản phát hành GitHub duy nhất'
+        type: boolean
+        default: true
+
+permissions:
+  contents: write
+
+jobs:
+  # ── PR: typecheck + render thử nhanh để không bao giờ merge code lỗi ──
+  pr-check:
+    if: github.event_name == 'pull_request'
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - name: Typecheck
+        run: npm run typecheck
+      - name: Smoke render (2 giây đầu video)
+        run: ONLY=render FRAMES=0-48 npx tsx src/main.ts
+
+  # ── Build video đầy đủ (nhạc + 138k frames + trộn MP4) ──
+  build:
+    if: github.event_name != 'pull_request'
+    runs-on: ubuntu-latest
+    timeout-minutes: 240
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - name: Typecheck
+        run: npm run typecheck
+      - name: Build video MP4 (dài hơn 90 phút)
+        run: npm run build:video
+      - name: Kiểm tra chất lượng đầu ra
+        run: |
+          FF=node_modules/@ffmpeg-installer/linux-x64/ffmpeg
+          $FF -i dist/video.mp4 2>&1 | grep Duration
+          SIZE=$(stat -c%s dist/video.mp4)
+          echo "MP4 size: $SIZE bytes"
+          test "$SIZE" -gt 50000000
+      - uses: actions/upload-artifact@v4
+        with:
+          name: video-hk1-lop10-mp4
+          path: |
+            dist/video.mp4
+            dist/music.m4a
+          if-no-files-found: error
+          retention-days: 30
+      - name: Tải lên BẢN PHÁT HÀNH GITHUB DUY NHẤT
+        if: github.event_name == 'workflow_dispatch' && inputs.upload_release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          TAG=video-hk1-lop10-2026-2027
+          gh release view "$TAG" --repo "${{ github.repository }}" >/dev/null 2>&1 \
+            || gh release create "$TAG" --repo "${{ github.repository }}" \
+                 --title "Video ôn thi cuối kì 1 lớp 10 - Năm học 2026-2027" \
+                 --notes "Video MP4 hơn 90 phút: Ngữ Văn 10, Toán 10, Vật lí 10, Tiếng Anh 10 - đủ câu hỏi theo ma trận đề cuối HKI 2026-2027, hoạt hình mỗi giây, nhạc nền tự sinh bằng TypeScript."
+          gh release upload "$TAG" dist/video.mp4 dist/music.m4a \
+            --repo "${{ github.repository }}" --clobber

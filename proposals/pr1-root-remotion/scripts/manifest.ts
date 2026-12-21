@@ -26,12 +26,29 @@ const manifest = ALL_ITEMS.map((item) => {
 writeFileSync(`${outDir}/manifest.json`, JSON.stringify(manifest, null, 2), 'utf8');
 
 console.log(`Tổng số cảnh: ${ALL_ITEMS.length}`);
+
+// Kiểm tra ID trùng lặp — tuyệt đối không được có2 cùng id.
+const ids = ALL_ITEMS.map((i) => i.id);
+const dup = ids.filter((v, i) => ids.indexOf(v) !== i);
+if (dup.length > 0) {
+  console.error(`ID TRÙNG LẶP: ${[...new Set(dup)].join(', ')}`);
+  process.exit(1);
+}
+
+let failed = false;
 for (const s of Object.keys(SUBJECT_ITEMS) as (keyof typeof SUBJECT_ITEMS)[]) {
-  console.log(`- ${s}: ${SUBJECT_ITEMS[s].length} cảnh · ${fmtDuration(subjectSeconds(s))}`);
+  const secs = subjectSeconds(s);
+  console.log(`- ${s}: ${SUBJECT_ITEMS[s].length} cảnh · ${fmtDuration(secs)}`);
+  // YÊU CẦU: MỖI video môn đều phải dài hơn 90 phút.
+  if (secs <= 90 * 60) {
+    console.error(`CẢNH BÁO: môn ${s} chưa vượt 90 phút (${fmtDuration(secs)})!`);
+    failed = true;
+  }
 }
 console.log(`Tổng nội dung: ${fmtDuration(totalSeconds())}`);
 console.log(`MegaAll (gồm intro/outro/bumper): ${fmtDuration(megaSeconds())}`);
 if (megaSeconds() <= 90 * 60) {
   console.error('CẢNH BÁO: tổng thời lượng chưa vượt 90 phút!');
-  process.exit(1);
+  failed = true;
 }
+if (failed) process.exit(1);

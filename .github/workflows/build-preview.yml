@@ -1,0 +1,55 @@
+name: HK1 review - preview MP4
+on:
+  pull_request:
+    branches: [main]
+    paths:
+      - 'pipelines/hk1-review/**'
+      - '.github/workflows/build-preview.yml'
+  push:
+    branches: ['arena/**']
+permissions:
+  contents: write
+concurrency:
+  group: hk1-review-preview-${{ github.event.pull_request.number || github.ref }}
+  cancel-in-progress: true
+jobs:
+  preview:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    defaults:
+      run:
+        working-directory: pipelines/hk1-review
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+          cache: npm
+          cache-dependency-path: pipelines/hk1-review/package-lock.json
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg fonts-dejavu fonts-liberation
+      - run: pip install Pillow edge-tts && npm ci && npm run build
+      - name: Render preview với nhạc và phụ đề (không giọng đọc)
+        run: node dist/index.js --preview
+        env:
+          FORCE_SILENT: '1'
+      - uses: actions/upload-artifact@v4
+        with:
+          name: hk1-review-preview-mp4
+          path: pipelines/hk1-review/output/on-thi-cuoi-hk1-lop10-2026-2027-preview-3phut.mp4
+          retention-days: 30
+          if-no-files-found: error
+      - name: Upload preview vào Release chung
+        if: github.event_name == 'push'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          tag=v1.0.0-mega-lop10-hki-2026-2027
+          cp output/on-thi-cuoi-hk1-lop10-2026-2027-preview-3phut.mp4 output/preview-9phut-khong-giong-doc.mp4
+          if gh release view "$tag" >/dev/null 2>&1; then
+            gh release upload "$tag" output/preview-9phut-khong-giong-doc.mp4 --clobber
+          else
+            gh release create "$tag" output/preview-9phut-khong-giong-doc.mp4 --target main --title 'Ôn tập cuối HKI lớp 10 2026–2027' --notes 'Bản xem thử không có giọng đọc. Ví dụ tự biên soạn theo ma trận; không đảm bảo điểm số.'
+          fi
