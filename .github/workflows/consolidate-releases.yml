@@ -31,25 +31,32 @@ jobs:
       - name: Tải → gộp → dọn release → ghi chú theo dung lượng
         env:
           GH_TOKEN: ${{ github.token }}
+          CANON: ${{ inputs.canonical }}
+          DELETE_SOURCES: ${{ inputs.delete_sources }}
         run: |
-          set -euo pipefail
-          CANON="${{ inputs.canonical }}"
+          # KHÔNG dùng set -e: từng lỗi đều được bắt, gh stderr nhét vào annotation,
+          # bước xóa release chỉ chạy khi TOÀN BỘ asset của release đó đã chuyển xong.
+          set -uo pipefail
           WORK="$RUNNER_TEMP/consolidate"
           mkdir -p "$WORK/dl"
-          gh release list --limit 100 --json tagName --jq '.[].tagName' > "$WORK/tags.txt"
+          : > "$WORK/dl-failed.txt"; : > "$WORK/up-failed.txt"
+          if ! gh release list --limit 100 --json tagName --jq '.[].tagName' > "$WORK/tags.txt" 2>"$WORK/err.txt"; then
+            echo "::error::gh release list thất bại: $(head -c400 "$WORK/err.txt")"; exit 1
+          fi
           echo "Release hiện có:"; cat "$WORK/tags.txt"
-          # 1) Tải toàn bộ asset của release KHÁC canonical
+          # 1) Tải asset của release KHÁC canonical (lỗi → warning + ghi tên tag, KHÔNG xóa tag đó)
           while IFS= read -r tag; do
             [ "$tag" = "$CANON" ] && continue
             mkdir -p "$WORK/dl/$tag"
-            if gh release download "$tag" --dir "$WORK/dl/$tag" --clobber; then
+            if gh release download "$tag" --dir "$WORK/dl/$tag" --clobber 2>"$WORK/err.txt"; then
               echo "✓ đã tải $(find "$WORK/dl/$tag" -type f | wc -l) asset từ $tag"
             else
-              echo "::warning::không tải được asset từ $tag — bỏ qua"
+              echo "::warning::tải asset từ $tag thất bại: $(head -c400 "$WORK/err.txt") — sẽ KHÔNG xóa $tag"
+              echo "$tag" >> "$WORK/dl-failed.txt"
             fi
           done < "$WORK/tags.txt"
-          # 2) Upload vào canonical; trùng tên thì đổi tên kèm tag nguồn
-          gh release view "$CANON" --json assets --jq '.assets[].name' > "$WORK/canon-names.txt" || true
+          # 2) Upload vào canonical; trùng tên → đổi tên kèm tag nguồn; lỗi → warning + giữ nguồn
+          gh release view "$CANON" --json assets --jq '.assets[].name' > "$WORK/canon-names.txt" 2>/dev/null || : > "$WORK/canon-names.txt"
           while IFS= read -r f; do
             [ -f "$f" ] || continue
             src=$(basename "$(dirname "$f")")
@@ -57,18 +64,34 @@ jobs:
             if grep -Fxq "$target" "$WORK/canon-names.txt"; then
               target="${src}--${target}"
             fi
-            echo "→ upload $src :: $(basename "$f") → $CANON::$target"
-            gh release upload "$CANON" "$f" --clobber
-            echo "$target" >> "$WORK/canon-names.txt"
+            if gh release upload "$CANON" "$f" --clobber 2>"$WORK/err.txt"; then
+              echo "→ đã gộp $src :: $target"
+              echo "$target" >> "$WORK/canon-names.txt"
+            else
+              echo "::warning::upload $target (từ $src) thất bại: $(head -c400 "$WORK/err.txt") — giữ nguyên release nguồn"
+              echo "$src" >> "$WORK/up-failed.txt"
+            fi
           done < <(find "$WORK/dl" -mindepth 2 -type f)
-          # 3) Xóa release nguồn (giữ canonical)
-          if [ "${{ inputs.delete_sources }}" = "true" ]; then
+          # 3) Xóa release nguồn CHỈ khi tag không dính lỗi tải/upload ở trên
+          if [ "$DELETE_SOURCES" = "true" ]; then
             while IFS= read -r tag; do
               [ "$tag" = "$CANON" ] && continue
-              gh release delete "$tag" --yes --cleanup-tag && echo "✓ đã xóa release $tag"
+              if grep -Fxq "$tag" "$WORK/dl-failed.txt" || grep -Fxq "$tag" "$WORK/up-failed.txt"; then
+                echo "::warning::giữ release $tag vì chưa gộp xong toàn bộ asset"
+                continue
+              fi
+              if gh release delete "$tag" --yes --cleanup-tag 2>"$WORK/err.txt"; then
+                echo "✓ đã xóa release $tag"
+              else
+                echo "::warning::không xóa được $tag: $(head -c400 "$WORK/err.txt")"
+              fi
             done < "$WORK/tags.txt"
           fi
           # 4) Ghi chú mới: BẢNG SẮP THEO DUNG LƯỢNG giảm dần
+          if ! gh release view "$CANON" --json assets --jq '.assets[] | "\(.name)\t\(.size)"' \
+               | sort -t $'\t' -k2,2nr > "$WORK/assets.tsv" 2>"$WORK/err.txt"; then
+            echo "::error::không đọc được asset của $CANON: $(head -c400 "$WORK/err.txt")"; exit 1
+          fi
           {
             echo "Video ôn thi cuối HK1 lớp 10 — Năm học 2026–2027 — **MỌI video gộp vào MỘT release duy nhất**."
             echo
@@ -76,15 +99,19 @@ jobs:
             echo
             echo "| # | File | Dung lượng |"
             echo "|---:|---|---:|"
-            gh release view "$CANON" --json assets --jq '.assets[] | "\(.name)\t\(.size)"' \
-              | sort -t $'\t' -k2,2nr \
-              | awk -F'\t' 'BEGIN{i=1} {printf "| %d | `%s` | %.1f MB |\n", i++, $1, $2/1048576}'
+            awk -F'\t' 'BEGIN{i=1} {printf "| %d | `%s` | %.1f MB |\n", i++, $1, $2/1048576}' "$WORK/assets.tsv"
             echo
             echo "_Gộp tự động bởi workflow \`consolidate-releases.yml\`._"
           } > "$WORK/notes.md"
-          gh release edit "$CANON" \
-            --title "Video ôn thi cuối HK1 lớp 10 2026-2027 — TOÀN BỘ video (MỘT Release duy nhất)" \
-            --notes-file "$WORK/notes.md"
+          if ! gh release edit "$CANON" \
+                --title "Video ôn thi cuối HK1 lớp 10 2026-2027 — TOÀN BỘ video (MỘT Release duy nhất)" \
+                --notes-file "$WORK/notes.md" 2>"$WORK/err.txt"; then
+            echo "::error::gh release edit thất bại: $(head -c400 "$WORK/err.txt")"; exit 1
+          fi
           gh release edit "$CANON" --latest || true
-          echo "✓ HOÀN THÀN — release duy nhất: $CANON"
-          gh release view "$CANON" --json assets --jq '"asset count: \(.assets | length)"'
+          total_assets=$(wc -l < "$WORK/assets.tsv")
+          echo "✓ HOÀN THÀN — release duy nhất: $CANON ($total_assets asset, sắp theo dung lượng)"
+          if [ -s "$WORK/dl-failed.txt" ] || [ -s "$WORK/up-failed.txt" ]; then
+            echo "::error::chưa gộp hết: tải lỗi=[$(tr '\n' ',' < "$WORK/dl-failed.txt")] upload lỗi=[$(tr '\n' ',' < "$WORK/up-failed.txt")]"
+            exit 1
+          fi
