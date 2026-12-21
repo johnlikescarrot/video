@@ -1,0 +1,9 @@
+name: ping
+on:
+  push:
+    branches: [arena/0d75edbb-video]
+jobs:
+  ping:
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo "pong from actions"; node -v; ffmpeg -version | head -1
