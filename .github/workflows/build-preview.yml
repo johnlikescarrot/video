@@ -1,0 +1,62 @@
+name: Build preview 3 phút (cho PR)
+
+on:
+  pull_request:
+    branches: [main]
+  push:
+    branches: ["arena/**"]
+
+permissions:
+  contents: read
+  pull-requests: write
+
+jobs:
+  preview:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+          cache: "npm"
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Cài ffmpeg + font
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq ffmpeg fonts-dejavu fonts-liberation
+
+      - name: Cài deps
+        run: |
+          pip install Pillow edge-tts
+          npm ci || npm install
+          npm run build
+
+      - name: Build preview 3 phút
+        run: node dist/index.js --preview
+        env:
+          FORCE_SILENT: "0"
+
+      - name: Upload artifact preview
+        uses: actions/upload-artifact@v4
+        with:
+          name: video-preview-mp4
+          path: output/*.mp4
+          retention-days: 30
+
+      - name: Comment kích thước MP4 lên PR
+        if: github.event_name == 'pull_request'
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          SIZE=$(stat -c%s output/on-thi-cuoi-hk1-lop10-2026-2027-preview-3phut.mp4 2>/dev/null || echo 0)
+          MB=$(python3 -c "print(f'{$SIZE/1024/1024:.1f} MB')")
+          echo "Preview MP4: $MB ($SIZE bytes)"
+          gh pr comment ${{ github.event.pull_request.number }} --body "🎬 Preview 3 phút đã build xong: **$MB**. Xem artifact \`video-preview-mp4\` trong run này. Video full 90+ phút sẽ build khi merge vào main và upload lên Release duy nhất \`hk1-2026-2027-lop10\`."

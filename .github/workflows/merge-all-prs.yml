@@ -1,0 +1,24 @@
+name: Merge tất cả PR theo kích thước MP4 lớn nhất
+
+# LUÔN HỢP NHẤT TẤT CẢ CÁC PR, SẮP XẾP THEO KÍCH THƯỚC MP4 LỚN NHẤT.
+# Chạy thủ công từ tab Actions. Script: scripts/merge-prs-by-size.sh
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pull-requests: write
+
+jobs:
+  merge:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Merge PRs theo kích thước MP4
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: bash scripts/merge-prs-by-size.sh

@@ -1,0 +1,93 @@
+name: Build video 90+ phút (full) + Release duy nhất
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: "Chế độ build"
+        required: true
+        default: "full"
+        type: choice
+        options: [full, preview]
+
+permissions:
+  contents: write
+  pull-requests: write
+
+concurrency:
+  group: build-video
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 360
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+          cache: "npm"
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Cài ffmpeg + font tiếng Việt
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq ffmpeg fonts-dejavu fonts-liberation
+          ffmpeg -version | head -n 1
+
+      - name: Cài Python deps (Pillow, edge-tts)
+        run: |
+          pip install Pillow edge-tts
+
+      - name: Cài Node deps + build TypeScript
+        run: |
+          npm ci || npm install
+          npm run build
+
+      - name: Kiểm tra nội dung + duration
+        run: node dist/index.js --check
+
+      - name: Build video FULL (>90 phút)
+        run: node dist/index.js --full
+        env:
+          # edge-tts cần internet đầy đủ (GitHub Actions có)
+          FORCE_SILENT: "0"
+
+      - name: Kiểm tra file MP4
+        run: |
+          ls -lh output/*.mp4
+          ffprobe -v error -show_entries format=duration,size -of default=noprint_wrappers=1 output/on-thi-cuoi-hk1-lop10-2026-2027-95phut.mp4 || true
+
+      - name: Upload artifact (giữ 90 ngày)
+        uses: actions/upload-artifact@v4
+        with:
+          name: video-full-mp4
+          path: output/*.mp4
+          retention-days: 90
+          if-no-files-found: error
+
+      # LUÔN tải tất cả video lên MỘT bản phát hành duy nhất (tag cố định, --clobber)
+      - name: Upload lên Release duy nhất
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          TAG="hk1-2026-2027-lop10"
+          if gh release view "$TAG" >/dev/null 2>&1; then
+            echo "Release $TAG đã tồn tại — upload (clobber) vào release này"
+            gh release upload "$TAG" output/*.mp4 --clobber
+          else
+            echo "Tạo Release $TAG mới"
+            gh release create "$TAG" output/*.mp4 \
+              --title "Video ôn thi cuối HK1 lớp 10 — 2026-2027 (90+ phút)" \
+              --notes "Video ôn thi cuối HK1 lớp 10 (2026-2027) dài 90+ phút, MP4 1920x1080. Bao gồm Ngữ Văn, Toán, Tiếng Anh, Vật Lý theo ma trận đề thi. Hoạt hình mỗi giây, nhạc nền, giọng đọc tiếng Việt, phụ đề. Tải file MP4 trong release này."
+          fi
+          gh release view "$TAG" --json tagName,name,assets --jq '{tag: .tagName, assets: [.assets[] | {name: .name, size: .size}]}'
