@@ -1,0 +1,34 @@
+name: Harvest đề thi 2026-2027 (VietJack + Loigiaihay)
+on:
+  workflow_dispatch:
+    inputs:
+      samples:
+        description: 'Lưu HTML mẫu (research/crawl/samples) để phát triển parser'
+        type: boolean
+        default: false
+  push:
+    paths:
+      - 'scripts/harvest.ts'
+      - '.github/workflows/harvest.yml'
+permissions:
+  contents: write
+jobs:
+  harvest:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: npm ci --no-audit --no-fund || npm install --no-audit --no-fund
+      - name: Crawl
+        run: npx tsx scripts/harvest.ts ${{ inputs.samples && '--samples' || '' }}
+      - name: Commit bank
+        run: |
+          git config user.name arena-ci
+          git config user.email arena-ci@users.noreply.github.com
+          git add research/crawl/index.json research/crawl/questions.json research/crawl/summary.txt research/crawl/samples 2>/dev/null || true
+          git commit -m "chore(research): harvest đề 2026-2027 từ VietJack & Loigiaihay [skip ci]" || true
+          git pull --rebase || true
+          git push || true
