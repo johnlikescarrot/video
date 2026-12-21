@@ -25,4 +25,4 @@ hãy chạy thử trong thư mục của nó, render MP4, rồi tải MP4 lên *
 `on-tap-cuoi-hki-lop10-2026-2027` và ghi lại kích thước MP4 để xếp hạng lại.
 
 Các PR đã hợp nhất trực tiếp vào `main` trước đó: #1 và #2 (nghiên cứu ma trận),
-#3 (pipeline Remotion ở root, ~140 phút), #10 (pipeline TypeScript trong `mega-typescript/`).
+#3 và #4 (pipeline Remotion ở root, ~140 phút), #10 (pipeline TypeScript trong `mega-typescript/`).
