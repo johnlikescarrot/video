@@ -38,7 +38,8 @@ jobs:
       - uses: actions/upload-artifact@v4
         with:
           name: bank
-          path: dist/
+          path: final-hk1-video/dist/
+          if-no-files-found: error
           retention-days: 7
 
   render:
@@ -70,7 +71,8 @@ jobs:
       - uses: actions/upload-artifact@v4
         with:
           name: chunk-${{ matrix.chunk }}
-          path: out/chunk-${{ matrix.chunk }}.mp4
+          path: final-hk1-video/out/chunk-${{ matrix.chunk }}.mp4
+          if-no-files-found: error
           retention-days: 7
 
   merge-and-publish:
