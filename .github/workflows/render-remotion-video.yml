@@ -300,17 +300,45 @@ jobs:
           path: parts
       - name: Ghép đoạn + mix nhạc/thuyết minh → final/
         run: |
-          mkdir -p final
+          set -euo pipefail
+          mkdir -p final parts-flat audio-flat
+          # Thu phẳng MỌI layout artifact (upload-artifact tính common-root khác nhau tùy số file match:
+          # audio có thể về audio/audio/… + audio/public/music.wav, video có thể giữ đường dẫn đầy đủ)
+          find parts -type f -name '*.mp4' -exec mv -n {} parts-flat/ + || true
+          find audio -type f \( -name 'narration-*.wav' -o -name 'music.wav' \) -exec mv -n {} audio-flat/ + || true
+          echo "== parts-flat =="; ls -la parts-flat/ || true
+          echo "== audio-flat =="; ls -la audio-flat/ || true
           for subj in toan vatli nguvan tienganh; do
+            for c in 0 1; do
+              if [ ! -s "parts-flat/$subj-part$c.mp4" ]; then
+                echo "::error::THIẾU đoạn $subj-part$c.mp4 — artifact chứa:"; find parts -type f | head -40; exit 1
+              fi
+            done
+            if [ ! -s "audio-flat/narration-$subj.wav" ]; then
+              echo "::error::THIẾU narration-$subj.wav — artifact chứa:"; find audio -type f | head -40; exit 1
+            fi
+            if [ ! -s "audio-flat/music.wav" ]; then echo "::error::THIẾU music.wav"; exit 1; fi
             : > "concat-$subj-parts.txt"
             for c in 0 1; do
-              echo "file '$PWD/parts/$subj-part$c.mp4'" >> "concat-$subj-parts.txt"
+              echo "file '$PWD/parts-flat/$subj-part$c.mp4'" >> "concat-$subj-parts.txt"
             done
-            ffmpeg -y -v error -f concat -safe 0 -i "concat-$subj-parts.txt" -c copy "parts/$subj.mp4"
-            dur=$(ffprobe -v error -show_entries format=duration -of csv=p=0 "parts/$subj.mp4")
-            ffmpeg -y -v error -i "parts/$subj.mp4" -i "audio/narration-$subj.wav" -stream_loop -1 -i audio/music.wav \
+            if ! ffmpeg -y -v error -f concat -safe 0 -i "concat-$subj-parts.txt" -c copy "parts-flat/$subj.mp4"; then
+              echo "::warning::concat -c copy lỗi $subj → re-encode"
+              ffmpeg -y -v error -f concat -safe 0 -i "concat-$subj-parts.txt" -c:v libx264 -preset veryfast -crf 18 -c:a aac "parts-flat/$subj.mp4" \
+                || { echo "::error::concat re-encode $subj thất bại"; exit 1; }
+            fi
+            dur=$(ffprobe -v error -show_entries format=duration -of csv=p=0 "parts-flat/$subj.mp4" 2>/dev/null || true)
+            if [ -z "$dur" ] || [ "$dur" = "0.000000" ]; then
+              echo "::warning::ffprobe không đọc được parts-flat/$subj.mp4 → re-encode concat"
+              ffmpeg -y -v error -f concat -safe 0 -i "concat-$subj-parts.txt" -c:v libx264 -preset veryfast -crf 18 -c:a aac "parts-flat/$subj.mp4" \
+                || { echo "::error::re-encode $subj thất bại"; exit 1; }
+              dur=$(ffprobe -v error -show_entries format=duration -of csv=p=0 "parts-flat/$subj.mp4") \
+                || { echo "::error::ffprobe $subj vẫn lỗi sau re-encode"; exit 1; }
+            fi
+            ffmpeg -y -v error -i "parts-flat/$subj.mp4" -i "audio-flat/narration-$subj.wav" -stream_loop -1 -i "audio-flat/music.wav" \
               -filter_complex "[1:a]volume=1.0[nar];[2:a]volume=0.13,atrim=0:${dur}[mus];[nar][mus]amix=inputs=2:duration=first:normalize=0[aout]" \
-              -map 0:v -map "[aout]" -c:v copy -c:a aac -b:a 160k -t "$dur" "final/$subj-10.mp4"
+              -map 0:v -map "[aout]" -c:v copy -c:a aac -b:a 160k -t "$dur" "final/$subj-10.mp4" \
+              || { echo "::error::mix/thuyết minh $subj thất bại"; exit 1; }
             echo "final/$subj-10.mp4 — $(printf '%.0f' "$dur") giây"
           done
       - name: Nối bản MEGA duy nhất (4 môn liên tục ≈ 6,5 giờ)
@@ -338,11 +366,11 @@ jobs:
             echo "| Thứ tự | File | Dung lượng | Thời lượng |"
             echo "|---|---|---|---|"
             n=1
-            ls -S final/*.mp4 | while IFS= read -r f; do
+            while IFS= read -r f; do
               d=$(ffprobe -v error -show_entries format=duration -of csv=p=0 "$f")
               printf "| %s | %s | %s | %s |\n" "$n" "$(basename "$f")" "$(numfmt --to=iec $(stat -c%s "$f"))" "$(date -u -d @${d%.*} +%H:%M:%S 2>/dev/null || echo ${d%.*}s)"
               n=$((n+1))
-            done
+            done < <(ls -S final/*.mp4)
           } > release-notes.md
           cat release-notes.md
       - name: Đăng TẤT CẢ MP4 lên MỘT GitHub Release duy nhất
