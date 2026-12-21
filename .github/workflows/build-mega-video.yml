@@ -1,0 +1,184 @@
+name: Build 108-Minute Full HD MP4 (TypeScript + OpenDesign)
+
+on:
+  workflow_dispatch:
+  push:
+    branches:
+      - arena/8d9e4715-video
+    paths:
+      - 'src/**'
+      - 'open-design/design-tokens.json'
+      - 'package.json'
+      - 'tsconfig.json'
+      - '.github/workflows/build-mega-video.yml'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: mega-video-${{ github.ref }}
+  cancel-in-progress: true
+
+env:
+  RELEASE_TAG: v1.0.0-mega-lop10-hki-2026-2027
+  RELEASE_TITLE: "Ôn Thi Cuối HKI Lớp 10 (2026–2027) · Siêu Video 108 Phút Full HD 1080p"
+
+jobs:
+  validate:
+    name: Typecheck, Verify 108m Manifest & Build OpenDesign Hyperframes
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: 'npm'
+
+      - name: Install dependencies
+        run: npm install --no-audit --no-fund
+
+      - name: Typecheck TypeScript
+        run: npm run typecheck
+
+      - name: Verify 108-minute (>90m) manifest & scene integrity
+        run: npm run verify
+
+      - name: Build OpenDesign Hyperframes interactive preview HTML
+        run: npm run build:hyperframes
+
+      - name: Upload Hyperframes HTML preview artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: open-design-hyperframes-preview
+          path: open-design/index.html
+          retention-days: 7
+
+      - name: Ensure single GitHub Release exists
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if ! gh release view "$RELEASE_TAG" >/dev/null 2>&1; then
+            gh release create "$RELEASE_TAG" \
+              --title "$RELEASE_TITLE" \
+              --target "$GITHUB_SHA" \
+              --notes "Siêu video ôn thi Cuối HKI Lớp 10 năm học 2026–2027 (4 môn: Ngữ văn 10, Toán 10 KNTT, Vật lý 10, Tiếng Anh 10 Global Success). Xây dựng 100% bằng TypeScript + @napi-rs/canvas + FFmpeg + OpenDesign motion system (https://github.com/nexu-io/open-design). Dữ liệu câu hỏi đối chiếu trực tiếp từ 4 ma trận gốc, vietjack.com và loigiaihay.com, kiểm chứng đáp án bằng Python. Nhạc nền tổng hợp 48 kHz Stereo DSP riêng theo từng môn." \
+              --latest
+          else
+            echo "Release $RELEASE_TAG already exists; will update assets."
+          fi
+
+  render-shard:
+    name: Render Shard ${{ matrix.shard }} (1080p24 + 48kHz Audio)
+    needs: validate
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    strategy:
+      fail-fast: false
+      max-parallel: 18
+      matrix:
+        shard: ['00', '01', '02', '03', '04', '05', '06', '07', '08', '09', '10', '11', '12', '13', '14', '15', '16', '17']
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: 'npm'
+
+      - name: Install FFmpeg & Vietnamese/Math Fonts
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq ffmpeg fonts-noto-core fonts-dejavu-core fonts-liberation fonts-stix
+          fc-cache -f
+
+      - name: Install Node packages
+        run: npm install --no-audit --no-fund
+
+      - name: Render TypeScript shard ${{ matrix.shard }}
+        run: npx tsx src/renderer/render-shard.ts --shard "${{ matrix.shard }}" --out out
+
+      - name: Inspect shard MP4 via ffprobe
+        run: |
+          ls -lh out/shard-${{ matrix.shard }}-*.mp4
+          ffprobe -v error -show_entries format=duration,size,bit_rate -of default=noprint_wrappers=1 out/shard-${{ matrix.shard }}-*.mp4
+
+      - name: Upload shard MP4 artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: shard-${{ matrix.shard }}
+          path: out/shard-${{ matrix.shard }}-*.mp4
+          compression-level: 0
+          retention-days: 3
+
+  assemble-and-release:
+    name: Concat 108m Master + 4 Subject MP4s → Single GitHub Release
+    needs: render-shard
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Install FFmpeg
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq ffmpeg
+
+      - name: Download all 18 shard MP4s & Hyperframes preview
+        uses: actions/download-artifact@v4
+        with:
+          path: shards
+
+      - name: Show disk & downloaded shard inventory
+        run: |
+          df -h
+          find shards -type f | sort | xargs ls -lh
+
+      - name: Concatenate Master 108-Min MP4 + 4 Subject MP4s (lossless stream copy)
+        run: |
+          mkdir -p release-assets
+          cp shards/open-design-hyperframes-preview/index.html release-assets/open-design-hyperframes-preview.html
+
+          # Build ordered concat lists
+          rm -f /tmp/all.txt /tmp/van.txt /tmp/toan.txt /tmp/ly.txt /tmp/anh.txt
+          for id in 00 01 02 03 04 05 06 07 08 09 10 11 12 13 14 15 16 17; do
+            f=$(ls shards/shard-${id}/shard-${id}-*.mp4)
+            echo "file '$PWD/$f'" >> /tmp/all.txt
+          done
+          for id in 01 02 03 04; do echo "file '$PWD/$(ls shards/shard-${id}/shard-${id}-*.mp4)'" >> /tmp/van.txt; done
+          for id in 05 06 07 08 09; do echo "file '$PWD/$(ls shards/shard-${id}/shard-${id}-*.mp4)'" >> /tmp/toan.txt; done
+          for id in 10 11 12 13; do echo "file '$PWD/$(ls shards/shard-${id}/shard-${id}-*.mp4)'" >> /tmp/ly.txt; done
+          for id in 14 15 16; do echo "file '$PWD/$(ls shards/shard-${id}/shard-${id}-*.mp4)'" >> /tmp/anh.txt; done
+
+          ffmpeg -y -f concat -safe 0 -i /tmp/all.txt -c copy -movflags +faststart release-assets/00-MEGA-ALL-4-SUBJECTS-108MIN-1080P.mp4
+          ffmpeg -y -f concat -safe 0 -i /tmp/van.txt -c copy -movflags +faststart release-assets/01-NGU-VAN-10-24MIN-1080P.mp4
+          ffmpeg -y -f concat -safe 0 -i /tmp/toan.txt -c copy -movflags +faststart release-assets/02-TOAN-10-KNTT-30MIN-1080P.mp4
+          ffmpeg -y -f concat -safe 0 -i /tmp/ly.txt -c copy -movflags +faststart release-assets/03-VAT-LY-10-24MIN-1080P.mp4
+          ffmpeg -y -f concat -safe 0 -i /tmp/anh.txt -c copy -movflags +faststart release-assets/04-TIENG-ANH-10-GLOBAL-SUCCESS-21MIN-1080P.mp4
+
+          rm -rf shards
+
+          echo "=== FINAL RELEASE ASSETS (SORTED BY SIZE DESC) ==="
+          ls -lhS release-assets/
+          for mp4 in release-assets/*.mp4; do
+            echo "--- $mp4 ---"
+            ffprobe -v error -show_entries format=duration,size,bit_rate:stream=codec_name,width,height,r_frame_rate,sample_rate -of default=noprint_wrappers=1 "$mp4"
+          done
+
+      - name: Verify GitHub Release 2 GiB per-asset limit
+        run: |
+          for mp4 in release-assets/*.mp4; do
+            sz=$(stat -c%s "$mp4")
+            echo "$mp4 = $sz bytes"
+            if [ "$sz" -ge 2147483648 ]; then
+              echo "ERROR: $mp4 exceeds GitHub 2 GiB single-asset limit!"
+              exit 1
+            fi
+          done
+
+      - name: Upload ALL videos to the SINGLE GitHub Release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release upload "$RELEASE_TAG" release-assets/* --clobber
+          gh release view "$RELEASE_TAG" --json tagName,url,assets --jq '{tagName, url, assets: (.assets | sort_by(-.size) | map({name, sizeMB: ((.size / 1048576 * 100 | round) / 100)}))}'

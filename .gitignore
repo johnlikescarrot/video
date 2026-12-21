@@ -1,0 +1,12 @@
+node_modules/
+dist/
+out/
+build/
+*.mp4
+*.wav
+*.mkv
+*.png
+*.jpg
+!open-design/*.png
+.DS_Store
+/tmp/
