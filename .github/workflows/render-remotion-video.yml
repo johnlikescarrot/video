@@ -349,9 +349,26 @@ jobs:
           done
       - name: Nối bản MEGA duy nhất (4 môn liên tục ≈ 6,5 giờ)
         run: |
+          set -euo pipefail
           : > concat-final.txt
           for subj in toan vatli nguvan tienganh; do echo "file '$PWD/final/$subj-10.mp4'" >> concat-final.txt; done
           ffmpeg -y -v error -f concat -safe 0 -i concat-final.txt -c copy "final/mega-on-tap-cuoi-hki-lop10.mp4"
+          # GitHub Release giới hạn 2 GB/asset — MEGA ≈ 4,4 GB phải chia bằng
+          # stream-copy (KHÔNG re-encode, ~1 giây/ phần) thành các phần ≤ ~1,95 GB.
+          MEGA="final/mega-on-tap-cuoi-hki-lop10.mp4"
+          LIMIT=$((1950 * 1024 * 1024))
+          if [ "$(stat -c%s "$MEGA")" -gt "$LIMIT" ]; then
+            echo "::warning::MEGA $(stat -c%s "$MEGA") B vượt 2 GB/asset → chia stream-copy 7800s/phần"
+            ffmpeg -y -v error -i "$MEGA" -c copy -f segment -segment_time 7800 -reset_timestamps 1 \
+              "final/mega-part%02d.mp4" || { echo "::error::chia MEGA thất bại"; exit 1; }
+            for p in final/mega-part*.mp4; do
+              ps=$(stat -c%s "$p")
+              if [ "$ps" -gt "$LIMIT" ]; then echo "::error::phần $p vẫn vượt 2 GB ($ps B)"; exit 1; fi
+            done
+            # Đưa bản gốc khỏi final/ để bước ghi chú + đăng upload chỉ thấy file ≤ 2 GB
+            mv "$MEGA" "mega-original-4gb-KHONG-dang-tai.mp4"
+            echo "::warning::Đã chia MEGA; bản gốc 4,4 GB để ngoài final/ (không đăng tải)"
+          fi
           for f in final/*.mp4; do
             d=$(ffprobe -v error -show_entries format=duration -of csv=p=0 "$f")
             echo "$f — $(printf '%.0f' $d) giây — $(numfmt --to=iec $(stat -c%s "$f"))"
@@ -361,7 +378,7 @@ jobs:
           {
             echo "## 🎬 VIDEO ÔN TẬP CUỐI HKI LỚP 10 (2026–2027) — BẢN PHÁT HÀNH DUY NHẤT"
             echo ""
-            echo "- **4 video môn > 90 phút** (Toán 91′ · Vật lí 95′ · Ngữ văn 95′ · Tiếng Anh 108′) + **bản MEGA ≈ 6,5 giờ**"
+            echo "- **4 video môn > 90 phút** (Toán 91′ · Vật lí 95′ · Ngữ văn 95′ · Tiếng Anh 108′) + **bản MEGA ≈ 6,5 giờ** (tự chia \`mega-part*.mp4\` ≤2 GB theo giới hạn GitHub)"
             echo "- **230 cảnh** bám 100% ma trận đề cuối HKI 2026–2027 (Ngữ văn · Toán · Vật lí · Tiếng Anh),"
             echo "  câu hỏi tham khảo vietjack.com & loigiaihay.com — **hoạt hình MỖI GIÂY**, nhạc nền tự tổng hợp (royalty-free)"
             echo "- Render 100% TypeScript (Remotion) trên GitHub Actions; thiết kế theo design-system của nexu-io/open-design"
@@ -384,13 +401,32 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
+          set -euo pipefail
           TAG="on-tap-cuoi-hki-lop10-2026-2027"
+          LIMIT=$((1950 * 1024 * 1024))
+          shopt -s nullglob
+          UPLOAD=()
+          for f in final/*.mp4; do
+            s=$(stat -c%s "$f")
+            if [ "$s" -gt "$LIMIT" ]; then
+              echo "::warning::bỏ qua $(basename "$f") ($s B) — vượt giới hạn 2 GB/asset của GitHub"
+              continue
+            fi
+            UPLOAD+=("$f")
+          done
+          if [ "${#UPLOAD[@]}" -eq 0 ]; then
+            echo "::error::không có file MP4 nào ≤2 GB để đăng"; exit 1
+          fi
+          echo "Sẽ đăng ${#UPLOAD[@]} file: ${UPLOAD[*]}"
           if gh release view "$TAG" >/dev/null 2>&1; then
-            gh release upload "$TAG" final/*.mp4 --clobber
-            gh release edit "$TAG" --notes-file release-notes.md
+            gh release upload "$TAG" "${UPLOAD[@]}" --clobber \
+              || { echo "::error::gh release upload thất bại (kiểm tra 2 GB/asset + quyền contents:write)"; exit 1; }
+            gh release edit "$TAG" --notes-file release-notes.md \
+              || { echo "::error::gh release edit notes thất bại"; exit 1; }
           else
-            gh release create "$TAG" final/*.mp4 \
+            gh release create "$TAG" "${UPLOAD[@]}" \
               --title "🎬 On tap cuoi HKI Lop 10 (2026-2027) — 4 môn >90 phút + MEGA 6,5 giờ" \
-              --notes-file release-notes.md
+              --notes-file release-notes.md \
+              || { echo "::error::gh release create thất bại"; exit 1; }
           fi
           echo "✅ Đã đăng TẤT CẢ MP4 lên MỘT release duy nhất (sắp theo dung lượng giảm dần)."
