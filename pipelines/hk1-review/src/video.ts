@@ -99,7 +99,7 @@ export function buildSegments(
       `-i "${esc(audio)}"`,
       `-vf "${vf}"`,
       `-c:v libx264 -preset ${VIDEO.preset} -crf ${VIDEO.crf} -pix_fmt yuv420p -r ${VIDEO.fps}`,
-      `-c:a aac -b:a 192k -ar 44100 -ac 2`,
+      `-af apad -c:a aac -b:a 192k -ar 44100 -ac 2`,
       `-t ${segDur} -shortest "${esc(out)}"`,
     ].join(" ");
 
@@ -116,7 +116,7 @@ export function buildSegments(
         `drawbox=x=0:y=ih-12:w='iw*t/${segDur}':h=12:color=${VIDEO.palette.accent}:t=fill`,
       ].join(",");
       execSync(
-        `"${ffmpeg}" -y -loop 1 -framerate ${VIDEO.fps} -i "${esc(slide)}" -i "${esc(audio)}" -vf "${vf2}" -c:v libx264 -preset ${VIDEO.preset} -crf ${VIDEO.crf} -pix_fmt yuv420p -r ${VIDEO.fps} -c:a aac -b:a 192k -ar 44100 -ac 2 -t ${segDur} -shortest "${esc(out)}"`,
+        `"${ffmpeg}" -y -loop 1 -framerate ${VIDEO.fps} -i "${esc(slide)}" -i "${esc(audio)}" -vf "${vf2}" -c:v libx264 -preset ${VIDEO.preset} -crf ${VIDEO.crf} -pix_fmt yuv420p -r ${VIDEO.fps} -af apad -c:a aac -b:a 192k -ar 44100 -ac 2 -t ${segDur} -shortest "${esc(out)}"`,
         { stdio: "inherit", timeout: 600_000 }
       );
     }
@@ -180,12 +180,12 @@ export function concatFinal(
     .join(" ");
 
   try {
-    execSync(cmd, { stdio: "inherit", timeout: 1800_000 });
+    execSync(cmd, { stdio: "inherit", timeout: 21_000_000 });
   } catch (e) {
     console.warn("[concat] trộn nhạc ducking thất bại, fallback amix đơn giản");
     execSync(
       `"${ffmpeg}" -y -i "${esc(tmpConcat)}" -stream_loop -1 -i "${esc(musicFile)}" -filter_complex "[0:a][1:a]amix=inputs=2:duration=first:dropout_transition=0:normalize=0[aout]" ${vf} -map 0:v -map "[aout]" -c:v libx264 -preset ${VIDEO.preset} -crf ${VIDEO.crf} -pix_fmt yuv420p -r ${VIDEO.fps} -c:a aac -b:a 192k -ar 44100 -ac 2 -movflags +faststart -t ${totalSec} "${esc(outFile)}"`,
-      { stdio: "inherit", timeout: 1800_000 }
+      { stdio: "inherit", timeout: 21_000_000 }
     );
   }
   try {

@@ -1,5 +1,6 @@
 import * as fs from "fs";
 import * as path from "path";
+import { execSync } from "child_process";
 import { VIDEO, RELEASE, OUTPUT } from "./config";
 import { TONG_QUAN_SEGMENTS } from "./content/tong-quan";
 import { NGU_VAN_SEGMENTS } from "./content/ngu-van";
@@ -115,9 +116,19 @@ async function main(): Promise<void> {
   console.log(`[main] ffmpeg: ${ffmpeg}`);
   const { audioFiles, usedTts } = synthesizeAll(items, OUTPUT.audioDir, {
     forceSilent: mode === "preview" && process.env.FORCE_SILENT === "1",
+    requireSpeech: mode === "full",
   });
   console.log(`[main] TTS used=${usedTts}`);
   ensureSilentAudio(audioFiles, items, ffmpeg);
+
+  // Đồng bộ mốc phụ đề với độ dài thực dùng cho từng đoạn.
+  for (let i = 0; i < items.length; i++) {
+    try {
+      const info = execSync(`"${ffmpeg}" -hide_banner -i "${audioFiles[i]}" 2>&1 | grep Duration`, { encoding: "utf-8" });
+      const m = info.match(/Duration: (\d+):(\d+):(\d+\.\d+)/);
+      if (m) items[i].estimatedSec = Math.max(items[i].estimatedSec, Math.ceil(+m[1] * 3600 + +m[2] * 60 + +m[3]) + 1);
+    } catch { throw new Error(`Không đọc được thời lượng ${audioFiles[i]}`); }
+  }
 
   // Phụ đề
   const srtFile = path.join(OUTPUT.dir, "subs.srt");

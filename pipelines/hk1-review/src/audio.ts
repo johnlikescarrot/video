@@ -13,11 +13,12 @@ import type { NarrationItem } from "./narration";
 export function synthesizeAll(
   items: NarrationItem[],
   audioDir: string,
-  opts: { forceSilent?: boolean } = {}
+  opts: { forceSilent?: boolean; requireSpeech?: boolean } = {}
 ): { audioFiles: string[]; usedTts: boolean } {
   fs.mkdirSync(audioDir, { recursive: true });
   const audioFiles: string[] = [];
   let usedTts = false;
+  const failures: string[] = [];
 
   for (let i = 0; i < items.length; i++) {
     const item = items[i];
@@ -37,12 +38,15 @@ export function synthesizeAll(
       if (st.size > 1000) {
         usedTts = true;
       } else {
+        failures.push(item.segment.id);
         console.warn(`[tts] file quá nhỏ, sẽ dùng silent: ${out}`);
       }
     } catch (e) {
+      failures.push(item.segment.id);
       console.warn(`[tts] thất bại cho ${item.segment.id}, sẽ dùng silent fallback: ${(e as Error).message}`);
     }
   }
+  if (opts.requireSpeech && failures.length) throw new Error(`Không tạo được giọng đọc cho: ${failures.join(", ")}`);
   return { audioFiles, usedTts };
 }
 
@@ -89,7 +93,7 @@ export function writeSrt(items: NarrationItem[], outFile: string): void {
     let cur = start;
     for (let i = 0; i < sentences.length; i += 2) {
       const text = sentences.slice(i, i + 2).join(" ");
-      const dur = Math.max(3, Math.round(item.estimatedSec / Math.ceil(sentences.length / 2)));
+      const dur = item.estimatedSec / Math.ceil(sentences.length / 2);
       blocks.push(`${blocks.length + 1}\n${fmt(cur)} --> ${fmt(cur + dur)}\n${text}\n`);
       cur += dur;
     }
