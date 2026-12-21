@@ -1,0 +1,90 @@
+name: Gộp toàn bộ video vào MỘT Release duy nhất
+# Theo yêu cầu: "upload TẤT CẢ video vào MỘT bản phát hành GitHub duy nhất".
+# Các pipeline khác nhau tạo ra nhiều release song song — job này tải toàn bộ
+# asset của các release khác về runner, gộp vào release canonical (đổi tên khi
+# trùng), xóa release nguồn, rồi viết lại ghi chú BẢNG SẮP THEO DUNG LƯỢNG giảm dần.
+on:
+  workflow_dispatch:
+    inputs:
+      canonical:
+        description: 'Tag release giữ lại — mọi video sẽ được gộp vào đây'
+        required: true
+        default: 'on-tap-cuoi-hki-lop10-2026-2027'
+      delete_sources:
+        description: 'Xóa các release nguồn sau khi gộp (true/false)'
+        required: true
+        default: 'true'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: consolidate-releases
+  cancel-in-progress: false
+
+jobs:
+  consolidate:
+    name: Gộp asset → 1 release + xóa release thừa
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    steps:
+      - name: Tải → gộp → dọn release → ghi chú theo dung lượng
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          CANON="${{ inputs.canonical }}"
+          WORK="$RUNNER_TEMP/consolidate"
+          mkdir -p "$WORK/dl"
+          gh release list --limit 100 --json tagName --jq '.[].tagName' > "$WORK/tags.txt"
+          echo "Release hiện có:"; cat "$WORK/tags.txt"
+          # 1) Tải toàn bộ asset của release KHÁC canonical
+          while IFS= read -r tag; do
+            [ "$tag" = "$CANON" ] && continue
+            mkdir -p "$WORK/dl/$tag"
+            if gh release download "$tag" --dir "$WORK/dl/$tag" --clobber; then
+              echo "✓ đã tải $(find "$WORK/dl/$tag" -type f | wc -l) asset từ $tag"
+            else
+              echo "::warning::không tải được asset từ $tag — bỏ qua"
+            fi
+          done < "$WORK/tags.txt"
+          # 2) Upload vào canonical; trùng tên thì đổi tên kèm tag nguồn
+          gh release view "$CANON" --json assets --jq '.assets[].name' > "$WORK/canon-names.txt" || true
+          while IFS= read -r f; do
+            [ -f "$f" ] || continue
+            src=$(basename "$(dirname "$f")")
+            target=$(basename "$f")
+            if grep -Fxq "$target" "$WORK/canon-names.txt"; then
+              target="${src}--${target}"
+            fi
+            echo "→ upload $src :: $(basename "$f") → $CANON::$target"
+            gh release upload "$CANON" "$f" --clobber
+            echo "$target" >> "$WORK/canon-names.txt"
+          done < <(find "$WORK/dl" -mindepth 2 -type f)
+          # 3) Xóa release nguồn (giữ canonical)
+          if [ "${{ inputs.delete_sources }}" = "true" ]; then
+            while IFS= read -r tag; do
+              [ "$tag" = "$CANON" ] && continue
+              gh release delete "$tag" --yes --cleanup-tag && echo "✓ đã xóa release $tag"
+            done < "$WORK/tags.txt"
+          fi
+          # 4) Ghi chú mới: BẢNG SẮP THEO DUNG LƯỢNG giảm dần
+          {
+            echo "Video ôn thi cuối HK1 lớp 10 — Năm học 2026–2027 — **MỌI video gộp vào MỘT release duy nhất**."
+            echo
+            echo "Các pipeline TypeScript (Remotion 4 + GitHub Actions) đều gộp về tag này; bảng tự động sắp theo dung lượng giảm dần."
+            echo
+            echo "| # | File | Dung lượng |"
+            echo "|---:|---|---:|"
+            gh release view "$CANON" --json assets --jq '.assets[] | "\(.name)\t\(.size)"' \
+              | sort -t $'\t' -k2,2nr \
+              | awk -F'\t' 'BEGIN{i=1} {printf "| %d | `%s` | %.1f MB |\n", i++, $1, $2/1048576}'
+            echo
+            echo "_Gộp tự động bởi workflow \`consolidate-releases.yml\`._"
+          } > "$WORK/notes.md"
+          gh release edit "$CANON" \
+            --title "Video ôn thi cuối HK1 lớp 10 2026-2027 — TOÀN BỘ video (MỘT Release duy nhất)" \
+            --notes-file "$WORK/notes.md"
+          gh release edit "$CANON" --latest || true
+          echo "✓ HOÀN THÀN — release duy nhất: $CANON"
+          gh release view "$CANON" --json assets --jq '"asset count: \(.assets | length)"'
