@@ -1,189 +1,79 @@
-name: Render video ôn thi cuối HKI 2026-2027
+name: Render video full >90 phút -> Một Release duy nhất
 
 on:
-  push:
-    branches: [main]
-    paths:
-      - 'video-studio/**'
-      - '.github/workflows/render-video.yml'
-  pull_request:
-    paths:
-      - 'video-studio/**'
-      - '.github/workflows/render-video.yml'
   workflow_dispatch:
+  push:
+    branches: ["arena/**"]
+    paths:
+      - "src/**"
+      - ".github/workflows/render-video.yml"
+      - "package.json"
+      - "package-lock.json"
 
 permissions:
   contents: write
 
-env:
-  RELEASE_TAG: hk1-2026-2027
+concurrency:
+  group: render-video-full
+  cancel-in-progress: false
 
 jobs:
-  # ──────────────────────────────────────────────────────────────
-  # PR: render preview 45 giây để review nhanh trước khi merge
-  # ──────────────────────────────────────────────────────────────
-  preview:
-    if: github.event_name == 'pull_request'
-    runs-on: ubuntu-latest
-    steps:
-      - uses: actions/checkout@v4
-
-      - uses: actions/setup-node@v4
-        with:
-          node-version: 22
-          cache: npm
-          cache-dependency-path: video-studio/package-lock.json
-
-      - name: Cài dependencies
-        working-directory: video-studio
-        run: npm ci
-
-      - name: Build TypeScript
-        working-directory: video-studio
-        run: npm run build
-
-      - name: Kiểm tra thời lượng (> 90 phút)
-        working-directory: video-studio
-        run: node dist/cli.js info
-
-      - name: Render preview 45s
-        working-directory: video-studio
-        run: node dist/cli.js preview --seconds 45 --out dist/preview.mp4
-
-      - name: Tải lên artifact preview
-        uses: actions/upload-artifact@v4
-        with:
-          name: preview-45s
-          path: video-studio/dist/preview.mp4
-          retention-days: 7
-
-  # ──────────────────────────────────────────────────────────────
-  # MAIN: render full video 100 phút - 6 segment song song
-  # ──────────────────────────────────────────────────────────────
   render:
-    if: github.event_name != 'pull_request'
     runs-on: ubuntu-latest
-    strategy:
-      fail-fast: false
-      matrix:
-        segment: [0, 1, 2, 3, 4, 5]
+    timeout-minutes: 300
     steps:
       - uses: actions/checkout@v4
-
       - uses: actions/setup-node@v4
         with:
-          node-version: 22
+          node-version: "22"
           cache: npm
-          cache-dependency-path: video-studio/package-lock.json
-
+      - name: Cài font tiếng Việt + ffmpeg
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq fonts-noto-core ffmpeg
       - name: Cài dependencies
-        working-directory: video-studio
-        run: npm ci
-
-      - name: Build TypeScript
-        working-directory: video-studio
-        run: npm run build
-
-      - name: Render segment ${{ matrix.segment }}/6
-        working-directory: video-studio
-        run: node dist/cli.js render --segment ${{ matrix.segment }} --count 6
-
-      - name: Tải lên artifact segment
-        uses: actions/upload-artifact@v4
-        with:
-          name: segment-${{ matrix.segment }}
-          path: video-studio/dist/seg/segment-*.mp4
-          retention-days: 3
-
-  # ──────────────────────────────────────────────────────────────
-  # Ghép 6 segment + lồng nhạc → MP4 cuối → MỘT release duy nhất
-  # (sắp xếp upload theo kích thước MP4 lớn nhất trước)
-  # ──────────────────────────────────────────────────────────────
-  package:
-    needs: render
-    runs-on: ubuntu-latest
-    steps:
-      - uses: actions/checkout@v4
-
-      - uses: actions/setup-node@v4
-        with:
-          node-version: 22
-          cache: npm
-          cache-dependency-path: video-studio/package-lock.json
-
-      - name: Cài dependencies
-        working-directory: video-studio
-        run: npm ci
-
-      - name: Build TypeScript
-        working-directory: video-studio
-        run: npm run build
-
-      - name: Tải 6 segment về
-        uses: actions/download-artifact@v4
-        with:
-          pattern: segment-*
-          path: video-studio/dist/seg
-          merge-multiple: true
-
-      - name: Ghép video (concat)
-        working-directory: video-studio
-        run: node dist/cli.js concat --count 6
-
-      - name: Lồng nhạc nền (nhạc chế tác riêng, loop vô hạn)
-        working-directory: video-studio
-        run: node dist/cli.js mux
-
-      - name: Kiểm tra file cuối (thời lượng, codec)
-        working-directory: video-studio
+        run: npm ci --ignore-scripts --no-audit --no-fund
+      - name: Kiểm định kho câu hỏi
         run: |
-          ffmpeg -i dist/final.mp4 2>&1 | grep -E 'Duration|Stream' || true
-          ls -la dist/final.mp4
-
-      - name: Đổi tên file theo chuẩn phát hành
-        working-directory: video-studio
+          npx tsc --noEmit
+          npm run validate | tee validate.txt
+      - name: Render MP4 đầy đủ (hơn 90 phút, 720p24, nhạc nền gốc)
+        run: npm run render:full
+      - name: Kiểm tra thời lượng và dung lượng MP4
         run: |
-          cp dist/final.mp4 "dist/ON-THI-CUOI-HKI-2026-2027-100PHUT-FULL.mp4"
-          rm -f dist/full-video.mp4 dist/final.mp4
-          ls -la dist/*.mp4
-
-      - name: Tải TẤT CẢ video lên MỘT bản phát hành duy nhất (sắp xếp theo MP4 lớn nhất)
-        env:
-          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          DUR=$(ffprobe -v error -show_entries format=duration -of csv=p=0 dist/on-thi-cuoi-HK1-lop10-2026-2027.mp4)
+          echo "Thời lượng MP4 đầy đủ: $DUR giây"
+          python3 -c "import sys; sys.exit(0 if float('$DUR') >= 5400 else 1)"
+          ls -lh dist/on-thi-cuoi-HK1-lop10-2026-2027.mp4
+          echo "DURATION=$DUR" >> "$GITHUB_ENV"
+      - name: Tạo ghi chú Release
         run: |
-          set -euo pipefail
-          TAG="${RELEASE_TAG}"
-          if ! gh release view "$TAG" >/dev/null 2>&1; then
-            gh release create "$TAG" \
-              --title "Video ôn thi cuối HKI năm học 2026-2027 (100 phút - 4 môn)" \
-              --notes "$(cat <<'EOF'
-          🎓 **Video ôn thi kiểm tra cuối học kỳ I - năm học 2026-2027**
+          cat > release-body.md <<EOF
+          # Video ôn thi cuối HK1 lớp 10 — 2026-2027 (bản MP4 duy nhất, mới nhất)
 
-          - ⏱ Thời lượng: **100 phút** (hơn 90 phút) · 1280x720 · MP4 · 30 fps
-          - 📝 **97 câu hỏi** - toàn bộ bám sát 4 ma trận đề kiểm tra:
-            - Ngữ Văn 10 (MA TRẬN CUỐI HKI NGỮ VĂN 10)
-            - Toán 10 (MA-TRẬN-ĐỀ-KIỂM-TRA-TOÁN-10-CUỐI-HỌC-KỲ-I)
-            - Vật Lí 10 (Ma_tran_cuoi_HK1_L10)
-            - Tiếng Anh 10 (_K10_MA TRẬN CK1)
-          - 🌐 Nguồn tham khảo: vietjack.com · loigiaihay.com
-          - 🎨 Hoạt hình MỌI GIÂY · 🎵 Nhạc nền chế tác riêng
-          - ✅ Đáp án + lời giải từng bước + mẹo nhớ cho từng câu
+          - Môn: Ngữ Văn • Toán • Vật Lý • Tiếng Anh — bám ma trận cuối HK1 2026-2027 trong repo.
+          - Thời lượng: xem báo cáo ffprobe ở log của workflow (mục tiêu > 90 phút).
+          - Định dạng: MP4 (H.264, 1280x720, 24fps) + nhạc nền tổng hợp gốc do TypeScript tạo.
+          - Hiệu ứng hoạt hình MỖI GIÂY: thẻ đáp án phát sáng luân phiên, linh vật nhảy theo nhịp 1 giây, huy hiệu xoay, hạt bay, thanh tiến trình theo giây, bước giải thích xuất hiện tuần tự.
+          - Render bằng TypeScript trên GitHub Actions (xem workflow \`render-video.yml\`).
+          - Release này là BẢN PHÁT HÀNH DUY NHẤT: mỗi lần render lại, file MP4 được cập nhật ngay tại đây (không tạo release mới).
 
-          Xây dựng bằng **TypeScript** qua **GitHub Actions** (pipeline `video-studio`).
+          ## Kiểm định kho câu hỏi
+          \`\`\`
+          $(cat validate.txt)
+          \`\`\`
           EOF
-          )" || true
-          fi
-          # SẮP XẾP THEO KÍCH THƯỚC MP4 LỚN NHẤT TRƯỚC, upload tất cả vào CÙNG một release
-          cd video-studio/dist
-          find . -maxdepth 1 -name '*.mp4' -printf '%s %p\n' | sort -rn | while read -r size file; do
-            echo "Uploading $file ($(numfmt --to=iec "$size"))"
-            gh release upload "$TAG" "$file" --clobber
-          done
-          gh release view "$TAG" --json assets --jq '.assets[].name'
-
-      - name: Tải bản cuối lên artifact (bảo hiểm)
+      - name: Tải MP4 lên Release duy nhất (cập nhật asset tại chỗ)
+        uses: softprops/action-gh-release@v2
+        with:
+          tag_name: v2026-hk1-final
+          name: "Video ôn thi cuối HK1 lớp 10 2026-2027 — MP4 duy nhất (mới nhất)"
+          body_path: release-body.md
+          files: dist/on-thi-cuoi-HK1-lop10-2026-2027.mp4
+          fail_on_unmatched_files: true
+      - name: Sao lưu MP4 dạng artifact của workflow
         uses: actions/upload-artifact@v4
         with:
-          name: final-video
-          path: video-studio/dist/ON-THI-CUOI-HKI-2026-2027-100PHUT-FULL.mp4
-          retention-days: 14
+          name: video-full-mp4
+          path: dist/on-thi-cuoi-HK1-lop10-2026-2027.mp4
+          retention-days: 3

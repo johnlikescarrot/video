@@ -1,0 +1,23 @@
+{
+  "name": "hk1-lop10-video-2026-2027",
+  "version": "1.0.0",
+  "private": true,
+  "description": "TypeScript pipeline dung video MP4 >90 phut on thi Cuoi HK1 lop 10 (Van-Toan-Ly-Anh) dua tren 4 file ma tran trong repo, render bang GitHub Actions va tai len MOT GitHub Release duy nhat.",
+  "type": "module",
+  "scripts": {
+    "verify": "tsx src/verify.ts",
+    "plan": "tsx src/renderFrames.ts --plan-only",
+    "render:sample": "tsx src/renderFrames.ts --sample && tsx src/makeVideo.ts --sample",
+    "render:full": "tsx src/renderFrames.ts --full && tsx src/makeVideo.ts --full",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@resvg/resvg-js": "^2.6.2"
+  },
+  "devDependencies": {
+    "@ffmpeg-installer/ffmpeg": "^1.1.0",
+    "@types/node": "^22.10.2",
+    "tsx": "^4.19.2",
+    "typescript": "^5.7.2"
+  }
+}

@@ -1,20 +1,28 @@
-# dependencies
 node_modules/
-video-studio/node_modules/
-video-studio/test.png
-
-# build output
-video-studio/dist/
-work/
-
-# rendered media (uploaded to GitHub Releases, never committed)
-*.mp4
+dist/
+dist-preview/
 *.wav
-*.avi
-*.mov
-*.mkv
-*.flac
-
-# scratch
-*.log
+.agent-cache/
 .DS_Store
+.venv/
+out/
+out-manifest/
+public/
+audio/
+audio-scenes/
+narration-wav/
+videos/
+final/
+.opendesign/
+*.mp4
+*.mp3
+concat-*.txt
+release-notes.md
+__pycache__/
+# Pipeline TypeScript o mega-typescript/
+mega-typescript/out/
+mega-typescript/dist/
+
+# video-studio (pipeline video-studio/)
+video-studio/test.png
+video-studio/*.log

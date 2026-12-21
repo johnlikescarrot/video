@@ -1,0 +1,215 @@
+name: Build & Release Grade 10 CK1 Videos (4 Subjects >94m each)
+
+on:
+  workflow_dispatch:
+    inputs:
+      preview_sec:
+        description: '0 = Full >94 min MP4 per subject, or set seconds (e.g. 45) for fast smoke test'
+        required: false
+        default: '0'
+      enable_tts:
+        description: 'Enable multi-voice edge-tts narration (graceful music-only fallback)'
+        type: boolean
+        required: false
+        default: true
+      release_tag:
+        description: 'Single GitHub Release tag receiving all rendered MP4s'
+        required: false
+        default: 'v1.0.0-mega-lop10-hki-2026-2027'
+      publish_release:
+        description: 'Upload all MP4s & metadata to the single GitHub Release'
+        type: boolean
+        required: false
+        default: true
+  push:
+    branches:
+      - main
+    paths:
+      - 'ck1-4subjects/**'
+      - '.github/workflows/render-ck1-4subjects.yml'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: grade10-ck1-4subjects-${{ github.ref }}
+  cancel-in-progress: false
+
+defaults:
+  run:
+    working-directory: ck1-4subjects
+
+jobs:
+  validate:
+    name: Typecheck, Content Audit & HyperFrames (4 Subjects)
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: 'npm'
+          cache-dependency-path: ck1-4subjects/package-lock.json
+
+      - name: Install dependencies
+        run: npm ci --no-audit --no-fund
+
+      - name: TypeScript typecheck
+        run: npm run typecheck
+
+      - name: Audit all 4 courses (Zod + >92 min floor)
+        run: npm run audit:content
+
+      - name: Compile TypeScript
+        run: npm run build
+
+      - name: Generate OpenDesign HyperFrames packages
+        run: npm run hyperframes
+
+      - name: Render 1920x1080 QA preview gallery
+        run: npm run preview:frames
+
+      - name: Upload HyperFrames + QA frames
+        uses: actions/upload-artifact@v4
+        with:
+          name: ck1-4subjects-hyperframes-and-qa
+          path: |
+            ck1-4subjects/out/hyperframes/**
+            ck1-4subjects/out/preview-frames/**
+          retention-days: 14
+
+  render-videos:
+    name: Render ${{ matrix.subject }}
+    needs: validate
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    strategy:
+      fail-fast: false
+      matrix:
+        subject:
+          - ngu-van-10
+          - toan-10
+          - vat-li-10
+          - tieng-anh-10
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: 'npm'
+          cache-dependency-path: ck1-4subjects/package-lock.json
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Install FFmpeg
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y --no-install-recommends ffmpeg
+
+      - name: Install Python edge-tts (best-effort)
+        run: |
+          python3 -m pip install --upgrade pip || true
+          python3 -m pip install --no-cache-dir edge-tts || echo "edge-tts install skipped; music fallback active"
+
+      - name: Install Node dependencies & compile
+        run: |
+          npm ci --no-audit --no-fund
+          npm run build
+
+      - name: Render MP4 + SRT + FFprobe JSON
+        env:
+          PYTHON_BIN: python3
+        run: |
+          PREVIEW="${{ github.event.inputs.preview_sec || '0' }}"
+          TTS_FLAG=""
+          if [ "${{ github.event_name }}" != "workflow_dispatch" ] || [ "${{ github.event.inputs.enable_tts }}" = "true" ]; then
+            TTS_FLAG="--tts"
+          fi
+          PREVIEW_FLAG=""
+          if [ "$PREVIEW" != "0" ] && [ -n "$PREVIEW" ]; then
+            PREVIEW_FLAG="--preview-sec $PREVIEW"
+          fi
+          node dist/cli.js render \
+            --subject "${{ matrix.subject }}" \
+            --out out/videos \
+            --work tmp/render \
+            --width 1920 \
+            --height 1080 \
+            --fps 24 \
+            --crf 22 \
+            --preset veryfast \
+            --maxrate 2400 \
+            --workers 4 \
+            $TTS_FLAG \
+            $PREVIEW_FLAG
+
+      - name: Verify MP4 output via ffprobe
+        run: |
+          ls -lh out/videos/
+          cat out/videos/*.probe.json
+
+      - name: Upload rendered video artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: ck1-4subjects-video-${{ matrix.subject }}
+          path: |
+            ck1-4subjects/out/videos/*.mp4
+            ck1-4subjects/out/videos/*.srt
+            ck1-4subjects/out/videos/*.probe.json
+          retention-days: 14
+
+  publish-release:
+    name: Upload All 4 Videos to Single GitHub Release (sorted largest MP4 first)
+    needs: [validate, render-videos]
+    if: github.event_name == 'push' || github.event.inputs.publish_release == 'true'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: 'npm'
+          cache-dependency-path: ck1-4subjects/package-lock.json
+
+      - name: Install Node dependencies
+        run: npm ci --no-audit --no-fund
+
+      - name: Download all 4 rendered video artifacts
+        uses: actions/download-artifact@v4
+        with:
+          pattern: ck1-4subjects-video-*
+          path: ck1-4subjects/out/release-assets
+          merge-multiple: true
+
+      - name: Download HyperFrames packages
+        uses: actions/download-artifact@v4
+        with:
+          name: ck1-4subjects-hyperframes-and-qa
+          path: ck1-4subjects/out/hf-bundle
+
+      - name: Zip HyperFrames web bundle
+        run: |
+          mkdir -p out/release-assets
+          cd out/hf-bundle && zip -r ../release-assets/opendesign-hyperframes-4subjects.zip hyperframes/
+          ls -lh ../release-assets/
+
+      - name: Generate manifest sorted by LARGEST MP4 size descending
+        run: npm run manifest -- out/release-assets
+
+      - name: Upload assets to SINGLE GitHub Release (never overwrites other pipelines)
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          TAG="${{ github.event.inputs.release_tag || 'v1.0.0-mega-lop10-hki-2026-2027' }}"
+          TITLE="Ôn Thi Cuối HKI Lớp 10 (2026–2027) · Tổng hợp Video Masterclass Full HD 1080p"
+          if ! gh release view "$TAG" >/dev/null 2>&1; then
+            gh release create "$TAG" --title "$TITLE" --notes-file out/release-assets/RELEASE_NOTES.md --latest
+          fi
+          gh release upload "$TAG" out/release-assets/* --clobber
+          echo "All assets on $TAG (sorted largest MP4 first):"
+          gh release view "$TAG" --json assets --jq '.assets | sort_by(-.size) | .[] | "\(.size) bytes  \(.name)"'
