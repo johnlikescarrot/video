@@ -42,7 +42,7 @@ export const VIDEO = {
 
 export const RELEASE = {
   // LUÔN tải tất cả video lên MỘT bản phát hành duy nhất.
-  tag: "hk1-2026-2027-lop10",
+  tag: "v1.0.0-mega-lop10-hki-2026-2027",
   name: "Video ôn thi cuối HK1 lớp 10 — 2026-2027 (90+ phút)",
   // Tên file chính (full). Preview và các phần sẽ upload cùng release này.
   fullFileName: "on-thi-cuoi-hk1-lop10-2026-2027-95phut.mp4",

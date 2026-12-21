@@ -9,6 +9,9 @@ on:
     branches: ['arena/**']
 permissions:
   contents: write
+concurrency:
+  group: hk1-review-preview-${{ github.event.pull_request.number || github.ref }}
+  cancel-in-progress: true
 jobs:
   preview:
     runs-on: ubuntu-latest
