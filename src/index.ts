@@ -2,10 +2,10 @@
 // Usage: tsx src/index.ts [--out dist/video.mp4] [--fps 15] [--quick 60] [--crf 21]
 import fs from 'node:fs';
 import path from 'node:path';
-import { SUBJECTS } from './content';
+import { SUBJECTS } from './content-hk1';
 import { generateMusic } from './video-music';
 import { render } from './video-render';
-import { buildTimeline } from './timeline';
+import { buildTimeline } from './timeline-hk1';
 
 function arg(name: string, dflt?: string): string | undefined {
   const i = process.argv.indexOf(`--${name}`);

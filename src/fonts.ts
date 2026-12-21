@@ -2,9 +2,7 @@
 // + DejaVu Sans làm fallback cho ký hiệu toán/tổng quát.
 import { GlobalFonts } from '@napi-rs/canvas';
 import path from 'node:path';
-import { fileURLToPath } from 'node:url';
-
-const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
+const ROOT = path.resolve(__dirname, '..');
 const BVP = (w: string) =>
   path.join(ROOT, 'node_modules/@expo-google-fonts/be-vietnam-pro', w);
 
