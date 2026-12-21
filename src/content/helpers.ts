@@ -23,7 +23,7 @@ export function mcq(
   extra: Partial<Scene> = {},
 ): Scene {
   return {
-    id: b.id, subject: b.subject, topic: b.topic, kindLabel, kind: 'mcq', level: b.level,
+    id: b.id, subject: b.subject, topic: b.topic, kindLabel, kind: 'mcq', level: b.level, lang: b.lang,
     source: b.source ?? 'Biên soạn theo ma trận 2026–2027', origin: b.origin ?? b.topic,
     prompt, options, answer, steps, ...extra,
   };
@@ -42,7 +42,7 @@ export function tfScene(
     .map((_, i) => `${'abcd'[i]}) ${ans[i] === 'D' ? 'Đúng' : 'Sai'}`)
     .join(' · ');
   return {
-    id: b.id, subject: b.subject, topic: b.topic, kindLabel, kind: 'truefalse', level: b.level,
+    id: b.id, subject: b.subject, topic: b.topic, kindLabel, kind: 'truefalse', level: b.level, lang: b.lang,
     source: b.source ?? 'Biên soạn theo ma trận 2026–2027', origin: b.origin ?? b.topic,
     prompt, tfItems: items, tfAnswer: ans, answer, steps, ...extra,
   };
@@ -57,7 +57,7 @@ export function shortQ(
   extra: Partial<Scene> = {},
 ): Scene {
   return {
-    id: b.id, subject: b.subject, topic: b.topic, kindLabel, kind: 'short', level: b.level,
+    id: b.id, subject: b.subject, topic: b.topic, kindLabel, kind: 'short', level: b.level, lang: b.lang,
     source: b.source ?? 'Biên soạn theo ma trận 2026–2027', origin: b.origin ?? b.topic,
     prompt, answer, steps, ...extra,
   } as Scene;
@@ -71,7 +71,7 @@ export function theory(
   extra: Partial<Scene> = {},
 ): Scene {
   return {
-    id: b.id, subject: b.subject, topic: b.topic, kindLabel, kind: 'theory', level: b.level,
+    id: b.id, subject: b.subject, topic: b.topic, kindLabel, kind: 'theory', level: b.level, lang: b.lang,
     source: b.source ?? 'Biên soạn theo ma trận 2026–2027', origin: b.origin ?? b.topic,
     prompt: title, answer: extra.answer ?? '', steps, ...extra,
   } as Scene;
@@ -86,7 +86,7 @@ export function essay(
   extra: Partial<Scene> = {},
 ): Scene {
   return {
-    id: b.id, subject: b.subject, topic: b.topic, kindLabel, kind: 'essay', level: b.level,
+    id: b.id, subject: b.subject, topic: b.topic, kindLabel, kind: 'essay', level: b.level, lang: b.lang,
     source: b.source ?? 'Biên soạn theo ma trận 2026–2027', origin: b.origin ?? b.topic,
     prompt, answer, steps, ...extra,
   } as Scene;
@@ -102,7 +102,7 @@ export function reading(
   extra: Partial<Scene> = {},
 ): Scene {
   return {
-    id: b.id, subject: b.subject, topic: b.topic, kindLabel, kind: 'reading', level: b.level,
+    id: b.id, subject: b.subject, topic: b.topic, kindLabel, kind: 'reading', level: b.level, lang: b.lang,
     source: b.source ?? 'Biên soạn theo ma trận 2026–2027', origin: b.origin ?? b.topic,
     passage, prompt, answer, steps, ...extra,
   } as Scene;
