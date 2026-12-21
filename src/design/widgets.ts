@@ -6,7 +6,6 @@ import {createCanvas, type SKRSContext2D} from '@napi-rs/canvas';
 
 type CanvasGradient = ReturnType<SKRSContext2D['createLinearGradient']>;
 type CanvasTextAlign = 'left' | 'right' | 'center' | 'start' | 'end';
-type CanvasTextAlign = 'left' | 'right' | 'center' | 'start' | 'end';
 import {COLORS, EASE, clamp, ease, lerp, prog, type SubjectId, THEME} from './tokens.js';
 
 export type Ctx = SKRSContext2D;

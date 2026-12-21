@@ -166,7 +166,7 @@ function parseVietJackQuestions(html: string, url: string, title: string, subjec
     if (!cur) continue;
     if (mode === 'prompt') cur.prompt += ' ' + line;
     else if (mode === 'option' && curOption >= 0) cur.options[curOption] += ' ' + line;
-    else if (mode === 'answer' || mode === 'explain') cur.explanation = (cur.explanation ?? '') + ' ' + line;
+    else if ((mode as string) === 'answer' || (mode as string) === 'explain') cur.explanation = (cur.explanation ?? '') + ' ' + line;
   }
   push();
   for (const q of questions) {
