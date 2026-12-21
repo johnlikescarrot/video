@@ -1,55 +1,118 @@
 SEED OK [vietjack/toan] 100+ Đề thi Cuối kì 1 Toán 10 năm 2026-2027 cả nước (có đáp án) (295028 bytes)
 SEED OK [vietjack/toan] 25+ Đề thi Cuối kì 1 Toán 10 Kết nối tri thức năm 2026-2027 (có đáp án) (290381 bytes)
 SEED OK [vietjack/nguvan] 30+ Đề thi Cuối kì 1 Văn 10 năm 2026-2027 cả nước (có đáp án) (207589 bytes)
-SEED FAIL https://vietjack.com/de-kiem-tra-lop-10/de-thi-vat-li-lop-10-hoc-ki-1.jsp
-SEED FAIL https://vietjack.com/de-kiem-tra-lop-10/de-thi-tieng-anh-lop-10-hoc-ki-1.jsp
+SEED OK [vietjack/vatli] 20+ Đề thi Vật Lí 10 Học kì 1 có đáp án (238755 bytes)
+SEED OK [vietjack/tienganh] 50+ Đề thi Cuối kì 1 Tiếng Anh 10 năm 2026-2027 cả nước (có đáp án) (233877 bytes)
+SEED OK [vietjack/toan] 200 Đề thi Toán 10 năm 2026-2027 (cấu trúc mới, có đáp án) | Đề thi Toán 10 Học kì 1, Học  (254758 bytes)
+SEED OK [vietjack/nguvan] 200 Đề thi Văn 10 năm 2026-2027 (có đáp án, mới nhất) | Đề thi Văn 10 Học kì 1, Học kì 2 (231782 bytes)
 SEED OK [loigiaihay/other] Tổng hợp đề thi học kì 1 lớp 10 có đáp án và lời giải chi tiết tất cả các môn (350513 bytes)
-SEED OK [loigiaihay/toan] Đề thi học kì 1 Toán 10 bộ sách kết nối tri thức có đáp án và lời giải chi tiết (350648 bytes)
+SEED OK [loigiaihay/toan] Đề thi học kì 1 Toán 10 bộ sách kết nối tri thức có đáp án và lời giải chi tiết (350654 bytes)
 SEED OK [loigiaihay/nguvan] Đề thi học kì 1 Ngữ Văn 10 - Kết nối tri thức có đáp án và lời giải chi tiết (356770 bytes)
 SEED OK [loigiaihay/tienganh] Đề kiểm tra học kì 1 Tiếng Anh 10 global success có đáp án và lời giải chi tiết (345750 bytes)
-Tìm thấy 42 trang đề năm học 2026-2027.
-OK [1] [vietjack/toan] 56 câu — 100+ Đề thi Cuối kì 1 Toán 10 năm 2026-2027 cả nước (có đáp án)
-OK [2] [vietjack/toan] 21 câu — Bộ 5 đề ôn thi Cuối kì 1 Toán 10 năm 2026-2027 (có lời giải)
-OK [3] [vietjack/toan] 21 câu — Đề thi Cuối kì 1 Toán 10 năm 2026-2027 có lời giải (Đề 3)
-OK [4] [vietjack/toan] 136 câu — 25+ Đề thi Cuối kì 1 Toán 10 Kết nối tri thức năm 2026-2027 (có đáp án)
-OK [5] [vietjack/toan] 5 câu — Đề thi Học kì 1 Toán 10 năm 2026-2027 trường THPT Chuyên Lê Quý Đôn (Đà Nẵng)
-OK [6] [vietjack/toan] 5 câu — Đề thi Học kì 1 Toán 10 năm 2026-2027 trường THPT Việt Đức (Hà Nội)
-OK [7] [vietjack/toan] 21 câu — Đề thi Cuối kì 1 Toán 10 năm 2026-2027 có lời giải (Đề 1)
-OK [8] [vietjack/toan] 20 câu — Đề thi Cuối kì 1 Toán 10 năm 2026-2027 có lời giải (Đề 2)
-0 câu [9] https://vietjack.com/de-kiem-tra-lop-10/de-thi-cuoi-ki-1-toan-10-thpt-chuyen-khtn-hn-2026-2027.jsp — Đề thi Học kì 1 Toán 10 năm 2026-2027 trường THPT Chuyên KHT
-OK [10] [vietjack/toan] 5 câu — Đề thi Học kì 1 Toán 10 năm 2026-2027 trường THPT Trần Phú - Hoàn Kiếm (Hà Nội)
-OK [11] [vietjack/toan] 5 câu — Đề minh họa Học kì 1 Toán 10 năm 2026-2027 trường THPT Lê Hồng Phong (Lào Cai)
-OK [12] [vietjack/toan] 5 câu — Đề ôn tập Học kì 1 Toán 10 năm 2026-2027 trường THPT Gia Định (Tp.HCM)
-OK [13] [vietjack/toan] 5 câu — Đề ôn tập Học kì 1 Toán 10 năm 2026-2027 trường THPT Phạm Phú Thứ (Đà Nẵng)
-OK [14] [vietjack/toan] 5 câu — Đề ôn tập Học kì 1 Toán 10 năm 2026-2027 trường THPT Ngô Quyền (Tp.HCM)
+Tìm thấy 87 trang đề năm học 2026-2027.
+OK [1] [vietjack/toan] 21 câu — Bộ 5 đề ôn thi Cuối kì 1 Toán 10 năm 2026-2027 (có lời giải)
+OK [2] [vietjack/toan] 5 câu — Đề thi Học kì 1 Toán 10 năm 2026-2027 trường THPT Chuyên Lê Quý Đôn (Đà Nẵng)
+OK [3] [vietjack/toan] 5 câu — Đề thi Học kì 1 Toán 10 năm 2026-2027 trường THPT Việt Đức (Hà Nội)
+OK [4] [vietjack/toan] 5 câu — Đề thi Học kì 1 Toán 10 năm 2026-2027 trường THPT Trần Phú - Hoàn Kiếm (Hà Nội)
+0 câu [5] https://vietjack.com/de-kiem-tra-lop-10/de-thi-cuoi-ki-1-toan-10-thpt-chuyen-khtn-hn-2026-2027.jsp — Đề thi Học kì 1 Toán 10 năm 2026-2027 trường THPT Chuyên KHT
+OK [6] [vietjack/toan] 56 câu — 100+ Đề thi Cuối kì 1 Toán 10 năm 2026-2027 cả nước (có đáp án)
+OK [7] [vietjack/toan] 5 câu — Đề minh họa Học kì 1 Toán 10 năm 2026-2027 trường THPT Lê Hồng Phong (Lào Cai)
+OK [8] [vietjack/toan] 21 câu — Đề thi Cuối kì 1 Toán 10 năm 2026-2027 có lời giải (Đề 1)
+OK [9] [vietjack/toan] 5 câu — Đề ôn tập Học kì 1 Toán 10 năm 2026-2027 trường THPT Gia Định (Tp.HCM)
+OK [10] [vietjack/toan] 5 câu — Đề ôn tập Học kì 1 Toán 10 năm 2026-2027 trường THPT Ngô Quyền (Tp.HCM)
+OK [11] [vietjack/toan] 5 câu — Đề ôn tập Học kì 1 Toán 10 năm 2026-2027 trường THPT Phạm Phú Thứ (Đà Nẵng)
+OK [12] [vietjack/toan] 5 câu — Đề ôn tập Học kì 1 Toán 10 năm 2026-2027 trường THPT Thủ Đức (Tp.HCM)
+OK [13] [vietjack/toan] 20 câu — Đề thi Cuối kì 1 Toán 10 năm 2026-2027 có lời giải (Đề 2)
+OK [14] [vietjack/toan] 21 câu — Đề thi Cuối kì 1 Toán 10 năm 2026-2027 có lời giải (Đề 3)
 OK [15] [vietjack/toan] 5 câu — Đề ôn tập Học kì 1 Toán 10 năm 2026-2027 trường THPT Nguyễn Du (Tp.HCM)
-OK [16] [vietjack/toan] 5 câu — Đề ôn tập Học kì 1 Toán 10 năm 2026-2027 trường THPT Thủ Đức (Tp.HCM)
-OK [17] [vietjack/toan] 5 câu — Đề ôn tập Học kì 1 Toán 10 năm 2026-2027 trường THCS và THPT Đức Trí (Tp.HCM)
-OK [18] [vietjack/toan] 5 câu — Đề tham khảo Học kì 1 Toán 10 năm 2026-2027 trường THPT Bắc Thanh Long (Hà Nội)
-OK [19] [vietjack/toan] 165 câu — Bộ 10 Đề thi Toán 10 Học kì 1 năm 2026-2027 tải nhiều nhất
+OK [16] [vietjack/toan] 5 câu — Đề ôn tập Học kì 1 Toán 10 năm 2026-2027 trường THCS và THPT Đức Trí (Tp.HCM)
+OK [17] [vietjack/toan] 5 câu — Đề tham khảo Học kì 1 Toán 10 năm 2026-2027 trường THPT Bắc Thanh Long (Hà Nội)
+OK [18] [vietjack/toan] 165 câu — Bộ 10 Đề thi Toán 10 Học kì 1 năm 2026-2027 tải nhiều nhất
+OK [19] [vietjack/toan] 195 câu — [Năm 2026-2027] Đề thi Học kì 1 Toán lớp 10 có đáp án (6 đề)
 OK [20] [vietjack/toan] 164 câu — Đề thi Học kì 1 Toán lớp 10 năm 2026-2027 có ma trận (8 đề)
-OK [21] [vietjack/toan] 144 câu — Bộ 15 Đề thi Toán 10 Giữa học kì 1 năm 2026-2027 tải nhiều nhất
-OK [22] [vietjack/toan] 195 câu — [Năm 2026-2027] Đề thi Học kì 1 Toán lớp 10 có đáp án (6 đề)
-OK [23] [vietjack/toan] 206 câu — Bộ Đề thi Toán 10 Học kì 1 năm 2026-2027 (60 đề)
-OK [24] [vietjack/toan] 101 câu — Đề thi Toán 10 Giữa học kì 1 năm 2026-2027 có ma trận (18 đề)
-OK [25] [vietjack/toan] 87 câu — Bộ Đề thi Toán 10 Giữa kì 1 năm 2026-2027 (15 đề)
-OK [26] [vietjack/toan] 205 câu — Đề thi Giữa kì 2 Toán lớp 10 năm 2026-2027 có đáp án (40 đề)
-OK [27] [vietjack/toan] 60 câu — 100+ Đề thi Giữa kì 1 Toán 10 năm 2026-2027 cả nước (có đáp án)
-OK [28] [vietjack/toan] 174 câu — 64+ Đề thi Giữa kì 1 Toán 10 Kết nối tri thức năm 2026-2027 (có đáp án)
-OK [29] [vietjack/toan] 133 câu — 20+ Đề thi Giữa kì 2 Toán 10 Kết nối tri thức năm 2026-2027 (có đáp án)
-0 câu [30] https://vietjack.com/de-kiem-tra-lop-10/de-thi-cuoi-ki-1-ngu-van-10-nam-2026-2027-co-loi-giai-de-1.jsp — Đề thi Cuối kì 1 Văn 10 năm 2026-2027 có lời giải (Đề 1)
-0 câu [31] https://vietjack.com/de-kiem-tra-lop-10/de-thi-ngu-van-lop-10-hoc-ki-1.jsp — 30+ Đề thi Cuối kì 1 Văn 10 năm 2026-2027 cả nước (có đáp án
-0 câu [32] https://vietjack.com/de-kiem-tra-lop-7/de-thi-cuoi-ki-1-ngu-van-7-nam-2026-2027-co-loi-giai-de-1.jsp — Đề thi Cuối kì 1 Văn 7 năm 2026-2027 có lời giải (Đề 1)
-OK [33] [vietjack/nguvan] 5 câu — Đề thi Cuối kì 1 Văn 10 năm 2026-2027 có lời giải (Đề 2)
-OK [34] [vietjack/nguvan] 5 câu — Đề thi Cuối kì 1 Văn 7 năm 2026-2027 có lời giải (Đề 2)
-0 câu [35] https://vietjack.com/de-kiem-tra-lop-10/de-thi-hoc-ki-1-ngu-van-lop-10-ket-noi.jsp — 25+ Đề thi Cuối kì 1 Ngữ Văn 10 Kết nối tri thức năm 2026-20
-OK [36] [vietjack/nguvan] 52 câu — 30+ Đề thi Giữa kì 1 Văn 10 năm 2026-2027 (cấu trúc mới, có đáp án)
-OK [37] [vietjack/nguvan] 66 câu — Bộ 20 Đề thi Văn 10 Giữa học kì 1 năm 2026-2027 tải nhiều nhất
-OK [38] [vietjack/nguvan] 56 câu — Đề thi Văn 10 Giữa học kì 1 năm 2026-2027 có ma trận (15 đề)
-OK [39] [vietjack/nguvan] 70 câu — Đề thi Giữa học kì 1 Ngữ Văn lớp 10 Hà Nội năm 2026-2027 (10 đề)
-OK [40] [vietjack/nguvan] 52 câu — Đề thi Giữa học kì 1 Ngữ Văn lớp 10 Đà Nẵng năm 2026-2027 (10 đề)
-OK [41] [vietjack/nguvan] 78 câu — Đề thi Giữa học kì 1 Ngữ Văn lớp 10 Hồ Chí Minh năm 2026-2027 (10 đề)
-0 câu [42] https://vietjack.com/de-thi/de-thi-giua-ki-2-ngu-van-lop-10-co-dap-an-dtvj2022.jsp — 60+ Đề thi Văn 10 Giữa kì 2 năm 2026-2027 (cấu trúc mới, có 
+0 câu [21] https://vietjack.com/de-kiem-tra-lop-10/de-thi-cuoi-ki-1-ngu-van-10-nam-2026-2027-co-loi-giai-de-1.jsp — Đề thi Cuối kì 1 Văn 10 năm 2026-2027 có lời giải (Đề 1)
+0 câu [22] https://vietjack.com/de-kiem-tra-lop-10/de-thi-ngu-van-lop-10-hoc-ki-1.jsp — 30+ Đề thi Cuối kì 1 Văn 10 năm 2026-2027 cả nước (có đáp án
+OK [23] [vietjack/toan] 136 câu — 25+ Đề thi Cuối kì 1 Toán 10 Kết nối tri thức năm 2026-2027 (có đáp án)
+OK [24] [vietjack/nguvan] 5 câu — Đề thi Cuối kì 1 Văn 10 năm 2026-2027 có lời giải (Đề 2)
+0 câu [25] https://vietjack.com/de-kiem-tra-lop-10/de-thi-hoc-ki-1-ngu-van-lop-10-ket-noi.jsp — 25+ Đề thi Cuối kì 1 Ngữ Văn 10 Kết nối tri thức năm 2026-20
+OK [26] [vietjack/toan] 206 câu — Bộ Đề thi Toán 10 Học kì 1 năm 2026-2027 (60 đề)
+0 câu [27] https://vietjack.com/de-kiem-tra-lop-10/bo-6-de-on-thi-hoc-ki-1-tieng-anh-10-nam-2026-2027.jsp — Bộ 6 đề ôn thi Cuối kì 1 Tiếng Anh 10 năm 2026-2027 (có lời 
+0 câu [28] https://vietjack.com/de-kiem-tra-lop-10/de-kiem-tra-tieng-anh-10-hoc-ki-1.jsp — 50+ Đề thi Cuối kì 1 Tiếng Anh 10 năm 2026-2027 cả nước (có 
+0 câu [29] https://vietjack.com/de-kiem-tra-lop-10/de-thi-cuoi-ki-1-tieng-anh-10-nam-2026-2027-co-loi-giai-de-1.jsp — Đề thi Cuối kì 1 Tiếng Anh 10 năm 2026-2027 có lời giải (Đề 
+0 câu [30] https://vietjack.com/de-kiem-tra-lop-10/de-kiem-tra-tieng-anh-10-thi-diem-hoc-ki-1.jsp — Bộ 30 Đề thi Tiếng Anh 10 Học kì 1 năm 2026-2027 (có đáp án)
+0 câu [31] https://vietjack.com/de-kiem-tra-lop-10/de-thi-cuoi-ki-1-tieng-anh-10-nam-2026-2027-co-loi-giai-de-2.jsp — Đề thi Cuối kì 1 Tiếng Anh 10 năm 2026-2027 có lời giải (Đề 
+OK [32] [vietjack/nguvan] 58 câu — Đề thi Học kì 1 Văn 10 năm 2026-2027 có ma trận (20 đề)
+OK [33] [vietjack/nguvan] 55 câu — Bộ 15 Đề thi Văn 10 Học kì 1 năm 2026-2027 tải nhiều nhất
+0 câu [34] https://loigiaihay.com/de-thi-hoc-ki-1-van-10-ket-noi-tri-thuc-co-dap-an-va-loi-giai-chi-tiet-a124496.html
+0 câu [34] https://loigiaihay.com/de-thi-hoc-ki-1-van-10-ket-noi-tri-thuc-co-dap-an-va-loi-giai-chi-tiet-a124496.html — Đề thi học kì 1 Ngữ Văn 10 - Kết nối tri thức có đáp án và l
+OK [35] [loigiaihay/toan] 9 câu — Đề thi học kì 1 Toán 10 bộ sách Chân trời sáng tạo có đáp án và lời giải chi tiế
+OK [36] [loigiaihay/toan] 11 câu — Đề thi học kì 1 Toán 10 bộ sách kết nối tri thức có đáp án và lời giải chi tiết
+0 câu [37] https://loigiaihay.com/de-thi-hoc-ki-1-anh-10-global-success-co-dap-an-va-loi-giai-chi-tiet-a124497.html
+0 câu [37] https://loigiaihay.com/de-thi-hoc-ki-1-anh-10-global-success-co-dap-an-va-loi-giai-chi-tiet-a124497.html — Đề kiểm tra học kì 1 Tiếng Anh 10 global success có đáp án v
+OK [38] [loigiaihay/toan] 9 câu — Đề thi học kì 1 Toán 10 bộ sách Cánh diều có đáp án và lời giải chi tiết
+0 câu [39] https://loigiaihay.com/de-thi-hoc-ki-1-van-10-chan-troi-sang-tao-co-dap-an-va-loi-giai-chi-tiet-a124500.html
+0 câu [39] https://loigiaihay.com/de-thi-hoc-ki-1-van-10-chan-troi-sang-tao-co-dap-an-va-loi-giai-chi-tiet-a124500.html — Đề thi học kì 1 Ngữ Văn 10 - Chân trời sáng tạo có đáp án và
+0 câu [40] https://loigiaihay.com/de-thi-hoc-ki-1-anh-10-friends-global-co-dap-an-va-loi-giai-chi-tiet-a124501.html
+0 câu [40] https://loigiaihay.com/de-thi-hoc-ki-1-anh-10-friends-global-co-dap-an-va-loi-giai-chi-tiet-a124501.html — Đề kiểm tra học kì 1 Tiếng Anh 10 friends global có đáp án v
+OK [41] [loigiaihay/toan] 43 câu — Đề cương ôn tập học kì 1 Toán 10 - Kết nối tri thức | Đề thi, đề kiểm tra Toán l
+0 câu [42] https://loigiaihay.com/de-thi-hoc-ki-1-van-10-canh-dieu-co-dap-an-va-loi-giai-chi-tiet-a124520.html
+0 câu [42] https://loigiaihay.com/de-thi-hoc-ki-1-van-10-canh-dieu-co-dap-an-va-loi-giai-chi-tiet-a124520.html — Đề thi học kì 1 Ngữ Văn 10 - Cánh diều có đáp án và lời giải
+OK [43] [loigiaihay/toan] 11 câu — Đề thi học kì 1 Toán 10 bộ sách kết nối tri thức có đáp án và lời giải chi tiết
+OK [44] [loigiaihay/toan] 44 câu — Đề thi học kì 1 Toán 10 Kết nối tri thức - Đề số 1 | Đề thi, đề kiểm tra Toán lớ
+OK [45] [loigiaihay/toan] 39 câu — Đề thi học kì 1 Toán 10 Kết nối tri thức - Đề số 8 | Đề thi, đề kiểm tra Toán lớ
+OK [46] [loigiaihay/toan] 57 câu — Đề thi học kì 1 Toán 10 Kết nối tri thức - Đề số 2 | Đề thi, đề kiểm tra Toán lớ
+OK [47] [loigiaihay/toan] 44 câu — Đề thi học kì 1 Toán 10 Kết nối tri thức - Đề số 3 | Đề thi, đề kiểm tra Toán lớ
+OK [48] [loigiaihay/toan] 44 câu — Đề thi học kì 1 Toán 10 Kết nối tri thức - Đề số 4 | Đề thi, đề kiểm tra Toán lớ
+OK [49] [loigiaihay/toan] 49 câu — Đề thi học kì 1 Toán 10 Kết nối tri thức - Đề số 5 | Đề thi, đề kiểm tra Toán lớ
+OK [50] [loigiaihay/toan] 44 câu — Đề thi học kì 1 Toán 10 Kết nối tri thức - Đề số 6 | Đề thi, đề kiểm tra Toán lớ
+OK [51] [loigiaihay/toan] 39 câu — Đề thi học kì 1 Toán 10 Kết nối tri thức - Đề số 9 | Đề thi, đề kiểm tra Toán lớ
+OK [52] [loigiaihay/toan] 38 câu — Đề thi học kì 1 Toán 10 Kết nối tri thức - Đề số 10 | Đề thi, đề kiểm tra Toán l
+OK [53] [loigiaihay/toan] 53 câu — Đề thi học kì 1 Toán 10 Kết nối tri thức - Đề số 14 | Đề thi, đề kiểm tra Toán l
+OK [54] [loigiaihay/toan] 53 câu — Đề thi học kì 1 Toán 10 Kết nối tri thức - Đề số 15 | Đề thi, đề kiểm tra Toán l
+OK [55] [loigiaihay/toan] 43 câu — Đề thi học kì 2 Toán 10 - Đề số 10 | Đề thi, đề kiểm tra Toán lớp 10 - Kết nối t
+OK [56] [loigiaihay/toan] 43 câu — Đề thi học kì 2 Toán 10 - Đề số 9 | Đề thi, đề kiểm tra Toán lớp 10 - Kết nối tr
+OK [57] [loigiaihay/toan] 55 câu — Đề thi học kì 1 Toán 10 Kết nối tri thức - Đề số 13 | Đề thi, đề kiểm tra Toán l
+OK [58] [loigiaihay/toan] 43 câu — Đề thi học kì 2 Toán 10 - Đề số 8 | Đề thi, đề kiểm tra Toán lớp 10 - Kết nối tr
+OK [59] [loigiaihay/nguvan] 30 câu — ĐỀ CƯƠNG ÔN TẬP HK1 Văn 10 Kết nối tri thức có đáp án
+OK [60] [loigiaihay/toan] 43 câu — Đề thi học kì 2 Toán 10 - Đề số 6 | Đề thi, đề kiểm tra Toán lớp 10 - Kết nối tr
+OK [61] [loigiaihay/nguvan] 20 câu — Đề thi học kì 1 Văn 10 Kết nối tri thức - Đề số 1 | Đề thi, đề kiểm tra Văn 10 -
+OK [62] [loigiaihay/nguvan] 20 câu — Đề thi học kì 1 Văn 10 Kết nối tri thức - Đề số 2 | Đề thi, đề kiểm tra Văn 10 -
+OK [63] [loigiaihay/nguvan] 20 câu — Đề thi học kì 1 Văn 10 Kết nối tri thức - Đề số 4 | Đề thi, đề kiểm tra Văn 10 -
+OK [64] [loigiaihay/nguvan] 19 câu — Đề thi học kì 1 Văn 10 Kết nối tri thức - Đề số 5 | Đề thi, đề kiểm tra Văn 10 -
+OK [65] [loigiaihay/nguvan] 19 câu — Đề thi học kì 1 Văn 10 Kết nối tri thức - Đề số 3 | Đề thi, đề kiểm tra Văn 10 -
+OK [66] [loigiaihay/nguvan] 20 câu — Đề thi học kì 1 Văn 10 Kết nối tri thức - Đề số 6 | Đề thi, đề kiểm tra Văn 10 -
+OK [67] [loigiaihay/nguvan] 20 câu — Đề thi học kì 1 Văn 10 Kết nối tri thức - Đề số 8 | Đề thi, đề kiểm tra Văn 10 -
+OK [68] [loigiaihay/nguvan] 19 câu — Đề thi học kì 1 Văn 10 Kết nối tri thức - Đề số 9 | Đề thi, đề kiểm tra Văn 10 -
+OK [69] [loigiaihay/nguvan] 19 câu — Đề thi học kì 1 Văn 10 Kết nối tri thức - Đề số 10 | Đề thi, đề kiểm tra Văn 10 
+OK [70] [loigiaihay/nguvan] 100 câu — 20 đề thi học kì 1 Văn 10 kết nối tri thức có đáp án và lời giải chi tiết
+OK [71] [loigiaihay/nguvan] 20 câu — Đề thi học kì 1 Văn 10 Kết nối tri thức - Đề số 14 | Đề thi, đề kiểm tra Văn 10 
+OK [72] [loigiaihay/nguvan] 20 câu — Đề thi học kì 1 Văn 10 Kết nối tri thức - Đề số 13 | Đề thi, đề kiểm tra Văn 10 
+OK [73] [loigiaihay/nguvan] 20 câu — Đề thi học kì 1 Văn 10 Kết nối tri thức - Đề số 15 | Đề thi, đề kiểm tra Văn 10 
+OK [74] [loigiaihay/nguvan] 14 câu — Đề thi học kì 1 Văn 10 Kết nối tri thức - Đề số 16 | Đề thi, đề kiểm tra Văn 10 
+OK [75] [loigiaihay/nguvan] 14 câu — Đề thi học kì 1 Văn 10 Kết nối tri thức - Đề số 17 | Đề thi, đề kiểm tra Văn 10 
+OK [76] [loigiaihay/nguvan] 10 câu — Đề thi học kì 1 Văn 10 Kết nối tri thức - Đề số 18 | Đề thi, đề kiểm tra Văn 10 
+0 câu [77] https://loigiaihay.com/de-thi-hoc-ki-1-tieng-anh-10-global-success-e29033.html
+0 câu [77] https://loigiaihay.com/de-thi-hoc-ki-1-tieng-anh-10-global-success-e29033.html — Đề kiểm tra học kì 1 Tiếng Anh 10 global success có đáp án v
+0 câu [78] https://loigiaihay.com/de-cuong-on-tap-hk1-tieng-anh-10-global-success-co-dap-an-a154466.html
+0 câu [78] https://loigiaihay.com/de-cuong-on-tap-hk1-tieng-anh-10-global-success-co-dap-an-a154466.html — Đề cương ôn tập HK1 tiếng Anh 10 global success có đáp án
+0 câu [79] https://loigiaihay.com/de-thi-hoc-ki-1-tieng-anh-10-global-success-de-so-1-a124079.html
+0 câu [79] https://loigiaihay.com/de-thi-hoc-ki-1-tieng-anh-10-global-success-de-so-1-a124079.html — Đề thi học kì 1 Tiếng Anh 10 Global Success - Đề số 1 | Đề t
+0 câu [80] https://loigiaihay.com/de-thi-hoc-ki-1-tieng-anh-10-global-success-de-so-2-a124087.html
+0 câu [80] https://loigiaihay.com/de-thi-hoc-ki-1-tieng-anh-10-global-success-de-so-2-a124087.html — Đề thi học kì 1 Tiếng Anh 10 Global Success - Đề số 2 | Đề t
+0 câu [81] https://loigiaihay.com/de-thi-hoc-ki-1-tieng-anh-10-global-success-de-so-3-a124102.html
+0 câu [81] https://loigiaihay.com/de-thi-hoc-ki-1-tieng-anh-10-global-success-de-so-3-a124102.html — Đề thi học kì 1 Tiếng Anh 10 Global Success - Đề số 3 | Đề t
+0 câu [82] https://loigiaihay.com/de-thi-hoc-ki-1-tieng-anh-10-global-success-de-so-4-a124109.html
+0 câu [82] https://loigiaihay.com/de-thi-hoc-ki-1-tieng-anh-10-global-success-de-so-4-a124109.html — Đề thi học kì 1 Tiếng Anh 10 Global Success - Đề số 4 | Đề t
+0 câu [83] https://loigiaihay.com/de-thi-hoc-ki-1-tieng-anh-10-global-success-de-so-5-a124139.html
+0 câu [83] https://loigiaihay.com/de-thi-hoc-ki-1-tieng-anh-10-global-success-de-so-5-a124139.html — Đề thi học kì 1 Tiếng Anh 10 Global Success - Đề số 5 | Đề t
+0 câu [84] https://loigiaihay.com/de-thi-hoc-ki-1-tieng-anh-10-global-success-de-so-6-a154601.html
+0 câu [84] https://loigiaihay.com/de-thi-hoc-ki-1-tieng-anh-10-global-success-de-so-6-a154601.html — Đề thi học kì 1 Tiếng Anh 10 Global Success - Đề số 6 | Đề t
+0 câu [85] https://loigiaihay.com/de-thi-hoc-ki-1-tieng-anh-10-global-success-de-so-8-a154603.html
+0 câu [85] https://loigiaihay.com/de-thi-hoc-ki-1-tieng-anh-10-global-success-de-so-8-a154603.html — Đề thi học kì 1 Tiếng Anh 10 Global Success - Đề số 8 | Đề t
+0 câu [86] https://loigiaihay.com/de-thi-hoc-ki-1-tieng-anh-10-global-success-de-so-10-a179485.html
+0 câu [86] https://loigiaihay.com/de-thi-hoc-ki-1-tieng-anh-10-global-success-de-so-10-a179485.html — Đề thi học kì 1 Tiếng Anh 10 Global Success - Đề số 10 | Đề 
+0 câu [87] https://loigiaihay.com/de-thi-hoc-ki-1-tieng-anh-10-global-success-de-so-9-a179473.html
+0 câu [87] https://loigiaihay.com/de-thi-hoc-ki-1-tieng-anh-10-global-success-de-so-9-a179473.html — Đề thi học kì 1 Tiếng Anh 10 Global Success - Đề số 9 | Đề t
 ==== TỔNG KẾT ====
-Trang có câu hỏi: 36 | Tổng câu: 2348
-Theo môn: {"toan":1964,"nguvan":384}
+Trang có câu hỏi: 62 | Tổng câu: 2396
+Theo môn: {"toan":1874,"nguvan":522}
